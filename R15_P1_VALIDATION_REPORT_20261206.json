@@ -1,0 +1,49 @@
+{
+  "reportId": "FRAME_ATLAS_R15_P1_VIDEO_PREVIEW_DETAIL_ONLY_20261206",
+  "generatedAt": "2026-12-06",
+  "previousBuild": "v14.31-20261206-r15-image-recovery",
+  "candidateBuild": "v14.32-20261206-r15-p1-detail-only-video-thumbnails",
+  "scope": {
+    "problem": "Official video preview blocks were inserted adjacent to .media-wrap in all .case[data-case-id] nodes, which includes three-column .case-summary cards.",
+    "fix": "Select only .case-detail-view[data-case-id]. Insert the .fa-r15-video-preview block inside the detail article .copy, immediately after .case-credit. Summary cards are never selected or mutated.",
+    "retained": "NCT 127 and aespa official VIDEO_THUMBNAIL metadata and labels, actual-shoot image data, place-reference image data, IDs, image retry behavior, and previous R14 overlays remain unchanged.",
+    "serviceWorker": "Bump the cache key and keep assets/r15-image-recovery.js present exactly once in both SHELL and COHORT."
+  },
+  "sourceGuards": {
+    "installedRuntimeBeforeSha256": "3db6b18bd3c5fdee3ec35fb762c8354ef59e697dbdeb8c32ddd1715c503b5a15",
+    "updatedRuntimeSha256": "c4439b73668342adb7e764e9b0b03088f892b34684e6a1e4a57331fd6c04383c",
+    "targetBuildRequired": "v14.31-20261206-r15-image-recovery",
+    "targetCacheRequired": "fa3-v14-31-20261206-r15-image-recovery",
+    "abortOnMismatch": true
+  },
+  "automatedValidation": {
+    "nodeSyntax": {
+      "runtime": "PASS",
+      "installer": "PASS",
+      "test": "PASS"
+    },
+    "testSuite": {
+      "command": "node --test tests/r15-p1-detail-only.test.cjs",
+      "total": 4,
+      "passed": 4,
+      "failed": 0
+    },
+    "coverage": [
+      "summary card receives no preview node",
+      "detail modal receives preview inside .copy after .case-credit",
+      "official thumbnail role metadata retained",
+      "installer modifies only runtime asset, sw.js, deployment manifest",
+      "SHELL and COHORT registration retained once and cache invalidated",
+      "exact backup verified",
+      "one-byte/source hash drift aborts before write"
+    ]
+  },
+  "verificationBoundaries": {
+    "actualUserClonePatchedInThisRuntime": false,
+    "WindowsEdgeVisualTest": false,
+    "iPhoneSafariVisualTest": false,
+    "externalCDNNaturalWidth": false,
+    "githubCommitOrDeployment": false,
+    "personalDataReadOrChanged": false
+  }
+}

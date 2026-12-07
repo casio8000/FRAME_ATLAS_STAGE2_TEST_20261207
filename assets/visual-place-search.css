@@ -1,0 +1,67 @@
+/* FRAME ATLAS v13.93 — visual reference / moodboard place search */
+.fa-vps{margin:12px 0 18px;border:1px solid var(--line);border-radius:17px;background:var(--panel);box-shadow:0 8px 24px rgba(11,31,58,.055);overflow:hidden;color:var(--ink)}
+.fa-vps>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 17px;cursor:pointer;list-style:none;background:linear-gradient(100deg,color-mix(in srgb,var(--accent) 9%,var(--panel)),var(--panel))}
+.fa-vps>summary::-webkit-details-marker{display:none}
+.fa-vps-summary-main{display:flex;align-items:center;gap:11px;min-width:0}
+.fa-vps-summary-icon{display:grid;place-items:center;flex:none;width:39px;height:39px;border-radius:12px;background:var(--ink);color:var(--panel);font-size:19px}
+.fa-vps-summary-copy{min-width:0;display:grid;gap:3px}
+.fa-vps-summary-copy strong{font-size:14px;letter-spacing:-.025em}
+.fa-vps-summary-copy small{font-size:10px;line-height:1.45;color:var(--muted)}
+.fa-vps-summary-state{flex:none;padding:6px 9px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--muted);font-size:10px;font-weight:800}
+.fa-vps[open] .fa-vps-summary-state:after{content:' · 접기'}
+.fa-vps-body{padding:15px 17px 18px;border-top:1px solid var(--line)}
+.fa-vps-intro{margin:0 0 13px;font-size:11px;line-height:1.7;color:var(--muted)}
+.fa-vps-upload{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:13px;border:1px dashed color-mix(in srgb,var(--accent) 52%,var(--line));border-radius:13px;background:var(--soft);transition:border-color .15s,background .15s}
+.fa-vps-upload.is-dragover{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,var(--panel))}
+.fa-vps-upload-copy{min-width:0}.fa-vps-upload-copy strong{display:block;font-size:12px}.fa-vps-upload-copy small{display:block;margin-top:4px;color:var(--muted);font-size:10px;line-height:1.6}
+.fa-vps-upload-actions{display:flex;gap:7px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.fa-vps-upload-actions .btn{min-height:39px;font-size:11px}
+.fa-vps-file-input{position:absolute!important;width:1px!important;height:1px!important;opacity:0!important;pointer-events:none!important}
+.fa-vps-previews{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-top:10px}
+.fa-vps-preview{position:relative;min-width:0;border:1px solid var(--line);border-radius:11px;background:var(--soft);overflow:hidden}
+.fa-vps-preview img{display:block;width:100%;height:124px;object-fit:contain;background:#101b2a}
+.fa-vps-preview figcaption{padding:7px 8px;font-size:10px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fa-vps-preview-remove{position:absolute;top:6px;right:6px;display:grid;place-items:center;width:27px;height:27px;border:1px solid rgba(255,255,255,.4);border-radius:50%;background:rgba(8,19,34,.84);color:#fff;font-size:16px;cursor:pointer}
+.fa-vps-profile{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px;padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+.fa-vps-profile strong{font-size:10px}.fa-vps-profile-copy{font-size:10px;color:var(--muted);line-height:1.55}
+.fa-vps-swatch{display:inline-block;width:17px;height:17px;border:1px solid rgba(100,110,120,.35);border-radius:5px;vertical-align:middle;margin-right:5px}
+.fa-vps-fields{display:grid;grid-template-columns:minmax(0,1fr) 180px;gap:10px;margin-top:13px;align-items:end}
+.fa-vps-field{display:grid;gap:5px;min-width:0}.fa-vps-field label{font-size:11px;font-weight:850}.fa-vps-field input,.fa-vps-field select{width:100%;min-width:0;min-height:42px}
+.fa-vps-advanced{margin-top:12px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.fa-vps-advanced>summary{padding:11px 12px;cursor:pointer;background:var(--soft);font-size:11px;font-weight:850;list-style:none}
+.fa-vps-advanced>summary::-webkit-details-marker{display:none}
+.fa-vps-advanced-body{display:grid;gap:12px;padding:12px}
+.fa-vps-tag-group{display:grid;grid-template-columns:118px minmax(0,1fr);gap:8px;align-items:start}
+.fa-vps-tag-title{font-size:10px;font-weight:850;color:var(--muted);padding-top:6px}
+.fa-vps-tags{display:flex;gap:6px;flex-wrap:wrap;min-width:0}
+.fa-vps-tag{min-height:32px;padding:6px 9px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--ink);font-size:10px;line-height:1.25;font-weight:700;cursor:pointer}
+.fa-vps-tag[aria-pressed="true"]{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 14%,var(--panel));color:var(--ink);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--accent) 22%,transparent)}
+.fa-vps-controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:13px}
+.fa-vps-controls .btn{min-height:42px}
+.fa-vps-controls .fa-vps-status{flex:1 1 220px;font-size:10px;color:var(--muted);line-height:1.6}
+.fa-vps-results{margin-top:15px;padding-top:14px;border-top:1px solid var(--line)}
+.fa-vps-results-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.fa-vps-results-head strong{font-size:13px}.fa-vps-results-head small{font-size:10px;color:var(--muted)}
+.fa-vps-result-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.fa-vps-card{display:grid;grid-template-columns:104px minmax(0,1fr);gap:10px;min-width:0;padding:9px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.fa-vps-card-media{width:104px;height:124px;align-self:start;display:grid;place-items:center;overflow:hidden;border-radius:8px;background:var(--soft);color:var(--muted);font-size:9px;text-align:center;line-height:1.5}
+.fa-vps-card-media img{display:block;width:100%;height:100%;object-fit:cover}
+.fa-vps-card-copy{display:flex;flex-direction:column;gap:5px;min-width:0}
+.fa-vps-card-copy h4{margin:0;font-size:12px;line-height:1.4;letter-spacing:-.02em;overflow-wrap:anywhere}
+.fa-vps-card-meta{font-size:9px;color:var(--muted);line-height:1.5}
+.fa-vps-match-count{display:inline-flex;align-self:flex-start;padding:4px 7px;border:1px solid color-mix(in srgb,var(--accent) 34%,var(--line));border-radius:999px;background:color-mix(in srgb,var(--accent) 8%,var(--panel));font-size:9px;font-weight:850}
+.fa-vps-reasons{display:flex;gap:4px;flex-wrap:wrap}
+.fa-vps-reasons span{padding:3px 6px;border-radius:6px;background:var(--soft);font-size:9px;line-height:1.35;color:var(--muted)}
+.fa-vps-reference-note{margin:0;font-size:9px;line-height:1.5;color:var(--muted)}
+.fa-vps-evidence{font-size:9px;line-height:1.5;color:var(--accent);overflow-wrap:anywhere}
+.fa-vps-card-actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:3px}
+.fa-vps-card-actions .btn{min-height:33px;padding:7px 9px;font-size:9px}
+.fa-vps-empty{padding:16px;border:1px dashed var(--line);border-radius:10px;color:var(--muted);font-size:10px;line-height:1.7}
+.fa-vps-disclaimer{margin:12px 0 0;padding:9px 10px;border-radius:9px;background:var(--soft);color:var(--muted);font-size:9px;line-height:1.65}
+@media(max-width:760px){.fa-vps-body{padding:12px}.fa-vps-previews{grid-template-columns:repeat(2,minmax(0,1fr))}.fa-vps-preview img{height:145px}.fa-vps-fields{grid-template-columns:1fr}.fa-vps-tag-group{grid-template-columns:1fr;gap:5px}.fa-vps-tag-title{padding-top:0}.fa-vps-result-list{grid-template-columns:1fr}.fa-vps-card{grid-template-columns:94px minmax(0,1fr)}.fa-vps-card-media{width:94px;height:120px}.fa-vps-upload{grid-template-columns:1fr}.fa-vps-upload-actions{justify-content:flex-start}}
+@media(max-width:420px){.fa-vps>summary{padding:12px}.fa-vps-summary-icon{width:35px;height:35px}.fa-vps-summary-copy strong{font-size:12px}.fa-vps-summary-copy small{font-size:9px}.fa-vps-summary-state{font-size:9px}.fa-vps-card{grid-template-columns:82px minmax(0,1fr);gap:8px;padding:8px}.fa-vps-card-media{width:82px;height:112px}.fa-vps-card-copy h4{font-size:11px}.fa-vps-card-actions .btn{flex:1 1 auto}}
+@media(prefers-reduced-motion:reduce){.fa-vps-upload{transition:none}}
+
+/* v13.96: moodboard controls are a nested optional section of the unified search panel. */
+.search-panel>.fa-vps{grid-column:1/-1;margin:2px 0 0;box-shadow:none;border-radius:12px}
+.search-panel>.fa-vps>summary{background:var(--soft)}

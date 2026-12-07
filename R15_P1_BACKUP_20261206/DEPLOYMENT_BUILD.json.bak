@@ -1,0 +1,48 @@
+{
+  "build": "v14.31-20261206-r15-image-recovery",
+  "cacheKey": "fa3-v14-31-20261206-r15-image-recovery",
+  "status": "REVIEW_CANDIDATE_NOT_PUBLISHED",
+  "programBuildId": "v14.31-20261206-r15-image-recovery",
+  "serviceWorkerCacheKey": "fa3-v14-31-20261206-r15-image-recovery",
+  "version": "v14.31",
+  "buildDate": "2026-12-06",
+  "sourceWorkspace": "FRAME_ATLAS_R13_REGRESSION_LOCKED_UI",
+  "sourceArchiveSha256": "0fc73cb2bade962100edb5ef844b0e449fc13c38ed64cbf1392216e205a6a34b",
+  "releaseName": "FRAME ATLAS v14.31 · Image Recovery",
+  "releaseNotes": [
+    "R13: explicitly force the intro creator credit visible on desktop and mobile; retain the original app icon and single start action.",
+    "R13: select a fresh random designated-cover location at the first home entry of each document session; avoid stale in-memory/session selection.",
+    "R13: keep four home navigation actions in one desktop row; restore two equal-width content panels for new places and recent saves directly below.",
+    "R13: restore the GitHub Stage24-A posted baseline card action arrangement: detail and compare/add actions sit horizontally beside card content; favorite remains at the upper-right of the image.",
+    "R13: all changes are scoped UI overrides and first-entry selection behavior; protected catalog, cases, reference ledgers, image source files and personal data schemas are not changed.",
+    "R12 image overlays and G6/C13/C14 modules are preserved unchanged. No image URL ledger was rewritten in this patch.",
+    "This is a review candidate only; no external browser/Edge/iPhone validation or public deployment is claimed.",
+    "R15: retry the same Editorial image URL once with strict-origin-when-cross-origin before the existing curated fallback queue; no cache-buster or URL mutation is used.",
+    "R15: replace three known failed/legacy place-cover URLs with directly rendered source images for Sewoon Sangga, Busan Modern and Contemporary History Museum Main Building, and KINTEX. Known unrelated manual cover selections are not overwritten.",
+    "R15: repair RAM STUDIO R-PL-028 secondary reference image URL while preserving the existing reference asset ID and PLACE_REFERENCE_IMAGE role.",
+    "R15: repair NCT 127 Regular venue-reference image URL and show official NCT 127 Regular / aespa Armageddon MV thumbnails in a separate VIDEO_THUMBNAIL presentation. Actual-shoot images and place-reference photos remain separate.",
+    "R15: the service worker pre-caches the overlay in SHELL and classifies it in COHORT; both collections are checked independently.",
+    "R15 does not download, archive, proxy, mirror, or rehost remote images. Reuse rights remain unknown unless the source explicitly grants a stated license.",
+    "R15 remains a review candidate; no Edge/iPhone visual test or public deployment is claimed."
+  ],
+  "parentBuild": "v14.30-20261206-r14-comprehensive-redesign",
+  "inputArchiveSha256": "0fc73cb2bade962100edb5ef844b0e449fc13c38ed64cbf1392216e205a6a34b",
+  "validationReport": "R15_VALIDATION_REPORT_20261206.json",
+  "staticValidation": {
+    "automatedRegressionTests": {
+      "total": 63,
+      "passed": 63,
+      "failed": 0
+    },
+    "javascriptFilesSyntaxChecked": 61,
+    "cjsTestFilesSyntaxChecked": 9,
+    "inlineJavaScriptBlocksSyntaxChecked": 19,
+    "protectedCoreDataFilesIdenticalToInput": 6,
+    "externalImageDisplayVerified": false,
+    "edgeIphoneVisualTested": false,
+    "publicDeploymentCompleted": false,
+    "r15AutomatedChecks": "See R15_VALIDATION_REPORT_20261206.json"
+  },
+  "sourceGitCommit": "e2de28055feb4fb7a9b1b917da09ca7f3a11189c",
+  "sourceWorkspaceProfile": "STAGE24_A_R14_DEV_WORKSPACE_3_PRESERVED_OVERLAYS_20261206"
+}

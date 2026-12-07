@@ -1,0 +1,106 @@
+{
+  "build_id": "v14.26-20261206-r09-ux-image-workflow-candidate",
+  "candidate_status": "REVIEW_CANDIDATE_NOT_PUBLISHED",
+  "parent_build": "v14.25-20261205-r08-image-asset-trust-complete",
+  "input_archive": {
+    "filename": "FRAME_ATLAS_R08_IMAGE_TRUST_WORK_COMPLETE_20261205(2).zip",
+    "sha256": "0fc73cb2bade962100edb5ef844b0e449fc13c38ed64cbf1392216e205a6a34b",
+    "matches_build_metadata": true
+  },
+  "automated_regression": {
+    "total": 39,
+    "passed": 39,
+    "failed": 0
+  },
+  "static_validation": {
+    "javascript_files": 56,
+    "javascript_errors": [],
+    "inline_script_blocks": 23,
+    "inline_script_errors": [],
+    "json_files": 20,
+    "json_errors": [],
+    "index_script_references": 43,
+    "missing_index_scripts": [],
+    "service_worker": {
+      "shell_entries": 71,
+      "shell_duplicates": [],
+      "cohort_entries": 24,
+      "cohort_duplicates": [],
+      "missing_shell_files": [],
+      "G6_in_shell": 1,
+      "G6_in_cohort": 1,
+      "C13_C14_in_shell": 1,
+      "C13_C14_in_cohort": 1
+    }
+  },
+  "data_inventory": {
+    "places": 637,
+    "unique_place_ids": 637,
+    "shoot_cases": 92,
+    "location_references": 179,
+    "actual_shoot_image_slots": 96,
+    "place_reference_image_slots": 59,
+    "basis": "Existing automated regression tests on the uploaded working copy."
+  },
+  "protected_core_files": {
+    "places-200.js": {
+      "identical_to_uploaded_source": true,
+      "bytes": 1324526,
+      "sha256": "4275b47e7154516693140ab3a9bb3cee92aabd3b95472ce1244cd528c32b7048"
+    },
+    "places-additions.js": {
+      "identical_to_uploaded_source": true,
+      "bytes": 4630679,
+      "sha256": "b5e55b2a71ec948d92a47559a8830fbd57c6e29f4ebeec1366e60848e0913609"
+    },
+    "assets/map-coordinates-637-final.js": {
+      "identical_to_uploaded_source": true,
+      "bytes": 72602,
+      "sha256": "78a40c054eabdcbb554189220a42ea3398b29233d47ca8a67188e1e5b757e2ca"
+    },
+    "assets/actual-shoot-cases.js": {
+      "identical_to_uploaded_source": true,
+      "bytes": 566731,
+      "sha256": "05365cb99fb882e7cb1045fe9ce1deb73e5672cd7ef5eabc4978ff021fba80be"
+    },
+    "assets/shoot-location-references.js": {
+      "identical_to_uploaded_source": true,
+      "bytes": 449428,
+      "sha256": "4939b55dda392eb592d12eca9e3b091fb175e85292daca748922585f4108bbfd"
+    },
+    "assets/image-library.js": {
+      "identical_to_uploaded_source": true,
+      "bytes": 283299,
+      "sha256": "12ae8f78dd2bfc3f6f617a34053a3d7f3f74436201df76839ab18d46401b9472"
+    }
+  },
+  "data_preservation": {
+    "six_protected_source_files_identical": true,
+    "source_place_case_reference_ids_and_records_modified": false,
+    "personal_record_json_excludes_image_bytes": true,
+    "G6_original_image_bytes_require_separate_per_asset_json_export_and_restore": true
+  },
+  "feature_status": {
+    "RAM_STUDIO": "Official facility photo assigned as place cover in code; old YouTube thumbnail retained separately as video-thumbnail. App display and reuse rights not verified.",
+    "other_official_place_images": "Candidate records added for Layer 26, Layer 41, Layer Studios Hongdae, Water Garden, Taekwondowon, Haedong Culture Village and Manhyujeong; not auto-selected.",
+    "UX": "Equal home route cards, intro one-shot transition fallback, bounded image retry changes; static and regression tests pass, visual runtime unverified.",
+    "C11_G6": "IndexedDB binary version history, SHA-256 read-back, per-asset JSON export/import, pre-validation before batch restore, metadata-vs-local-bytes warning; runtime not verified.",
+    "C13": "Proposal-only Place/ShootCase/Reference editor; original source unchanged.",
+    "C14": "Proposal-only A-E ShootCase classification; no auto relation write, merge or ID change."
+  },
+  "unresolved_images": {
+    "NCT_127_Regular": "Official behind-the-scenes video evidence only; separate actual-shoot still image not acquired.",
+    "aespa_Armageddon": "Official behind-the-scenes video evidence only; separate actual-shoot still image not acquired."
+  },
+  "browser_runtime": {
+    "status": "NOT_VERIFIED",
+    "reason": "Headless Chromium did not complete even an about:blank smoke test in this environment. No Edge/iPhone runtime or visual verification is claimed."
+  },
+  "release_gates": [
+    "Verify G6 IndexedDB save/read/export/restore in a real browser",
+    "Verify external photo URLs and app display",
+    "Acquire actual-shoot still images for NCT 127 Regular and aespa Armageddon",
+    "Verify desktop/mobile UI",
+    "No deployment or publication performed"
+  ]
+}

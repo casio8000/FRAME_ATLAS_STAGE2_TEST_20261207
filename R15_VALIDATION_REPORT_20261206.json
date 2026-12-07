@@ -1,0 +1,178 @@
+{
+  "reportId": "FRAME_ATLAS_R15_IMAGE_RECOVERY_DEV_COMPAT_VALIDATION_20261206",
+  "build": "v14.31-20261206-r15-image-recovery",
+  "parentBuild": "v14.30-20261206-r14-comprehensive-redesign",
+  "sourceRepository": "casio8000/frame-atlas-stage24-a",
+  "sourceBranch": "main",
+  "generatedAt": "2026-12-06",
+  "status": "DEV_PROFILE_PATCH_KIT_VALIDATED_ON_SYNTHETIC_FIXTURE_NOT_APPLIED_TO_USER_DEV",
+  "scope": {
+    "editorial": {
+      "userReportedFailures": 15,
+      "change": "Retry the exact failed image URL once using strict-origin-when-cross-origin before continuing the existing curated fallback sequence.",
+      "safety": [
+        "No cache-busting query string is added.",
+        "No signed URL query string is rewritten.",
+        "No image proxy, download, local mirror, or rehosting is introduced.",
+        "The existing editorial fallback and failure-state behavior remains the second step."
+      ],
+      "perRecordAudit": "The 15 individual failed record IDs and live naturalWidth values were not captured in this session. This is a gallery-level runtime recovery patch, not proof that all 15 records now render in the user's Edge session."
+    },
+    "actualShootCases": [
+      {
+        "caseId": "r03-kto-06",
+        "title": "NCT 127 — Regular Korean Version",
+        "venueReferenceImage": "https://musecat.app/api/arcades/llrgh7vin4d8zx5/photos/file?id=iyp3zl6uehge7mk&thumb=680x0",
+        "venueReferenceDimensions": "680x510",
+        "role": "PLACE_REFERENCE_IMAGE",
+        "separateVideoThumbnail": "https://img.youtube.com/vi/Gif0E6jYakM/maxresdefault.jpg",
+        "videoThumbnailDimensions": "1280x720",
+        "videoThumbnailRole": "VIDEO_THUMBNAIL",
+        "sourcePage": "https://musecat.app/en/arcade/llrgh7vin4d8zx5",
+        "officialVideo": "https://www.youtube.com/watch?v=Gif0E6jYakM",
+        "classificationNote": "The Musecat photos depict the current arcade venue, not an NCT 127 MV frame. The SMTOWN preview is a video thumbnail, not an actual shoot photograph."
+      },
+      {
+        "caseId": "chrome-r01-kto-armageddon-jeongcheon-underpass",
+        "title": "aespa — Armageddon (Group Dance Scene)",
+        "existingActualShootImage": "https://cms.disway.id/uploads/d3b0ba54de64c23dd844fa86bb18067b.png",
+        "existingActualShootImageDimensions": "1366x768",
+        "existingAssetRole": "ACTUAL_SHOOT_IMAGE",
+        "separateVideoThumbnail": "https://img.youtube.com/vi/nFYwcndNuOY/maxresdefault.jpg",
+        "videoThumbnailDimensions": "1280x720",
+        "videoThumbnailRole": "VIDEO_THUMBNAIL",
+        "sourcePage": "https://harian.disway.id/read/788025/keren-abis-aespa-rilis-mv-armageddon-dengan-konsep-dark-dan-powerful",
+        "officialVideo": "https://www.youtube.com/watch?v=nFYwcndNuOY",
+        "classificationNote": "The pre-existing Harian Disway still and its ACTUAL_SHOOT_IMAGE asset ID are preserved. The official SMTOWN MV thumbnail is a separate VIDEO_THUMBNAIL; neither source proves that the individual still is a frame from the exact Jeongcheon underpass section."
+      }
+    ],
+    "locationReference": {
+      "referenceId": "R-PL-028",
+      "name": "RAM STUDIO",
+      "oldFallbackUrl": "https://hk-ai.kr/_astro/studio-wide.DmrdmPim_Zux2Ya.webp",
+      "oldFallbackResult": "404 Not Found",
+      "replacementAssetId": "ASSET-R12-RAM-STUDIO",
+      "replacementUrl": "https://cdn.imweb.me/upload/S202505190d9556a1d08ab/101495a596fdf.png",
+      "replacementDimensions": "1032x497",
+      "role": "PLACE_REFERENCE_IMAGE",
+      "existingPrimaryUrl": "https://cdn-optimized.imweb.me/upload/S202505190d9556a1d08ab/4c52bb00aae0b.png?w=1920",
+      "existingPrimaryDimensions": "525x503",
+      "sourcePage": "http://ramstudio.kr/about",
+      "assetIdPreserved": true
+    },
+    "placeCovers": [
+      {
+        "placeId": "fa3-005",
+        "name": "세운상가 일대",
+        "replacementUrl": "https://mediahub.seoul.go.kr/uploads/mediahub/2024/06/pRHmVdGcCILbOacSRQADBRWGCxygHEIm.jpg",
+        "dimensions": "1200x750",
+        "sourcePage": "https://mediahub.seoul.go.kr/archives/2011520"
+      },
+      {
+        "placeId": "fa3-new-189",
+        "name": "부산근현대역사관 본관",
+        "replacementUrl": "https://visitbusan.net/archive/upload/2025/02/19/20250219170714957292_m.png",
+        "dimensions": "1400x933",
+        "sourcePage": "https://visitbusan.net/archive/dataSearch/view.nm?dataSid=METADATA000632&lng=ko",
+        "rightsNote": "The archive page identifies Public Nuri Type 1; attribution is required. This is not a blanket grant for uses outside those terms."
+      },
+      {
+        "placeId": "fa3-v1314-in-001",
+        "name": "킨텍스 제1·2전시장",
+        "replacementUrl": "https://www.kintex.com/upload/banner/20220811/20220811104111187002.jpg",
+        "dimensions": "1920x1088",
+        "sourcePage": "https://www.kintex.com/"
+      }
+    ],
+    "manualSelectionGuard": "A different non-empty manual/user-selected cover URL is left unchanged. Only listed legacy URLs are replaced."
+  },
+  "automatedValidation": {
+    "nodeSyntaxChecks": {
+      "assets/r15-image-recovery.js": "PASS",
+      "APPLY_R15_PATCH.js": "PASS",
+      "tests/r15-image-recovery.test.cjs": "PASS"
+    },
+    "nodeTests": {
+      "total": 16,
+      "passed": 16,
+      "failed": 0,
+      "command": "node --test tests/r15-image-recovery.test.cjs",
+      "additionalTests": [
+        "dev-profile exact 13-file hash lock checks",
+        "SHELL and COHORT independent service-worker insertion",
+        "installer end-to-end application on a synthetic clone with the three R14 overlays preserved",
+        "one-byte source drift aborts before backup or mutation"
+      ]
+    },
+    "coverage": [
+      "Place IDs and cover-selection guard",
+      "RAM reference asset ID and role preservation",
+      "NCT current-venue photo and official video-thumbnail role separation",
+      "aespa existing actual-shoot still preservation and video-thumbnail separation",
+      "Editorial exact-URL retry once before existing fallback",
+      "Separate video-preview display and labelled state",
+      "Fail-closed installer and backup behavior",
+      "R14 data and renderer dependency hash locks",
+      "Service-worker cache-key bump and overlay pre-cache wiring",
+      "No external image proxy, download, IndexedDB or personal localStorage access",
+      "Workspace-specific three-overlay hash profile; exact checks remain enabled for all 13 files",
+      "Service-worker R15 asset inserted and independently verified in SHELL and COHORT",
+      "Synthetic cloned fixture apply with backups, build bump, receipt, and preservation of three pre-existing overlays",
+      "Fail-closed abort on an unexpected one-byte source drift before any write"
+    ]
+  },
+  "verificationBoundaries": {
+    "directImageEndpointPreview": "The listed image URLs were returned by the web image preview fetch as image files with the dimensions recorded above. This does not prove availability in every browser/device or prove reuse rights.",
+    "editorialPerImageNaturalWidth": "NOT_VERIFIED",
+    "liveAppRender": "NOT_VERIFIED",
+    "windowsEdgeTest": "NOT_PERFORMED",
+    "iphoneSafariTest": "NOT_PERFORMED",
+    "publicGithubPagesDeployment": "NOT_PERFORMED",
+    "githubRepositoryWrite": "NOT_PERFORMED",
+    "imageFilesDownloadedOrRehosted": false,
+    "userPersonalDataReadOrChanged": false,
+    "placeIdsCaseIdsReferenceIdsDeletedOrRenumbered": false,
+    "syntheticCloneInstallerSmokeTest": "PASS",
+    "actualUserDevWorkspaceApply": "NOT_PERFORMED_IN_THIS_CHAT_RUNTIME; /working_dir/c_0fc9cd35bfdfe58b/dev is not mounted or accessible here",
+    "r14ComprehensiveRegressionSuite": "NOT_RUN_HERE; must be run in the Task workspace after applying the dev-profile package",
+    "actualDevWorkspaceFullRegression": "NOT_VERIFIED"
+  },
+  "installPolicy": {
+    "targetMustMatch": "Exact 13 Git blob hashes in the inspected ZIP-based R14 dev workspace profile",
+    "upstreamReferenceCommit": "e2de28055feb4fb7a9b1b917da09ca7f3a11189c (reference only; target /dev folder has no .git)",
+    "workspaceProfile": "STAGE24_A_R14_DEV_WORKSPACE_3_PRESERVED_OVERLAYS_20261206",
+    "abortOnAnyHashMismatch": true,
+    "hashChecksDisabled": false,
+    "allowAutomaticMerge": false,
+    "backupDirectory": "R15_BACKUP_20261206",
+    "overwriteExistingPatchOrReceipt": false,
+    "serviceWorkerRegistration": "R15 overlay inserted separately into SHELL and COHORT, each checked exactly once",
+    "publication": "Review candidate only; no deployment or GitHub commit is performed by this kit."
+  },
+  "upstreamReferenceCommit": "e2de28055feb4fb7a9b1b917da09ca7f3a11189c",
+  "sourceWorkspace": {
+    "path": "/working_dir/c_0fc9cd35bfdfe58b/dev",
+    "workspaceType": "ZIP-based working directory; no .git directory was available in the inspected environment",
+    "profile": "STAGE24_A_R14_DEV_WORKSPACE_3_PRESERVED_OVERLAYS_20261206",
+    "inspectedBuild": "v14.30-20261206-r14-comprehensive-redesign",
+    "verifiedFileCount": 13,
+    "upstreamMatches": 10,
+    "preservedWorkspaceOverlays": [
+      {
+        "path": "assets/shoot-case-library.js",
+        "gitBlobSha1": "17db46712b4a27f518c766c33f39dfde484f2f41",
+        "preservation": "summaryMedia one-image summary cards and HOLD_LEAD_VISUALS URL improvements"
+      },
+      {
+        "path": "assets/shoot-location-reference-library.js",
+        "gitBlobSha1": "e6710a6fa0568351217615f52531584b0c0fb119",
+        "preservation": "current dev/orig version confirmed identical in the prior read-only comparison"
+      },
+      {
+        "path": "assets/editorial-gallery-data-loader-v14.20.js",
+        "gitBlobSha1": "70fb52ded8916c528588075cf2da3d803cbe6e64",
+        "preservation": "file:// buildBundledPayload and loadBundledScriptFallback path"
+      }
+    ]
+  }
+}

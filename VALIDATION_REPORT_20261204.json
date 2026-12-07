@@ -1,0 +1,146 @@
+{
+  "build": "v14.25-20261204-submission-r01",
+  "cacheKey": "fa3-v14-25-20261204-submission-r01",
+  "status": "STATIC_VALIDATION_PASS_NOT_DEVICE_TESTED_NOT_PUBLISHED",
+  "inventory": {
+    "places": 637,
+    "placesSplit": {
+      "places-200.js": 169,
+      "places-additions.js": 468
+    },
+    "references": 179,
+    "uniqueReferenceIds": 179,
+    "shootCases": 92,
+    "uniqueShootCaseIds": 92
+  },
+  "yangyangImageSeparation": {
+    "janggyori": {
+      "refId": "R03-KTO-4445-07f0e1",
+      "assetId": "ASSET-R03-KTO-4445-JANGGYORI-01",
+      "url": "https://blogthumb.pstatic.net/MjAxOTEwMjFfMTQy/MDAxNTcxNjMyNTg0NzQ5.NxcLS6G5C4KF-wcGhnkOC8-PzQ7y5NODuTijSoWTPzQg.gNj67UqDJFkWYItJCcX_zjcguIDTJQDvY0W-KaNCfAAg.JPEG.sangdopark1/1571632584851.jpg?type=w2",
+      "sourcePage": "https://triple.guide/attractions/ae8bbe36-01c6-48f2-997a-afbe39348f77",
+      "directImageResponse": "VERIFIED_743x418",
+      "appRender": "NOT_TESTED"
+    },
+    "janBeach": {
+      "refId": "R03-KTO-4445-ab15c1",
+      "assetId": "ASSET-R03-KTO-4445-JANBEACH-01",
+      "url": "https://blog.kakaocdn.net/dna/bAYQU1/btrKZ8FgfQv/AAAAAAAAAAAAAAAAAAAAABd6KkoFw8Xr2S4SQcPjOtaJvyWkesCq5yw1xw2miB1G/img.jpg?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=Q7qQi7NfmumZvDRL0fY5bOB%2FLrE%3D",
+      "sourcePage": "https://jeemoone.tistory.com/entry/잔비치-강원도-양양-여행-잔교리-해변-숨은-수제버거-대맛집",
+      "directImageResponse": "VERIFIED_3024x4032",
+      "signedUrlExpiry": "2026-12-31",
+      "appRender": "NOT_TESTED"
+    },
+    "distinctUrls": true,
+    "distinctSourcePages": true,
+    "distinctAssetIds": true
+  },
+  "casePatchMerge": [
+    {
+      "caseId": "b02-twice-like-ooh-ahh-yongma-land",
+      "mergedFields": [
+        "imageUrl",
+        "imageSourceUrl",
+        "actualShootImageAssets"
+      ]
+    },
+    {
+      "caseId": "W2-SC-20261104-AESPA-DIRTY-WORK-MV-009",
+      "mergedFields": [
+        "actualShootImageAssets",
+        "placeImageUrl",
+        "placeImageSourceUrl",
+        "placeImageAssets",
+        "previousPlaceImageEvidence",
+        "rightsNote"
+      ]
+    },
+    {
+      "caseId": "chrome-r01-kto-armageddon-jeongcheon-underpass",
+      "mergedFields": [
+        "actualShootImageAssets",
+        "supportingSources",
+        "rightsNote"
+      ]
+    },
+    {
+      "caseId": "r03-kto-06",
+      "mergedFields": [
+        "placeImageUrl",
+        "placeImageSourceUrl",
+        "placeImageAssets",
+        "previousPlaceImageEvidence",
+        "supportingSources",
+        "rightsNote"
+      ]
+    },
+    {
+      "caseId": "W2-SC-20261104-PLUSJUN-002",
+      "mergedFields": [
+        "imageUrl",
+        "imageSourceUrl",
+        "actualShootImageAssets"
+      ]
+    },
+    {
+      "caseId": "r03-kto-12",
+      "mergedFields": [
+        "placeImageAssets"
+      ]
+    }
+  ],
+  "mobile": {
+    "css": "assets/mobile-iphone-optimized-r01.css",
+    "linkedPages": [
+      "index.html",
+      "shoot-case-library.html",
+      "editorial-reference-gallery.html"
+    ],
+    "serviceWorkerShellAndCohort": "PASS",
+    "physicalIphoneSafari": "NOT_TESTED",
+    "windowsEdgeVisualQA": "NOT_TESTED"
+  },
+  "protectedFilesSha256": {
+    "places-200.js": "4275B47E7154516693140AB3A9BB3CEE92AABD3B95472CE1244CD528C32B7048",
+    "places-additions.js": "B42861C885534833CEE02476ABEA7C96881DBFAF59B72A6F4363D631AB69CCF1",
+    "assets/map-coordinates-637-final.js": "78A40C054EABDCBB554189220A42EA3398B29233D47CA8A67188E1E5B757E2CA"
+  },
+  "javascriptSyntax": [
+    {
+      "file": "assets/actual-shoot-cases.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "assets/shoot-location-references.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "assets/shoot-location-reference-library.js",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "file": "sw.js",
+      "status": "PASS",
+      "stderr": ""
+    }
+  ],
+  "cssSyntax": {
+    "parser": "tinycss2",
+    "status": "PASS",
+    "errorCount": 0
+  },
+  "serviceWorkerShellFileCount": 66,
+  "missingServiceWorkerShellFiles": [],
+  "notPerformed": [
+    "GitHub upload/commit/Pages deployment",
+    "Cloudflare Worker deployment",
+    "Windows Edge visual test",
+    "physical iPhone Safari test",
+    "user local project/memo/favorites data migration or backup restore test",
+    "app rendering validation for all remote image candidates",
+    "image reuse rights clearance"
+  ]
+}

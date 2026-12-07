@@ -1,0 +1,439 @@
+{
+  "report": "FRAME ATLAS R07 full static, dynamic-data, backup, recovery and admin-link validation",
+  "build": "v14.25-20261204-r07-admin-links-safeguard",
+  "cacheKey": "fa3-v14-25-20261204-r07-admin-links-safeguard",
+  "parentBuild": "v14.25-20261204-r06-device-safe-restore-and-recovery",
+  "status": "STATIC_AND_SYNTHETIC_VALIDATION_PASS_WITH_KNOWN_WARNINGS_NOT_RELEASE_CLEARED",
+  "scope": [
+    "align build/cache provenance across index, ShootCase archive and Editorial gallery",
+    "scan all compatible pre-update snapshots and safely validate them before offering download",
+    "prefer the current build snapshot and otherwise the newest valid compatible snapshot",
+    "bind new backup hashes to app/schema/backup format/build/export time/device context/counts and all personal-data fields",
+    "prevent notes and directly uploaded photos from transferring across different or unknown browser storage contexts",
+    "prevent failed/volatile primary saves from scheduling IndexedDB mirrors or snapshots",
+    "recheck local primary state after asynchronous recovery lookup to avoid overwriting newer state",
+    "preserve base/custom Place deletion tombstones across reload and older-backup merges",
+    "protect the prior record before Place deletion and reject reserved Place ID collisions",
+    "recompute actual catalog/case/reference/map counts from shipped JS data rather than hardcoding counts in the validator",
+    "disable unavailable historical admin/quality report controls while preserving exact recovery paths and historical checksums"
+  ],
+  "dataInventory": {
+    "basePlaces": 169,
+    "additions": 468,
+    "places": 637,
+    "uniquePlaces": 637,
+    "placeDuplicates": [],
+    "cases": 92,
+    "uniqueCases": 92,
+    "caseDuplicates": [],
+    "references": 179,
+    "uniqueReferences": 179,
+    "referenceDuplicates": [],
+    "referenceCaseLinks": 33,
+    "unresolvedCaseLinks": 0,
+    "unknownCasePlaces": 0,
+    "coordinateRows": 637,
+    "invalidCoordinates": 0,
+    "nationalDistributionRows": 637,
+    "nationalDistributionMeta": {
+      "version": "v1.0",
+      "placeCount": 637,
+      "mappedCount": 635,
+      "provinceFallbackCount": 2,
+      "source": "Open Admin Data, South Korea District-level Administrative Divisions (225 records), CC BY 4.0; selected administrative-center coordinates supplemented with manually corrected administrative unit names / metro centers.",
+      "sourceUrl": "https://openadmindata.org/kr/districts/",
+      "coordinateMeaning": "Administrative-area centers are approximate and are not exact venue coordinates; places tagged pinKind=address use their registered road-address geocode. Address pins are not surveyed entrance, parking, or filming-point coordinates."
+    },
+    "jejuPlaces": 25,
+    "imageLibraryPlaceKeys": 332
+  },
+  "backupAndSnapshot": {
+    "backupBuildCases": 17,
+    "backupPersonalFields": 15,
+    "backupRoundTrip": true,
+    "sha256TamperRejected": true,
+    "legacyPartialMergeOnly": true,
+    "snapshotCurrentBuildPreferred": true,
+    "snapshotNewestCompatibleFallback": true,
+    "snapshotCorruptOrFutureSkipped": true,
+    "snapshotStorageReadOnly": true,
+    "selectedLegacyBuild": "v14.25-20261204-r06-device-safe-restore-and-recovery"
+  },
+  "recoveryAndRestoreRegressions": {
+    "tests": 14,
+    "checks": {
+      "tombstone_ids_keep_base_custom_retired": {
+        "status": "PASS",
+        "detail": [
+          "fa3-001",
+          "custom-001",
+          "fa3-retired-001"
+        ]
+      },
+      "tombstones_hide_base_and_custom_places": {
+        "status": "PASS",
+        "detail": [
+          "fa3-002"
+        ]
+      },
+      "placeById_respects_tombstones": {
+        "status": "PASS",
+        "detail": null
+      },
+      "old_backup_cannot_clear_deletion_tombstones": {
+        "status": "PASS",
+        "detail": null
+      },
+      "cross_device_class_blocked": {
+        "status": "PASS",
+        "detail": null
+      },
+      "same_class_different_storage_denies_local_fields": {
+        "status": "PASS",
+        "detail": null
+      },
+      "device_local_memo_and_uploads_preserved": {
+        "status": "PASS",
+        "detail": null
+      },
+      "same_origin_context_accepted": {
+        "status": "PASS",
+        "detail": null
+      },
+      "same_origin_context_can_restore_local_fields": {
+        "status": "PASS",
+        "detail": null
+      },
+      "custom_place_reserved_id_collision_detected": {
+        "status": "PASS",
+        "detail": [
+          "fa3-001",
+          "fa3-retired-001"
+        ]
+      },
+      "primary_save_readback_success": {
+        "status": "PASS",
+        "detail": null
+      },
+      "primary_save_readback_mismatch_fails_closed": {
+        "status": "PASS",
+        "detail": null
+      },
+      "failed_primary_save_does_not_schedule_mirror": {
+        "status": "PASS",
+        "detail": null
+      },
+      "recovery_does_not_overwrite_new_valid_primary": {
+        "status": "PASS",
+        "detail": null
+      }
+    }
+  },
+  "protectedCoreSha256VsR03": {
+    "places-200.js": "4275B47E7154516693140AB3A9BB3CEE92AABD3B95472CE1244CD528C32B7048",
+    "places-additions.js": "B5E55B2A71EC948D92A47559A8830FBD57C6E29F4EBEEC1366E60848E0913609",
+    "assets/map-coordinates-637-final.js": "78A40C054EABDCBB554189220A42EA3398B29233D47CA8A67188E1E5B757E2CA",
+    "assets/actual-shoot-cases.js": "05365CB99FB882E7CB1045FE9CE1DEB73E5672CD7EF5EABC4978FF021FBA80BE",
+    "assets/shoot-location-references.js": "4939B55DDA392EB592D12ECA9E3B091FB175E85292DACA748922585F4108BBFD",
+    "assets/image-library.js": "12AE8F78DD2BFC3F6F617A34053A3D7F3F74436201DF76839AB18D46401B9472"
+  },
+  "protectedCoreSha256VsR06": {
+    "places-200.js": "4275B47E7154516693140AB3A9BB3CEE92AABD3B95472CE1244CD528C32B7048",
+    "places-additions.js": "B5E55B2A71EC948D92A47559A8830FBD57C6E29F4EBEEC1366E60848E0913609",
+    "assets/map-coordinates-637-final.js": "78A40C054EABDCBB554189220A42EA3398B29233D47CA8A67188E1E5B757E2CA",
+    "assets/actual-shoot-cases.js": "05365CB99FB882E7CB1045FE9CE1DEB73E5672CD7EF5EABC4978FF021FBA80BE",
+    "assets/shoot-location-references.js": "4939B55DDA392EB592D12ECA9E3B091FB175E85292DACA748922585F4108BBFD",
+    "assets/image-library.js": "12AE8F78DD2BFC3F6F617A34053A3D7F3F74436201DF76839AB18D46401B9472"
+  },
+  "checks": {
+    "editorial-reference-gallery.html:fa-build": {
+      "status": "PASS",
+      "detail": {
+        "actual": "v14.25-20261204-r07-admin-links-safeguard",
+        "expected": "v14.25-20261204-r07-admin-links-safeguard"
+      }
+    },
+    "editorial-reference-gallery.html:fa-cache-key": {
+      "status": "PASS",
+      "detail": {
+        "actual": "fa3-v14-25-20261204-r07-admin-links-safeguard",
+        "expected": "fa3-v14-25-20261204-r07-admin-links-safeguard"
+      }
+    },
+    "editorial-reference-gallery.html:fa-local-review-build": {
+      "status": "PASS",
+      "detail": {
+        "actual": "v14.25-20261204-r07-admin-links-safeguard",
+        "expected": "v14.25-20261204-r07-admin-links-safeguard"
+      }
+    },
+    "index.html:fa-build": {
+      "status": "PASS",
+      "detail": {
+        "actual": "v14.25-20261204-r07-admin-links-safeguard",
+        "expected": "v14.25-20261204-r07-admin-links-safeguard"
+      }
+    },
+    "index.html:fa-cache-key": {
+      "status": "PASS",
+      "detail": {
+        "actual": "fa3-v14-25-20261204-r07-admin-links-safeguard",
+        "expected": "fa3-v14-25-20261204-r07-admin-links-safeguard"
+      }
+    },
+    "index.html:fa-local-review-build": {
+      "status": "PASS",
+      "detail": {
+        "actual": "v14.25-20261204-r07-admin-links-safeguard",
+        "expected": "v14.25-20261204-r07-admin-links-safeguard"
+      }
+    },
+    "shoot-case-library.html:fa-build": {
+      "status": "PASS",
+      "detail": {
+        "actual": "v14.25-20261204-r07-admin-links-safeguard",
+        "expected": "v14.25-20261204-r07-admin-links-safeguard"
+      }
+    },
+    "shoot-case-library.html:fa-cache-key": {
+      "status": "PASS",
+      "detail": {
+        "actual": "fa3-v14-25-20261204-r07-admin-links-safeguard",
+        "expected": "fa3-v14-25-20261204-r07-admin-links-safeguard"
+      }
+    },
+    "shoot-case-library.html:fa-local-review-build": {
+      "status": "PASS",
+      "detail": {
+        "actual": "v14.25-20261204-r07-admin-links-safeguard",
+        "expected": "v14.25-20261204-r07-admin-links-safeguard"
+      }
+    },
+    "index_runtime_global_build": {
+      "status": "PASS"
+    },
+    "index_runtime_global_cache": {
+      "status": "PASS"
+    },
+    "personal_backup_build": {
+      "status": "PASS"
+    },
+    "snapshot_restore_converter_present": {
+      "status": "PASS"
+    },
+    "safety_module_build": {
+      "status": "PASS"
+    },
+    "inline_diagnostics_build": {
+      "status": "PASS"
+    },
+    "external_diagnostics_build": {
+      "status": "PASS"
+    },
+    "service_worker_cache_build": {
+      "status": "PASS"
+    },
+    "deployment_manifest_identity": {
+      "status": "PASS",
+      "detail": {
+        "build": "v14.25-20261204-r07-admin-links-safeguard",
+        "cacheKey": "fa3-v14-25-20261204-r07-admin-links-safeguard",
+        "status": "REVIEW_CANDIDATE_NOT_PUBLISHED",
+        "programBuildId": "v14.25-20261204-r07-admin-links-safeguard",
+        "serviceWorkerCacheKey": "fa3-v14-25-20261204-r07-admin-links-safeguard",
+        "version": "v14.25",
+        "buildDate": "2026-12-04",
+        "sourceWorkspace": "APP_COMPLETENESS_DEV_20261201",
+        "sourceArchiveSha256": "600129632039CC49F8F35599C7D8EDC18BD4079DDE7228264036A01BA543A48F",
+        "releaseName": "FRAME ATLAS v14.25 · admin/quality report link safeguard R07",
+        "releaseNotes": [
+          "R06: integrity hash binds the app/schema/backup format/build/export time/device context/counts and personal-data payload.",
+          "R06: known cross-device-class restores are blocked; notes and direct-upload photos remain local unless the same browser storage context is verified. Device context is not hardware authentication.",
+          "R06: failed/volatile primary writes cannot schedule IndexedDB mirror or snapshot; mirrored state is read from and compared with the verified primary store; recovery rechecks the primary store after async IndexedDB reads.",
+          "R06: deletion tombstones persist across reload and merge; Place deletion requires a verified pre-mutation protection record; custom Place IDs colliding with bundled or retired IDs are rejected.",
+          "R06: the seven historical report targets were missing before R07. R07 now disables those controls and records their original paths/checksums; the source content remains unavailable.",
+          "R07: seven historical admin/quality report links whose original files are absent are shown as disabled, explicit source-not-available notices; no report content is fabricated.",
+          "R07: a source recovery register preserves each original path and its historical SHA-256; restore the exact original source before re-enabling any link.",
+          "R07: the source-report link guard is covered by a dedicated regression test; historical report content completeness remains HOLD."
+        ],
+        "parentBuild": "v14.25-20261204-r06-device-safe-restore-and-recovery"
+      }
+    },
+    "all_html_pages_present": {
+      "status": "PASS",
+      "detail": [
+        "editorial-reference-gallery.html",
+        "index.html",
+        "shoot-case-library.html"
+      ]
+    },
+    "backup_and_snapshot_compatibility": {
+      "status": "PASS",
+      "detail": {
+        "backupBuildCases": 17,
+        "backupPersonalFields": 15,
+        "backupRoundTrip": true,
+        "sha256TamperRejected": true,
+        "legacyPartialMergeOnly": true,
+        "snapshotCurrentBuildPreferred": true,
+        "snapshotNewestCompatibleFallback": true,
+        "snapshotCorruptOrFutureSkipped": true,
+        "snapshotStorageReadOnly": true,
+        "selectedLegacyBuild": "v14.25-20261204-r06-device-safe-restore-and-recovery"
+      }
+    },
+    "dynamic_data_integrity": {
+      "status": "PASS",
+      "detail": {
+        "basePlaces": 169,
+        "additions": 468,
+        "places": 637,
+        "uniquePlaces": 637,
+        "placeDuplicates": [],
+        "cases": 92,
+        "uniqueCases": 92,
+        "caseDuplicates": [],
+        "references": 179,
+        "uniqueReferences": 179,
+        "referenceDuplicates": [],
+        "referenceCaseLinks": 33,
+        "unresolvedCaseLinks": 0,
+        "unknownCasePlaces": 0,
+        "coordinateRows": 637,
+        "invalidCoordinates": 0,
+        "nationalDistributionRows": 637,
+        "nationalDistributionMeta": {
+          "version": "v1.0",
+          "placeCount": 637,
+          "mappedCount": 635,
+          "provinceFallbackCount": 2,
+          "source": "Open Admin Data, South Korea District-level Administrative Divisions (225 records), CC BY 4.0; selected administrative-center coordinates supplemented with manually corrected administrative unit names / metro centers.",
+          "sourceUrl": "https://openadmindata.org/kr/districts/",
+          "coordinateMeaning": "Administrative-area centers are approximate and are not exact venue coordinates; places tagged pinKind=address use their registered road-address geocode. Address pins are not surveyed entrance, parking, or filming-point coordinates."
+        },
+        "jejuPlaces": 25,
+        "imageLibraryPlaceKeys": 332
+      }
+    },
+    "protected_core_data_unchanged_vs_R03": {
+      "status": "PASS",
+      "detail": {
+        "places-200.js": "4275B47E7154516693140AB3A9BB3CEE92AABD3B95472CE1244CD528C32B7048",
+        "places-additions.js": "B5E55B2A71EC948D92A47559A8830FBD57C6E29F4EBEEC1366E60848E0913609",
+        "assets/map-coordinates-637-final.js": "78A40C054EABDCBB554189220A42EA3398B29233D47CA8A67188E1E5B757E2CA",
+        "assets/actual-shoot-cases.js": "05365CB99FB882E7CB1045FE9CE1DEB73E5672CD7EF5EABC4978FF021FBA80BE",
+        "assets/shoot-location-references.js": "4939B55DDA392EB592D12ECA9E3B091FB175E85292DACA748922585F4108BBFD",
+        "assets/image-library.js": "12AE8F78DD2BFC3F6F617A34053A3D7F3F74436201DF76839AB18D46401B9472"
+      }
+    },
+    "protected_core_data_unchanged_vs_R06": {
+      "status": "PASS",
+      "detail": {
+        "places-200.js": "4275B47E7154516693140AB3A9BB3CEE92AABD3B95472CE1244CD528C32B7048",
+        "places-additions.js": "B5E55B2A71EC948D92A47559A8830FBD57C6E29F4EBEEC1366E60848E0913609",
+        "assets/map-coordinates-637-final.js": "78A40C054EABDCBB554189220A42EA3398B29233D47CA8A67188E1E5B757E2CA",
+        "assets/actual-shoot-cases.js": "05365CB99FB882E7CB1045FE9CE1DEB73E5672CD7EF5EABC4978FF021FBA80BE",
+        "assets/shoot-location-references.js": "4939B55DDA392EB592D12ECA9E3B091FB175E85292DACA748922585F4108BBFD",
+        "assets/image-library.js": "12AE8F78DD2BFC3F6F617A34053A3D7F3F74436201DF76839AB18D46401B9472"
+      }
+    },
+    "all_html_inline_javascript_syntax": {
+      "status": "PASS",
+      "detail": {
+        "pages": [
+          "editorial-reference-gallery.html",
+          "index.html",
+          "shoot-case-library.html"
+        ],
+        "checked": 24,
+        "errors": []
+      }
+    },
+    "all_external_javascript_syntax": {
+      "status": "PASS",
+      "detail": {
+        "files": 46,
+        "errors": []
+      }
+    },
+    "all_css_parse": {
+      "status": "PASS",
+      "detail": {
+        "files": 7,
+        "errors": []
+      }
+    },
+    "required_local_html_resources": {
+      "status": "PASS",
+      "detail": {
+        "missing": [],
+        "external": 0
+      }
+    },
+    "local_navigation_link_inventory": {
+      "status": "PASS",
+      "detail": {
+        "unresolved_local_links": 0,
+        "examples": [],
+        "interpretation": "Literal links embedded in HTML template strings are checked in addition to ordinary anchors. No active local navigation points to unavailable report files; their original contents remain a separate recovery HOLD."
+      }
+    },
+    "service_worker_shell_paths": {
+      "status": "PASS",
+      "detail": {
+        "entries": 66,
+        "missing": []
+      }
+    },
+    "service_worker_cohort_subset": {
+      "status": "PASS",
+      "detail": {
+        "cohortEntries": 20,
+        "notInShell": []
+      }
+    },
+    "no_stale_active_html_metadata": {
+      "status": "PASS",
+      "detail": []
+    },
+    "r06_recovery_restore_regression_suite": {
+      "status": "PASS",
+      "detail": {
+        "testCount": 14,
+        "passed": 14,
+        "failed": 0
+      }
+    },
+    "r07_admin_report_link_guard_tests": {
+      "status": "PASS",
+      "detail": {
+        "command": "node --test tests/r07-admin-report-link-guard.test.cjs",
+        "stdout": "TAP version 13\n# Subtest: all seven unavailable historical reports are retained as disabled notices, not active dead links\nok 1 - all seven unavailable historical reports are retained as disabled notices, not active dead links\n  ---\n  duration_ms: 4.612634\n  type: 'test'\n  ...\n# Subtest: historical report content is not fabricated\nok 2 - historical report content is not fabricated\n  ---\n  duration_ms: 0.344866\n  type: 'test'\n  ...\n1..2\n# tests 2\n# suites 0\n# pass 2\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 65.844784\n",
+        "stderr": ""
+      }
+    },
+    "historical_admin_report_content_recovery": {
+      "status": "WARN",
+      "detail": "Seven originals remain unavailable. Links are disabled and exact historic file checksums/paths are retained. This gate is not closed until source bytes are recovered."
+    }
+  },
+  "validationEnvironment": "Source-based validation in a local isolated Node.js VM. Backup, snapshot, deletion, restore-policy and recovery-race tests use synthetic JSON records and in-memory storage mocks. No live browser localStorage, IndexedDB, personal backup, or personal data was accessed or changed.",
+  "notRun": [
+    "Windows Edge visual/interaction verification; connected Edge tab read failed during this session",
+    "physical iPhone Safari viewport, map and touch QA",
+    "live GitHub Pages or Cloudflare deployment verification",
+    "actual live personal-data backup and restore on PC or iPhone",
+    "remote image endpoint response and actual in-app rendering, including RAM STUDIO",
+    "actual first-frame visibility of Jeju pins in a real Kakao map viewport",
+    "external image reproduction/commercial reuse-rights review"
+  ],
+  "knownOpenItems": [
+    "RAM STUDIO fa3-new-269 still uses a YouTube promotional thumbnail; its direct endpoint and app rendering are unverified and it is not an actual MV still",
+    "Jeju first viewport has 25 catalog rows and 637 coordinates in source; visual display requires real browser/map verification",
+    "Seven historical admin/quality report originals are unavailable. Their controls are now disabled with explicit source-missing notices; exact paths and historical checksums are preserved in SOURCE_REPORT_RECOVERY_REGISTER_20261204.md. Restore exact original bytes before declaring historical admin/quality content complete.",
+    "JAN Beach signed CDN reference URL has a reported 2026-12-31 expiry and requires refresh after expiry",
+    "Device class and same-origin storage token are browser context signals, not cryptographic proof of physical hardware identity; same-class storage profile cloning is not blocked",
+    "The seven missing report originals were not fabricated or silently removed; active dead links have been disabled, but original report content recovery remains HOLD"
+  ],
+  "previousValidatorCorrection": "R04 hardcoded data checks and main-page-only build verification were replaced in R05 by dynamic source-derived counts and all-page metadata checks. R06 adds device-local restore policy, integrity-envelope provenance, primary-write/mirror gating, recovery race checks, deletion tombstone preservation, pre-delete protection, and reserved custom-ID rejection. R07 disables unavailable historical admin/quality report links and preserves exact source recovery identities."
+}

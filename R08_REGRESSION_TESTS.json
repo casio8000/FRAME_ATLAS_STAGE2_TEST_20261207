@@ -1,0 +1,56 @@
+{
+  "build": "v14.25-20261204-r08-fail-closed-backup-handlers",
+  "status": "PASS",
+  "suites": [
+    {
+      "id": "R06-recovery-restore",
+      "tests": 14,
+      "passed": 14,
+      "failed": 0,
+      "coverage": [
+        "backup integrity and provenance",
+        "device-local field policy",
+        "storage write/readback",
+        "snapshot mirror gating",
+        "recovery race checks",
+        "deletion tombstones",
+        "custom ID collisions"
+      ]
+    },
+    {
+      "id": "R07-admin-report-links",
+      "tests": 2,
+      "passed": 2,
+      "failed": 0,
+      "coverage": [
+        "seven missing-source links remain disabled",
+        "no original report content fabricated"
+      ]
+    },
+    {
+      "id": "R08-fail-closed-handlers",
+      "tests": 6,
+      "passed": 6,
+      "failed": 0,
+      "coverage": [
+        "main backup button fail-closed",
+        "More-menu backup fail-closed",
+        "photo-save recovery backup fail-closed",
+        "restore input fail-closed",
+        "integrity-checked handlers present",
+        "download request is not represented as completed save"
+      ]
+    }
+  ],
+  "combinedFocusedTests": {
+    "tests": 22,
+    "passed": 22,
+    "failed": 0
+  },
+  "fullStaticValidation": {
+    "pass": 34,
+    "warn": 1,
+    "fail": 0
+  },
+  "warning": "Seven historical admin/quality report originals remain unavailable; their links are disabled and exact recorded paths/checksums are preserved."
+}

@@ -1,0 +1,70 @@
+{
+  "tests": 14,
+  "checks": {
+    "tombstone_ids_keep_base_custom_retired": {
+      "status": "PASS",
+      "detail": [
+        "fa3-001",
+        "custom-001",
+        "fa3-retired-001"
+      ]
+    },
+    "tombstones_hide_base_and_custom_places": {
+      "status": "PASS",
+      "detail": [
+        "fa3-002"
+      ]
+    },
+    "placeById_respects_tombstones": {
+      "status": "PASS",
+      "detail": null
+    },
+    "old_backup_cannot_clear_deletion_tombstones": {
+      "status": "PASS",
+      "detail": null
+    },
+    "cross_device_class_blocked": {
+      "status": "PASS",
+      "detail": null
+    },
+    "same_class_different_storage_denies_local_fields": {
+      "status": "PASS",
+      "detail": null
+    },
+    "device_local_memo_and_uploads_preserved": {
+      "status": "PASS",
+      "detail": null
+    },
+    "same_origin_context_accepted": {
+      "status": "PASS",
+      "detail": null
+    },
+    "same_origin_context_can_restore_local_fields": {
+      "status": "PASS",
+      "detail": null
+    },
+    "custom_place_reserved_id_collision_detected": {
+      "status": "PASS",
+      "detail": [
+        "fa3-001",
+        "fa3-retired-001"
+      ]
+    },
+    "primary_save_readback_success": {
+      "status": "PASS",
+      "detail": null
+    },
+    "primary_save_readback_mismatch_fails_closed": {
+      "status": "PASS",
+      "detail": null
+    },
+    "failed_primary_save_does_not_schedule_mirror": {
+      "status": "PASS",
+      "detail": null
+    },
+    "recovery_does_not_overwrite_new_valid_primary": {
+      "status": "PASS",
+      "detail": null
+    }
+  }
+}

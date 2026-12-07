@@ -1,0 +1,30 @@
+/* FRAME ATLAS 3.0 v14.20 Stage23 R09.5
+ * Public address-coordinate references for confirmed R08 photo-match locations.
+ * These are street-address/building/parcel reference points, NOT field-verified entrances or shooting positions.
+ * Each override is used only when its normalized address exactly matches the live place record.
+ */
+(function(root){
+  'use strict';
+  if(!root)return;
+  root.FRAME_ATLAS_STATIC_ADDRESS_COORDINATES={
+"fa3-044":{"address":"충청북도 청주시 청원구 상당로 314","lat":36.6561955411291,"lng":127.492382358889,"provider":"인계 지도 QA 주소 좌표","sourceUrl":"https://www.cheongju.go.kr/ktour/selectClturCntnts2019View.do?key=20328&clturCntntsNo=2128&clturCode","sourceTitle":"MAP_COORDINATES_637_FINAL.json · fa3-044","note":"시설 주소 기준점이며 별도 촬영점·출입구를 확인한 것은 아닙니다.","preferReviewed":true},
+"fa3-065":{"address":"충청북도 청주시 청원구 상당로 314","lat":36.6561955411291,"lng":127.492382358889,"provider":"인계 지도 QA 주소 좌표","sourceUrl":"https://www.mmca.go.kr/","sourceTitle":"MAP_COORDINATES_637_FINAL.json · fa3-065","note":"시설 주소 기준점이며 별도 촬영점·출입구를 확인한 것은 아닙니다.","preferReviewed":true},
+"fa3-073":{"address":"경기도 파주시 탄현면 소리개길 20","lat":37.7882967888111,"lng":126.707032179733,"provider":"인계 지도 QA 주소 좌표","sourceUrl":"https://www.cjenm.com/","sourceTitle":"MAP_COORDINATES_637_FINAL.json · fa3-073","note":"시설 주소 기준점이며 별도 촬영점·출입구를 확인한 것은 아닙니다.","preferReviewed":true},
+"fa3-new-073":{"address":"충청남도 천안시 동남구 목천읍 독립기념관로 1","lat":36.7818719998049,"lng":127.230398111736,"provider":"한국관광공사 열린관광 길안내","sourceUrl":"https://access.visitkorea.or.kr/ms/detail.do?cotId=7c3b78e6-dff2-430e-895e-df6a86c7d2b8","sourceTitle":"독립기념관 길안내 (공식 주소 일치)","note":"시설 주소 기준점이며 별도 촬영점·출입구를 확인한 것은 아닙니다.","preferReviewed":true},
+"fa3-new-229":{"address":"인천광역시 중구 신포로23번길 77","lat":37.4728742406096,"lng":126.621203225796,"provider":"인계 지도 QA 주소 좌표","sourceUrl":"https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD21121411011654810","sourceTitle":"MAP_COORDINATES_637_FINAL.json · fa3-new-229","note":"시설 주소 기준점이며 별도 촬영점·출입구를 확인한 것은 아닙니다.","preferReviewed":true},
+    'fa3-001':{address:'서울특별시 마포구 증산로 87',lat:37.569931780979,lng:126.89515075153,provider:'공개 도로명주소 좌표자료',sourceUrl:'https://jusoga.com/b/1144012500106610000000002/',sourceTitle:'마포구 증산로 87 도로명주소 좌표',note:'주소 건물·필지 기준점입니다. 문화비축기지 내부의 실제 촬영 구역·출입구는 현장 실측이 필요합니다.'},
+    'fa3-new-039':{address:'서울특별시 종로구 세종대로 152',lat:37.56986758,lng:126.9776553,provider:'전국박물관미술관정보표준데이터',sourceUrl:'https://kor.clubrichtour.co.kr/bbs/board.php?bo_table=public_museum_artgr&wr_id=956',sourceTitle:'일민미술관 표준데이터 주소 좌표',note:'일민미술관 시설 주소 좌표입니다. 출입구·개별 전시실은 현장 실측 및 별도 확인이 필요합니다.'},
+    'fa3-v1385-005':{address:'서울특별시 금천구 디지털로10길 78',lat:37.4745390065155,lng:126.889729831702,provider:'공개 건물·사업장 주소 좌표자료',sourceUrl:'https://adm.purpleo.kr/article/10143',sourceTitle:'금천구 디지털로10길 78 건물 주소 좌표',note:'가산테라타워 건물 기준점입니다. 525~526호 내부 스튜디오 위치나 출입구는 현장 실측 및 별도 확인이 필요합니다.'},
+    'fa3-v1385-008':{address:'부산광역시 사상구 백양대로494번길 46',lat:35.155456523313,lng:128.99950937098,provider:'공개 도로명주소 좌표자료',sourceUrl:'https://jusoga.com/b/2653010600109560000003622/',sourceTitle:'백양대로494번길 46 도로명주소 좌표',note:'도로명주소 건물 위치입니다. 3층 스튜디오 출입 동선은 현장 실측 및 별도 확인이 필요합니다.'},
+    'fa3-v1385-009':{address:'대구광역시 중구 남산로 85',lat:35.8642445,lng:128.5820972,provider:'공개 도로명주소 좌표자료',sourceUrl:'https://findby.co.kr/details/41975-271103141001-st-652bae808c641f9e38b000a2',sourceTitle:'남산로 85 도로명주소 좌표',note:'대광M타워 건물 기준점입니다. 5층 스튜디오 출입구는 현장 실측 및 별도 확인이 필요합니다.'},
+    'fa3-v1385-013':{address:'강원특별자치도 평창군 대관령면 꽃밭양지길 458-23',lat:37.7117423422821,lng:128.732139394581,provider:'공개 도로명주소 좌표자료',sourceUrl:'https://jusoga.com/b/4276038024200010134012360/',sourceTitle:'꽃밭양지길 458-23 도로명주소 좌표',note:'하늘목장 주소 기준점입니다. 목장 내부의 특정 촬영 지점·탐방로 진입점은 현장 실측 및 별도 확인이 필요합니다.'},
+    'fa3-v1386-002':{address:'경기도 남양주시 석실로 710-46',lat:37.6262998,lng:127.203257,provider:'공개 도로명주소 좌표자료',sourceUrl:'https://findby.co.kr/details/12240-413603197034-st-652b8f1e8c641f9e38abc9df',sourceTitle:'석실로 710-46 도로명주소 좌표',note:'주소 건물 기준점입니다. 1동 내부 촬영 공간·출입구는 현장 실측 및 별도 확인이 필요합니다.'},
+    'fa3-v1386-005':{address:'경기도 광주시 도척면 도척윗로 278-1',lat:37.340748374741,lng:127.28940376546,provider:'공개 도로명주소 좌표자료',sourceUrl:'https://jusoga.com/b/4161033026200330000000002/',sourceTitle:'도척윗로 278-1 도로명주소 좌표',note:'화담숲 주소 기준 위치입니다. 넓은 숲 내부의 개별 촬영 지점·진입구는 현장 실측 및 별도 확인이 필요합니다.'},
+    'fa3-v1386-007':{address:'대전광역시 서구 둔산대로 169',lat:36.365879194157,lng:127.38796728018,provider:'대전시·공개 주소자료',sourceUrl:'https://daejeon.go.kr/gar/contentsHtmlView.do?menuSeq=8017',sourceTitle:'한밭수목원 공식 주소 및 공개 좌표',note:'한밭수목원 시설 주소 기준점입니다. 수목원 내부 구역별 촬영 위치는 현장 실측 및 별도 확인이 필요합니다.'},
+    'fa3-v1401-004':{address:'서울특별시 강남구 논현동 7-5',lat:37.518351969132,lng:127.02690370697,provider:'공개 도로명주소 좌표자료',sourceUrl:'https://jusoga.com/b/1168010800100070005000001/',sourceTitle:'도산대로24길 7 도로명주소 좌표',note:'효진빌딩 건물 기준점입니다. 지하 1층 스튜디오 출입 위치는 현장 실측 및 별도 확인이 필요합니다.'},
+    'fa3-v1401-005':{address:'서울특별시 강남구 언주로133길 15',lat:37.516139939035,lng:127.03407725847,provider:'공개 도로명주소 좌표자료',sourceUrl:'https://jusoga.com/b/1168010800100850010006285/',sourceTitle:'언주로133길 15 도로명주소 좌표',note:'주소 건물 기준점입니다. 지하 1~2층 스튜디오의 실제 반입구는 현장 실측 및 별도 확인이 필요합니다.'},
+    'fa3-v1401-007':{address:'전남광주통합특별시 북구 첨단과기로208번길 43-22',lat:35.2224602402342,lng:126.851703391028,provider:'공개 도로명주소 좌표자료',sourceUrl:'https://jusoga.com/b/2917014100111100043000001/',sourceTitle:'와이어스파크 지식산업센터 도로명주소·지번주소 좌표',note:'와이어스파크 건물 주소 기준점입니다. B-1802호 내부 위치나 건물 출입구는 현장 실측 및 별도 확인이 필요합니다.'},
+    'fa3-new-300':{address:'경기도 파주시 파주읍 정문로 641-8',lat:37.8139388,lng:126.8181107,provider:'공개 도로명주소 좌표자료',sourceUrl:'https://findby.co.kr/details/10839-414803206077-st-665f0488a884e7703c54d63e',sourceTitle:'정문로 641-8 도로명주소 좌표',note:'에이커스 가스스테이션 주소·필지 기준점입니다. 촬영 가능한 구역·출입구는 현장 실측 및 별도 확인이 필요합니다.'},
+    'fa3-new-307':{address:'경기도 화성시 만세구 팔탄면 시청로 895-20',lat:37.1711770808619,lng:126.886703959423,provider:'공개 도로명주소 좌표자료',sourceUrl:'https://jusoga.com/b/4159036026101540002000001/',sourceTitle:'시청로 895-20 도로명주소 좌표',note:'로얄엑스 시설 주소 기준점입니다. 단지 내부 스튜디오·촬영 구역 좌표는 현장 실측 및 별도 확인이 필요합니다.'}
+  };
+})(typeof window!=='undefined'?window:typeof globalThis!=='undefined'?globalThis:null);

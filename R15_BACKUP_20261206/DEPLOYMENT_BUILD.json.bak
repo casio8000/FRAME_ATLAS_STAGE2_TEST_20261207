@@ -1,0 +1,38 @@
+{
+  "build": "v14.30-20261206-r14-comprehensive-redesign",
+  "cacheKey": "fa3-v14-30-20261206-r14-comprehensive-redesign",
+  "status": "REVIEW_CANDIDATE_NOT_PUBLISHED",
+  "programBuildId": "v14.30-20261206-r14-comprehensive-redesign",
+  "serviceWorkerCacheKey": "fa3-v14-30-20261206-r14-comprehensive-redesign",
+  "version": "v14.30",
+  "buildDate": "2026-12-06",
+  "sourceWorkspace": "FRAME_ATLAS_R13_REGRESSION_LOCKED_UI",
+  "sourceArchiveSha256": "0fc73cb2bade962100edb5ef844b0e449fc13c38ed64cbf1392216e205a6a34b",
+  "releaseName": "FRAME ATLAS v14.30 · Intro Credit / Home Layout / Card Actions",
+  "releaseNotes": [
+    "R13: explicitly force the intro creator credit visible on desktop and mobile; retain the original app icon and single start action.",
+    "R13: select a fresh random designated-cover location at the first home entry of each document session; avoid stale in-memory/session selection.",
+    "R13: keep four home navigation actions in one desktop row; restore two equal-width content panels for new places and recent saves directly below.",
+    "R13: restore the GitHub Stage24-A posted baseline card action arrangement: detail and compare/add actions sit horizontally beside card content; favorite remains at the upper-right of the image.",
+    "R13: all changes are scoped UI overrides and first-entry selection behavior; protected catalog, cases, reference ledgers, image source files and personal data schemas are not changed.",
+    "R12 image overlays and G6/C13/C14 modules are preserved unchanged. No image URL ledger was rewritten in this patch.",
+    "This is a review candidate only; no external browser/Edge/iPhone validation or public deployment is claimed."
+  ],
+  "parentBuild": "v14.28-20261206-r12-home-image-stability",
+  "inputArchiveSha256": "0fc73cb2bade962100edb5ef844b0e449fc13c38ed64cbf1392216e205a6a34b",
+  "validationReport": "VALIDATION_REPORT_20261206_R13.json",
+  "staticValidation": {
+    "automatedRegressionTests": {
+      "total": 63,
+      "passed": 63,
+      "failed": 0
+    },
+    "javascriptFilesSyntaxChecked": 61,
+    "cjsTestFilesSyntaxChecked": 9,
+    "inlineJavaScriptBlocksSyntaxChecked": 19,
+    "protectedCoreDataFilesIdenticalToInput": 6,
+    "externalImageDisplayVerified": false,
+    "edgeIphoneVisualTested": false,
+    "publicDeploymentCompleted": false
+  }
+}

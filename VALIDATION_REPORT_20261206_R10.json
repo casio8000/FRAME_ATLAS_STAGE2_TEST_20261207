@@ -1,0 +1,103 @@
+{
+  "build_id": "v14.27-20261206-r10-intro-home-image-repair",
+  "candidate_status": "REVIEW_CANDIDATE_NOT_PUBLISHED",
+  "parent_build": "v14.26-20261206-r09-ux-image-workflow-candidate",
+  "input_archive": {
+    "filename": "FRAME_ATLAS_R08_IMAGE_TRUST_WORK_COMPLETE_20261205(2).zip",
+    "sha256": "0fc73cb2bade962100edb5ef844b0e449fc13c38ed64cbf1392216e205a6a34b",
+    "matches_uploaded_file": true
+  },
+  "automated_regression": {
+    "total": 49,
+    "passed": 49,
+    "failed": 0
+  },
+  "static_validation": {
+    "javascript_files": 52,
+    "test_and_cjs_files": 6,
+    "javascript_and_cjs_syntax_checked": 58,
+    "javascript_errors": [],
+    "inline_script_blocks": 19,
+    "inline_script_errors": [],
+    "json_files": 21,
+    "json_errors": [],
+    "index_script_references": 44,
+    "missing_local_references_across_primary_pages": [],
+    "service_worker": {
+      "shell_entries": 72,
+      "shell_duplicates": [],
+      "cohort_entries": 25,
+      "cohort_duplicates": [],
+      "missing_shell_files": [],
+      "R10_in_shell": 1,
+      "R10_in_cohort": 1
+    },
+    "protected_core_files_identical_to_uploaded_source": 6
+  },
+  "data_inventory": {
+    "places": 637,
+    "unique_place_ids": 637,
+    "shoot_cases": 92,
+    "unique_shoot_case_ids": 92,
+    "location_references": 179,
+    "unique_location_reference_ids": 179,
+    "basis": "VM execution of source data ledgers and R10 presentation repair overlay; verified by automated tests."
+  },
+  "protected_core_files": {
+    "places-200.js": {
+      "identical_to_uploaded_source": true,
+      "bytes": 1324526,
+      "sha256": "4275b47e7154516693140ab3a9bb3cee92aabd3b95472ce1244cd528c32b7048"
+    },
+    "places-additions.js": {
+      "identical_to_uploaded_source": true,
+      "bytes": 4630679,
+      "sha256": "b5e55b2a71ec948d92a47559a8830fbd57c6e29f4ebeec1366e60848e0913609"
+    },
+    "assets/map-coordinates-637-final.js": {
+      "identical_to_uploaded_source": true,
+      "bytes": 72602,
+      "sha256": "78a40c054eabdcbb554189220a42ea3398b29233d47ca8a67188e1e5b757e2ca"
+    },
+    "assets/actual-shoot-cases.js": {
+      "identical_to_uploaded_source": true,
+      "bytes": 566731,
+      "sha256": "05365cb99fb882e7cb1045fe9ce1deb73e5672cd7ef5eabc4978ff021fba80be"
+    },
+    "assets/shoot-location-references.js": {
+      "identical_to_uploaded_source": true,
+      "bytes": 449428,
+      "sha256": "4939b55dda392eb592d12eca9e3b091fb175e85292daca748922585f4108bbfd"
+    },
+    "assets/image-library.js": {
+      "identical_to_uploaded_source": true,
+      "bytes": 283299,
+      "sha256": "12ae8f78dd2bfc3f6f617a34053a3d7f3f74436201df76839ab18d46401b9472"
+    }
+  },
+  "changes": {
+    "intro": "Single “장소 탐색 시작하기” CTA; existing FRAME ATLAS app icon; no extra case CTA or visible background-place caption; creator footer added.",
+    "home": "The four previous primary cards are removed from the home primary slot and replaced with two prominent Editorial Reference and Shoot Cases / Location References cards.",
+    "ram_studio": "Both the Place cover and the separate location-reference card now point to the official facility photo; the prior YouTube thumbnail is retained as video-thumbnail metadata only. Exact stale saved URL migration is narrowly scoped.",
+    "layer_studios": "Canonical labels are LAYER STUDIOS Layer 26, LAYER STUDIOS Layer 41 and LAYER STUDIOS Hongdae. Previous Korean/English spellings remain as aliases. Exact old saved cover URLs and alias names are migrated only when they match known prior values.",
+    "taekwondowon": "Uses the Jeonbuk tourism T1 arena image URL as first choice; priority Place cards are marked eager/high priority.",
+    "shoot_cases": "Rolling Tribe now has a VisitKorea venue-reference image; NCT 127 Regular has a direct venue photo and a separately labelled official behind-the-scenes video thumbnail, not classified as an actual shoot photo.",
+    "build_alignment": "v14.27 build/cache IDs aligned in the main, case and editorial pages, Service Worker and web manifest; v14.27 backups accepted while older v14.09-v14.26 backups remain compatible."
+  },
+  "known_limitations": {
+    "browser_runtime": "NOT_VERIFIED",
+    "external_image_http_and_render": "NOT_VERIFIED_FROM_THIS_CONTAINER",
+    "G6_indexeddb_runtime": "NOT_VERIFIED",
+    "edge_iphone_visual": "NOT_VERIFIED",
+    "NCT_127_actual_shoot_still": "NOT_ACQUIRED; official video preview is shown as a separately labelled video preview.",
+    "aespa_Armageddon_actual_shoot_still": "NOT_ACQUIRED; keep case labelled as missing actual-shoot photo until a real behind-the-scenes still is acquired.",
+    "deployment": "NOT_PERFORMED"
+  },
+  "release_gates": [
+    "Verify external image URLs and visible rendering after publishing the candidate in a browser environment with network access.",
+    "Verify the actual Intro and two home cards in the live app.",
+    "Verify G6 IndexedDB binary save, version history, hash read-back, export and import in a real browser.",
+    "Acquire a genuine NCT 127 Regular actual-shoot still and aespa Armageddon actual-shoot still; do not substitute a music-video frame or video thumbnail.",
+    "No GitHub/Cloudflare deployment or public publication has been performed."
+  ]
+}

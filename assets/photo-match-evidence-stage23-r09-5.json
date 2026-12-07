@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "build": "v14.20-stage23-r09.5-photo-queue-address-status-2026-11-25",
+  "records": [
+    {
+      "placeId": "fa3-v1363-in-003",
+      "placeName": "충주 활옥동굴",
+      "matchStatus": "confirmed_place_match",
+      "imageUrl": "https://thesmartlocal.kr/wp-content/uploads/2022/06/Hwalok-Cave-6-1014x1024.jpg",
+      "sourcePageUrl": "https://thesmartlocal.kr/hwalok-cave/",
+      "evidence": "Source page identifies Hwalok Cave in Chungju and labels its image set with Hwalok Cave light sculptures/installations. The exact candidate image URL was followed from the source page and matched the candidate URL.",
+      "rightsStatus": "unknown",
+      "imageLoadStatus": "not_verified_in_user_edge",
+      "note": "Place match confirmed; image reuse, commercial permission and actual Edge rendering remain unverified."
+    }
+  ]
+}

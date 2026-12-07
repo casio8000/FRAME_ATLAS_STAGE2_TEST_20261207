@@ -1,0 +1,57 @@
+{
+  "build": "v14.29-20261206-r13-regression-locked-ui",
+  "status": "REVIEW_CANDIDATE_NOT_PUBLISHED",
+  "parentBuild": "v14.28-20261206-r12-home-image-stability",
+  "scope": [
+    "intro creator credit visibility",
+    "four-card desktop home row",
+    "two restored home content panels",
+    "first-entry randomized hero reset",
+    "GitHub Stage24-A card action alignment"
+  ],
+  "automatedRegressionTests": {
+    "total": 63,
+    "passed": 63,
+    "failed": 0
+  },
+  "javascriptSyntax": {
+    "standaloneJsAndCjsFilesChecked": 61,
+    "inlineScriptsChecked": 19,
+    "failed": 0
+  },
+  "protectedCoreDataFiles": {
+    "places-200.js": "byte-identical to uploaded R08",
+    "places-additions.js": "byte-identical to uploaded R08",
+    "assets/map-coordinates-637-final.js": "byte-identical to uploaded R08",
+    "assets/actual-shoot-cases.js": "byte-identical to uploaded R08",
+    "assets/shoot-location-references.js": "byte-identical to uploaded R08",
+    "assets/image-library.js": "byte-identical to uploaded R08"
+  },
+  "inventory": {
+    "places": 637,
+    "shootCases": 92,
+    "locationReferences": 179
+  },
+  "changedFiles": [
+    "index.html",
+    "sw.js",
+    "manifest.webmanifest",
+    "DEPLOYMENT_BUILD.json",
+    "shoot-case-library.html",
+    "editorial-reference-gallery.html",
+    "tests/r10-intro-home-image-repair.test.cjs",
+    "tests/r12-requested-ui-image-lock.test.cjs",
+    "tests/r13-regression-lock.test.cjs"
+  ],
+  "notVerified": [
+    "live browser rendering in Edge",
+    "iPhone rendering",
+    "remote image loading",
+    "public deployment"
+  ],
+  "notes": [
+    "R13 only adjusts scoped UI and first-home-entry selection behavior.",
+    "R12 image/data overlays and G6/C13/C14 modules were retained.",
+    "The attempted headless Chromium smoke run timed out before DOM output; no browser-rendering pass is claimed."
+  ]
+}

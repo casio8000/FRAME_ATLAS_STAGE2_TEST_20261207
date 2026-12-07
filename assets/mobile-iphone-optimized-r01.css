@@ -1,0 +1,1449 @@
+/*
+ * FRAME ATLAS 3.0 — iPhone/mobile optimization layer R01
+ * Derived from the v14.09 mobile home/search and visual-design candidates.
+ * CSS-only presentation layer: no catalog, record, storage, or navigation data changes.
+ */
+:root {
+  --fa-mobile-nav-height: 62px;
+  --fa-mobile-safe-bottom: env(safe-area-inset-bottom, 0px);
+  --fa-mobile-content-gap: 12px;
+}
+
+@media (max-width: 760px) {
+  html,
+  body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+    scroll-padding-top: 76px;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    padding-bottom: calc(var(--fa-mobile-nav-height) + var(--fa-mobile-safe-bottom) + 10px) !important;
+  }
+
+  body:not(:has(.bottom-nav)) {
+    padding-bottom: 12px !important;
+  }
+
+  #appContent.wrap,
+  html.fa-editorial-refresh #appContent.wrap,
+  html.fa-editorial-refresh body.dark #appContent.wrap {
+    width: calc(100% - 24px) !important;
+    max-width: 720px !important;
+    min-width: 0 !important;
+    margin-inline: auto !important;
+    padding-inline: 0 !important;
+    padding-bottom: 20px !important;
+  }
+
+  .topbar {
+    min-width: 0;
+    width: 100%;
+    max-width: 100%;
+    padding-top: max(8px, env(safe-area-inset-top)) !important;
+    padding-left: max(12px, env(safe-area-inset-left)) !important;
+    padding-right: max(12px, env(safe-area-inset-right)) !important;
+    gap: 8px !important;
+  }
+
+  .brand {
+    min-width: 0 !important;
+    flex: 1 1 auto !important;
+    gap: 8px !important;
+  }
+
+  .brand-mark {
+    width: 34px !important;
+    height: 34px !important;
+    flex: 0 0 34px !important;
+  }
+
+  .brand-name {
+    font-size: clamp(12px, 3.6vw, 15px) !important;
+    line-height: 1.15 !important;
+    white-space: nowrap !important;
+  }
+
+  .brand-sub {
+    font-size: 7px !important;
+    line-height: 1.2 !important;
+    letter-spacing: .08em !important;
+  }
+
+  .top-actions {
+    display: flex !important;
+    flex: 0 0 auto !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    gap: 5px !important;
+    min-width: 0 !important;
+  }
+
+  .top-actions .badge-small,
+  .top-actions #addPlaceBtn {
+    display: none !important;
+  }
+
+  .top-actions .btn {
+    min-height: 44px !important;
+    min-width: 44px !important;
+    padding: 8px 9px !important;
+    font-size: 10px !important;
+    white-space: nowrap !important;
+  }
+
+  .topnav {
+    display: none !important;
+  }
+
+  /* Intro: vertically composed, scroll-safe and usable on short iPhone viewports. */
+  #introScreen {
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch;
+    padding-top: env(safe-area-inset-top) !important;
+    padding-bottom: env(safe-area-inset-bottom) !important;
+  }
+
+  #introScreen .fa19-intro-shell {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 100svh !important;
+    min-height: 100dvh !important;
+    padding: 0 16px calc(10px + env(safe-area-inset-bottom)) !important;
+    display: flex !important;
+    flex-direction: column !important;
+    overflow: visible !important;
+  }
+
+  #introScreen .fa19-intro-top {
+    height: 58px !important;
+    min-height: 58px !important;
+    gap: 9px !important;
+  }
+
+  #introScreen .fa19-mark {
+    width: 34px !important;
+    height: 34px !important;
+    flex: 0 0 34px !important;
+    font-size: 14px !important;
+  }
+
+  #introScreen .fa19-brand-block b {
+    font-size: 13px !important;
+  }
+
+  #introScreen .fa19-brand-block small {
+    font-size: 7px !important;
+    letter-spacing: .12em !important;
+  }
+
+  #introScreen .fa19-intro-edition {
+    font-size: 7px !important;
+    letter-spacing: .08em !important;
+  }
+
+  #introScreen .fa19-intro-layout {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-rows: auto minmax(160px, 25svh) !important;
+    gap: 12px !important;
+    flex: 1 0 auto !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 14px 0 !important;
+    margin: 0 !important;
+    overflow: visible !important;
+  }
+
+  #introScreen .fa19-intro-copy {
+    position: relative !important;
+    z-index: 3 !important;
+    width: 100% !important;
+    max-width: none !important;
+    height: auto !important;
+    padding: 4px 0 8px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+  }
+
+  #introScreen .fa19-intro-kicker {
+    font-size: 8px !important;
+    letter-spacing: .14em !important;
+  }
+
+  #introScreen .fa19-intro-title {
+    font-size: clamp(43px, 12vw, 62px) !important;
+    line-height: .98 !important;
+    letter-spacing: -.075em !important;
+    margin: 10px 0 11px !important;
+    word-break: keep-all !important;
+  }
+
+  #introScreen .fa19-intro-copy h2 {
+    font-size: 16px !important;
+    line-height: 1.4 !important;
+    margin: 0 0 7px !important;
+  }
+
+  #introScreen .fa19-intro-copy p {
+    max-width: 100% !important;
+    font-size: 11px !important;
+    line-height: 1.6 !important;
+    word-break: keep-all !important;
+  }
+
+  #introScreen .fa19-intro-metrics {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+    margin: 12px 0 !important;
+    padding-top: 10px !important;
+  }
+
+  #introScreen .fa19-intro-metrics div {
+    min-width: 0 !important;
+    gap: 4px !important;
+  }
+
+  #introScreen .fa19-intro-metrics b {
+    font-size: 19px !important;
+  }
+
+  #introScreen .fa19-intro-metrics small {
+    font-size: 7px !important;
+    line-height: 1.3 !important;
+    letter-spacing: .04em !important;
+  }
+
+  #introScreen .fa19-intro-actions {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: min(100%, 360px) !important;
+    gap: 8px !important;
+  }
+
+  #introScreen .fa19-intro-cta,
+  #introScreen .fa19-intro-case-cta {
+    width: 100% !important;
+    min-height: 48px !important;
+    padding: 12px 14px !important;
+    font-size: 12px !important;
+  }
+
+  #introScreen .fa19-intro-bottom-note {
+    display: none !important;
+  }
+
+  #introScreen .fa19-intro-visual {
+    position: relative !important;
+    inset: auto !important;
+    z-index: 1 !important;
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 160px !important;
+    max-height: 230px !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+    box-shadow: none !important;
+  }
+
+  #introScreen .fa19-intro-visual .in-bg {
+    position: absolute !important;
+    inset: 0 !important;
+  }
+
+  #introScreen .fa19-photo-index {
+    left: 12px !important;
+    right: 12px !important;
+    bottom: 10px !important;
+    font-size: 7px !important;
+  }
+
+  #introScreen .in-cap {
+    left: 10px !important;
+    right: 10px !important;
+    bottom: 34px !important;
+    max-width: none !important;
+  }
+
+  #introScreen .fa19-intro-footer {
+    min-height: 26px !important;
+    height: 26px !important;
+    gap: 8px !important;
+    font-size: 6px !important;
+    letter-spacing: .06em !important;
+  }
+
+  /* Main home: photo first, copy/actions below; remove the oversized 590–820px hero. */
+  #appContent .hero,
+  html.fa-editorial-refresh #appContent .hero {
+    display: flex !important;
+    flex-direction: column !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    margin: 10px 0 14px !important;
+    border-radius: 16px !important;
+    overflow: hidden !important;
+    isolation: isolate;
+  }
+
+  #appContent .hero > .hero-photo,
+  html.fa-editorial-refresh #appContent .hero > .hero-photo {
+    position: relative !important;
+    inset: auto !important;
+    display: block !important;
+    order: 0 !important;
+    width: 100% !important;
+    height: clamp(150px, 48vw, 188px) !important;
+    min-height: 150px !important;
+    max-height: 188px !important;
+    object-fit: cover !important;
+    object-position: center 45% !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  #appContent .hero > .hero-image-fallback {
+    position: relative !important;
+    inset: auto !important;
+    order: 0 !important;
+    width: 100% !important;
+    min-height: 150px !important;
+    max-height: 188px !important;
+    padding: 16px !important;
+  }
+
+  #appContent .hero > .hero-shade {
+    display: none !important;
+  }
+
+  #appContent .hero > .hero-content,
+  html.fa-editorial-refresh #appContent .hero > .hero-content {
+    position: relative !important;
+    inset: auto !important;
+    order: 1 !important;
+    width: 100% !important;
+    max-width: none !important;
+    padding: 16px 16px 18px !important;
+    margin: 0 !important;
+    background: var(--panel, #14243a) !important;
+    color: var(--ink, #f0f5ff) !important;
+  }
+
+  #appContent .hero .kicker {
+    font-size: 9px !important;
+    letter-spacing: .14em !important;
+  }
+
+  #appContent .hero .hero-photo-status {
+    display: inline-flex !important;
+    max-width: 100% !important;
+    margin-top: 7px !important;
+    font-size: 9px !important;
+    line-height: 1.4 !important;
+  }
+
+  #appContent .hero h1 {
+    margin: 10px 0 8px !important;
+    font-size: clamp(29px, 8vw, 38px) !important;
+    line-height: 1.12 !important;
+    letter-spacing: -.065em !important;
+    word-break: keep-all !important;
+  }
+
+  #appContent .hero-copy {
+    margin: 0 0 13px !important;
+    font-size: 12px !important;
+    line-height: 1.65 !important;
+    word-break: keep-all !important;
+  }
+
+  #appContent .hero-buttons {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, .82fr) !important;
+    gap: 8px !important;
+    margin-top: 12px !important;
+  }
+
+  #appContent .hero-buttons .btn {
+    display: inline-flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    min-width: 0 !important;
+    min-height: 48px !important;
+    padding: 10px 9px !important;
+    font-size: 11px !important;
+    line-height: 1.35 !important;
+    white-space: normal !important;
+    text-align: center !important;
+  }
+
+  #appContent .hero-reference-links {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 8px 12px !important;
+    margin-top: 12px !important;
+  }
+
+  #appContent .hero-reference-links a {
+    display: inline-flex !important;
+    align-items: center !important;
+    min-height: 44px !important;
+    font-size: 10px !important;
+    line-height: 1.4 !important;
+  }
+
+  #appContent .hero-stats {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+    margin-top: 12px !important;
+    padding-top: 10px !important;
+  }
+
+  #appContent .hero-stats .stat {
+    min-width: 0 !important;
+    padding: 8px 9px !important;
+  }
+
+  #appContent .hero-stats .stat strong {
+    font-size: 19px !important;
+  }
+
+  #appContent .hero-stats .stat small {
+    display: block !important;
+    font-size: 9px !important;
+    line-height: 1.35 !important;
+  }
+
+  #appContent .fa-home-metric-explainer {
+    display: grid !important;
+    gap: 5px !important;
+    margin-top: 9px !important;
+    font-size: 10px !important;
+    line-height: 1.5 !important;
+  }
+
+  /* Search: eliminate tiny controls and prevent Safari's automatic input zoom. */
+  #appContent .search-panel {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    gap: 10px !important;
+    margin: 12px 0 16px !important;
+    padding: 14px !important;
+    border-radius: 15px !important;
+  }
+
+  #appContent .search-panel .field,
+  #appContent .search-panel .field.search-field,
+  #appContent .search-panel .scout-presets {
+    grid-column: 1 / -1 !important;
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  #appContent input,
+  #appContent select,
+  #appContent textarea,
+  #appContent .input,
+  #appContent .select,
+  #appContent .textarea,
+  #modalOverlay input,
+  #modalOverlay select,
+  #modalOverlay textarea {
+    max-width: 100% !important;
+    min-width: 0 !important;
+    min-height: 48px !important;
+    font-size: 16px !important;
+    line-height: 1.35 !important;
+    border-radius: 10px !important;
+  }
+
+  #appContent .search-input-wrap .input {
+    min-height: 50px !important;
+    padding-left: 13px !important;
+  }
+
+  #appContent .search-actions {
+    display: flex !important;
+    gap: 7px !important;
+    flex-wrap: wrap !important;
+  }
+
+  #appContent .search-actions .btn,
+  #appContent .search-submit,
+  #appContent .search-clear {
+    min-height: 44px !important;
+    padding: 9px 12px !important;
+    font-size: 12px !important;
+  }
+
+  #appContent .scout-presets {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 7px !important;
+  }
+
+  #appContent .scout-presets-label {
+    grid-column: 1 / -1 !important;
+    width: auto !important;
+    font-size: 10px !important;
+  }
+
+  #appContent .scout-preset {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-height: 44px !important;
+    min-width: 44px !important;
+    padding: 8px 9px !important;
+    font-size: 10px !important;
+    line-height: 1.35 !important;
+    white-space: normal !important;
+    text-align: center !important;
+  }
+
+  #appContent .chip-row {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    gap: 7px !important;
+    max-width: 100% !important;
+    overflow-x: auto !important;
+    padding: 3px 1px 9px !important;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  #appContent .chip-row::-webkit-scrollbar {
+    display: none;
+  }
+
+  #appContent .chip,
+  #appContent .sort-chip {
+    flex: 0 0 auto !important;
+    min-height: 44px !important;
+    min-width: 44px !important;
+    padding: 8px 11px !important;
+    font-size: 10px !important;
+  }
+
+  /* Main catalog cards: use the full phone width, readable metadata and large actions. */
+  #appContent .location-grid,
+  html.fa-editorial-refresh #appContent .location-grid {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 12px !important;
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  #appContent .location-card {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    border-radius: 15px !important;
+    overflow: hidden !important;
+  }
+
+  #appContent .location-card .card-photo {
+    width: 100% !important;
+    height: clamp(168px, 52vw, 205px) !important;
+    min-height: 168px !important;
+    max-height: 205px !important;
+  }
+
+  #appContent .location-card .card-body {
+    min-width: 0 !important;
+    padding: 13px !important;
+  }
+
+  #appContent .location-card .card-body h3 {
+    margin: 7px 0 6px !important;
+    font-size: 16px !important;
+    line-height: 1.35 !important;
+    word-break: keep-all !important;
+  }
+
+  #appContent .location-card .card-body p {
+    font-size: 12px !important;
+    line-height: 1.6 !important;
+    -webkit-line-clamp: 3 !important;
+  }
+
+  #appContent .location-card .card-meta,
+  #appContent .location-card .card-region {
+    font-size: 10px !important;
+    line-height: 1.45 !important;
+  }
+
+  #appContent .location-card .tag-row {
+    gap: 5px !important;
+    margin-top: 9px !important;
+  }
+
+  #appContent .location-card .tag {
+    min-height: 28px !important;
+    padding: 5px 7px !important;
+    font-size: 10px !important;
+  }
+
+  #appContent .location-card .favorite-btn {
+    width: 44px !important;
+    height: 44px !important;
+    min-width: 44px !important;
+    min-height: 44px !important;
+    top: 9px !important;
+    right: 9px !important;
+    font-size: 21px !important;
+  }
+
+  #appContent .location-card .card-actions {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: stretch !important;
+    gap: 7px !important;
+    margin-top: 10px !important;
+    padding-top: 10px !important;
+  }
+
+  #appContent .location-card .card-actions .btn,
+  #appContent .location-card .card-actions a,
+  #appContent .location-card .card-open,
+  #appContent .location-card .card-compare,
+  #appContent .location-card .card-image-search a {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-height: 44px !important;
+    min-width: 44px !important;
+    max-width: 100% !important;
+    padding: 8px 10px !important;
+    font-size: 10px !important;
+    line-height: 1.35 !important;
+    white-space: normal !important;
+  }
+
+  #appContent .location-card .card-image-search {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 6px !important;
+  }
+
+  #appContent .location-card .card-image-search a {
+    min-width: 44px !important;
+    min-height: 44px !important;
+  }
+
+  #appContent .section {
+    margin: 18px 0 24px !important;
+  }
+
+  #appContent .section-head {
+    align-items: flex-start !important;
+    flex-wrap: wrap !important;
+    gap: 8px !important;
+    margin-bottom: 10px !important;
+  }
+
+  #appContent .section-head h2 {
+    font-size: 22px !important;
+    line-height: 1.25 !important;
+  }
+
+  #appContent .section-head p,
+  #appContent .sort-note {
+    font-size: 11px !important;
+    line-height: 1.55 !important;
+  }
+
+  #appContent .home-primary-routes {
+    width: 100% !important;
+    margin: 12px auto 16px !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+
+  #appContent .home-route-card {
+    min-height: 86px !important;
+    padding: 12px !important;
+    border-radius: 12px !important;
+  }
+
+  #appContent .home-route-card > strong,
+  #appContent .home-route-copy > strong {
+    font-size: 14px !important;
+    line-height: 1.35 !important;
+  }
+
+  #appContent .home-route-card > span:not(.home-route-kicker),
+  #appContent .home-route-copy > span:not(.home-route-kicker) {
+    font-size: 10px !important;
+    line-height: 1.4 !important;
+  }
+
+  /* Map: put the map on the full phone width and make region controls horizontally scrollable. */
+  #appContent .fa19-map-page,
+  #appContent .fa19-map-page-r098 {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 14px 0 18px !important;
+  }
+
+  #appContent .fa19-map-heading,
+  #appContent .fa19-map-page-r098 .fa19-map-heading {
+    align-items: flex-start !important;
+    flex-wrap: wrap !important;
+    gap: 8px !important;
+    margin-bottom: 10px !important;
+  }
+
+  #appContent .fa19-map-heading h1 {
+    font-size: 24px !important;
+    line-height: 1.2 !important;
+  }
+
+  #appContent .fa19-map-heading p {
+    max-width: 100% !important;
+    font-size: 10px !important;
+    line-height: 1.5 !important;
+  }
+
+  #appContent .fa19-map-layout,
+  #appContent .fa19-map-layout-r098 {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 8px !important;
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  #appContent .fa19-region-rail,
+  #appContent .fa19-region-list-r098 {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    gap: 6px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    max-height: none !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    padding: 4px 1px 8px !important;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  #appContent .fa19-region-btn {
+    flex: 0 0 auto !important;
+    min-width: 68px !important;
+    min-height: 44px !important;
+    padding: 7px 8px !important;
+    font-size: 10px !important;
+  }
+
+  #appContent #fa19-national-map {
+    width: 100% !important;
+    height: clamp(340px, 58svh, 560px) !important;
+    min-height: 340px !important;
+    max-height: 560px !important;
+  }
+
+  #appContent .fa19-map-center,
+  #appContent .fa19-map-center-r098 {
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 340px !important;
+  }
+
+  #appContent .fa19-map-toolbar,
+  #appContent .fa19-map-toolbar-r098 {
+    align-items: flex-start !important;
+    flex-wrap: wrap !important;
+    gap: 8px !important;
+    padding: 10px !important;
+  }
+
+  #appContent .fa19-map-toolbar-actions {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 6px !important;
+  }
+
+  #appContent .fa19-map-toolbar button,
+  #appContent .fa19-map-toolbar-r098 button {
+    min-height: 44px !important;
+    min-width: 44px !important;
+  }
+
+  /* Detail, projects, compare and More: stack columns without shrinking controls. */
+  #appContent .detail-layout,
+  #appContent .project-layout,
+  #appContent .compare-layout,
+  #appContent .fa-more-balanced-columns {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 12px !important;
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  #appContent .detail-main,
+  #appContent .detail-side,
+  #appContent .project-list-panel,
+  #appContent .project-editor,
+  #appContent .more-card,
+  #appContent .panel {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    padding: 14px !important;
+    border-radius: 14px !important;
+  }
+
+  #appContent .detail-hero {
+    height: clamp(230px, 66vw, 320px) !important;
+    min-height: 230px !important;
+    max-height: 320px !important;
+  }
+
+  #appContent .detail-hero h1 {
+    font-size: clamp(25px, 7vw, 32px) !important;
+    line-height: 1.15 !important;
+  }
+
+  #appContent .detail-action-row,
+  #appContent .project-actions,
+  #appContent .button-row {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 7px !important;
+    width: 100% !important;
+  }
+
+  #appContent .detail-action-row .btn,
+  #appContent .project-actions .btn,
+  #appContent .button-row .btn,
+  #appContent .more-card .btn {
+    min-width: 0 !important;
+    min-height: 44px !important;
+    max-width: 100% !important;
+    padding: 9px 8px !important;
+    font-size: 11px !important;
+    line-height: 1.35 !important;
+    white-space: normal !important;
+  }
+
+  #appContent .form-grid {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 10px !important;
+  }
+
+  #appContent .form-grid .full {
+    grid-column: 1 / -1 !important;
+  }
+
+  #appContent .info-list {
+    grid-template-columns: minmax(82px, 34%) minmax(0, 1fr) !important;
+    gap: 8px !important;
+  }
+
+  #appContent .feature-list,
+  #appContent .feature-grid,
+  #appContent .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+
+  #appContent .more-grid.fa-more-balanced-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 12px !important;
+  }
+
+  #appContent .fa-more-balanced-column {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 10px !important;
+  }
+
+  #appContent .fa-more-flow,
+  #appContent .fa-more-explainer {
+    font-size: 11px !important;
+    line-height: 1.6 !important;
+    padding: 11px !important;
+  }
+
+  #appContent .modal-overlay,
+  #modalOverlay.modal-overlay {
+    align-items: flex-end !important;
+    padding: calc(env(safe-area-inset-top) + 8px) 8px calc(env(safe-area-inset-bottom) + 8px) !important;
+  }
+
+  #appContent .modal,
+  #modalOverlay .modal {
+    width: 100% !important;
+    max-width: 100% !important;
+    max-height: calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 16px) !important;
+    margin: 0 !important;
+    border-radius: 18px 18px 12px 12px !important;
+    overflow: auto !important;
+    overscroll-behavior: contain !important;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  #modalOverlay .modal-head,
+  #modalOverlay .modal-footer {
+    padding-left: 14px !important;
+    padding-right: 14px !important;
+  }
+
+  #modalOverlay .modal-close {
+    min-width: 44px !important;
+    min-height: 44px !important;
+  }
+
+  .bottom-nav {
+    position: fixed !important;
+    inset: auto 0 0 0 !important;
+    z-index: 100 !important;
+    display: grid !important;
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+    gap: 3px !important;
+    width: 100% !important;
+    min-height: calc(var(--fa-mobile-nav-height) + var(--fa-mobile-safe-bottom)) !important;
+    padding: 5px max(7px, env(safe-area-inset-right)) calc(5px + var(--fa-mobile-safe-bottom)) max(7px, env(safe-area-inset-left)) !important;
+    border-top: 1px solid var(--line, #2b3c55) !important;
+    background: color-mix(in srgb, var(--panel, #14243a) 94%, transparent) !important;
+    backdrop-filter: blur(18px) saturate(1.2) !important;
+    -webkit-backdrop-filter: blur(18px) saturate(1.2) !important;
+  }
+
+  .bottom-nav button {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 3px !important;
+    min-width: 0 !important;
+    min-height: 50px !important;
+    padding: 5px 2px !important;
+    border-radius: 11px !important;
+    font-size: 10px !important;
+    line-height: 1.15 !important;
+    white-space: nowrap !important;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .bottom-nav button b {
+    font-size: 18px !important;
+    line-height: 1 !important;
+  }
+
+  .bottom-nav button.active {
+    background: var(--navy, #071426) !important;
+    color: #fff !important;
+  }
+
+  .footer {
+    margin-bottom: 16px !important;
+    padding-bottom: 8px !important;
+  }
+
+  .floating-top-button,
+  #faFloat {
+    bottom: calc(var(--fa-mobile-nav-height) + var(--fa-mobile-safe-bottom) + 10px) !important;
+  }
+
+  .detail-bottom-return {
+    bottom: calc(var(--fa-mobile-nav-height) + var(--fa-mobile-safe-bottom) + 8px) !important;
+  }
+
+  .toast {
+    bottom: calc(var(--fa-mobile-nav-height) + var(--fa-mobile-safe-bottom) + 12px) !important;
+    width: max-content !important;
+    max-width: calc(100vw - 24px) !important;
+    white-space: normal !important;
+    text-align: center !important;
+    line-height: 1.45 !important;
+    padding: 11px 14px !important;
+  }
+
+  #compareTray,
+  .compare-tray {
+    bottom: calc(var(--fa-mobile-nav-height) + var(--fa-mobile-safe-bottom) + 8px) !important;
+    max-width: calc(100vw - 20px) !important;
+  }
+
+  .recent-grid {
+    grid-auto-columns: minmax(118px, 40vw) !important;
+    grid-template-columns: repeat(6, minmax(118px, 40vw)) !important;
+  }
+
+  /* Native scrolling, tap feedback and long-text wrapping for iOS Safari. */
+  #appContent,
+  .modal-body,
+  .fa19-region-rail,
+  .fa19-region-list-r098,
+  .chip-row,
+  .recent-grid {
+    -webkit-overflow-scrolling: touch;
+  }
+
+  button,
+  a,
+  select,
+  input,
+  textarea {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  #appContent :where(*),
+  #modalOverlay :where(*) {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+}
+
+/* Small iPhones / narrow portrait screens. */
+@media (max-width: 390px) {
+  #appContent.wrap,
+  html.fa-editorial-refresh #appContent.wrap {
+    width: calc(100% - 20px) !important;
+  }
+
+  .topbar {
+    padding-left: 9px !important;
+    padding-right: 9px !important;
+  }
+
+  .brand-name {
+    font-size: 11px !important;
+  }
+
+  .brand-sub {
+    font-size: 6px !important;
+  }
+
+  .top-actions .btn {
+    min-width: 44px !important;
+    min-height: 44px !important;
+    padding-inline: 7px !important;
+    font-size: 9px !important;
+  }
+
+  #appContent .hero-buttons {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  #appContent .home-primary-routes {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  #appContent .feature-list,
+  #appContent .feature-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  #appContent .detail-action-row,
+  #appContent .project-actions,
+  #appContent .button-row {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  #appContent .info-list {
+    grid-template-columns: minmax(72px, 30%) minmax(0, 1fr) !important;
+  }
+
+  #introScreen .fa19-intro-title {
+    font-size: clamp(40px, 11.5vw, 52px) !important;
+  }
+}
+
+/* Short landscape viewports: keep navigation accessible without trapping the page. */
+@media (max-width: 900px) and (max-height: 500px) and (orientation: landscape) {
+  #introScreen .fa19-intro-shell {
+    min-height: 100svh !important;
+  }
+
+  #introScreen .fa19-intro-layout {
+    grid-template-columns: minmax(0, 1fr) minmax(0, .9fr) !important;
+    grid-template-rows: minmax(0, 1fr) !important;
+    align-items: center !important;
+  }
+
+  #introScreen .fa19-intro-visual {
+    min-height: 130px !important;
+    max-height: 190px !important;
+  }
+
+  #introScreen .fa19-intro-title {
+    font-size: clamp(30px, 7vw, 48px) !important;
+    margin: 6px 0 !important;
+  }
+
+  .bottom-nav {
+    min-height: 52px !important;
+    padding-top: 3px !important;
+    padding-bottom: calc(3px + var(--fa-mobile-safe-bottom)) !important;
+  }
+
+  .bottom-nav button {
+    min-height: 44px !important;
+    flex-direction: row !important;
+    gap: 5px !important;
+  }
+}
+
+@supports not (overflow: clip) {
+  @media (max-width: 760px) {
+    html,
+    body {
+      overflow-x: hidden;
+    }
+  }
+}
+
+/* Actual ShootCase archive page: turn the desktop side-by-side list into phone cards. */
+@media (max-width: 760px) {
+  body:has(.shell .results) .shell {
+    width: calc(100% - 24px) !important;
+    max-width: 640px !important;
+    padding: 12px 0 28px !important;
+  }
+
+  body:has(.shell .results) .top {
+    top: 0 !important;
+    flex-wrap: wrap !important;
+    gap: 7px !important;
+    padding: max(6px, env(safe-area-inset-top)) 0 8px !important;
+  }
+
+  body:has(.shell .results) .archive-nav {
+    width: 100% !important;
+    justify-content: flex-start !important;
+    overflow-x: auto !important;
+    flex-wrap: nowrap !important;
+    padding-bottom: 3px !important;
+  }
+
+  body:has(.shell .results) .back,
+  body:has(.shell .results) .home {
+    min-height: 44px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    white-space: nowrap !important;
+  }
+
+  body:has(.shell .results) .hero {
+    padding: 16px !important;
+    border-radius: 15px !important;
+  }
+
+  body:has(.shell .results) .hero h1 {
+    font-size: clamp(23px, 7vw, 30px) !important;
+  }
+
+  body:has(.shell .results) .hero p {
+    font-size: 12px !important;
+    line-height: 1.6 !important;
+  }
+
+  body:has(.shell .results) .tools {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 10px !important;
+    padding: 11px !important;
+  }
+
+  body:has(.shell .results) .search {
+    min-height: 48px !important;
+    width: 100% !important;
+    font-size: 16px !important;
+  }
+
+  body:has(.shell .results) .filters {
+    display: flex !important;
+    justify-content: flex-start !important;
+    flex-wrap: nowrap !important;
+    gap: 6px !important;
+    max-width: 100% !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  body:has(.shell .results) .filter {
+    flex: 0 0 auto !important;
+    min-height: 44px !important;
+    min-width: 44px !important;
+    padding: 8px 11px !important;
+    font-size: 10px !important;
+    white-space: nowrap !important;
+  }
+
+  body:has(.shell .results) .context {
+    display: flex !important;
+    align-items: flex-start !important;
+    flex-direction: column !important;
+    gap: 4px !important;
+  }
+
+  body:has(.shell .results) .results {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 12px !important;
+  }
+
+  body:has(.shell .results) .case {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    border-radius: 14px !important;
+  }
+
+  body:has(.shell .results) .media-wrap,
+  body:has(.shell .results) .media-empty {
+    grid-template-rows: minmax(190px, 54vw) !important;
+    min-height: 190px !important;
+    max-height: 235px !important;
+  }
+
+  body:has(.shell .results) .media-wrap.media-dual {
+    grid-template-rows: repeat(2, minmax(118px, 1fr)) !important;
+    min-height: 236px !important;
+    max-height: 320px !important;
+  }
+
+  body:has(.shell .results) .media-wrap.media-gallery {
+    grid-template-rows: repeat(var(--media-count), minmax(112px, 1fr)) !important;
+    min-height: 0 !important;
+    max-height: none !important;
+  }
+
+  body:has(.shell .results) .media-wrap .media-item,
+  body:has(.shell .results) .media-wrap.media-gallery .media-item {
+    min-height: 112px !important;
+  }
+
+  body:has(.shell .results) .media img,
+  body:has(.shell .results) .media-wrap img {
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 0 !important;
+    object-fit: cover !important;
+  }
+
+  body:has(.shell .results) .copy {
+    min-width: 0 !important;
+    padding: 13px !important;
+  }
+
+  body:has(.shell .results) .copy h2 {
+    font-size: 16px !important;
+    line-height: 1.4 !important;
+  }
+
+  body:has(.shell .results) .field,
+  body:has(.shell .results) .learn,
+  body:has(.shell .results) .case-reference-status {
+    font-size: 11px !important;
+    line-height: 1.6 !important;
+  }
+
+  body:has(.shell .results) .actions {
+    display: flex !important;
+    align-items: stretch !important;
+    gap: 8px !important;
+  }
+
+  body:has(.shell .results) .actions a {
+    display: inline-flex !important;
+    align-items: center !important;
+    min-height: 44px !important;
+    font-size: 11px !important;
+  }
+}
+
+/* Editorial reference gallery page: prevent narrow fixed grids and undersized controls. */
+@media (max-width: 640px) {
+  body:has(.toolbarline) .toolbarline,
+  body:has(.toolbarline) .filters,
+  body:has(.toolbarline) .filter-actions {
+    max-width: 100% !important;
+    flex-wrap: wrap !important;
+    gap: 7px !important;
+  }
+
+  body:has(.toolbarline) .filters {
+    overflow-x: auto !important;
+    flex-wrap: nowrap !important;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  body:has(.toolbarline) .static-grid,
+  body:has(.toolbarline) .cards {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+
+  body:has(.toolbarline) .card {
+    min-width: 0 !important;
+    max-width: 100% !important;
+    overflow: hidden !important;
+  }
+
+  body:has(.toolbarline) .card img {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    object-fit: cover !important;
+  }
+
+  body:has(.toolbarline) button,
+  body:has(.toolbarline) .filter-actions a {
+    min-height: 44px !important;
+    min-width: 44px !important;
+    font-size: 11px !important;
+  }
+}
+
+@media (max-width: 390px) {
+  body:has(.toolbarline) .static-grid,
+  body:has(.toolbarline) .cards {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}
+
+/* Stage 2 iPhone Touch Target & Inline-Cascade Override (44x44px minimum + responsive landscape safety) */
+@media (max-width: 760px), (max-width: 932px) and (orientation: landscape) and (pointer: coarse) {
+  html body .topbar .top-actions .btn,
+  html body .topbar .top-actions a,
+  html.fa-editorial-refresh body .topbar .top-actions .btn {
+    min-width: 44px !important;
+    min-height: 44px !important;
+  }
+
+  html body #appContent .chip,
+  html body #appContent .sort-chip,
+  html body #appContent .scout-preset,
+  html body #appContent .home-quick-actions a,
+  html body #appContent .home-quick-actions button,
+  html body #appContent .hero-reference-links a,
+  html body #appContent .fa-unified-toolbar .btn,
+  html body #appContent .home-photo-action-summary {
+    min-height: 44px !important;
+    min-width: 44px !important;
+  }
+
+  html body #appContent .location-card .card-image-search a,
+  html body #appContent .location-card .card-image-search a[data-search-link],
+  html body #appContent .location-card .card-search-icons a[data-search-link],
+  html body #appContent .location-card .favorite-btn,
+  html body #appContent .location-card .card-open,
+  html body #appContent .location-card .card-open-side .card-open,
+  html body #appContent .card-compare-btn,
+  html body #appContent .compare-mobile-place-actions .btn {
+    min-width: 44px !important;
+    min-height: 44px !important;
+  }
+
+  html body #appContent .location-card .favorite-btn {
+    width: 44px !important;
+    height: 44px !important;
+  }
+
+  html body #appContent .fa19-map-toolbar button,
+  html body #appContent .fa19-map-toolbar-r098 button,
+  html body #appContent .fa19-region-btn,
+  html body #appContent .fa19-region-btn-r098,
+  html.fa-editorial-refresh body #appContent .fa19-region-btn,
+  html.fa-editorial-refresh body #appContent .fa19-region-btn-r098,
+  html body #appContent .leaflet-control-zoom a {
+    min-height: 44px !important;
+    min-width: 44px !important;
+  }
+
+  html body #appContent .search-submit,
+  html body #appContent .search-clear,
+  html body #appContent .fa-vps-controls .btn,
+  html body #appContent .fa-vps-controls a,
+  html body #appContent .map-route-mode select,
+  html body #faFloat button,
+  html body .fa-compare-ready-close,
+  html body #modalOverlay button,
+  html body #modalOverlay .btn,
+  html body #modalOverlay .modal-close,
+  html body:has(.toolbarline) .gallery-floating-controls a,
+  html body:has(.toolbarline) .gallery-floating-controls button,
+  html body:has(.shell .results) .location-ref-section > summary,
+  html body:has(.shell .results) .load-more-btn,
+  html body:has(.shell .results) .case-reference-assets > summary,
+  html body:has(.shell .results) #caseResults .case section[aria-label="장소 관계"] a,
+  html body:has(.shell .results) .location-ref-tools .filters .filter,
+  html body:has(.shell .results) .location-ref-more > summary,
+  html body:has(.shell .results) .location-ref-more-content details.case-analysis > summary,
+  html body:has(.shell .results) #caseResults .case-summary .case-detail-open,
+  html body #appContent .detail-action-row .btn,
+  html body #appContent .back-link,
+  html body #appContent .location-address-actions .btn,
+  html body #appContent .detail-map-actions .btn,
+  html body #appContent .photo-upload-pick,
+  html body #appContent .photo-manager-details > summary,
+  html body #appContent .cover-select-btn,
+  html body #appContent #qualityAuditPanel .button-row .btn,
+  html body #appContent .catalog-batch-audit-card .button-row .btn,
+  html body #appContent #openEditorialQualityAudit,
+  html body #photoCandidateModal .search-links .btn,
+  html body #photoCandidateModal button,
+  html body .modal button,
+  html body .modal .modal-close {
+    min-height: 44px !important;
+    min-width: 44px !important;
+  }
+
+  html body:has(.shell .results) .filter,
+  html body:has(.shell .results) .actions a,
+  html body:has(.toolbarline) button,
+  html body:has(.toolbarline) .chip,
+  html body:has(.toolbarline) .filter-actions a {
+    min-height: 44px !important;
+    min-width: 44px !important;
+  }
+
+
+  html body #appContent .location-card .card-image-search a,
+  html body #appContent .location-card .card-search-icons a[data-search-link],
+  html body #appContent .fa-vps-controls a,
+  html body .gallery-floating-controls a,
+  html body:has(.shell .results) .actions a,
+  html body:has(.shell .results) #caseResults .case section[aria-label="장소 관계"] a,
+  html body:has(.toolbarline) .filter-actions a {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    box-sizing: border-box !important;
+  }
+
+  html body {
+    padding-bottom: calc(var(--fa-mobile-nav-height, 62px) + env(safe-area-inset-bottom, 0px) + 12px) !important;
+    overflow-x: clip !important;
+  }
+
+  html body #appContent,
+  html body #appContent .location-card,
+  html body #appContent .fa19-map-page,
+  html body #appContent .fa19-map-toolbar-r098 {
+    max-width: 100% !important;
+    min-width: 0 !important;
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "patch": "FRAME_ATLAS_R15_IMAGE_RECOVERY",
+  "workspaceProfile": "STAGE24_A_R14_DEV_WORKSPACE_3_PRESERVED_OVERLAYS_20261206",
+  "parentBuild": "v14.30-20261206-r14-comprehensive-redesign",
+  "upstreamReferenceCommit": "e2de28055feb4fb7a9b1b917da09ca7f3a11189c",
+  "newBuild": "v14.31-20261206-r15-image-recovery",
+  "newCacheKey": "fa3-v14-31-20261206-r15-image-recovery",
+  "verifiedOriginalGitBlobShas": {
+    "index.html": "b8ff0ffe55c0e2a0b0c39e2e79adad8f8d2a2645",
+    "shoot-case-library.html": "4eff5367ae255301ae12a1cf7613bf9671d5be1e",
+    "editorial-reference-gallery.html": "c2f84488b3544a825173ee19235762da25bfb3c2",
+    "sw.js": "3a9a83034b4cfed8426b7e9332dae43d480ad422",
+    "DEPLOYMENT_BUILD.json": "75c062c228bdc2db041d14c5d3b6be5ce3edf0f3",
+    "assets/place-image-r14-fixes.js": "b421b473173b23a7902c3635663aeada1ccd44ab",
+    "assets/actual-shoot-cases.js": "424a69feb75b69e41b0351bafa7d89b1fe3adccd",
+    "assets/shoot-location-references.js": "6147b19ebd08de35f3fc8e91e2e8ceb30df0daa2",
+    "assets/shoot-case-library.js": "17db46712b4a27f518c766c33f39dfde484f2f41",
+    "assets/shoot-location-reference-library.js": "e6710a6fa0568351217615f52531584b0c0fb119",
+    "assets/editorial-gallery-data-loader-v14.20.js": "70fb52ded8916c528588075cf2da3d803cbe6e64",
+    "places-200.js": "f4c8749c0497b9db6aa45ee4ca40183a1d793a87",
+    "places-additions.js": "83de0802bc9625f69aa6e6397844eeb3cf1c4598"
+  },
+  "addedAssetSha256": "3db6b18bd3c5fdee3ec35fb762c8354ef59e697dbdeb8c32ddd1715c503b5a15",
+  "validationReportSha256": "767c1aacb6ffcc82932afb6eea52307a050cab50f1857fda7f1067021c50944b",
+  "writtenFiles": [
+    "assets/r15-image-recovery.js",
+    "R15_VALIDATION_REPORT_20261206.json",
+    "index.html",
+    "shoot-case-library.html",
+    "editorial-reference-gallery.html",
+    "sw.js",
+    "DEPLOYMENT_BUILD.json"
+  ],
+  "backups": [
+    {
+      "file": "index.html",
+      "path": "R15_BACKUP_20261206/index.html.bak"
+    },
+    {
+      "file": "shoot-case-library.html",
+      "path": "R15_BACKUP_20261206/shoot-case-library.html.bak"
+    },
+    {
+      "file": "editorial-reference-gallery.html",
+      "path": "R15_BACKUP_20261206/editorial-reference-gallery.html.bak"
+    },
+    {
+      "file": "sw.js",
+      "path": "R15_BACKUP_20261206/sw.js.bak"
+    },
+    {
+      "file": "DEPLOYMENT_BUILD.json",
+      "path": "R15_BACKUP_20261206/DEPLOYMENT_BUILD.json.bak"
+    }
+  ],
+  "userPersonalDataReadOrChanged": false,
+  "externalAssetsDownloadedOrRehosted": false,
+  "edgeIphoneTestPerformed": false,
+  "deploymentPerformed": false
+}

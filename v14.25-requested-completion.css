@@ -1,0 +1,57 @@
+/* R09.14.9 requested completion: compact card rhythm, preserved evidence disclosures, responsive layout, and stronger detail contrast. */
+@media (min-width: 761px) {
+  #appContent .section-head,
+  #appContent .search-footer,
+  #appContent .sort-toolbar,
+  #appContent .sort-note,
+  #appContent .archive-render-status,
+  #appContent #recentSectionHost .recent-grid,
+  #appContent #recentFavoritesSection .fa-home-recent-favorites-grid,
+  #appContent #archiveSection .location-grid {
+    padding-inline: clamp(14px, 1.15vw, 22px);
+  }
+}
+@media (max-width: 760px) {
+  #appContent .section-head,
+  #appContent .search-footer,
+  #appContent .sort-toolbar,
+  #appContent .sort-note,
+  #appContent .archive-render-status,
+  #appContent #recentSectionHost .recent-grid,
+  #appContent #recentFavoritesSection .fa-home-recent-favorites-grid,
+  #appContent #archiveSection .location-grid {
+    padding-inline: 12px;
+  }
+}
+
+/* Stronger text hierarchy for all dark-mode detail surfaces, including nested helper text. */
+body.dark #appContent .detail-layout :is(.panel,.compact-detail-panel,.location-info-panel,.detail-info-content,.detail-info-details,.info-list,.info-list>div,.feature,.gallery-item,.gallery-caption,.location-info-note,.location-address-card,.location-info-tile,.detail-note,.detail-section,details,details .fields,.field,.source-card,.info-card,.shoot-plan-card) {
+  background-color: #14243a !important;
+  color: #edf3fc !important;
+  border-color: #3c5674 !important;
+}
+body.dark #appContent .detail-layout :is(h1,h2,h3,h4,strong,b,summary,label,li,dt,.info-value,.location-info-value,.field b) {
+  color: #f2f6fd !important;
+}
+body.dark #appContent .detail-layout :is(p,small,dd,.muted,.detail-muted,.detail-small-note,.info-label,.location-info-label,.field small,.helper,.help-text,.caption,.subcopy) {
+  color: #c0cee0 !important;
+}
+body.dark #appContent .detail-layout a,
+body.dark #appContent .detail-layout a:visited,
+body.dark #appContent .detail-layout button.link-like {
+  color: #a9cbff !important;
+  text-decoration-color: #789bc9 !important;
+}
+body.dark #appContent .detail-layout :is(input,textarea,select) {
+  background: #0f1e31 !important;
+  color: #f2f6fd !important;
+  border-color: #56708f !important;
+}
+body.dark #appContent .detail-layout :is(.detail-section,.detail-info-details,details) > summary {
+  color: #f2f6fd !important;
+}
+
+/* Home place-card action only. Keep light mode and detail/menu controls unchanged. */
+body.dark #appContent .location-card .card-open-side button.card-open[data-open]{background:#dbeafe!important;color:#10254b!important;border:1px solid #93baff!important;text-shadow:none!important;opacity:1!important}
+body.dark #appContent .location-card .card-open-side button.card-open[data-open]:hover{background:#f1f7ff!important}
+body.dark #appContent .location-card .card-open-side button.card-open[data-open]:focus-visible{outline:2px solid #f8fbff;outline-offset:3px}

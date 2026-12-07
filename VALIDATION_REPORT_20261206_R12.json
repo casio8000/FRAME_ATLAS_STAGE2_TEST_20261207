@@ -1,0 +1,87 @@
+{
+  "reportId": "FRAME_ATLAS_R12_VALIDATION_20261206",
+  "build": "v14.28-20261206-r12-home-image-stability",
+  "status": "REVIEW_CANDIDATE_NOT_PUBLISHED",
+  "sourceArchive": "FRAME_ATLAS_R08_IMAGE_TRUST_WORK_COMPLETE_20261205(2).zip",
+  "sourceArchiveSha256": "0fc73cb2bade962100edb5ef844b0e449fc13c38ed64cbf1392216e205a6a34b",
+  "automatedRegressionTests": {
+    "total": 58,
+    "passed": 58,
+    "failed": 0
+  },
+  "inventory": {
+    "places": 637,
+    "uniquePlaceIds": 637,
+    "shootCases": 92,
+    "uniqueShootCaseIds": 92,
+    "locationReferences": 179,
+    "uniqueReferenceIds": 179
+  },
+  "representativeImageUrlCoverage": {
+    "assigned": 637,
+    "unassigned": 0,
+    "meaning": "URL assignment count only; not live browser image-display success."
+  },
+  "targetedImagePlaceIds": [
+    "fa3-new-269",
+    "fa3-v1314-in-001",
+    "fa3-v1317-in-001",
+    "fa3-new-088",
+    "fa3-new-044",
+    "fa3-059",
+    "fa3-new-202",
+    "fa3-new-287",
+    "fa3-v1385-011",
+    "fa3-new-189",
+    "fa3-v1373-in-001",
+    "fa3-033",
+    "fa3-new-138",
+    "fa3-new-136",
+    "fa3-v1386-001"
+  ],
+  "priorityImageLoading": {
+    "placeIds": 15,
+    "referenceIds": 4,
+    "caseIds": 5
+  },
+  "protectedCoreFiles": {
+    "count": 6,
+    "allByteIdenticalToUploadedR08": true,
+    "sha256": {
+      "places-200.js": "4275b47e7154516693140ab3a9bb3cee92aabd3b95472ce1244cd528c32b7048",
+      "places-additions.js": "b5e55b2a71ec948d92a47559a8830fbd57c6e29f4ebeec1366e60848e0913609",
+      "assets/map-coordinates-637-final.js": "78a40c054eabdcbb554189220a42ea3398b29233d47ca8a67188e1e5b757e2ca",
+      "assets/actual-shoot-cases.js": "05365cb99fb882e7cb1045fe9ce1deb73e5672cd7ef5eabc4978ff021fba80be",
+      "assets/shoot-location-references.js": "4939b55dda392eb592d12eca9e3b091fb175e85292daca748922585f4108bbfd",
+      "assets/image-library.js": "12ae8f78dd2bfc3f6f617a34053a3d7f3f74436201df76839ab18d46401b9472"
+    }
+  },
+  "staticChecks": {
+    "javascriptFilesSyntaxChecked": 53,
+    "cjsTestFilesSyntaxChecked": 7,
+    "inlineJavaScriptBlocksSyntaxChecked": 23,
+    "jsonFilesParsedIncludingManifest": 23,
+    "staticLocalReferencesAcrossPrimaryPages": 94,
+    "missingLocalReferencesAcrossPrimaryPages": 0,
+    "indexScriptReferences": 45,
+    "serviceWorkerShellEntries": 73,
+    "serviceWorkerCohortEntries": 26,
+    "missingServiceWorkerShellFiles": 0,
+    "jsonFilesParsed": 22,
+    "webManifestParsed": true,
+    "shootCasePageBuildTitle": "v14.28",
+    "serviceWorkerCacheBuild": "fa3-v14-28-20261206-r12-home-image-stability"
+  },
+  "unverified": [
+    "Remote image endpoints may block hotlinking or vary by browser/referrer; no live image fetch/render verification was performed.",
+    "No Edge or iPhone UI run was performed.",
+    "No public deployment was performed."
+  ],
+  "notes": [
+    "Original working cover records and unrelated place image assets are preserved; R12 overrides only the reported IDs.",
+    "Common Ground’s VisitKorea CDN image is excluded; VisitSeoul is used.",
+    "Janglim Port uses the Saha District official tourism page image with a Busan Tourism archive fallback.",
+    "Actual shoot photos, place-reference photos and video thumbnails remain separate media types.",
+    "Personal-state migration only replaces exact known bad URLs for specified records; unrelated notes and data are preserved."
+  ]
+}

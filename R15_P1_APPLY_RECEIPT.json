@@ -1,0 +1,43 @@
+{
+  "appliedAt": "2026-12-06T10:51:13.693Z",
+  "profile": "R15_INSTALLED_CLONE_P1_UPGRADE_20261206",
+  "previousBuild": "v14.31-20261206-r15-image-recovery",
+  "newBuild": "v14.32-20261206-r15-p1-detail-only-video-thumbnails",
+  "previousCacheKey": "fa3-v14-31-20261206-r15-image-recovery",
+  "newCacheKey": "fa3-v14-32-20261206-r15-p1-detail-only-video-thumbnails",
+  "assetSha256Before": "3db6b18bd3c5fdee3ec35fb762c8354ef59e697dbdeb8c32ddd1715c503b5a15",
+  "assetSha256After": "c4439b73668342adb7e764e9b0b03088f892b34684e6a1e4a57331fd6c04383c",
+  "files": {
+    "assets/r15-image-recovery.js": {
+      "beforeSha256": "3db6b18bd3c5fdee3ec35fb762c8354ef59e697dbdeb8c32ddd1715c503b5a15",
+      "afterSha256": "c4439b73668342adb7e764e9b0b03088f892b34684e6a1e4a57331fd6c04383c"
+    },
+    "sw.js": {
+      "beforeSha256": "fe984b76be6927412a0615b694b479232207b24149eab857b82a501f6308bde6",
+      "afterSha256": "a8467acf0321a090b5592c558f5a7ee3121820bc07172e84b06d204e3a9b487f"
+    },
+    "DEPLOYMENT_BUILD.json": {
+      "beforeSha256": "767f38e25eb259c2b5e7aa79b5fd5e831559ebefa81ab868f9c4991031bf38b6",
+      "afterSha256": "07086016384ed2b1357e431a2ccdb22454ddaa8cc6ea763e1ac1f67cff800da0"
+    }
+  },
+  "backups": {
+    "assets/r15-image-recovery.js": {
+      "backup": "R15_P1_BACKUP_20261206/assets/r15-image-recovery.js.bak",
+      "sha256": "3db6b18bd3c5fdee3ec35fb762c8354ef59e697dbdeb8c32ddd1715c503b5a15"
+    },
+    "sw.js": {
+      "backup": "R15_P1_BACKUP_20261206/sw.js.bak",
+      "sha256": "fe984b76be6927412a0615b694b479232207b24149eab857b82a501f6308bde6"
+    },
+    "DEPLOYMENT_BUILD.json": {
+      "backup": "R15_P1_BACKUP_20261206/DEPLOYMENT_BUILD.json.bak",
+      "sha256": "767f38e25eb259c2b5e7aa79b5fd5e831559ebefa81ab868f9c4991031bf38b6"
+    }
+  },
+  "summaryCardsMutated": false,
+  "detailViewOnly": true,
+  "userPersonalDataReadOrChanged": false,
+  "githubCommitOrDeploymentPerformed": false,
+  "edgeIphoneVisualTestPerformed": false
+}

@@ -1,0 +1,229 @@
+/* Stage22: complete the dark-theme treatment for the map, project workspace and More panels. */
+body.dark .fa19-map-page,
+body.dark .fa19-map-heading,
+body.dark .fa19-map-toolbar,
+body.dark .fa19-map-foot,
+body.dark .fa19-map-legend{color:#e8f1ff!important}
+body.dark .fa19-map-heading p,
+body.dark .fa19-map-foot,
+body.dark .fa19-map-legend span{color:#a9b8ca!important}
+body.dark .fa19-map-total,
+body.dark .fa19-map-toolbar,
+body.dark .fa19-region-rail,
+body.dark .fa19-map-legend,
+body.dark .fa19-map-foot{background:#14243a!important;border-color:#2b405c!important}
+body.dark .fa19-map-reset,
+body.dark .fa19-region-btn{background:#1a2d45!important;color:#e8f1ff!important;border-color:#3a506e!important}
+body.dark .fa19-region-btn.active,
+body.dark .fa19-map-reset:focus-visible,
+body.dark .fa19-region-btn:focus-visible{background:#214b70!important;color:#fff!important;outline-color:#75e2f4!important}
+body.dark .fa19-map-loading,
+body.dark .fa19-map-error{background:#101e31!important;color:#e8f1ff!important;border-color:#3a506e!important}
+body.dark .fa19-map-error span,
+body.dark .fa19-map-error small{color:#bdcbe0!important}
+body.dark .fa19-map-popup,
+body.dark .fa19-map-popup h3,
+body.dark .fa19-map-popup-total{color:#edf4ff!important}
+body.dark .leaflet-popup-content-wrapper,
+body.dark .leaflet-popup-tip{background:#14243a!important;color:#e8f1ff!important;border-color:#3a506e!important}
+body.dark .leaflet-popup-content{color:#e8f1ff!important}
+body.dark .fa19-map-popup-place{background:#1a2d45!important;color:#e8f1ff!important;border-color:#38516f!important}
+body.dark .fa19-map-popup-place:hover{background:#214b70!important}
+body.dark .leaflet-control-zoom a,
+body.dark .leaflet-bar a,
+body.dark .leaflet-control-layers{background:#14243a!important;color:#e8f1ff!important;border-color:#3a506e!important}
+body.dark .leaflet-control-attribution{background:rgba(12,25,42,.84)!important;color:#b8c8dc!important}
+body.dark .leaflet-control-attribution a{color:#86d9ef!important}
+body.dark .project-page,
+body.dark .project-page-header,
+body.dark .project-list-panel,
+body.dark .project-editor,
+body.dark .project-editor-head,
+body.dark .project-subsection,
+body.dark .project-ops-details,
+body.dark .project-checklist-details,
+body.dark .project-form-footer,
+body.dark .project-list-head,
+body.dark .project-list-foot,
+body.dark .project-card,
+body.dark .project-empty-list,
+body.dark .project-empty-candidates,
+body.dark .project-candidate-card,
+body.dark .project-fit-comparison,
+body.dark .project-route-planner{background:#14243a!important;color:#e8f1ff!important;border-color:#2b405c!important}
+body.dark .project-page p,
+body.dark .project-page small,
+body.dark .project-page .project-save-note,
+body.dark .project-page .project-list-foot{color:#a9b8ca!important}
+body.dark .project-page input,
+body.dark .project-page select,
+body.dark .project-page textarea,
+body.dark .project-page .textarea{background:#0f1e31!important;color:#f1f6ff!important;border-color:#3a506e!important;color-scheme:dark}
+body.dark .project-page input::placeholder,
+body.dark .project-page textarea::placeholder{color:#8195af!important}
+body.dark .project-page button:not(.btn-primary),
+body.dark .project-page .project-status-pill{background:#1a2d45!important;color:#e8f1ff!important;border-color:#3a506e!important}
+body.dark .project-page .btn-primary{color:#fff!important}
+body.dark .project-ops-details>summary,
+body.dark .project-checklist-details>summary,
+body.dark .fa-project-advanced>summary{color:#e8f1ff!important;border-color:#3a506e!important}
+body.dark .project-check-row,
+body.dark .project-form-grid .project-field{border-color:#2b405c!important}
+body.dark .more-area,
+body.dark .more-area .more-card,
+body.dark .more-area .more-grid,
+body.dark .fa-more-organized-section,
+body.dark .fa-more-advanced-tools{background:#101e31!important;color:#e8f1ff!important;border-color:#2b405c!important}
+body.dark .more-area .section-head p,
+body.dark .fa-more-section-heading p,
+body.dark .fa-more-explainer,
+body.dark .fa-more-flow{color:#a9b8ca!important}
+body.dark .fa-more-shortcuts a,
+body.dark .fa-more-section-grid .more-card,
+body.dark .fa-more-advanced-tools>summary{background:#182b43!important;color:#edf3fc!important;border-color:#3a506e!important}
+body.dark .fa-more-shortcuts small,
+body.dark .fa-more-section-grid .more-card p,
+body.dark .fa-more-advanced-tools summary small{color:#a9b8ca!important}
+body.dark .fa-more-advanced-tools[open]{background:#14243a!important}
+body.dark .fa-more-section-heading h3,
+body.dark .fa-more-organized-section h3{color:#edf3fc!important}
+@media(max-width:760px){
+ body.dark .fa19-map-layout{background:#101e31!important}
+ body.dark .project-layout{background:transparent!important}
+ body.dark .project-list-panel,body.dark .project-editor{border-radius:16px!important}
+ body.dark .fa-more-shortcuts a{box-shadow:0 8px 22px rgba(0,0,0,.18)!important}
+}
+
+
+/* Stage22 follow-up: home screen dark mode has to win over legacy inline rules. */
+body.dark.fa-editorial-refresh .notice,
+body.dark.fa-editorial-refresh .notice strong{background:#1a2c43!important;color:#e4eefb!important;border-color:#38516f!important}
+body.dark.fa-editorial-refresh .notice strong{color:#ffffff!important}
+body.dark.fa-editorial-refresh .hero{background:#0d1b2d!important;color:#f0f5fc!important}
+body.dark.fa-editorial-refresh .hero-shade{background:linear-gradient(90deg,rgba(4,14,28,.94),rgba(6,19,37,.62) 54%,rgba(5,20,41,.25)),linear-gradient(0deg,rgba(4,13,26,.78),transparent 55%)!important}
+body.dark.fa-editorial-refresh .hero h1{color:#f4f7fc!important}
+body.dark.fa-editorial-refresh .hero h1 em{color:#8de7f7!important}
+body.dark.fa-editorial-refresh .hero-copy{color:#e0eaf6!important}
+body.dark.fa-editorial-refresh .hero-reference-links a{color:#bdeaf5!important;border-color:#75e2f466!important}
+body.dark.fa-editorial-refresh .hero-image-fallback,
+body.dark.fa-editorial-refresh .hero-location-caption{background:rgba(7,18,32,.94)!important;color:#edf5ff!important;border-color:#45617e!important}
+body.dark.fa-editorial-refresh .hero-photo-status{background:rgba(7,20,37,.9)!important;color:#f3f7ff!important;border-color:#59718f!important}
+body.dark.fa-editorial-refresh .hero-photo-status.is-candidate{background:#382c18!important;color:#ffedc6!important;border-color:#a88b52!important}
+body.dark.fa-editorial-refresh .hero-photo-status.is-empty{background:#16283e!important;color:#dce8f7!important;border-color:#526a89!important}
+body.dark.fa-editorial-refresh .fa-home-metric-explainer{background:#14243a!important;color:#c1d0e3!important;border-color:#354e6b!important}
+body.dark.fa-editorial-refresh .fa-home-metric-explainer b{color:#ffffff!important}
+body.dark.fa-editorial-refresh .search-example-row button,
+body.dark.fa-editorial-refresh .scout-preset,
+body.dark.fa-editorial-refresh .production-spec-chip{background:#1b304a!important;color:#dce9f8!important;border-color:#405975!important}
+body.dark.fa-editorial-refresh .search-example-row button:hover,
+body.dark.fa-editorial-refresh .scout-preset:hover,
+body.dark.fa-editorial-refresh .production-spec-chip:hover{background:#294764!important;color:#ffffff!important}
+body.dark.fa-editorial-refresh .scout-presets-label,
+body.dark.fa-editorial-refresh .search-example-row>span{color:#aebfd4!important}
+body.dark.fa-editorial-refresh .scout-preset[aria-pressed="true"],
+body.dark.fa-editorial-refresh .scout-preset.active,
+body.dark.fa-editorial-refresh .production-spec-chip.active{background:#34577e!important;color:#ffffff!important;border-color:#79ddeb!important}
+body.dark.fa-editorial-refresh .rental-search-details,
+body.dark.fa-editorial-refresh .rental-search-body,
+body.dark.fa-editorial-refresh .production-spec-panel{background:#14243a!important;color:#e8f1ff!important;border-color:#344e6b!important}
+body.dark.fa-editorial-refresh .rental-search-details>summary,
+body.dark.fa-editorial-refresh .production-spec-head{color:#edf4fc!important}
+body.dark.fa-editorial-refresh .rental-search-details>summary strong,
+body.dark.fa-editorial-refresh .production-spec-filter-head strong,
+body.dark.fa-editorial-refresh .production-spec-head h3{color:#edf4fc!important}
+body.dark.fa-editorial-refresh .rental-search-details>summary small,
+body.dark.fa-editorial-refresh .rental-search-note,
+body.dark.fa-editorial-refresh .production-spec-filter-head small,
+body.dark.fa-editorial-refresh .production-spec-filter-foot{color:#a9bbd0!important}
+body.dark.fa-editorial-refresh .production-spec-chip small{background:#263d58!important;color:#dce9f8!important}
+body.dark.fa-editorial-refresh .production-spec-tags span{background:#1b304a!important;color:#e8f1ff!important}
+body.dark.fa-editorial-refresh .archive-render-status{background:#14243a!important;color:#b8c8dc!important;border-color:#344e6b!important}
+body.dark.fa-editorial-refresh .fa-home-recent-favorite{background:#14243a!important;color:#edf4fc!important;border-color:#344e6b!important}
+body.dark.fa-editorial-refresh .fa-home-recent-favorite small{color:#a9bbd0!important}
+
+/* R03: complete the map's left/right rails and address-pin treatment. */
+.fa19-address-marker{background:transparent!important;border:0!important}
+.fa19-address-pin{position:relative;width:38px;height:48px;display:block}
+.fa19-address-pin::before{content:"";position:absolute;left:5px;top:2px;width:28px;height:28px;background:#e34c5c;border:3px solid #fff;border-radius:50% 50% 50% 0;transform:rotate(-45deg);box-shadow:0 3px 10px rgba(24,39,71,.4)}
+.fa19-address-pin>span{position:absolute;z-index:1;left:14px;top:11px;width:10px;height:10px;border-radius:50%;background:#fff;border:2px solid #a21f35}
+.fa19-address-popup-address{margin:4px 0 5px!important;font-size:12px!important;font-weight:850!important;line-height:1.5!important}
+.fa19-address-popup-note{display:block;margin:5px 0 8px;font-size:10px;line-height:1.5;opacity:.8}
+.fa19-map-legend-pin{display:inline-block!important;width:9px;height:9px;margin:0 5px 0 11px;border-radius:50% 50% 50% 0;background:#e34c5c;transform:rotate(-45deg);border:1px solid #fff;vertical-align:middle}
+body.dark #appContent .fa19-map-page,
+body.dark #appContent .fa19-map-layout,
+body.dark #appContent .fa19-region-rail.left,
+body.dark #appContent .fa19-region-rail.right,
+body.dark #appContent .fa19-map-center,
+body.dark #appContent .fa19-map-legend,
+body.dark #appContent .fa19-map-foot{background-color:#0d192a!important;color:#e8f1ff!important;border-color:#2b405c!important}
+body.dark #appContent .fa19-region-rail.left,
+body.dark #appContent .fa19-region-rail.right{background-image:linear-gradient(180deg,#15263c,#101e31)!important}
+body.dark #appContent .fa19-region-rail.left .fa19-region-btn,
+body.dark #appContent .fa19-region-rail.right .fa19-region-btn{background:#1b2e47!important;color:#edf4ff!important;border-color:#3a506e!important}
+body.dark #appContent .fa19-region-rail.left .fa19-region-btn.active,
+body.dark #appContent .fa19-region-rail.right .fa19-region-btn.active{background:#2b5278!important;border-color:#80b2df!important;color:#fff!important}
+body.dark #appContent .fa19-address-pin::before{background:#ff7180;border-color:#f3f7ff;box-shadow:0 4px 12px rgba(0,0,0,.65)}
+body.dark #appContent .fa19-address-pin>span{background:#17283e;border-color:#fff}
+body.dark #appContent .fa19-address-popup .fa19-address-popup-address{color:#f2f6ff!important}
+body.dark #appContent .fa19-address-popup .fa19-address-popup-note{color:#c1d0e2!important}
+
+
+/* R04: new address and public-reference marker styling; Stage21 remains the shared base theme. */
+.fa19-address-pin{width:38px;height:46px;display:block}
+.fa19-address-pin svg{display:block;width:38px;height:46px;overflow:visible}
+.fa19-address-marker{background:transparent!important;border:0!important}
+.fa19-map-reference-marker{background:transparent!important;border:0!important}
+.fa19-reference-dot{display:block;width:13px;height:13px;border-radius:50%;background:#258f9a;border:3px solid #fff;box-shadow:0 1px 8px rgba(0,0,0,.42)}
+.fa19-reference-dot.area{width:15px;height:15px;background:#d49b41;border:2px dashed #fff;box-shadow:0 1px 7px rgba(0,0,0,.32)}
+.fa19-reference-dot.waterbody{width:14px;height:14px;background:#2c83c5;border:2px solid #fff;outline:1px dashed #2c83c5;box-shadow:0 1px 8px rgba(0,0,0,.38)}
+.fa19-address-popup-address{margin:4px 0 5px!important;font-size:12px!important;font-weight:850!important;line-height:1.5!important}
+.fa19-address-popup-note{display:block;margin:5px 0 8px;font-size:10px;line-height:1.5;opacity:.85}
+.fa19-map-legend-pin{display:inline-block!important;width:9px;height:9px;margin:0 5px 0 11px;border-radius:50% 50% 50% 0;background:#e34c5c;transform:rotate(-45deg);border:1px solid #fff;vertical-align:middle}
+.fa19-map-legend-reference{display:inline-block!important;width:9px;height:9px;margin:0 5px 0 11px;border-radius:50%;background:#258f9a;border:1px solid #fff;vertical-align:middle}
+.fa19-map-legend-area{display:inline-block!important;width:9px;height:9px;margin:0 5px 0 11px;border-radius:50%;background:#d49b41;border:1px dashed #fff;vertical-align:middle}
+/* R04: address geocoding controls live under More > Data Quality, not on the map surface. */
+.fa-address-geocode-tools{margin-top:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface,#fff);overflow:hidden}
+.fa-address-geocode-tools>summary{padding:13px 15px;font-weight:800;cursor:pointer;color:var(--ink,#17263c)}
+.fa-address-geocode-body{padding:0 15px 15px;display:grid;gap:9px;color:var(--muted,#64748b);font-size:12px;line-height:1.6}
+.fa-address-geocode-body p{margin:0}
+.fa-address-geocode-body label{font-size:11px;font-weight:800;color:var(--ink,#17263c)}
+.fa-address-geocode-body input{width:100%;min-width:0;padding:11px 12px;border:1px solid var(--line);border-radius:9px;background:var(--surface,#fff);color:var(--ink,#17263c);font:inherit}
+.fa-address-geocode-body .button-row{display:flex;flex-wrap:wrap;gap:7px;margin:0}
+.fa-address-geocode-status{padding:10px 12px;border:1px solid var(--line);border-radius:9px;background:var(--surface-soft,#f5f7fb);color:var(--ink,#17263c);font-weight:700;overflow-wrap:anywhere}
+.fa-address-geocode-tools code{font-size:10px;overflow-wrap:anywhere}
+body.dark .fa-address-geocode-tools{background:#14243a!important;border-color:#344e6b!important}
+body.dark .fa-address-geocode-tools>summary,body.dark .fa-address-geocode-body label{color:#f0f5ff!important}
+body.dark .fa-address-geocode-body{color:#bdcbe0!important}
+body.dark .fa-address-geocode-body input{background:#0f1e31!important;color:#f1f6ff!important;border-color:#3a506e!important;color-scheme:dark}
+body.dark .fa-address-geocode-status{background:#0f1e31!important;color:#e8f1ff!important;border-color:#3a506e!important}
+.fa19-address-pin::before{display:none!important}
+@media(max-width:640px){.fa-address-geocode-body .button-row{display:grid;grid-template-columns:1fr}.fa-address-geocode-body .button-row .btn{width:100%}}
+
+
+/* R08 saved-map-pin controls and layer */
+.fa19-map-toolbar-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.fa19-map-saved-toggle{border:1px solid #e4b4c2;border-radius:8px;padding:9px 12px;background:#fff4f7;color:#9d3151;font:850 10px/1 Inter,"Pretendard","Noto Sans KR",sans-serif;cursor:pointer;white-space:nowrap}
+.fa19-map-saved-toggle[aria-pressed="false"],.fa19-map-saved-toggle.is-off{background:#f4f6f8;border-color:#d8e0e7;color:#687788}
+.fa19-map-saved-pin-icon{background:transparent!important;border:0!important}
+.fa19-saved-pin-glyph{display:flex;align-items:center;justify-content:center;width:30px;height:30px;border:2px solid #fff;border-radius:50%;background:#d93c68;color:#fff;font:900 16px/1 Arial,sans-serif;box-shadow:0 3px 12px rgba(90,20,50,.35);text-shadow:0 1px 1px rgba(0,0,0,.18)}
+.fa19-map-saved-summary{margin:10px 4px 0;padding:12px 14px;border:1px solid #dbe3ea;border-radius:10px;background:#fff;color:#314356;font-size:11px;line-height:1.55}
+.fa19-map-saved-summary-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.fa19-map-saved-summary-head strong{font-size:12px;color:#9d3151;font-weight:950}
+.fa19-map-saved-summary-head span{color:#536779;font-weight:800}
+.fa19-map-saved-summary p{margin:5px 0 0;color:#758393}
+.fa19-map-saved-unmapped{margin-top:8px;border-top:1px solid #e2e8ee;padding-top:7px}
+.fa19-map-saved-unmapped summary{cursor:pointer;font-weight:850;color:#536779}
+.fa19-map-saved-unmapped-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin-top:8px}
+.fa19-map-saved-unmapped-list button{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-width:0;padding:7px 9px;border:1px solid #e0e7ed;border-radius:7px;background:#f8fafc;color:#27394b;text-align:left;cursor:pointer}
+.fa19-map-saved-unmapped-list button span{font-weight:850;overflow-wrap:anywhere}
+.fa19-map-saved-unmapped-list button small{font-size:9px;color:#7d8b98}
+body.dark #appContent .fa19-map-toolbar-actions .fa19-map-saved-toggle{background:#342234!important;border-color:#74435a!important;color:#ffd6e4!important}
+body.dark #appContent .fa19-map-toolbar-actions .fa19-map-saved-toggle[aria-pressed="false"],body.dark #appContent .fa19-map-toolbar-actions .fa19-map-saved-toggle.is-off{background:#1a293b!important;border-color:#3a506e!important;color:#afbdd0!important}
+body.dark #appContent .fa19-map-saved-summary{background:#14243a!important;border-color:#2b405c!important;color:#d4dfeb!important}
+body.dark #appContent .fa19-map-saved-summary-head strong{color:#ffc6d7!important}
+body.dark #appContent .fa19-map-saved-summary-head span,body.dark #appContent .fa19-map-saved-summary p,body.dark #appContent .fa19-map-saved-unmapped summary{color:#b4c3d5!important}
+body.dark #appContent .fa19-map-saved-unmapped{border-color:#2b405c!important}
+body.dark #appContent .fa19-map-saved-unmapped-list button{background:#1a2d45!important;border-color:#38516f!important;color:#edf4ff!important}
+body.dark #appContent .fa19-map-saved-unmapped-list button small{color:#b4c3d5!important}
+body.dark #appContent .fa19-saved-pin-glyph{border-color:#fff;background:#ee6590;color:#fff}
+@media(max-width:640px){.fa19-map-toolbar-actions{gap:5px}.fa19-map-saved-toggle{font-size:8px;padding:8px 7px}.fa19-map-saved-summary{padding:9px}.fa19-map-saved-unmapped-list{grid-template-columns:1fr}}
