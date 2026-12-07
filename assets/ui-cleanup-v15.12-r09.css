@@ -1,0 +1,131 @@
+/* FRAME ATLAS v15.12 R09 — approved visual cleanup. No global recoloring or data changes. */
+
+/* Intro: preserve the original v14.09/R10 composition; reveal more of the existing location photo. */
+#introScreen .fa-r10-intro-photo{
+  opacity:1!important;
+  filter:saturate(1.03) contrast(1.02) brightness(1.05)!important;
+  background-position:center center!important;
+}
+#introScreen .fa-r10-intro-shade{
+  background:linear-gradient(90deg,rgba(5,13,24,.70) 0%,rgba(5,13,24,.43) 42%,rgba(5,13,24,.12) 100%),
+             linear-gradient(0deg,rgba(5,13,24,.30),transparent 54%)!important;
+}
+@media(max-width:640px){
+  #introScreen .fa-r10-intro-shade{
+    background:linear-gradient(90deg,rgba(5,13,24,.76) 0%,rgba(5,13,24,.48) 66%,rgba(5,13,24,.16) 100%),
+               linear-gradient(0deg,rgba(5,13,24,.33),transparent 58%)!important;
+  }
+}
+
+/* Compact, horizontal image rows: one column, six items visible, small wide thumbnail. */
+#recentLocationsSection .recent-section-actions,
+#recentLocationsSection .recent-count-pill,
+#recentLocationsSection [data-fa-v1420-show-all-release],
+#recentLocationsSection [data-fa-v1420-show-history]{display:none!important}
+#recentLocationsSection .section-head,
+#recentFavoritesSection .section-head{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:10px!important}
+#recentLocationsSection .section-head h2,
+#recentFavoritesSection .section-head h2{margin:0!important;font-size:inherit}
+#recentLocationsSection .recent-grid,
+#recentFavoritesSection .fa-home-recent-favorites-grid{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;grid-auto-flow:row!important;gap:7px!important;overflow:visible!important;padding:0!important}
+#recentLocationsSection .recent-item,
+#recentFavoritesSection .fa-home-recent-favorite{
+  display:grid!important;grid-template-columns:clamp(96px,16%,140px) minmax(0,1fr)!important;
+  align-items:center!important;gap:10px!important;width:100%!important;min-width:0!important;
+  min-height:74px!important;height:auto!important;padding:6px!important;
+  border:1px solid var(--line)!important;border-radius:10px!important;
+  background:var(--panel)!important;color:var(--ink)!important;text-align:left!important;
+}
+#recentLocationsSection .recent-thumb,
+#recentFavoritesSection .fa-home-recent-favorite-thumb{
+  position:relative!important;display:block!important;width:100%!important;height:60px!important;
+  min-width:0!important;aspect-ratio:16/10!important;border-radius:7px!important;overflow:hidden!important;
+}
+#recentLocationsSection .recent-thumb img,
+#recentFavoritesSection .fa-home-recent-favorite-thumb img{display:block!important;width:100%!important;height:100%!important;object-fit:cover!important}
+#recentLocationsSection .recent-name,
+#recentFavoritesSection .fa-home-recent-favorite-copy strong{display:block!important;min-width:0!important;font-size:12px!important;line-height:1.4!important;font-weight:800!important;overflow-wrap:anywhere!important;text-align:left!important}
+#recentFavoritesSection .fa-home-recent-favorite-row{display:grid!important;grid-template-columns:minmax(0,1fr) 32px!important;align-items:center!important;gap:5px!important;min-width:0!important}
+#recentFavoritesSection .fa-home-recent-favorite-copy{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:3px!important;min-width:0!important}
+#recentFavoritesSection .fa-home-recent-favorite-copy small{font-size:9px!important;line-height:1.35!important}
+#recentFavoritesSection .fa-home-recent-favorite-copy em{font-size:8px!important;line-height:1.25!important}
+#recentFavoritesSection .fa-home-recent-favorite-remove{width:30px!important;height:30px!important;font-size:14px!important}
+.fa-home-gallery-pager{display:inline-flex!important;align-items:center!important;justify-content:flex-end!important;gap:4px!important;flex:none!important}
+.fa-home-gallery-pager button{width:30px!important;height:30px!important;min-width:30px!important;min-height:30px!important;padding:0!important;border-radius:50%!important;font-size:18px!important;line-height:1!important}
+@media(max-width:640px){
+  #recentLocationsSection .recent-item,
+  #recentFavoritesSection .fa-home-recent-favorite{grid-template-columns:88px minmax(0,1fr)!important;min-height:70px!important;gap:8px!important;padding:5px!important}
+  #recentLocationsSection .recent-thumb,
+  #recentFavoritesSection .fa-home-recent-favorite-thumb{height:56px!important}
+  #recentLocationsSection .recent-name,
+  #recentFavoritesSection .fa-home-recent-favorite-copy strong{font-size:11px!important}
+  #recentFavoritesSection .fa-home-recent-favorite-row{grid-template-columns:minmax(0,1fr) 30px!important}
+  #recentFavoritesSection .fa-home-recent-favorite-remove{width:28px!important;height:28px!important}
+}
+
+/* Align the editorial and actual-shoot archive hero titles to one shared position. */
+.fa-subpage-hero>.eyebrow,
+.fa-subpage-hero>h1{text-align:center!important}
+.fa-subpage-hero>h1{width:100%!important;margin-left:auto!important;margin-right:auto!important}
+
+/* Shared FRAME ATLAS floating arrows: only symbols, vertical at the lower-right corner. */
+#faFloat{
+  box-sizing:border-box!important;left:auto!important;right:max(12px,env(safe-area-inset-right))!important;
+  width:44px!important;max-width:44px!important;display:flex!important;flex-direction:column!important;
+  align-items:center!important;justify-content:flex-end!important;gap:7px!important;
+  padding:0!important;z-index:90!important;pointer-events:none!important;
+}
+#faFloat button{
+  display:grid!important;place-items:center!important;box-sizing:border-box!important;
+  width:42px!important;min-width:42px!important;height:42px!important;min-height:42px!important;
+  margin:0!important;padding:0!important;border:1px solid var(--line,#2a3e58)!important;
+  border-radius:50%!important;background:var(--panel,#142238)!important;color:var(--ink,#f1f5fa)!important;
+  font-family:inherit!important;font-size:23px!important;font-weight:700!important;line-height:1!important;
+  box-shadow:0 4px 14px rgba(7,20,39,.22)!important;cursor:pointer!important;pointer-events:auto!important;
+}
+#faFloat button[hidden],.floating-top-button[hidden]{display:none!important}
+#faFloat #floatingTop,#faFloat #floatingBack{position:static!important;inset:auto!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;z-index:auto!important;margin:0!important}
+#faFloat button:focus-visible,.fa-floating-arrow-controls button:focus-visible,
+.gallery-floating-controls a:focus-visible,.gallery-floating-controls button:focus-visible{outline:3px solid var(--accent,#456cf5)!important;outline-offset:3px!important}
+.detail-bottom-return{position:static!important;inset:auto!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;margin:0!important}
+
+/* Editorial page: arrow-only back/top controls. The archive CTA remains available in the page hero. */
+.gallery-floating-controls{
+  box-sizing:border-box!important;position:fixed!important;left:auto!important;right:max(12px,env(safe-area-inset-right))!important;
+  bottom:calc(16px + env(safe-area-inset-bottom))!important;top:auto!important;
+  width:44px!important;display:flex!important;flex-direction:column!important;align-items:center!important;
+  justify-content:flex-end!important;gap:7px!important;pointer-events:none!important;z-index:1200!important;
+}
+.gallery-floating-controls a,.gallery-floating-controls button{
+  display:grid!important;place-items:center!important;box-sizing:border-box!important;
+  width:42px!important;min-width:42px!important;height:42px!important;min-height:42px!important;
+  margin:0!important;padding:0!important;border:1px solid var(--line,#cbd3dc)!important;
+  border-radius:50%!important;background:var(--panel,#172a42)!important;color:var(--ink,#f1f5fa)!important;
+  font-family:inherit!important;font-size:22px!important;font-weight:700!important;line-height:1!important;text-decoration:none!important;white-space:nowrap!important;
+  max-width:none!important;box-shadow:0 4px 14px rgba(7,20,39,.22)!important;pointer-events:auto!important;
+}
+#openShootCaseArchive{display:none!important}
+@media(max-width:600px){.gallery-floating-controls{left:auto!important;right:max(10px,env(safe-area-inset-right))!important;gap:7px!important}.gallery-floating-controls a,.gallery-floating-controls button{width:42px!important;min-width:42px!important;height:42px!important;min-height:42px!important;font-size:22px!important;padding:0!important}}
+
+/* Actual-shoot archive page uses the same two floating arrows. */
+.fa-floating-arrow-controls{
+  box-sizing:border-box!important;position:fixed!important;right:max(12px,env(safe-area-inset-right))!important;
+  bottom:calc(16px + env(safe-area-inset-bottom))!important;z-index:1200!important;
+  display:flex!important;flex-direction:column!important;align-items:center!important;gap:7px!important;
+  width:44px!important;pointer-events:none!important;
+}
+.fa-floating-arrow-controls #returnPrevious,
+.fa-floating-arrow-controls #archiveBackToTop{
+  display:grid!important;place-items:center!important;box-sizing:border-box!important;
+  width:42px!important;min-width:42px!important;height:42px!important;min-height:42px!important;
+  margin:0!important;padding:0!important;border:1px solid var(--line,#2a3e58)!important;
+  border-radius:50%!important;background:var(--panel,#142238)!important;color:var(--ink,#f1f5fa)!important;
+  font-family:inherit!important;font-size:22px!important;font-weight:700!important;line-height:1!important;box-shadow:0 4px 14px rgba(7,20,39,.22)!important;
+  pointer-events:auto!important;cursor:pointer!important;
+}
+.fa-floating-arrow-controls #returnPrevious{font-size:22px!important}
+.fa-floating-arrow-controls #archiveBackToTop[hidden]{display:none!important}
+@media(max-width:640px){.fa-floating-arrow-controls{right:max(10px,env(safe-area-inset-right))!important;bottom:calc(14px + env(safe-area-inset-bottom))!important}}
+
+/* Keep each home gallery full-width on phones; thumbnails stay horizontal and compact. */
+@media(max-width:760px){.fa-r13-home-content-pair{grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:10px!important}.fa-r13-home-content-cell{width:100%!important;min-width:0!important}}

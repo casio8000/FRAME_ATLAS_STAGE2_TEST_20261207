@@ -1,0 +1,117 @@
+/* FRAME ATLAS v15.15 R12 — enforce non-overlapping vertical floating navigation. */
+/* All page-level floating navigation uses the same stack: top first, previous second. */
+#faFloat,
+.gallery-floating-controls,
+.fa-floating-arrow-controls{
+  position:fixed!important;
+  left:auto!important;
+  right:max(10px, env(safe-area-inset-right, 0px))!important;
+  display:flex!important;
+  flex-direction:column!important;
+  flex-wrap:nowrap!important;
+  align-items:center!important;
+  justify-content:flex-end!important;
+  gap:8px!important;
+  width:48px!important;
+  min-width:48px!important;
+  max-width:48px!important;
+  padding:0!important;
+  margin:0!important;
+  border:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  pointer-events:none!important;
+  z-index:12000!important;
+}
+/* The main app's bottom offset is computed by its existing navigation controller
+   so the arrows remain above its bottom tab bar. Do not override bottom there. */
+#faFloat{top:auto!important;}
+.gallery-floating-controls,
+.fa-floating-arrow-controls{
+  top:auto!important;
+  bottom:calc(12px + env(safe-area-inset-bottom, 0px))!important;
+}
+/* Top arrow is always above the previous/back arrow regardless of DOM insertion order. */
+#faFloat > #floatingTop,
+.gallery-floating-controls > #galleryTopBtn,
+.fa-floating-arrow-controls > #archiveBackToTop{
+  order:1!important;
+}
+#faFloat > #faBack,
+#faFloat > #floatingBack,
+.gallery-floating-controls > #returnToFrameAtlas,
+.fa-floating-arrow-controls > #returnPrevious{
+  order:2!important;
+}
+#faFloat > button,
+.gallery-floating-controls > a,
+.gallery-floating-controls > button,
+.fa-floating-arrow-controls > a,
+.fa-floating-arrow-controls > button{
+  position:static!important;
+  inset:auto!important;
+  float:none!important;
+  flex:0 0 44px!important;
+  display:grid!important;
+  place-items:center!important;
+  box-sizing:border-box!important;
+  width:44px!important;
+  min-width:44px!important;
+  max-width:44px!important;
+  height:44px!important;
+  min-height:44px!important;
+  max-height:44px!important;
+  margin:0!important;
+  padding:0!important;
+  border-radius:50%!important;
+  font-size:22px!important;
+  font-weight:800!important;
+  line-height:1!important;
+  text-align:center!important;
+  text-decoration:none!important;
+  white-space:nowrap!important;
+  touch-action:manipulation!important;
+  pointer-events:auto!important;
+  z-index:auto!important;
+}
+#faFloat > button[hidden],
+.gallery-floating-controls > [hidden],
+.fa-floating-arrow-controls > [hidden]{display:none!important;}
+@media (max-width:640px){
+  #faFloat,
+  .gallery-floating-controls,
+  .fa-floating-arrow-controls{
+    right:max(8px, env(safe-area-inset-right, 0px))!important;
+    width:48px!important;
+    min-width:48px!important;
+    max-width:48px!important;
+    gap:8px!important;
+  }
+  #faFloat > button,
+  .gallery-floating-controls > a,
+  .gallery-floating-controls > button,
+  .fa-floating-arrow-controls > a,
+  .fa-floating-arrow-controls > button{
+    width:44px!important;
+    min-width:44px!important;
+    height:44px!important;
+    min-height:44px!important;
+  }
+}
+@media (hover:hover) and (pointer:fine){
+  #faFloat > button:hover,
+  .gallery-floating-controls > a:hover,
+  .gallery-floating-controls > button:hover,
+  .fa-floating-arrow-controls > a:hover,
+  .fa-floating-arrow-controls > button:hover{
+    filter:brightness(1.08)!important;
+    transform:translateY(-1px)!important;
+  }
+}
+@media (prefers-reduced-motion:reduce){
+  #faFloat > button,
+  .gallery-floating-controls > a,
+  .gallery-floating-controls > button,
+  .fa-floating-arrow-controls > a,
+  .fa-floating-arrow-controls > button{transition:none!important;transform:none!important;}
+}

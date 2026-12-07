@@ -110,15 +110,15 @@
       options=options||{};
       this.container=typeof id==='string'?root.document.getElementById(id):id;
       this._minLevel=1;this._maxLevel=14;this._maxBounds=null;this._clampingCenter=false;
-      this._wheelThreshold=Math.max(80,Number(options.wheelPxPerZoomLevel)||260);this._wheelRemainder=0;this._wheelEnabled=options.scrollWheelZoom!==false;
+      this._wheelThreshold=Math.max(48,Number(options.wheelPxPerZoomLevel)||64);this._wheelRemainder=0;this._wheelEnabled=options.scrollWheelZoom!==false;this._zoomStep=Math.max(.1,Math.min(.5,Number(options.zoomDelta)||.25));this._requestedLevel=null;this._zoomCommandUntil=0;this._zoomResetTimer=0;this._zoomControlNode=null;
       // Kakao owns the native map. Wheel input is handled here in controlled increments
       // rather than letting the SDK zoom on every small wheel delta.
-      this.native=new km.Map(this.container,{center:new km.LatLng(36.35,127.8),level:9,draggable:options.dragging!==false,scrollwheel:true,disableDoubleClickZoom:options.doubleClickZoom===false});
+      this.native=new km.Map(this.container,{center:new km.LatLng(36.35,127.8),level:9,draggable:options.dragging!==false,scrollwheel:false,disableDoubleClickZoom:options.doubleClickZoom===false});
       this._events={};this._layers=[];this._openPopup=null;this._tilesLoaded=false;
       var self=this;
       if(km.event&&typeof km.event.addListener==='function'){
         km.event.addListener(this.native,'tilesloaded',function(){self._tilesLoaded=true;self._emit('tilesloaded',{});});
-        km.event.addListener(this.native,'zoom_changed',function(){self._emit('zoomend',{});});
+        km.event.addListener(this.native,'zoom_changed',function(){var actual=Number(self.native.getLevel());if(Number.isFinite(actual)&&Date.now()>=self._zoomCommandUntil)self._requestedLevel=actual;self._emit('zoomend',{});});
         km.event.addListener(this.native,'center_changed',function(){self._clampCenterToBounds();});
       }
       this._outsideClick=function(event){
@@ -132,13 +132,47 @@
         var delta=Number(event.deltaY);if(event.deltaMode===1)delta*=16;else if(event.deltaMode===2)delta*=Math.max(240,Number(self.container&&self.container.clientHeight)||600);
         self._wheelRemainder+=delta;
         var direction=0;if(self._wheelRemainder>=self._wheelThreshold)direction=1;else if(self._wheelRemainder<=-self._wheelThreshold)direction=-1;
-        if(direction){self._wheelRemainder-=direction*self._wheelThreshold;var level=Number(self.native.getLevel())+direction;level=Math.max(self._minLevel,Math.min(self._maxLevel,level));if(level!==Number(self.native.getLevel()))self.native.setLevel(level,{animate:{duration:160}});}
+        if(direction){self._wheelRemainder-=direction*self._wheelThreshold;self._changeLevel(direction);}
       };
       if(this.container){this.container.addEventListener('click',this._outsideClick);this.container.addEventListener('wheel',this._wheelHandler,{passive:false,capture:true});}
       this.native.setMinLevel(this._minLevel);this.native.setMaxLevel(this._maxLevel);
     }
-    MapFacade.prototype.getZoom=function(){return 18-Number(this.native.getLevel());};
-    MapFacade.prototype.setView=function(point,zoom){this.native.setCenter(latLng(point));if(Number.isFinite(Number(zoom)))this.native.setLevel(Math.max(this._minLevel,Math.min(this._maxLevel,Math.round(18-Number(zoom)))));return this;};
+    MapFacade.prototype.getZoom=function(){var level=Number.isFinite(this._requestedLevel)?this._requestedLevel:Number(this.native.getLevel());return 18-level;};
+    MapFacade.prototype._changeLevel=function(direction){
+      var nativeLevel=Number(this.native.getLevel());
+      var current=Number.isFinite(this._requestedLevel)?this._requestedLevel:nativeLevel;
+      if(!Number.isFinite(current))return this;
+      var sign=direction<0?-1:1,step=1;
+      var desired=Math.max(this._minLevel,Math.min(this._maxLevel,Math.round(current+(sign*step))));
+      if(Math.abs(desired-current)<.001)return this;
+      // Do not read getLevel() synchronously here. Kakao fires zoom_changed after its
+      // level animation; an immediate read sees the previous integer level and used to
+      // disable fractional stepping. Keep the requested level between consecutive taps.
+      this._requestedLevel=desired;
+      this._zoomCommandUntil=Date.now()+520;
+      if(this._zoomResetTimer)root.clearTimeout(this._zoomResetTimer);
+      try{
+        this.native.setLevel(desired,{animate:{duration:180}});
+      }catch(error){
+        // Preserve the fine-step accumulator; only the API call itself can fail.
+        this._zoomCommandUntil=0;
+        this._requestedLevel=Number.isFinite(nativeLevel)?nativeLevel:current;
+        return this;
+      }
+      var self=this;
+      this._zoomResetTimer=root.setTimeout(function(){
+        var observed=Number(self.native.getLevel());
+        // Synchronize only when Kakao confirms the requested decimal level. If it
+        // normalizes the value, retain the accumulator so repeated taps continue
+        // advancing in the same fine increments instead of reverting to +/- 1.
+        if(Number.isFinite(observed))self._requestedLevel=observed;
+        self._zoomCommandUntil=0;
+      },560);
+      return this;
+    };
+    MapFacade.prototype.zoomIn=function(){return this._changeLevel(-1);};
+    MapFacade.prototype.zoomOut=function(){return this._changeLevel(1);};
+    MapFacade.prototype.setView=function(point,zoom){this._requestedLevel=null;this._zoomCommandUntil=0;this.native.setCenter(latLng(point));if(Number.isFinite(Number(zoom)))this.native.setLevel(Math.max(this._minLevel,Math.min(this._maxLevel,Math.round(18-Number(zoom)))));return this;};
     MapFacade.prototype.setMinZoom=function(zoom){var z=Number(zoom);if(!Number.isFinite(z))return this;this._maxLevel=Math.max(this._minLevel,Math.min(14,Math.round(18-z)));try{this.native.setMaxLevel(this._maxLevel);}catch(_e){}return this;};
     MapFacade.prototype.setMaxZoom=function(zoom){var z=Number(zoom);if(!Number.isFinite(z))return this;this._minLevel=Math.max(1,Math.min(this._maxLevel,Math.round(18-z)));try{this.native.setMinLevel(this._minLevel);}catch(_e){}return this;};
     MapFacade.prototype.setMaxBounds=function(bounds){
@@ -154,6 +188,7 @@
       }catch(_e){this._clampingCenter=false;}
     };
     MapFacade.prototype.fitBounds=function(bounds,options){
+      this._requestedLevel=null;this._zoomCommandUntil=0;
       var pts=(bounds&&Array.isArray(bounds.points))?bounds.points:(Array.isArray(bounds)?bounds:[]);if(!pts.length)return this;
       var b=new km.LatLngBounds();pts.forEach(function(p){if(Number.isFinite(Number(p[0]))&&Number.isFinite(Number(p[1])))b.extend(latLng(p));});
       var pad=options&&options.padding,top=0,right=0,bottom=0,left=0;
@@ -174,7 +209,7 @@
     MapFacade.prototype._closePopup=function(){if(this._openPopup){try{this._openPopup.setMap(null);}catch(_e){}this._openPopup=null;}};
     MapFacade.prototype.addLayer=function(layer){if(layer&&typeof layer._attach==='function')layer._attach(this);return this;};
     MapFacade.prototype.removeLayer=function(layer){if(layer&&typeof layer._detach==='function')layer._detach();return this;};
-    MapFacade.prototype.remove=function(){this._closePopup();this._layers.slice().forEach(function(x){if(x&&typeof x._detach==='function')x._detach();});this._layers=[];if(this.container&&this._outsideClick)this.container.removeEventListener('click',this._outsideClick);if(this.container&&this._wheelHandler)this.container.removeEventListener('wheel',this._wheelHandler,true);};
+    MapFacade.prototype.remove=function(){if(this._zoomResetTimer)root.clearTimeout(this._zoomResetTimer);this._zoomResetTimer=0;this._requestedLevel=null;this._closePopup();if(this._zoomControlNode&&this._zoomControlNode.parentNode)this._zoomControlNode.parentNode.removeChild(this._zoomControlNode);this._zoomControlNode=null;this._layers.slice().forEach(function(x){if(x&&typeof x._detach==='function')x._detach();});this._layers=[];if(this.container&&this._outsideClick)this.container.removeEventListener('click',this._outsideClick);if(this.container&&this._wheelHandler)this.container.removeEventListener('wheel',this._wheelHandler,true);};
     function LayerGroup(){this.layers=[];this.map=null;}
     LayerGroup.prototype.addTo=function(map){map.addLayer(this);return this;};
     LayerGroup.prototype.addLayer=function(layer){
@@ -215,7 +250,19 @@
       this._map._openPopup=this._popupOverlay;
       this._map._emit('popupopen',{popup:{getElement:function(){return el;}}});
     };
-    var L={map:function(id,options){return new MapFacade(id,options);},marker:function(point,options){return new Marker(point,options);},divIcon:function(options){return options||{};},layerGroup:function(){return new LayerGroup();},latLngBounds:function(points){return {points:(points||[]).map(function(p){return [Number(p[0]),Number(p[1])];})};},control:{zoom:function(){return {addTo:function(map){try{map.native.addControl(new km.ZoomControl(),km.ControlPosition.BOTTOMRIGHT);}catch(_e){}return this;}};}}};
+    var L={map:function(id,options){return new MapFacade(id,options);},marker:function(point,options){return new Marker(point,options);},divIcon:function(options){return options||{};},layerGroup:function(){return new LayerGroup();},latLngBounds:function(points){return {points:(points||[]).map(function(p){return [Number(p[0]),Number(p[1])];})};},control:{zoom:function(){return {addTo:function(map){
+      if(!map||!map.container)return this;
+      var host=map.container;host.classList.add('fa-kakao-map-host');
+      var existing=host.querySelector('.fa-kakao-map-zoom');if(existing)return this;
+      var control=root.document.createElement('div');control.className='fa-kakao-map-zoom';control.setAttribute('role','group');control.setAttribute('aria-label','지도 확대 및 축소');
+      var plus=root.document.createElement('button');plus.type='button';plus.className='fa-kakao-map-zoom-in';plus.textContent='+';plus.setAttribute('aria-label','지도 확대');plus.title='지도 확대';
+      var minus=root.document.createElement('button');minus.type='button';minus.className='fa-kakao-map-zoom-out';minus.textContent='−';minus.setAttribute('aria-label','지도 축소');minus.title='지도 축소';
+      [plus,minus].forEach(function(button){['pointerdown','mousedown','touchstart','dblclick'].forEach(function(type){button.addEventListener(type,function(event){event.stopPropagation();},{passive:true});});});
+      plus.addEventListener('click',function(event){event.preventDefault();event.stopPropagation();map.zoomIn();});
+      minus.addEventListener('click',function(event){event.preventDefault();event.stopPropagation();map.zoomOut();});
+      control.appendChild(plus);control.appendChild(minus);host.appendChild(control);map._zoomControlNode=control;
+      this.remove=function(){try{control.remove();}catch(_e){}};return this;
+    }};}}};
     return L;
   }
   function hasServiceGeocoder(){

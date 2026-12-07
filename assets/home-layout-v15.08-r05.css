@@ -1,0 +1,224 @@
+/* FRAME ATLAS v15.08 R05
+   Layout-only correction. Original v14.09-era blue/navy theme and intro are retained.
+   This stylesheet intentionally does not recolor global UI or alter the intro. */
+
+/* Keep the three headline lines, kicker and status together, vertically balanced in the hero. */
+#appContent > section.hero .hero-content {
+  left:clamp(24px,5vw,72px) !important;
+  right:clamp(18px,3vw,36px) !important;
+  top:51% !important;
+  bottom:auto !important;
+  transform:translateY(-50%) !important;
+  max-width:900px !important;
+  max-height:calc(100% - 28px) !important;
+  overflow:visible !important;
+}
+#appContent > section.hero .kicker {
+  display:flex !important;
+  margin:0 0 8px !important;
+  font-size:10px !important;
+  line-height:1.35 !important;
+  letter-spacing:.18em !important;
+}
+#appContent > section.hero .hero-photo-status {
+  margin-top:4px !important;
+  margin-bottom:6px !important;
+  font-size:9px !important;
+}
+#appContent > section.hero h1 {
+  max-width:100% !important;
+  margin:8px 0 12px !important;
+  font-size:clamp(48px,5.2vw,70px) !important;
+  line-height:1.08 !important;
+  letter-spacing:-.055em !important;
+}
+#appContent > section.hero h1 .hero-line {
+  display:block !important;
+  white-space:nowrap !important;
+  word-break:keep-all !important;
+  overflow-wrap:normal !important;
+}
+#appContent > section.hero .hero-copy {
+  max-width:650px !important;
+  margin:0 0 11px !important;
+  font-size:13px !important;
+  line-height:1.55 !important;
+}
+
+/* Four concise entry points remain in a single row. Only Start receives the intro CTA accent. */
+#appContent > section.hero .fa-r12-home-actions {
+  display:grid !important;
+  grid-template-columns:repeat(4,minmax(0,1fr)) !important;
+  width:100% !important;
+  max-width:760px !important;
+  gap:7px !important;
+  margin:10px 0 8px !important;
+}
+#appContent > section.hero .fa-r12-action-card {
+  box-sizing:border-box !important;
+  min-width:0 !important;
+  min-height:46px !important;
+  height:46px !important;
+  padding:6px 5px !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  flex-direction:row !important;
+  border-radius:10px !important;
+  box-shadow:none !important;
+  text-align:center !important;
+  text-decoration:none !important;
+  font-family:inherit !important;
+  transition:background .16s,border-color .16s,transform .16s !important;
+}
+#appContent > section.hero .fa-r12-action-card strong {
+  display:block !important;
+  visibility:visible !important;
+  opacity:1 !important;
+  max-width:100% !important;
+  color:inherit !important;
+  font-family:inherit !important;
+  font-size:clamp(9px,1vw,11px) !important;
+  font-weight:850 !important;
+  line-height:1.2 !important;
+  letter-spacing:-.045em !important;
+  white-space:nowrap !important;
+  overflow:visible !important;
+  text-overflow:clip !important;
+}
+#appContent > section.hero .fa-r12-action-start {
+  background:#9fe8f1 !important;
+  color:#0b1a28 !important;
+  border:1px solid #9fe8f1 !important;
+  border-radius:10px !important;
+  font-size:13px !important;
+  font-weight:900 !important;
+}
+#appContent > section.hero .fa-r12-action-start strong {
+  color:#0b1a28 !important;
+  font-size:inherit !important;
+  font-weight:900 !important;
+}
+body:not(.dark) #appContent > section.hero .fa-r12-action-projects,
+body:not(.dark) #appContent > section.hero .fa-r12-action-editorial,
+body:not(.dark) #appContent > section.hero .fa-r12-action-cases {
+  background:var(--panel) !important;
+  color:var(--ink) !important;
+  border:1px solid var(--line) !important;
+}
+body.dark #appContent > section.hero .fa-r12-action-projects,
+body.dark #appContent > section.hero .fa-r12-action-editorial,
+body.dark #appContent > section.hero .fa-r12-action-cases {
+  background:var(--panel) !important;
+  color:var(--ink) !important;
+  border:1px solid var(--line) !important;
+}
+
+/* Supporting statistics stay legible without overpowering the heading. */
+#appContent > section.hero .fa-r12-home-metrics {
+  gap:6px !important;
+  margin-top:7px !important;
+  margin-bottom:5px !important;
+}
+#appContent > section.hero .fa-r12-metric {
+  min-height:58px !important;
+  padding:7px 6px !important;
+  box-shadow:none !important;
+}
+#appContent > section.hero .fa-r12-metric strong { font-size:18px !important; }
+#appContent > section.hero .fa-r12-metric span { font-size:8px !important; }
+#appContent > section.hero .fa-r12-home-explainer {
+  min-height:0 !important;
+  gap:4px !important;
+  margin:4px 0 0 !important;
+  padding:6px 9px !important;
+  font-size:8px !important;
+  line-height:1.45 !important;
+  box-shadow:none !important;
+}
+
+@media (max-width:900px) {
+  #appContent > section.hero .hero-content {
+    left:18px !important;
+    right:18px !important;
+    top:51% !important;
+    max-width:none !important;
+  }
+  #appContent > section.hero h1 { font-size:clamp(36px,5.5vw,48px) !important; }
+  #appContent > section.hero .fa-r12-home-actions { gap:5px !important; }
+  #appContent > section.hero .fa-r12-action-card { min-height:44px !important; height:44px !important; padding:5px 3px !important; }
+  #appContent > section.hero .fa-r12-action-card strong { font-size:clamp(8.5px,1.35vw,10px) !important; }
+}
+@media (max-width:640px) {
+  #appContent > section.hero .hero-content {
+    left:14px !important;
+    right:14px !important;
+    top:51% !important;
+    bottom:auto !important;
+    transform:translateY(-50%) !important;
+    max-height:calc(100% - 20px) !important;
+    overflow:visible !important;
+  }
+  #appContent > section.hero .kicker {
+    margin:0 0 6px !important;
+    font-size:8px !important;
+    letter-spacing:.14em !important;
+  }
+  #appContent > section.hero .hero-photo-status {
+    margin-top:3px !important;
+    margin-bottom:5px !important;
+    padding:4px 7px !important;
+    font-size:7.5px !important;
+  }
+  #appContent > section.hero h1 {
+    margin:6px 0 9px !important;
+    font-size:clamp(33px,9.7vw,39px) !important;
+    line-height:1.08 !important;
+    letter-spacing:-.06em !important;
+  }
+  #appContent > section.hero .hero-copy {
+    margin:0 0 7px !important;
+    font-size:10px !important;
+    line-height:1.45 !important;
+  }
+  #appContent > section.hero .fa-r12-home-actions {
+    width:100% !important;
+    max-width:none !important;
+    grid-template-columns:repeat(4,minmax(0,1fr)) !important;
+    gap:4px !important;
+    margin:7px 0 6px !important;
+  }
+  #appContent > section.hero .fa-r12-action-card {
+    min-height:44px !important;
+    height:44px !important;
+    padding:5px 2px !important;
+    border-radius:9px !important;
+  }
+  #appContent > section.hero .fa-r12-action-card strong {
+    font-size:clamp(8px,2.35vw,9.5px) !important;
+    letter-spacing:-.065em !important;
+  }
+  #appContent > section.hero .fa-r12-home-metrics {
+    grid-template-columns:repeat(4,minmax(0,1fr)) !important;
+    gap:4px !important;
+    margin-top:5px !important;
+  }
+  #appContent > section.hero .fa-r12-metric {
+    min-height:48px !important;
+    padding:5px 2px !important;
+    border-radius:9px !important;
+  }
+  #appContent > section.hero .fa-r12-metric strong { font-size:14px !important; }
+  #appContent > section.hero .fa-r12-metric span { font-size:6.8px !important; line-height:1.2 !important; }
+  #appContent > section.hero .fa-r12-home-explainer {
+    max-height:48px !important;
+    overflow:hidden !important;
+    padding:4px 6px !important;
+    font-size:6.5px !important;
+    line-height:1.32 !important;
+  }
+}
+@media (max-width:360px) {
+  #appContent > section.hero h1 { font-size:clamp(31px,9vw,34px) !important; }
+  #appContent > section.hero .fa-r12-action-card strong { font-size:8px !important; }
+}

@@ -259,9 +259,9 @@
   html body #appContent .fa19-map-center-r098 #fa19-national-map,
   html body #appContent #fa19-national-map {
     width: 100% !important;
-    height: clamp(410px, 62svh, 620px) !important;
-    min-height: 410px !important;
-    max-height: 620px !important;
+    height: clamp(540px, 76svh, 760px) !important;
+    min-height: 540px !important;
+    max-height: 760px !important;
   }
 
   html body #appContent .detail-main,

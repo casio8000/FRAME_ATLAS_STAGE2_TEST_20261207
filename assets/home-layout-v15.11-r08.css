@@ -1,0 +1,425 @@
+/* FRAME ATLAS v15.11 R08 · sort controls runtime repair
+   Layout-only correction. Original v14.09-era blue/navy theme and intro are retained.
+   This stylesheet intentionally does not recolor global UI or alter the intro. */
+
+/* Keep the three headline lines, kicker and status together, vertically balanced in the hero. */
+#appContent > section.hero .hero-content {
+  left:clamp(24px,5vw,72px) !important;
+  right:clamp(18px,3vw,36px) !important;
+  top:51% !important;
+  bottom:auto !important;
+  transform:translateY(-50%) !important;
+  max-width:900px !important;
+  max-height:calc(100% - 28px) !important;
+  overflow:visible !important;
+}
+#appContent > section.hero .kicker {
+  display:flex !important;
+  margin:0 0 8px !important;
+  font-size:10px !important;
+  line-height:1.35 !important;
+  letter-spacing:.18em !important;
+}
+#appContent > section.hero .hero-photo-status {
+  margin-top:4px !important;
+  margin-bottom:6px !important;
+  font-size:9px !important;
+}
+#appContent > section.hero h1 {
+  max-width:100% !important;
+  margin:8px 0 12px !important;
+  font-size:clamp(48px,5.2vw,70px) !important;
+  line-height:1.08 !important;
+  letter-spacing:-.055em !important;
+}
+#appContent > section.hero h1 .hero-line {
+  display:block !important;
+  white-space:nowrap !important;
+  word-break:keep-all !important;
+  overflow-wrap:normal !important;
+}
+#appContent > section.hero .hero-copy {
+  max-width:650px !important;
+  margin:0 0 11px !important;
+  font-size:13px !important;
+  line-height:1.55 !important;
+}
+
+/* Four concise entry points remain in a single row. Only Start receives the intro CTA accent. */
+#appContent > section.hero .fa-r12-home-actions {
+  display:grid !important;
+  grid-template-columns:repeat(4,minmax(0,1fr)) !important;
+  width:100% !important;
+  max-width:760px !important;
+  gap:7px !important;
+  margin:10px 0 8px !important;
+}
+#appContent > section.hero .fa-r12-action-card {
+  box-sizing:border-box !important;
+  min-width:0 !important;
+  min-height:46px !important;
+  height:46px !important;
+  padding:6px 5px !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  flex-direction:row !important;
+  border-radius:10px !important;
+  box-shadow:none !important;
+  text-align:center !important;
+  text-decoration:none !important;
+  font-family:inherit !important;
+  transition:background .16s,border-color .16s,transform .16s !important;
+}
+#appContent > section.hero .fa-r12-action-card strong {
+  display:block !important;
+  visibility:visible !important;
+  opacity:1 !important;
+  max-width:100% !important;
+  color:inherit !important;
+  font-family:inherit !important;
+  font-size:clamp(9px,1vw,11px) !important;
+  font-weight:850 !important;
+  line-height:1.2 !important;
+  letter-spacing:-.045em !important;
+  white-space:nowrap !important;
+  overflow:visible !important;
+  text-overflow:clip !important;
+}
+#appContent > section.hero .fa-r12-action-start {
+  background:#3f66e8 !important;
+  color:#ffffff !important;
+  border:1px solid #3f66e8 !important;
+  border-radius:10px !important;
+  font-size:13px !important;
+  font-weight:900 !important;
+}
+#appContent > section.hero .fa-r12-action-start strong {
+  color:#ffffff !important;
+  font-size:inherit !important;
+  font-weight:900 !important;
+}
+body:not(.dark) #appContent > section.hero .fa-r12-action-projects,
+body:not(.dark) #appContent > section.hero .fa-r12-action-editorial,
+body:not(.dark) #appContent > section.hero .fa-r12-action-cases {
+  background:var(--panel) !important;
+  color:var(--ink) !important;
+  border:1px solid var(--line) !important;
+}
+body.dark #appContent > section.hero .fa-r12-action-projects,
+body.dark #appContent > section.hero .fa-r12-action-editorial,
+body.dark #appContent > section.hero .fa-r12-action-cases {
+  background:var(--panel) !important;
+  color:var(--ink) !important;
+  border:1px solid var(--line) !important;
+}
+
+/* Supporting statistics stay legible without overpowering the heading. */
+#appContent > section.hero .fa-r12-home-metrics {
+  gap:6px !important;
+  margin-top:7px !important;
+  margin-bottom:5px !important;
+}
+#appContent > section.hero .fa-r12-metric {
+  min-height:58px !important;
+  padding:7px 6px !important;
+  box-shadow:none !important;
+}
+#appContent > section.hero .fa-r12-metric strong { font-size:18px !important; }
+#appContent > section.hero .fa-r12-metric span { font-size:8px !important; }
+#appContent > section.hero .fa-r12-home-explainer {
+  min-height:0 !important;
+  gap:4px !important;
+  margin:4px 0 0 !important;
+  padding:6px 9px !important;
+  font-size:8px !important;
+  line-height:1.45 !important;
+  box-shadow:none !important;
+}
+
+@media (max-width:900px) {
+  #appContent > section.hero .hero-content {
+    left:18px !important;
+    right:18px !important;
+    top:51% !important;
+    max-width:none !important;
+  }
+  #appContent > section.hero h1 { font-size:clamp(36px,5.5vw,48px) !important; }
+  #appContent > section.hero .fa-r12-home-actions { gap:5px !important; }
+  #appContent > section.hero .fa-r12-action-card { min-height:44px !important; height:44px !important; padding:5px 3px !important; }
+  #appContent > section.hero .fa-r12-action-card strong { font-size:clamp(8.5px,1.35vw,10px) !important; }
+}
+@media (max-width:640px) {
+  #appContent > section.hero .hero-content {
+    left:14px !important;
+    right:14px !important;
+    top:51% !important;
+    bottom:auto !important;
+    transform:translateY(-50%) !important;
+    max-height:calc(100% - 20px) !important;
+    overflow:visible !important;
+  }
+  #appContent > section.hero .kicker {
+    margin:0 0 6px !important;
+    font-size:8px !important;
+    letter-spacing:.14em !important;
+  }
+  #appContent > section.hero .hero-photo-status {
+    margin-top:3px !important;
+    margin-bottom:5px !important;
+    padding:4px 7px !important;
+    font-size:7.5px !important;
+  }
+  #appContent > section.hero h1 {
+    margin:6px 0 9px !important;
+    font-size:clamp(33px,9.7vw,39px) !important;
+    line-height:1.08 !important;
+    letter-spacing:-.06em !important;
+  }
+  #appContent > section.hero .hero-copy {
+    margin:0 0 7px !important;
+    font-size:10px !important;
+    line-height:1.45 !important;
+  }
+  #appContent > section.hero .fa-r12-home-actions {
+    width:100% !important;
+    max-width:none !important;
+    grid-template-columns:repeat(4,minmax(0,1fr)) !important;
+    gap:4px !important;
+    margin:7px 0 6px !important;
+  }
+  #appContent > section.hero .fa-r12-action-card {
+    min-height:44px !important;
+    height:44px !important;
+    padding:5px 2px !important;
+    border-radius:9px !important;
+  }
+  #appContent > section.hero .fa-r12-action-card strong {
+    font-size:clamp(8px,2.35vw,9.5px) !important;
+    letter-spacing:-.065em !important;
+  }
+  #appContent > section.hero .fa-r12-home-metrics {
+    grid-template-columns:repeat(4,minmax(0,1fr)) !important;
+    gap:4px !important;
+    margin-top:5px !important;
+  }
+  #appContent > section.hero .fa-r12-metric {
+    min-height:48px !important;
+    padding:5px 2px !important;
+    border-radius:9px !important;
+  }
+  #appContent > section.hero .fa-r12-metric strong { font-size:14px !important; }
+  #appContent > section.hero .fa-r12-metric span { font-size:6.8px !important; line-height:1.2 !important; }
+  #appContent > section.hero .fa-r12-home-explainer {
+    max-height:48px !important;
+    overflow:hidden !important;
+    padding:4px 6px !important;
+    font-size:6.5px !important;
+    line-height:1.32 !important;
+  }
+}
+@media (max-width:360px) {
+  #appContent > section.hero h1 { font-size:clamp(31px,9vw,34px) !important; }
+  #appContent > section.hero .fa-r12-action-card strong { font-size:8px !important; }
+}
+
+
+/* R06: Newest six places and newest six saved places use the same single-column image-row pattern. */
+#recentLocationsSection .section-head{align-items:center;margin-bottom:10px!important}
+#recentLocationsSection .section-head h2{margin:0!important}
+#recentLocationsSection .section-head p{display:none!important}
+#recentLocationsSection .recent-section-actions{display:none!important}
+#recentLocationsSection .recent-grid{display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-auto-flow:row!important;grid-auto-columns:auto!important;overflow:visible!important;overscroll-behavior:auto!important;gap:8px!important;padding:0!important;scroll-snap-type:none!important}
+#recentLocationsSection .recent-item{display:grid!important;grid-template-columns:clamp(112px,22%,190px) minmax(0,1fr)!important;align-items:center!important;gap:12px!important;width:100%!important;min-width:0!important;min-height:94px!important;padding:7px!important;border:1px solid var(--line)!important;border-radius:12px!important;background:var(--panel)!important;text-align:left!important}
+#recentLocationsSection .recent-thumb{width:100%!important;height:82px!important;aspect-ratio:auto!important;border-radius:8px!important;overflow:hidden!important}
+#recentLocationsSection .recent-thumb img{width:100%!important;height:100%!important;object-fit:cover!important}
+#recentLocationsSection .recent-name{display:block!important;min-width:0!important;font-size:13px!important;line-height:1.45!important;font-weight:850!important;white-space:normal!important;text-align:left!important;overflow-wrap:anywhere!important}
+.fa-home-recent-favorites{margin-top:12px}
+.fa-home-recent-favorites .section-head{align-items:center;margin-bottom:10px!important}
+.fa-home-recent-favorites .section-head h2{margin:0!important}
+.fa-home-recent-favorites .section-head p{display:none!important}
+.fa-home-recent-favorites-grid{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:8px!important}
+.fa-home-recent-favorite-row{display:grid;grid-template-columns:minmax(0,1fr) 38px;align-items:center;gap:6px;min-width:0}
+.fa-home-recent-favorite{display:grid!important;grid-template-columns:clamp(112px,22%,190px) minmax(0,1fr)!important;align-items:center!important;gap:12px!important;min-width:0!important;min-height:96px!important;padding:7px!important;border:1px solid var(--line)!important;border-radius:12px!important;background:var(--panel)!important;color:var(--ink)!important;text-align:left!important}
+.fa-home-recent-favorite-thumb{position:relative;display:block;width:100%;height:82px;min-width:0;border-radius:8px;overflow:hidden;background:var(--soft)}
+.fa-home-recent-favorite-thumb img{display:block;width:100%;height:100%;object-fit:cover}
+.fa-home-recent-favorite-copy{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:0}
+.fa-home-recent-favorite-copy strong{font-size:13px;line-height:1.4;font-weight:850;overflow-wrap:anywhere}
+.fa-home-recent-favorite-copy small{font-size:10px;color:var(--muted);line-height:1.4}
+.fa-home-recent-favorite-copy em{font-size:9px;color:var(--accent);font-style:normal;font-weight:750;line-height:1.3}
+.fa-home-recent-favorite-remove{display:grid;place-items:center;width:36px;height:36px;border:1px solid var(--line);border-radius:50%;background:var(--panel);color:var(--accent);font-size:17px;font-weight:900;cursor:pointer}
+.fa-home-recent-favorites-empty{margin:0;padding:14px;border:1px dashed var(--line);border-radius:10px;color:var(--muted);font-size:11px;line-height:1.6}
+body.dark .fa-home-recent-favorite,body.dark .fa-home-recent-favorite-remove{background:var(--panel);border-color:var(--line);color:var(--ink)}
+@media(max-width:640px){
+ #recentLocationsSection .recent-grid,.fa-home-recent-favorites-grid{grid-template-columns:minmax(0,1fr)!important;gap:7px!important}
+ #recentLocationsSection .recent-item,.fa-home-recent-favorite{grid-template-columns:104px minmax(0,1fr)!important;min-height:88px!important;gap:9px!important;padding:6px!important}
+ #recentLocationsSection .recent-thumb,.fa-home-recent-favorite-thumb{height:74px!important}
+ #recentLocationsSection .recent-name,.fa-home-recent-favorite-copy strong{font-size:12px!important}
+ .fa-home-recent-favorite-row{grid-template-columns:minmax(0,1fr) 34px;gap:5px}
+ .fa-home-recent-favorite-remove{width:32px;height:32px;font-size:15px}
+}
+
+
+/* R07: compact, accessible pagination for the two home galleries (6 visible / up to 12 retained). */
+#recentLocationsSection .section-head,
+#recentFavoritesSection .section-head{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:10px!important;}
+.fa-home-gallery-pager{display:inline-flex!important;align-items:center!important;justify-content:flex-end!important;gap:5px!important;flex:none!important;}
+.fa-home-gallery-pager button{display:inline-grid!important;place-items:center!important;width:32px!important;height:32px!important;min-width:32px!important;padding:0!important;border:1px solid var(--line)!important;border-radius:50%!important;background:var(--panel)!important;color:var(--ink)!important;font-family:inherit!important;font-size:19px!important;font-weight:800!important;line-height:1!important;cursor:pointer!important;}
+.fa-home-gallery-pager button:disabled{opacity:.32!important;cursor:default!important;}
+.fa-home-gallery-pager span{min-width:29px!important;color:var(--muted)!important;font-size:10px!important;font-weight:750!important;text-align:center!important;font-variant-numeric:tabular-nums!important;}
+body.dark .fa-home-gallery-pager button{background:var(--panel)!important;color:var(--ink)!important;border-color:var(--line)!important;}
+@media(max-width:640px){
+ .fa-home-gallery-pager{gap:3px!important;}
+ .fa-home-gallery-pager button{width:30px!important;height:30px!important;min-width:30px!important;font-size:18px!important;}
+ .fa-home-gallery-pager span{font-size:9px!important;}
+}
+
+/* Stage 3 integrated hero balance & v14.09 start button parity */
+#appContent > section.hero {
+  display:flex !important;
+  flex-direction:column !important;
+  justify-content:center !important;
+  align-items:flex-start !important;
+  text-align:left !important;
+  height:auto !important;
+  min-height:clamp(460px, 52vw, 620px) !important;
+  max-height:none !important;
+  padding:max(26px, env(safe-area-inset-top, 0px)) clamp(22px, 5vw, 72px) 26px !important;
+}
+#appContent > section.hero .hero-content {
+  position:relative !important;
+  left:auto !important;
+  right:auto !important;
+  top:auto !important;
+  bottom:auto !important;
+  transform:none !important;
+  width:100% !important;
+  max-width:780px !important;
+  align-self:flex-start !important;
+  text-align:left !important;
+  max-height:none !important;
+  padding:0 !important;
+  margin:0 !important;
+}
+#appContent > section.hero h1 {
+  font-size:clamp(46px, 5.4vw, 74px) !important;
+  line-height:1.08 !important;
+  margin:10px 0 12px !important;
+}
+#appContent > section.hero .hero-copy {
+  font-size:clamp(13px, 1.35vw, 15px) !important;
+  line-height:1.6 !important;
+  margin:0 0 14px !important;
+}
+#appContent > section.hero .fa-r12-home-actions {
+  display:grid !important;
+  grid-template-columns:repeat(4, minmax(0, 1fr)) !important;
+  gap:8px !important;
+  margin:12px 0 10px !important;
+}
+#appContent > section.hero .fa-r12-action-card {
+  min-height:44px !important;
+  height:44px !important;
+}
+#appContent > section.hero .fa-r12-metric strong {
+  font-size:17px !important;
+}
+@media (max-width: 640px) {
+  #appContent > section.hero {
+    min-height:0 !important;
+    padding:max(20px, env(safe-area-inset-top, 0px)) 16px 20px !important;
+  }
+  #appContent > section.hero .kicker {
+    margin:0 0 6px !important;
+    font-size:9.5px !important;
+  }
+  #appContent > section.hero h1 {
+    font-size:clamp(31px, 8.6vw, 40px) !important;
+    line-height:1.1 !important;
+    margin:8px 0 10px !important;
+  }
+  #appContent > section.hero .hero-copy {
+    font-size:12.5px !important;
+    line-height:1.55 !important;
+    margin:0 0 12px !important;
+  }
+  #appContent > section.hero .fa-r12-home-actions {
+    grid-template-columns:repeat(4, minmax(0, 1fr)) !important;
+    gap:5px !important;
+  }
+  #appContent > section.hero .fa-r12-action-card {
+    min-height:44px !important;
+    height:44px !important;
+    padding:4px 3px !important;
+  }
+  #appContent > section.hero .fa-r12-action-card strong {
+    font-size:clamp(10px, 2.8vw, 12px) !important;
+  }
+  #appContent > section.hero .fa-r12-metric {
+    min-height:50px !important;
+    padding:6px 4px !important;
+  }
+  #appContent > section.hero .fa-r12-metric strong {
+    font-size:15px !important;
+  }
+}
+
+/* Stage 3 Hero Color Unification, Button Font & Equal Width, Bottom-Edge Alignment */
+#appContent > section.hero .hero-content {
+  width: 100% !important;
+  max-width: 760px !important;
+}
+#appContent > section.hero .fa-r12-home-actions,
+#appContent > section.hero .fa-r14-stats-panel {
+  width: 100% !important;
+  max-width: 760px !important;
+  box-sizing: border-box !important;
+}
+#appContent > section.hero .fa-r12-action-card strong {
+  font-size: clamp(12.5px, 1.15vw, 14px) !important;
+  font-weight: 850 !important;
+}
+#appContent > section.hero .fa-r12-action-projects,
+#appContent > section.hero .fa-r12-action-editorial,
+#appContent > section.hero .fa-r12-action-cases,
+body:not(.dark) #appContent > section.hero .fa-r12-action-projects,
+body:not(.dark) #appContent > section.hero .fa-r12-action-editorial,
+body:not(.dark) #appContent > section.hero .fa-r12-action-cases,
+body.dark #appContent > section.hero .fa-r12-action-projects,
+body.dark #appContent > section.hero .fa-r12-action-editorial,
+body.dark #appContent > section.hero .fa-r12-action-cases {
+  background: rgba(16, 35, 65, 0.88) !important;
+  color: #f0f5ff !important;
+  border: 1px solid rgba(130, 160, 255, 0.28) !important;
+}
+#appContent > section.hero .fa-r14-stats-panel,
+#appContent > section.hero .fa-r12-metric,
+#appContent > section.hero .fa-r12-home-explainer,
+#appContent > section.hero .hero-location-caption {
+  background: rgba(16, 35, 65, 0.88) !important;
+  color: #f0f5ff !important;
+  border: 1px solid rgba(130, 160, 255, 0.28) !important;
+}
+#appContent > section.hero .fa-r12-metric span,
+#appContent > section.hero .fa-r12-home-explainer,
+#appContent > section.hero .hero-location-caption small,
+#appContent > section.hero .hero-location-caption span {
+  color: #c8d8f0 !important;
+}
+#appContent > section.hero .hero-shuffle-btn {
+  background: #233d61 !important;
+  color: #f0f5ff !important;
+  border: 1px solid rgba(130, 160, 255, 0.38) !important;
+}
+@media (min-width: 901px) {
+  #appContent > section.hero .hero-location-caption {
+    right: clamp(22px, 5vw, 72px) !important;
+    bottom: 26px !important;
+    margin: 0 !important;
+  }
+}
+@media (max-width: 640px) {
+  #appContent > section.hero .fa-r12-action-card strong {
+    font-size: clamp(11px, 3vw, 12.5px) !important;
+  }
+}
