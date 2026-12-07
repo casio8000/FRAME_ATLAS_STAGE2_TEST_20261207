@@ -1,5 +1,5 @@
 'use strict';
-const V="fa3-v15-02-20261207-stage2-iphone-touch-44";
+const V="fa3-v15-03-20261207-iphone-layout-fix-r02";
 const SHELL=[
   "./",
   "index.html",
@@ -9,6 +9,7 @@ const SHELL=[
   "assets/stage22-map-project-darkmode.css",
   "v14.25-requested-completion.css",
   "assets/mobile-iphone-optimized-r01.css",
+  "assets/mobile-iphone-optimized-r02.css",
   "v14.20-user-requested-fixes.js",
   "v14.20-user-requested-fixes.css",
   "assets/geocoder-provider-config-v14.18.js",
@@ -92,7 +93,7 @@ const COHORT=new Set(["assets/image-original-archive-g6-r01.js","assets/shootcas
   "assets/r15-image-recovery.js",
   "assets/r14-design-system.css",
   "assets/r14-smart-features.js",
-  "assets/c13-c14-safe-workflow-v1.js","assets/image-asset-trust-v14.25.js","assets/location-resolution.R09.14.7-visual-reference-additions.js","assets/location-resolution.R09.14.7-place-image-index.js","assets/shoot-location-reference-library.js","assets/actual-shoot-cases.js","assets/shoot-location-references.js","assets/mobile-iphone-optimized-r01.css","assets/image-asset-local-index.js","assets/image-asset-runtime-v15.js"]);
+  "assets/c13-c14-safe-workflow-v1.js","assets/image-asset-trust-v14.25.js","assets/location-resolution.R09.14.7-visual-reference-additions.js","assets/location-resolution.R09.14.7-place-image-index.js","assets/shoot-location-reference-library.js","assets/actual-shoot-cases.js","assets/shoot-location-references.js","assets/mobile-iphone-optimized-r01.css","assets/mobile-iphone-optimized-r02.css","assets/image-asset-local-index.js","assets/image-asset-runtime-v15.js"]);
 const shellUrl=f=>new URL(f,self.registration.scope).href;
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL.map(f=>new Request(shellUrl(f),{cache:'reload'})))));});
 // Do not take control of documents still open under the older release; delete old caches only after full SHELL verification.

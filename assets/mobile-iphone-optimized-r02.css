@@ -1,0 +1,473 @@
+/*
+ * FRAME ATLAS 3.0 — iPhone UX final cascade R02
+ * CSS-only responsive corrections; no catalogue, image, ID, storage or business-logic changes.
+ * Loaded after legacy inline styles so the mobile rules are deterministic.
+ */
+
+@media screen and (max-width: 760px) {
+  :root {
+    --fa-mobile-nav-height: 66px;
+  }
+
+  html,
+  body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip !important;
+    overscroll-behavior-x: none;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    padding-bottom: calc(66px + env(safe-area-inset-bottom, 0px) + 16px) !important;
+  }
+
+  main#appContent.wrap,
+  html.fa-editorial-refresh body main#appContent.wrap {
+    width: calc(100vw - 24px) !important;
+    max-width: 720px !important;
+    min-width: 0 !important;
+    margin-inline: auto !important;
+    padding-inline: 0 !important;
+  }
+
+  /* Keep the header in one compact row without squeezing the brand or controls. */
+  html body .topbar {
+    display: flex !important;
+    grid-template-columns: none !important;
+    grid-template-rows: none !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    gap: 7px !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    padding-top: max(6px, env(safe-area-inset-top, 0px)) !important;
+    padding-right: max(9px, env(safe-area-inset-right, 0px)) !important;
+    padding-bottom: 6px !important;
+    padding-left: max(9px, env(safe-area-inset-left, 0px)) !important;
+  }
+
+  html body .topnav {
+    display: none !important;
+  }
+
+  html body .topbar .brand {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    gap: 7px !important;
+    overflow: hidden !important;
+  }
+
+  html body .topbar .brand-mark {
+    flex: 0 0 34px !important;
+    width: 34px !important;
+    height: 34px !important;
+  }
+
+  html body .topbar .brand-name {
+    max-width: 100% !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    white-space: nowrap !important;
+    font-size: 13px !important;
+  }
+
+  html body .topbar .brand-sub {
+    max-width: 100% !important;
+    overflow: hidden !important;
+    font-size: 7px !important;
+    line-height: 1.2 !important;
+    letter-spacing: .07em !important;
+  }
+
+  html body .topbar .top-actions {
+    display: flex !important;
+    flex: 0 0 auto !important;
+    min-width: 0 !important;
+    max-width: 58% !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 4px !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  html body .topbar .top-actions .btn,
+  html body .topbar .top-actions a,
+  html body .topbar .top-actions button {
+    flex: 0 0 auto !important;
+    min-width: 44px !important;
+    min-height: 44px !important;
+    padding: 7px 9px !important;
+    white-space: nowrap !important;
+  }
+
+  /* Stable five-item bottom navigation with stacked icon/label and iPhone safe area. */
+  html body nav.bottom-nav,
+  html body #bottomNav.bottom-nav {
+    position: fixed !important;
+    inset: auto 0 0 0 !important;
+    z-index: 100 !important;
+    display: grid !important;
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+    align-items: stretch !important;
+    gap: 2px !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: calc(66px + env(safe-area-inset-bottom, 0px)) !important;
+    padding: 5px max(5px, env(safe-area-inset-right, 0px)) calc(5px + env(safe-area-inset-bottom, 0px)) max(5px, env(safe-area-inset-left, 0px)) !important;
+    box-sizing: border-box !important;
+    border-top: 1px solid var(--line, #2b3c55) !important;
+    background: color-mix(in srgb, var(--panel, #14243a) 95%, transparent) !important;
+    backdrop-filter: blur(18px) saturate(1.2) !important;
+  }
+
+  html body nav.bottom-nav button,
+  html body #bottomNav.bottom-nav button {
+    display: flex !important;
+    flex: 1 1 0 !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 3px !important;
+    min-width: 0 !important;
+    min-height: 52px !important;
+    padding: 4px 1px 3px !important;
+    border-radius: 10px !important;
+    font-size: 10px !important;
+    line-height: 1.15 !important;
+    white-space: nowrap !important;
+    text-align: center !important;
+    touch-action: manipulation;
+  }
+
+  html body nav.bottom-nav button b,
+  html body #bottomNav.bottom-nav button b {
+    display: block !important;
+    margin: 0 !important;
+    font-size: 19px !important;
+    line-height: 1 !important;
+  }
+
+  /* Keep paired home panels readable on phone-sized screens. */
+  html body #appContent .fa-r13-home-content-pair {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 0 14px !important;
+    gap: 12px !important;
+  }
+
+  html body #appContent .fa-r13-home-content-cell,
+  html body #appContent .fa-r13-home-content-cell > .section {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+  }
+
+  /* Make card actions fit without shrinking their touch targets. */
+  html body #appContent .location-card .card-open-side {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+    gap: 7px !important;
+    min-width: 0 !important;
+  }
+
+  html body #appContent .location-card .card-open-side .card-open,
+  html body #appContent .location-card .card-open-side .card-compare-btn,
+  html body #appContent .location-card .card-compare-btn,
+  html body #appContent .compare-mobile-place-actions .btn {
+    flex: 1 1 132px !important;
+    min-width: 0 !important;
+    min-height: 44px !important;
+    padding: 9px 10px !important;
+    white-space: normal !important;
+    line-height: 1.3 !important;
+    text-align: center !important;
+  }
+
+  html body #appContent .location-card .favorite-btn {
+    width: 44px !important;
+    height: 44px !important;
+    min-width: 44px !important;
+    min-height: 44px !important;
+  }
+
+  html body #appContent .location-card .card-image-search a,
+  html body #appContent .location-card .card-search-icons a[data-search-link],
+  html body #appContent .fa-vps-controls a,
+  html body #appContent .gallery-floating-controls a {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-width: 44px !important;
+    min-height: 44px !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Prevent horizontal overflow in map, details, project and comparison views. */
+  html body #appContent .fa19-map-layout,
+  html body #appContent .fa19-map-layout-r098,
+  html body #appContent .detail-layout,
+  html body #appContent .project-layout,
+  html body #appContent .compare-layout,
+  html body #appContent .fa-more-balanced-columns {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  html body #appContent .fa19-region-rail,
+  html body #appContent .fa19-region-list-r098 {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    max-height: none !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    gap: 6px !important;
+    padding: 4px 1px 8px !important;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  html body #appContent .fa19-region-btn,
+  html body #appContent .fa19-region-btn-r098 {
+    flex: 0 0 auto !important;
+    min-width: 64px !important;
+    min-height: 44px !important;
+  }
+
+  html body #appContent .fa19-map-toolbar,
+  html body #appContent .fa19-map-toolbar-r098,
+  html body #appContent .fa19-map-toolbar-actions {
+    min-width: 0 !important;
+    max-width: 100% !important;
+    flex-wrap: wrap !important;
+    gap: 7px !important;
+  }
+
+  html body #appContent .fa19-map-center-r098 #fa19-national-map,
+  html body #appContent #fa19-national-map {
+    width: 100% !important;
+    height: clamp(410px, 62svh, 620px) !important;
+    min-height: 410px !important;
+    max-height: 620px !important;
+  }
+
+  html body #appContent .detail-main,
+  html body #appContent .detail-side,
+  html body #appContent .project-list-panel,
+  html body #appContent .project-editor,
+  html body #appContent .panel,
+  html body #appContent .more-card {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+
+  html body #appContent .detail-layout .feature-list,
+  html body #appContent .detail-layout .source-status-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  /* Keep the modal inside the dynamic iPhone viewport, above the home indicator. */
+  html body #modalOverlay.modal-overlay,
+  html body .modal-overlay {
+    align-items: flex-end !important;
+    padding: calc(env(safe-area-inset-top, 0px) + 8px) 8px calc(env(safe-area-inset-bottom, 0px) + 8px) !important;
+  }
+
+  html body #modalOverlay .modal,
+  html body .modal-overlay .modal {
+    width: 100% !important;
+    max-width: 100% !important;
+    max-height: calc(100dvh - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px) - 16px) !important;
+    margin: 0 !important;
+    overflow: auto !important;
+    overscroll-behavior: contain !important;
+    -webkit-overflow-scrolling: touch;
+    border-radius: 18px 18px 12px 12px !important;
+  }
+
+  html body #modalOverlay .modal-close,
+  html body #modalOverlay .modal-footer button,
+  html body #modalOverlay .modal-body button {
+    min-width: 44px !important;
+    min-height: 44px !important;
+  }
+
+  /* Long labels and audit tables stay inside their own panels, not the page width. */
+  html body #appContent :is(h1, h2, h3, p, small, label, .info-value, .card-meta, .tag) {
+    overflow-wrap: anywhere;
+  }
+
+  html body #appContent .table-wrap,
+  html body #appContent .table-scroll,
+  html body #appContent .data-table-wrap {
+    max-width: 100% !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  html body #appContent input,
+  html body #appContent select,
+  html body #appContent textarea,
+  html body #modalOverlay input,
+  html body #modalOverlay select,
+  html body #modalOverlay textarea {
+    min-width: 0 !important;
+    max-width: 100% !important;
+    min-height: 48px !important;
+    font-size: 16px !important;
+    line-height: 1.35 !important;
+  }
+
+  html body #appContent :is(button, a, .chip, .scout-preset, .sort-chip, .filter, summary),
+  html body .modal-overlay :is(button, a, summary) {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Secondary standalone pages use the same phone-safe spacing and controls. */
+  body:has(.shell .results) .shell,
+  body:has(.toolbarline) .wrap {
+    width: calc(100% - 24px) !important;
+    max-width: 720px !important;
+    padding: 12px 0 calc(24px + env(safe-area-inset-bottom, 0px)) !important;
+  }
+
+  body:has(.shell .results) .top {
+    top: env(safe-area-inset-top, 0px) !important;
+    margin-top: 0 !important;
+  }
+
+  body:has(.shell .results) .results {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  body:has(.shell .results) .case {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  body:has(.shell .results) .media,
+  body:has(.shell .results) .media img {
+    min-height: 190px !important;
+    max-height: 260px !important;
+  }
+
+  body:has(.shell .results) .filter,
+  body:has(.shell .results) .back,
+  body:has(.shell .results) .home,
+  body:has(.toolbarline) button,
+  body:has(.toolbarline) .chip,
+  body:has(.toolbarline) .filter-actions a {
+    min-width: 44px !important;
+    min-height: 44px !important;
+  }
+
+  body:has(.toolbarline) .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  body:has(.toolbarline) .filters {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  body:has(.toolbarline) .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  body:has(.toolbarline) .card {
+    min-width: 0 !important;
+  }
+
+  body:has(.toolbarline) input,
+  body:has(.toolbarline) select {
+    min-height: 48px !important;
+    font-size: 16px !important;
+  }
+}
+
+@media screen and (max-width: 390px) {
+  html body .topbar .brand-name {
+    font-size: 12px !important;
+  }
+
+  html body .topbar .brand-sub {
+    font-size: 6px !important;
+    letter-spacing: .04em !important;
+  }
+
+  html body #appContent .hero .hero-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  body:has(.toolbarline) .cards {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  html body #appContent .location-card .card-body {
+    padding: 12px !important;
+  }
+}
+
+@media screen and (max-width: 760px) and (orientation: landscape) and (max-height: 500px) {
+  html body #appContent .hero > .hero-photo {
+    height: 132px !important;
+    min-height: 132px !important;
+    max-height: 132px !important;
+  }
+
+  html body #appContent .fa19-map-center-r098 #fa19-national-map,
+  html body #appContent #fa19-national-map {
+    height: 380px !important;
+    min-height: 380px !important;
+    max-height: 440px !important;
+  }
+
+  html body nav.bottom-nav button {
+    min-height: 44px !important;
+  }
+}
+
+@supports (-webkit-touch-callout: none) {
+  html,
+  body {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  input,
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+
+  body {
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
