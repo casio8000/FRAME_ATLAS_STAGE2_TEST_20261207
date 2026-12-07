@@ -2,7 +2,7 @@
    Read-only about the user's records. Tests use temporary keys/database and remove them afterwards. */
 (function(){
 'use strict';
-var BUILD='v14.25-20261205-r08-image-asset-trust-complete';
+var BUILD='v15.02-20261207-stage2-iphone-touch-44';
 var PANEL='faRuntimeAuditPanel', lastReport=null, running=false;
 var $=function(id){return document.getElementById(id);};
 var style=document.createElement('style');style.id='fa-runtime-audit-style-v1311';style.textContent=`
