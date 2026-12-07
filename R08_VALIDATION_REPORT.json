@@ -1,0 +1,35 @@
+{
+  "build": "v15.11-20261207-sort-controls-runtime-fix-r08",
+  "cause": "R07 replacement regex swallowed functions from recentSectionVisible through pre-recentItem, including wireSortControls and archive filter/sort helpers",
+  "repair": "restored the exact helper block from v15.08 source baseline",
+  "checks": {
+    "wireSortControls_defined_once": true,
+    "updateArchiveSortOnly_defined_once": true,
+    "sort_function_called_on_home_render": true,
+    "sort_function_called_on_return": true,
+    "gallery_page_nav_preserved": true,
+    "cross_source_save_bridge_preserved": true,
+    "new_gallery_12_item_logic_preserved": true,
+    "saved_gallery_12_item_logic_preserved": true,
+    "cache_busted_css_linked": true,
+    "sw_cache_bumped": true,
+    "catalog_data_unchanged": true
+  },
+  "inlineJavaScriptSyntax": {
+    "index.html": {
+      "inlineScripts": 20,
+      "errors": []
+    },
+    "editorial-reference-gallery.html": {
+      "inlineScripts": 4,
+      "errors": []
+    },
+    "shoot-case-library.html": {
+      "inlineScripts": 4,
+      "errors": []
+    }
+  },
+  "edgeVisualTested": false,
+  "iphoneSafariVisualTested": false,
+  "publicDeploymentCompleted": false
+}

@@ -2,9 +2,9 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="fa-build" content="v15.03-20261207-iphone-layout-fix-r02">
-<meta name="fa-cache-key" content="fa3-v15-03-20261207-iphone-layout-fix-r02">
-<meta name="fa-local-review-build" content="v15.03-20261207-iphone-layout-fix-r02">
+<meta name="fa-build" content="v15.16-20261207-integrated-r13">
+<meta name="fa-cache-key" content="fa3-v15-16-20261207-integrated-r13">
+<meta name="fa-local-review-build" content="v15.16-20261207-integrated-r13">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#101b2b">
 <title>실제 촬영 사례 아카이브 · FRAME ATLAS 3.0 v14.29</title>
@@ -224,11 +224,20 @@ dialog#caseDetailDialog::backdrop{background:rgba(2,8,16,.78);backdrop-filter:bl
 </style>
 <style id="case-detail-image-source-hint">.media-item .image-source-hint{position:absolute;left:7px;bottom:31px;max-width:calc(100% - 14px);padding:4px 6px;border-radius:6px;background:rgba(5,12,20,.78);color:#e7edf4;font-size:9px;line-height:1.35}.case-reference-grid .media-item .image-source-hint{left:4px;bottom:4px;font-size:8px}.case-detail-toolbar{justify-content:space-between}</style>
 <link rel="stylesheet" href="assets/mobile-iphone-optimized-r01.css">
-<meta name="fa-build" content="v15.03-20261207-iphone-layout-fix-r02">
+<meta name="fa-build" content="v15.16-20261207-integrated-r13">
 <link rel="stylesheet" href="assets/r14-design-system.css">
 
 
 
+<style id="fa-place-save-v1509">
+.fa-place-save-actions{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:9px 0 2px}
+.fa-place-save-btn{display:inline-flex;align-items:center;flex-wrap:wrap;gap:5px;min-height:38px;padding:7px 10px;border:1px solid #607b98;border-radius:9px;background:#eef3f8;color:#1b344e;font:inherit;font-size:11px;font-weight:850;cursor:pointer}
+.fa-place-save-btn small{color:#526b83;font-size:10px;font-weight:650}
+.fa-place-save-btn.is-saved{border-color:#6e9b8b;background:#e7f1ea;color:#31584b}
+.fa-place-save-toast{position:fixed;left:50%;bottom:22px;z-index:9999;max-width:calc(100vw - 28px);padding:10px 14px;border:1px solid #46617e;border-radius:10px;background:#172b43;color:#fff;font-size:12px;font-weight:800;box-shadow:0 8px 26px #0003;opacity:0;pointer-events:none;transform:translate(-50%,8px);transition:opacity .16s,transform .16s}
+.fa-place-save-toast.is-visible{opacity:1;transform:translate(-50%,0)}
+@media(max-width:600px){.fa-place-save-actions{gap:5px}.fa-place-save-btn{min-height:42px;padding:8px;font-size:11px}.fa-place-save-btn small{font-size:9px}}
+</style>
 </head>
 <body>
 <script>(function(){try{var raw=localStorage.getItem('frameAtlas3Reference_v5');var st=raw?JSON.parse(raw):null;var isDark=!st||st.darkMode!==false;document.body.classList.toggle('dark',isDark);document.documentElement.style.colorScheme=isDark?'dark':'light';}catch(_e){document.body.classList.add('dark');}})();</script>
@@ -282,11 +291,23 @@ dialog#caseDetailDialog::backdrop{background:rgba(2,8,16,.78);backdrop-filter:bl
 <script src="assets/location-resolution.R09.14.7-visual-reference-additions.js"></script>
 <script src="assets/location-resolution.R09.14.7-place-image-index.js"></script>
 <script src="assets/place-content-relations.js"></script>
+<script src="assets/place-save-bridge.js"></script>
 <script src="assets/shoot-case-library.js"></script>
 <script src="assets/shoot-location-reference-library.js"></script>
+<script id="fa-v1512-archive-arrow-navigation">(function(){
+  var back=document.getElementById('returnPrevious'),top=document.getElementById('archiveBackToTop');
+  var nav=document.createElement('nav');nav.className='fa-floating-arrow-controls';nav.setAttribute('aria-label','화면 이동');
+  if(back){back.textContent='←';back.setAttribute('aria-label','메인 화면으로 돌아가기');back.title='메인 화면으로 돌아가기';nav.appendChild(back);}
+  if(top){top.textContent='↑';top.setAttribute('aria-label','맨 위로');top.title='맨 위로';nav.appendChild(top);}
+  document.body.appendChild(nav);
+})();</script>
 <script>document.getElementById("returnPrevious")?.addEventListener("click",function(){const params=new URLSearchParams(location.search);const place=params.get("place")||params.get("faReturnPlace")||"";const target=new URL("index.html",location.href);target.searchParams.set("faReturnShootCase","1");if(place)target.searchParams.set("faReturnPlace",place);location.assign(target.href);});</script>
 <script>(function(){const b=document.getElementById("archiveBackToTop");if(!b)return;const update=()=>{b.hidden=window.scrollY<480};window.addEventListener("scroll",update,{passive:true});update();b.addEventListener("click",()=>window.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"}));})();</script>
 <script>(function(){var btn=document.getElementById('faSubThemeToggle');if(!btn)return;function sync(){var d=document.body.classList.contains('dark');btn.textContent=d?'☀ 밝게':'◐ 다크';}sync();btn.addEventListener('click',function(){var d=!document.body.classList.contains('dark');document.body.classList.toggle('dark',d);document.documentElement.style.colorScheme=d?'dark':'light';try{var raw=localStorage.getItem('frameAtlas3Reference_v5');var st=raw?JSON.parse(raw):{};st.darkMode=d;localStorage.setItem('frameAtlas3Reference_v5',JSON.stringify(st));}catch(_e){}sync();});})();</script>
 <link rel="stylesheet" href="assets/mobile-iphone-optimized-r02.css">
+<link rel="stylesheet" href="assets/ui-cleanup-v15.12-r09.css">
+<link rel="stylesheet" href="assets/ui-consistency-v15.13-r10.css">
+<link rel="stylesheet" href="assets/ui-polish-v15.14-r11.css">
+<link rel="stylesheet" href="assets/ui-arrows-v15.15-r12.css">
 </body>
 </html>

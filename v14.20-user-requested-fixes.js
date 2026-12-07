@@ -178,18 +178,11 @@
   if (typeof root.recentSectionMarkup === 'function' && !root.__faV1419RecentMarkupWrapped) {
     root.__faV1419RecentMarkupWrapped = true;
     var originalRecentMarkup = root.recentSectionMarkup;
+    // Keep the core '새로 추가한 장소' section, which already sorts the catalog's
+    // recent/imported entries and presents up to 12 items in two pages of six.
+    // Do not replace it with the legacy v14.20-only list or its count/history buttons.
     root.recentSectionMarkup = function (recent) {
-      var newlyAdded = versionNewPlaces(all());
-      var visible = newlyAdded;
-      var currentFilter = (recent || []).map(function (p) { return p.id; });
-      if (currentFilter.length && currentFilter.length < all().length) visible = visible.filter(function (p) { return currentFilter.indexOf(p.id) >= 0; });
-      var cards = visible.map(function (p, i) {
-        return '<div class="fa-v1420-recent-card-wrap">' + recentItem(p, i) +
-          '<button type="button" class="fa-v1420-dismiss-recent" data-fa-v1420-dismiss-recent="' + esc(p.id) + '" aria-label="' + esc(p.name) + ' 최근 추가 목록에서 해제" title="최근 추가 목록에서 해제">×</button></div>';
-      }).join('');
-      var allNewCount = allVersionNewPlaces(all(), true).length;
-      return '<section class="section" id="recentLocationsSection"><div class="section-head"><div><div class="eyebrow">NEW IN THIS RELEASE</div><h2>이번 버전 신규 장소</h2><p>이번 v14.20에 신규 반영으로 명시된 장소만 표시합니다. 누적 추가·가져오기 이력과 구분하며 최근 최대 10곳까지만 표시합니다. 전체 신규 ' + allNewCount + '곳.</p></div><div class="recent-section-actions"><span class="recent-count-pill">최근 ' + newlyAdded.length + '곳</span><button type="button" class="btn btn-outline btn-sm" data-fa-v1420-show-all-release="1">신규 장소 전체 보기</button><button type="button" class="btn btn-outline btn-sm" data-fa-v1420-show-history="1">누적 전체 이력 보기</button></div></div>' +
-        (cards ? '<div class="recent-grid fa-v1420-release-grid" aria-label="v14.20 신규 장소 최대 10곳">' + cards + '</div>' : '<div class="empty-state fa-v1420-no-new"><h3>이번 버전에 신규 장소 데이터가 없습니다.</h3><p>기존 누적 장소를 신규 등록으로 잘못 표시하지 않았습니다. 누적 이력은 전체 이력 보기에서 확인할 수 있습니다.</p></div>') + '</section>';
+      return originalRecentMarkup.apply(this, arguments);
     };
   }
   function renderAllReleasePlaces() {

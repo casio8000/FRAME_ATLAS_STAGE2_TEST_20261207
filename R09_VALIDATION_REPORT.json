@@ -1,0 +1,46 @@
+{
+  "build": "v15.12-20261207-ui-cleanup-r09",
+  "parentBuild": "v15.11-20261207-sort-controls-runtime-fix-r08",
+  "date": "2026-12-07",
+  "status": "LOCAL_PACKAGE_READY_NOT_DEPLOYED",
+  "changedFiles": [
+    "index.html",
+    "editorial-reference-gallery.html",
+    "shoot-case-library.html",
+    "v14.20-user-requested-fixes.js",
+    "sw.js",
+    "runtime-audit.js",
+    "manifest.webmanifest",
+    "DEPLOYMENT_BUILD.json",
+    "PACKAGE_README.txt",
+    "assets/ui-cleanup-v15.12-r09.css"
+  ],
+  "checks": {
+    "indexInlineScripts": "21/21 Node syntax checks passed",
+    "editorialInlineScripts": "4/4 Node syntax checks passed",
+    "shootCaseInlineScripts": "5/5 Node syntax checks passed",
+    "externalJavaScript": "v14.20-user-requested-fixes.js and runtime-audit.js passed node --check",
+    "css": "tinycss2 parse passed with no syntax errors",
+    "json": "DEPLOYMENT_BUILD.json and manifest.webmanifest parsed successfully",
+    "serviceWorker": "new CSS included in both SHELL and COHORT; cache key matches v15.12",
+    "homeGallery": "both renderers preserve up to 12 entries and slice 6 per page; legacy all-history/release count controls not in active New Places markup",
+    "intro": "new session key confirmed; old double gradient removed from image element",
+    "navigation": "editorial and actual-shoot bottom controls contain only previous/top arrows; shoot archive remains accessible elsewhere",
+    "protectedDataHashComparisons": "10/10 protected dataset and asset files SHA-256-identical to R08",
+    "physicalEdgeTest": false,
+    "physicalIphoneSafariTest": false,
+    "githubDeployment": false
+  },
+  "protectedFilesSha256": {
+    "places-200.js": "4275b47e7154516693140ab3a9bb3cee92aabd3b95472ce1244cd528c32b7048",
+    "places-additions.js": "b5e55b2a71ec948d92a47559a8830fbd57c6e29f4ebeec1366e60848e0913609",
+    "assets/map-coordinates-637-final.js": "78a40c054eabdcbb554189220a42ea3398b29233d47ca8a67188e1e5b757e2ca",
+    "assets/actual-shoot-cases.js": "05365cb99fb882e7cb1045fe9ce1deb73e5672cd7ef5eabc4978ff021fba80be",
+    "assets/shoot-location-references.js": "4939b55dda392eb592d12eca9e3b091fb175e85292daca748922585f4108bbfd",
+    "assets/place-content-relations.js": "d3d8f1aa0d150a03fffe30f6d2f6f97295430ead27bedf00b547e759535e5020",
+    "assets/editorial-reference-library.js": "02b4c9691c1a9ee2dc4c326b63aa9bd0945f38b8a893480a2976a70e9931c80d",
+    "assets/place-save-bridge.js": "381fc1a90fec16510efcc59bae04953c8d59e23823eea55361945e5e451761c9",
+    "assets/image-asset-registry.json": "32229344d074ffa4e81c26caa89307baa11345899a8be3d9a7737a347867eec2",
+    "assets/editorial-reference-meta.js": "65762fbe4350421a0f7af758496aa03c9e8bae14c103d68cc6d84d84562050df"
+  }
+}
