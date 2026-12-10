@@ -9,14 +9,12 @@
     "shootCases": 92,
     "editorialTotal": 412,
     "editorialRecordStatusActive": 358,
-    "editorialIsActiveCardTrue": 357,
     "editorialActive": 354,
-    "editorialArchivedOrExcluded": 58,
-    "editorialStaticPreviewCards": 352
+    "editorialArchived": 58
   },
   "totalDataFiles": 32,
-  "totalDataBytes": 23805858,
-  "totalDataMB": 22.7,
+  "totalDataBytes": 23959144,
+  "totalDataMB": 22.85,
   "files": {
     "places-200.js": {
       "bytes": 1355949,
@@ -39,20 +37,20 @@
       "sha256": "aaca8c16e30dbf4c04b8f57bc0303eaa9644ba71353c729cb930638407c97441"
     },
     "assets/editorial-reference-library.js": {
-      "bytes": 2691914,
-      "sha256": "2202323121f6075b04d4b2e18f86cbfdc105e817f24627134ce2db51887827f2"
+      "bytes": 2544548,
+      "sha256": "dbdc03c06133e4ecb2d4317481c5037353c7e77a83d175c35f012da5254abbcd"
     },
     "assets/editorial-reference-master.json": {
-      "bytes": 3514829,
-      "sha256": "9b8724a087330043915abc001a42d0a0467cabef334b31f96314d45b3a95ec83"
+      "bytes": 3516028,
+      "sha256": "7a44ff2df93200363c285b8a834ec2106cd039a5429eb709682bc8b94463d897"
     },
     "assets/editorial-reference-meta.js": {
-      "bytes": 251253,
-      "sha256": "a1559313aefce47c5ad092cbe83f23adf9bbbde6f4511bca9c6d4e818ac1cc27"
+      "bytes": 102860,
+      "sha256": "155f44dcde4e806ea51bbd4dcd24c0459ad35858ed15c326b9d4e39d9d37ca0b"
     },
     "assets/editorial-reference-runtime-v14.20-r01.json": {
-      "bytes": 2531935,
-      "sha256": "5c8acfe177302aaf7e121cbdb298980d82f9b3ba844bd59d2c5e1c69302b5d9e"
+      "bytes": 2979781,
+      "sha256": "ee2e713e336b35b312ba5652b0846d28ee6a57f272bef4db8507f08a884a71b2"
     },
     "assets/image-asset-local-index.js": {
       "bytes": 2851,

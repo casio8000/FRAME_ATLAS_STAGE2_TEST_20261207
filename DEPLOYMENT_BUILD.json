@@ -28,7 +28,9 @@
     "Stage24-A Post-R4-P0 Integrated Fix (2026-12-09): Unified build ID & SW cache key across main/subpages/manifest, added Saved->Project reference linking (Editorial/ShootCase separated from candidateIds) with memos, added Saved card original source links, integrated Place rental recheck badges in Saved & Projects, added More->Build & Update Check UX with backup precheck, and preserved ShootCase rendering when count > 92 with unique IDs.",
     "Step 1 Personal Data Protection (2026-12-09): Added Safe Update Gate (removed forced install skipWaiting, auto-snapshot to IndexedDB on reg.waiting, dirty-form guard, non-blocking update banner), iPhone Web Share API 1-tap JSON backup, and change-count-based backup nudge (changesSinceBackup >= 5).",
     "Step 2 GitHub+Cloudflare Data Separation (2026-12-09): Added DATA_MANIFEST.json (32 data files / 22.42 MB), assets/data-source-config-v15.js dual-mode remote+fallback loader, cloudflare/data-worker.js + wrangler.toml + upload-data-to-r2.ps1 + DEPLOY_CLOUDFLARE_DATA.md, SW remote data caching, and More Admin Cloudflare Data Worker settings.",
-    "More Menu Reorganization (2026-12-09): Reorganized More menu into 7 General User cards and 6 Admin cards, added deduplicated shoot-project rental-recheck badge, read-only storage & cache info, and consolidated Admin tools (#qualityAuditPanel, #geoPanel, #imageStoragePanel, #faRuntimeAuditPanel, #faStorageCachePanel, #faVersionDataPanel) while preserving all catalog/shootCase/editorial data and personal backups."
+    "More Menu Reorganization (2026-12-09): Reorganized More menu into 7 General User cards and 6 Admin cards, added deduplicated shoot-project rental-recheck badge, read-only storage & cache info, and consolidated Admin tools (#qualityAuditPanel, #geoPanel, #imageStoragePanel, #faRuntimeAuditPanel, #faStorageCachePanel, #faVersionDataPanel) while preserving all catalog/shootCase/editorial data and personal backups.",
+    "Admin & Quality Audit Integration (2026-12-10): Connected async exportBackup(onDone) to showBackupGate, enforced Fail-Closed __faAdminGuard across all admin write paths, refactored faAuditWorkbench computeCatalogPatch (pure) + #faAuditClear protection + async protectBeforeMutation re-verification + 4-state audit log reliability, unified APP_BUILD_VERSION export names, linked map-coordinates-637-final.js & photo rights into unified quality audit, fixed 22 editorial structural errors & synced 354 static gallery cards, and clarified P2 address/storage/Cloudflare states.",
+    "QA Follow-up r2 (2026-12-10): Fixed #cleanPanel [data-rs] trash restore handler (restoreDeletedPlace) with Fail-Closed __faAdminGuard entry/re-check, confirm cancel audit, saveState() + localStorage readback verification with rollback, 4-state audit logging, and split audit-failure notice."
   ],
   "deploymentState": {
     "liveSiteUrl": "https://casio8000.github.io/FRAME_ATLAS_STAGE2_TEST_20261207/",
@@ -47,8 +49,8 @@
       "iphoneSafari": "PENDING"
     }
   },
-  "builtAt": "2026-12-10T12:45:00+09:00",
+  "builtAt": "2026-12-10T16:15:00+09:00",
   "stage": "stage24b-shoot-projects-verified-r2",
   "updatedAt": "2026-12-10",
-  "notes": "정합성 수정 반영: index.html 메타태그/인라인 safety.js/runtime-audit.js 빌드·캐시 키 통일, DEPLOYMENT_BUILD.json 배포 상태 및 사용자 보고 검증 구분 기록, 에디토리얼 수치(전체 412 / 상태 활성 358 / 동적 노출 354 / 비노출 58 / 정적 미리보기 352) 정합성 정비."
+  "notes": "관리자 권한·백업 게이트·감사로그 보호체계 통합 + QA 잔여 결함(#cleanPanel [data-rs] 휴지통 복원 Fail-Closed 권한 검사·저장/재읽기 검증·롤백·4종 감사로그) 수정 및 10개 필수 테스트·회귀 검증 완료 (GitHub 미배포)."
 }
