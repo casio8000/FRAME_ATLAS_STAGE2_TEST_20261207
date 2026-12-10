@@ -1,8 +1,8 @@
 {
   "build": "v15.25-adaptive-20261210-integrated",
-  "cacheKey": "fa3-v15-25-adaptive-address-20261210-stage24b",
-  "status": "LOCAL_FOLLOWUP_PATCH_READY_GITHUB_PAGES_PUBLISHED_DEVICE_VALIDATION_PENDING",
-  "programBuildId": "v15.25-adaptive-20261209-stage24a",
+  "cacheKey": "fa3-v15-25-adaptive-address-20261210-integrated",
+  "status": "LOCAL_INTEGRATED_PACKAGE_READY_GITHUB_PUSH_PENDING",
+  "programBuildId": "v15.25-adaptive-20261210-integrated",
   "serviceWorkerCacheKey": "fa3-v15-25-adaptive-address-20261210-integrated",
   "version": "15.25-ADAPTIVE",
   "buildDate": "2026-12-09",
@@ -31,9 +31,9 @@
     "More Menu Reorganization (2026-12-09): Reorganized More menu into 7 General User cards and 6 Admin cards, added deduplicated shoot-project rental-recheck badge, read-only storage & cache info, and consolidated Admin tools (#qualityAuditPanel, #geoPanel, #imageStoragePanel, #faRuntimeAuditPanel, #faStorageCachePanel, #faVersionDataPanel) while preserving all catalog/shootCase/editorial data and personal backups."
   ],
   "deploymentState": {
-    "liveSiteUrl": "https://casio8000.github.io/frame-atlas-stage24-a/",
-    "liveRepository": "casio8000/frame-atlas-stage24-a",
-    "liveSitePublished": true,
+    "liveSiteUrl": "https://casio8000.github.io/FRAME_ATLAS_STAGE2_TEST_20261207/",
+    "liveRepository": "casio8000/FRAME_ATLAS_STAGE2_TEST_20261207",
+    "liveSitePublished": false,
     "localFollowupPackagePublished": false,
     "deviceValidationStatus": {
       "pcEdge": "PENDING",

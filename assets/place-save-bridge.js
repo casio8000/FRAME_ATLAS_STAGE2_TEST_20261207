@@ -20,7 +20,7 @@ function parseState(){
 }
 function parseSources(){try{const value=JSON.parse(localStorage.getItem(SOURCE_KEY)||'{}');return value&&typeof value==='object'&&!Array.isArray(value)?value:{};}catch(_e){return {};}}
 function parseItems(){try{const value=JSON.parse(localStorage.getItem(ITEMS_KEY)||'[]');return Array.isArray(value)?value.filter(x=>x&&x.key):[];}catch(_e){return [];}}
-function saveItems(items){localStorage.setItem(ITEMS_KEY,JSON.stringify(items));}
+function saveItems(items){let prev=null,hasPrev=false;try{prev=localStorage.getItem(ITEMS_KEY);hasPrev=true;}catch(_e){}const serialized=JSON.stringify(items);try{localStorage.setItem(ITEMS_KEY,serialized);if(localStorage.getItem(ITEMS_KEY)!==serialized)throw new Error('저장 후 재읽기 불일치');}catch(err){if(hasPrev){try{if(prev===null)localStorage.removeItem(ITEMS_KEY);else localStorage.setItem(ITEMS_KEY,prev);}catch(_r){}}throw err;}}
 function itemKeyFor(placeId,sourceType,sourceId){
   const t=String(sourceType||'').trim(),sid=String(sourceId||'').trim();
   if((t==='shootCase'||t==='editorial'||t==='locationReference')&&sid)return t+':'+sid;
@@ -57,7 +57,7 @@ function refreshButtons(placeId){
   });
 }
 let toastNode=null,toastTimer=0;
-function notify(message){try{if(!toastNode){toastNode=document.createElement('div');toastNode.className='fa-place-save-toast';toastNode.setAttribute('role','status');toastNode.setAttribute('aria-live','polite');document.body.appendChild(toastNode);}toastNode.textContent=message;toastNode.classList.add('is-visible');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toastNode&&toastNode.classList.remove('is-visible'),2200);}catch(_e){}}
+function notify(message,withLink){try{if(!toastNode){toastNode=document.createElement('div');toastNode.className='fa-place-save-toast';toastNode.setAttribute('role','status');toastNode.setAttribute('aria-live','polite');document.body.appendChild(toastNode);}toastNode.textContent=message;if(withLink&&typeof window.location==='object'&&!/\/index\.html$/i.test(String(window.location.pathname||''))){const link=document.createElement('a');link.href='index.html?view=favorites';link.textContent='저장 목록 보기 ↗';link.style.cssText='margin-left:8px;color:#93c5fd;text-decoration:underline;white-space:nowrap;pointer-events:auto';toastNode.appendChild(link);toastNode.style.pointerEvents='auto';}else{toastNode.style.pointerEvents='';}toastNode.classList.add('is-visible');clearTimeout(toastTimer);toastTimer=setTimeout(()=>{if(toastNode){toastNode.classList.remove('is-visible');toastNode.style.pointerEvents='none';}},3000);}catch(_e){}}
 function writeSourcesForSave(id,source){
   if(!source||typeof source!=='object'||!id)return;
   const all=parseSources(),rows=Array.isArray(all[id])?all[id]:[];
@@ -67,6 +67,7 @@ function writeSourcesForSave(id,source){
   all[id]=rows.slice(-12);localStorage.setItem(SOURCE_KEY,JSON.stringify(all));
 }
 function save(placeId,source){
+  if(root.__FRAME_ATLAS_STORAGE_FALLBACK__){notify('브라우저 영구 저장소에 접근할 수 없어 저장하지 못했습니다.');return {ok:false,reason:'volatile-storage-fallback'};}
   const id=String(placeId||'').trim();
   const s=source&&typeof source==='object'?source:{};
   const st=String(s.type||'').trim(),sid=String(s.id||'').trim();
@@ -79,14 +80,15 @@ function save(placeId,source){
     }else if(id){
       const state=parseState();
       state.favorites=state.favorites.filter(x=>x!==id).concat(id);
-      const serialized=JSON.stringify(state);localStorage.setItem(STATE_KEY,serialized);
+      const prevState=localStorage.getItem(STATE_KEY);const serialized=JSON.stringify(state);try{localStorage.setItem(STATE_KEY,serialized);if(localStorage.getItem(STATE_KEY)!==serialized)throw new Error('저장 후 재읽기 불일치');}catch(wErr){try{if(prevState===null)localStorage.removeItem(STATE_KEY);else localStorage.setItem(STATE_KEY,prevState);}catch(_r){}throw wErr;}
       try{writeSourcesForSave(id,s);}catch(_e){}
     }
-    refreshButtons();try{window.dispatchEvent(new CustomEvent('fa:saved-items-changed',{detail:{placeId:id,sourceType:st,sourceId:sid,saved:true}}));}catch(_e){}notify(st==='editorial'?'에디토리얼을 저장 목록에 추가했습니다.':st==='shootCase'?'촬영사례를 저장 목록에 추가했습니다.':st==='locationReference'?'참고자료를 저장 목록에 추가했습니다.':'메인 화면의 저장 목록에 추가했습니다.');
+    refreshButtons();try{window.dispatchEvent(new CustomEvent('fa:saved-items-changed',{detail:{placeId:id,sourceType:st,sourceId:sid,saved:true}}));}catch(_e){}notify(st==='editorial'?'에디토리얼을 저장 목록에 추가했습니다.':st==='shootCase'?'촬영사례를 저장 목록에 추가했습니다.':st==='locationReference'?'참고자료를 저장 목록에 추가했습니다.':'메인 화면의 저장 목록에 추가했습니다.',true);
     return {ok:true,saved:true};
   }catch(error){notify('저장하지 못했습니다. 브라우저의 개인 기록 저장 공간을 확인해 주세요.');return {ok:false,reason:String(error&&error.message||error)};}
 }
 function unsave(placeId,source){
+  if(root.__FRAME_ATLAS_STORAGE_FALLBACK__){notify('브라우저 영구 저장소에 접근할 수 없어 저장 해제를 반영하지 못했습니다.');return {ok:false,reason:'volatile-storage-fallback'};}
   const id=String(placeId||'').trim();
   const s=source&&typeof source==='object'?source:{};
   const st=String(s.type||'').trim(),sid=String(s.id||'').trim();
