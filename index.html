@@ -2501,7 +2501,7 @@ function renderFavorites(){
    <button type="button" class="saved-tab-btn ${savedCollectionTab==='shootCase'?'active':''}" data-saved-tab="shootCase">ShootCase (${allShootCaseItems.length})</button>
   </div>
   ${totalCount?`<div class="saved-filter-bar"><input type="search" id="savedFilterInput" class="input" value="${escapeHtml(savedCollectionQuery)}" placeholder="저장한 장소·참고자료 이름, 지역, ID로 빠르게 찾기" aria-label="저장 목록 검색">${qNorm?`<button type="button" class="btn btn-outline btn-sm" id="savedFilterClear">초기화 (${filteredCount}건)</button>`:''}</div>`:''}
-  ${hasVisible?`${placeSection}${editorialSection}${shootCaseSection}`:`<div class="empty-state"><h3>선택한 분류에 저장된 항목이 없습니다.</h3><p>장소·Editorial·ShootCase 카드의 하트 버튼을 눌러 나만의 촬영 리스트를 만들어 보세요.</p><button class="btn btn-primary" id="goScout">장소 탐색하기</button></div>`}
+  ${hasVisible?`${placeSection}${editorialSection}${shootCaseSection}`:`<div class="empty-state"><h3>선택한 분류에 저장된 항목이 없습니다.</h3><p>장소·Editorial·ShootCase 카드의 하트 버튼을 눌러 나만의 촬영 리스트를 만들어 보세요.</p><button type="button" class="btn btn-primary" id="goScout">장소 탐색하기</button></div>`}
  </section>`;
  document.querySelectorAll('[data-saved-tab]').forEach(btn=>btn.addEventListener('click',()=>{savedCollectionTab=btn.dataset.savedTab||'all';renderFavorites();}));
  document.querySelectorAll('[data-fa-add-to-project]').forEach(btn=>btn.addEventListener('click',()=>{
@@ -7057,6 +7057,9 @@ body.dark .fa19-map-layer-note{background:#1b304b;border-color:#3a5274;color:#dc
 body.dark .fa-home-workspace-strip{background:rgba(143,195,255,0.08);border-color:#2a3e58;color:#edf3fc}
 .saved-filter-bar{display:flex;gap:8px;align-items:center;margin:10px 0 14px;flex-wrap:wrap}
 .saved-filter-bar .input{flex:1 1 240px;min-width:0;min-height:40px}
+main#appContent.wrap{min-height:calc(100dvh - 110px);display:flex;flex-direction:column}
+main#appContent.wrap>.fa-atlas-global-footer{margin-top:auto;padding-top:28px}
+#appContent .empty-state{min-height:240px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center}
 @media(max-width:520px){.fa-home-workspace-strip{flex-direction:column;align-items:flex-start}.fa-home-workspace-actions{width:100%}.fa-home-workspace-actions .btn{flex:1 1 0;min-height:38px}.saved-tabs{gap:6px}.saved-tab-btn{min-height:38px}}
 </style>
 <script src="assets/image-original-archive-g6-r01.js"></script><script src="assets/c13-c14-safe-workflow-v1.js"></script>
