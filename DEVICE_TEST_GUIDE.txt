@@ -1,0 +1,28 @@
+FRAME ATLAS v15.25 — 실기기 통합 검증 안내서
+====================================================
+배포 패키지: FRAME_ATLAS_v15.25_INTEGRATED_FINAL_20261210.zip
+기준 빌드: v15.25-adaptive-20261210-integrated
+서비스 워커 캐시 키: fa3-v15-25-adaptive-address-20261210-integrated
+검증 상태: PC Edge 및 iPhone Safari 실기기 검증 대기 (미검증)
+
+1. Windows PC 임시 검증 폴더 설치 및 로컬 서버 실행
+- 원본 기준 폴더(D:\Liberal\Downloads\어사이드 프로젝트\FRAME_ATLAS_v15_25_WINDOWS_SYNC_20261208)를 덮어쓰지 않도록 새 임시 폴더(예: D:\Liberal\Downloads\FRAME_ATLAS_v15_25_TEST)에 FRAME_ATLAS_v15.25_INTEGRATED_FINAL_20261210.zip 압축을 해제합니다.
+- 기존 폴더에 안전하게 반영하려면 압축 해제한 폴더에서 아래 명령으로 사전 검증 및 백업 후 설치를 실행합니다:
+  powershell -ExecutionPolicy Bypass -File .\INSTALL_AND_VERIFY.ps1 -TargetDir "D:\Liberal\Downloads\FRAME_ATLAS_v15_25_TEST"
+- 로컬 HTTP 서버 실행:
+  python -m http.server 63325 --bind 0.0.0.0
+  (Node.js만 있는 경우: npx http-server -p 63325 -a 0.0.0.0 -c-1)
+- PC Microsoft Edge 접속 주소:
+  http://127.0.0.1:63325/
+
+2. PC Edge & iPhone Safari 1회 통합 점검 항목
+- [앱 실행·업데이트] F12 → Application → Service Workers에서 fa3-v15-25-adaptive-address-20261210-integrated 활성화 및 Cache Storage 내 SHELL(94개)·COHORT(44개) 포함 여부 확인
+- [촬영 프로젝트] 새 프로젝트/기존 프로젝트 입력 후 새로고침 시 초안 복구·폐기 선택, 정식 저장 후 초안 정리, 사용자 맞춤 템플릿 생성·백업·복원 확인
+- [탐색·저장·보조 화면] 홈 현황 스트립, 지도·637개 장소 검색, 내 저장 목록 검색 필터(#savedFilterInput), 촬영 사례 92건, 에디토리얼 412건(활성 352건) 표시 확인
+- [대관료·백업] 대관료 개인 갱신 저장·비교 화면 표시·더보기 JSON 백업 내 rentalUpdates / savedMediaItems / favoriteSources / customProjectTemplates 포함 확인
+- [다크모드·모바일] 다크모드 전환 시 대비, 375px 폭 가로 넘침 없음, 하단 탭 및 우측 하단 화살표(↑/←) Safe Area 확인
+
+3. iPhone Safari 접속 방법 (같은 Wi-Fi)
+- Windows PowerShell에서 `ipconfig`로 PC IPv4 주소 확인 후 TCP 63325 포트 인바운드를 허용합니다.
+- iPhone Safari에서 `http://<PC_IPv4>:63325/` 로 접속해 모바일 UI, 다크모드, 저장 목록 검색, 촬영 프로젝트를 확인합니다.
+- [주의] iOS Safari는 localhost가 아닌 LAN HTTP 주소에서 Service Worker 등록을 제한하므로, 오프라인·SW 검증 시 Cloudflare Tunnel(`cloudflared tunnel --url http://127.0.0.1:63325`) 등 HTTPS 주소로 접속하세요.

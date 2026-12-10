@@ -1,0 +1,13 @@
+name = "frame-atlas-data-worker"
+main = "data-worker.js"
+compatibility_date = "2026-12-01"
+
+[[r2_buckets]]
+binding = "FRAME_ATLAS_DATA"
+bucket_name = "frame-atlas-data"
+
+[vars]
+ALLOWED_ORIGIN = "https://casio8000.github.io"
+
+# 선택 사항: 주소 좌표 검색 프록시 사용 시 Secret 등록
+# npx wrangler secret put KAKAO_REST_API_KEY

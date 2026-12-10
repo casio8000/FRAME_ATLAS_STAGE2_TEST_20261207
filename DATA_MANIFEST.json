@@ -1,0 +1,146 @@
+{
+  "app": "FRAME_ATLAS_3",
+  "schemaVersion": 1,
+  "programBuild": "v15.25-adaptive-20261210-integrated",
+  "cacheKey": "fa3-v15-25-adaptive-address-20261210-integrated",
+  "generatedAt": "2026-12-10",
+  "datasetCounts": {
+    "places": 637,
+    "shootCases": 92,
+    "editorialTotal": 412,
+    "editorialActive": 352
+  },
+  "totalDataFiles": 32,
+  "totalDataBytes": 23508875,
+  "totalDataMB": 22.42,
+  "files": {
+    "places-200.js": {
+      "bytes": 1355949,
+      "sha256": "a680a5030a75169c85645bc1cde008ff8e1087530fa01f68db61be8b9a8b86ec"
+    },
+    "places-additions.js": {
+      "bytes": 4655909,
+      "sha256": "4477f50eca104a7a3f5e08acf22b08ebf117ed19805eb834649f2c3389d0edac"
+    },
+    "catalog-evidence-v12.88.js": {
+      "bytes": 42650,
+      "sha256": "b3bc7310a8b5acea9b91982e6f5cf254941d800ad2035d6c9291131a14c9738c"
+    },
+    "assets/actual-shoot-cases.js": {
+      "bytes": 582215,
+      "sha256": "7a455eabe656ca748dcfff334df8715f087c5307097891c37dac36c2dea69fe7"
+    },
+    "assets/catalog-provenance-v12.96.json": {
+      "bytes": 362136,
+      "sha256": "aaca8c16e30dbf4c04b8f57bc0303eaa9644ba71353c729cb930638407c97441"
+    },
+    "assets/editorial-reference-library.js": {
+      "bytes": 2543436,
+      "sha256": "02b4c9691c1a9ee2dc4c326b63aa9bd0945f38b8a893480a2976a70e9931c80d"
+    },
+    "assets/editorial-reference-master.json": {
+      "bytes": 3514829,
+      "sha256": "9b8724a087330043915abc001a42d0a0467cabef334b31f96314d45b3a95ec83"
+    },
+    "assets/editorial-reference-meta.js": {
+      "bytes": 102748,
+      "sha256": "65762fbe4350421a0f7af758496aa03c9e8bae14c103d68cc6d84d84562050df"
+    },
+    "assets/editorial-reference-runtime-v14.20-r01.json": {
+      "bytes": 2531935,
+      "sha256": "5c8acfe177302aaf7e121cbdb298980d82f9b3ba844bd59d2c5e1c69302b5d9e"
+    },
+    "assets/image-asset-local-index.js": {
+      "bytes": 2851,
+      "sha256": "a05d8f7bf09bf308a9b542f3bd948bab8d64b3716962d9278de2b4bf0d8dfd78"
+    },
+    "assets/image-asset-registry.js": {
+      "bytes": 1923813,
+      "sha256": "7b6240bc39691b4efda1ea339f30db851e371636d13d0bf854aed366ee5eb1eb"
+    },
+    "assets/image-asset-registry.json": {
+      "bytes": 2323925,
+      "sha256": "32229344d074ffa4e81c26caa89307baa11345899a8be3d9a7737a347867eec2"
+    },
+    "assets/image-asset-runtime-v15.js": {
+      "bytes": 11213,
+      "sha256": "bf26b1989d80e547a8c0d5590714e78364ed0f8721ff59ae78351645fe35eb66"
+    },
+    "assets/image-library.js": {
+      "bytes": 285712,
+      "sha256": "b5ce4a9da6e58c248460ed12904bbeddd11985d41c37fb588a82813dcf4c01c7"
+    },
+    "assets/location-resolution.R01.js": {
+      "bytes": 136540,
+      "sha256": "b1a22d370a99dc7ff12af295c84156dee094198b292a2eba7d9742f0197d13f7"
+    },
+    "assets/location-resolution.R09.14.7-visual-reference-additions.js": {
+      "bytes": 58946,
+      "sha256": "7a127495aed939e01eabbeb8075091706c8a0018bfcf816eb742c248efa68584"
+    },
+    "assets/location-resolution.R09.14.7-place-image-index.js": {
+      "bytes": 30652,
+      "sha256": "0260c7c2443503688523dd757849e1edb37c968c79a408d68de5980e3d35d22b"
+    },
+    "assets/map-coordinates-637-final.js": {
+      "bytes": 74370,
+      "sha256": "b159abf7b3b856535d09794abd1effc6b9d029a52817306a188d5a6cd0e2f78c"
+    },
+    "assets/photo-cover-overrides-stage21.js": {
+      "bytes": 249146,
+      "sha256": "36a46184e7e0f88d213d56908efea7bf630bfbb4e3c1b57b95997832715d7755"
+    },
+    "assets/photo-cover-overrides-stage22-r08.js": {
+      "bytes": 268218,
+      "sha256": "f0f614124b4085feca5c50ca6f9c676423cc38ef161640b5db7a013ef03fb9f9"
+    },
+    "assets/photo-cover-overrides-stage23-r09-5-verified-additions.js": {
+      "bytes": 2077,
+      "sha256": "2606153b96f44a97b3c8e1dfd0163efd33a45a619293a0ffb00c8a0dd2f5fe9d"
+    },
+    "assets/photo-cover-overrides-stage23-r09-6-review-hold.js": {
+      "bytes": 2664,
+      "sha256": "8693bae316ae6321af98fa3af74f3eb417975b8b357136b3f82a7e99b269a7c8"
+    },
+    "assets/photo-cover-address-assignment-stage23-r09-7.js": {
+      "bytes": 6413,
+      "sha256": "56b57094f80c9550818dba3a3c138a836c6a0204411bdd266eb978524a364145"
+    },
+    "assets/photo-external-fallbacks-r09-14-5.js": {
+      "bytes": 7693,
+      "sha256": "c24156a5f6cea26e21380423d22d35314a04051a0deef6035ac56059b34f331c"
+    },
+    "assets/photo-mood-references-v14.17.js": {
+      "bytes": 811,
+      "sha256": "589db04235fb73914d05570ad701bfb715205693a5a34251132efcf6d4ba3d68"
+    },
+    "assets/place-content-relations.js": {
+      "bytes": 588830,
+      "sha256": "d3d8f1aa0d150a03fffe30f6d2f6f97295430ead27bedf00b547e759535e5020"
+    },
+    "assets/shoot-location-references.js": {
+      "bytes": 449428,
+      "sha256": "4939b55dda392eb592d12eca9e3b091fb175e85292daca748922585f4108bbfd"
+    },
+    "assets/shoot-location-references.json": {
+      "bytes": 481091,
+      "sha256": "21e486848d4becbebe02c1c7e530ac4189d2599a59ff439527cbe4643e45ae6c"
+    },
+    "assets/shoot-location-reference-library.js": {
+      "bytes": 29669,
+      "sha256": "d4861dc90047fa7a3bbe423121fa0f7c90db1b756d201df10c39803583e59cbc"
+    },
+    "assets/images/fallback/fa3-001__c5cd07bbbf.jpg": {
+      "bytes": 482481,
+      "sha256": "71dc23c262f9303dfeb9cfdd8d89f8d52afce2d288e4c165615502e3aabbe651"
+    },
+    "assets/images/fallback/fa3-004__4f529c99f5.jpg": {
+      "bytes": 208839,
+      "sha256": "68c89122220578a28cb09d26535af95fb599b1dc91d9fb80804dcad687d6b600"
+    },
+    "assets/images/fallback/fa3-012__df26a93cae.jpg": {
+      "bytes": 191686,
+      "sha256": "951e5c50a4e7071c3613b6c35b08d01685bc7d2d4487adf8f8a420b816201d96"
+    }
+  }
+}

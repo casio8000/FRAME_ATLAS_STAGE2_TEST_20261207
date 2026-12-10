@@ -1,8 +1,11 @@
 'use strict';
-const V="fa3-v15-16-20261207-integrated-r13";
+const V="fa3-v15-25-adaptive-address-20261210-integrated";
 const SHELL=[
   "./",
   "index.html",
+  "assets/address-coordinate-queue-stage23-r09-6.js",
+  "assets/address-coordinate-overrides-stage23-r09-5.js",
+  "assets/app-shell.css",
   "runtime-audit.js",
   "assets/place-content-relations.js",
   "assets/place-save-bridge.js",
@@ -62,6 +65,7 @@ const SHELL=[
   "assets/place-address-research-stage22-r05.js",
   "assets/place-address-research-stage22-r06.js",
   "assets/place-address-research-stage22-r08.js",
+  "assets/place-address-research-stage22-r09.js",
   "assets/editorial-similarity.js",
   "assets/visual-place-search.css",
   "assets/visual-place-search-engine.js",
@@ -89,7 +93,8 @@ const SHELL=[
   "assets/ui-cleanup-v15.12-r09.css",
   "assets/ui-consistency-v15.13-r10.css",
   "assets/ui-polish-v15.14-r11.css",
-  "assets/ui-arrows-v15.15-r12.css"
+  "assets/ui-arrows-v15.15-r12.css",
+  "assets/rental-personal-refresh-v1.js"
 ];
 const COHORT=new Set(["assets/image-original-archive-g6-r01.js","assets/shootcase-evidence-v14.16.js","assets/location-resolution.R01.js","index.html","runtime-audit.js","v14.25-requested-completion.css","assets/map-coordinates-637-final.js","assets/map-engine-kakao-adapter-r0912.js","assets/address-coordinate-overrides-r0914-1-additions.js","shoot-case-library.html","editorial-reference-gallery.html","assets/place-content-relations.js",
   "assets/place-save-bridge.js","assets/shoot-case-library.js","assets/place-image-selection-r09-14-6.js","assets/place-image-repairs-r09-14-7.js",
@@ -101,7 +106,7 @@ const COHORT=new Set(["assets/image-original-archive-g6-r01.js","assets/shootcas
   "assets/r14-design-system.css",
   "assets/r14-smart-features.js",
   "assets/c13-c14-safe-workflow-v1.js","assets/image-asset-trust-v14.25.js","assets/location-resolution.R09.14.7-visual-reference-additions.js","assets/location-resolution.R09.14.7-place-image-index.js","assets/shoot-location-reference-library.js","assets/actual-shoot-cases.js","assets/shoot-location-references.js","assets/mobile-iphone-optimized-r01.css","assets/mobile-iphone-optimized-r02.css","assets/image-asset-local-index.js","assets/image-asset-runtime-v15.js","assets/home-layout-v15.11-r08.css","assets/ui-cleanup-v15.12-r09.css","assets/ui-consistency-v15.13-r10.css",
-  "assets/ui-polish-v15.14-r11.css","assets/ui-arrows-v15.15-r12.css"]);
+  "assets/ui-polish-v15.14-r11.css","assets/ui-arrows-v15.15-r12.css","assets/visual-place-search.css","assets/visual-place-search-engine.js","assets/visual-place-search.js","assets/rental-personal-refresh-v1.js","assets/data-source-config-v15.js"]);
 const shellUrl=f=>new URL(f,self.registration.scope).href;
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL.map(f=>new Request(shellUrl(f),{cache:'reload'})))));});
 // Do not take control of documents still open under the older release; delete old caches only after full SHELL verification.
@@ -121,6 +126,7 @@ self.addEventListener('activate', e => e.waitUntil((async () => {
     return;
   }
 
+  if (self.clients && typeof self.clients.claim === 'function') { await self.clients.claim().catch(()=>{}); }
   const keys = await caches.keys();
   await Promise.all(
     keys
@@ -130,7 +136,22 @@ self.addEventListener('activate', e => e.waitUntil((async () => {
 })()));
 self.addEventListener('fetch',e=>{
  const u=new URL(e.request.url),scope=new URL(self.registration.scope);
- if(e.request.method!=='GET'||u.origin!==scope.origin||!u.pathname.startsWith(scope.pathname))return;
+ if(/(?:^|\.)(?:visitkorea\.or\.kr|kto\.or\.kr)$/i.test(u.hostname))return;
+ if(e.request.method!=='GET')return;
+ const isRemoteData=(u.origin!==scope.origin&&u.protocol==='https:'&&(/\.workers\.dev$/i.test(u.hostname)||/\.(?:json|js|jpe?g|png|webp)$/i.test(u.pathname)));
+ if(isRemoteData){
+  const isManifest=/\/DATA_MANIFEST\.json$/i.test(u.pathname);
+  e.respondWith((async()=>{
+   const cache=await caches.open(V);
+   if(isManifest){
+    try{const net=await fetch(e.request,{cache:'no-store'});if(net&&net.ok)await cache.put(e.request,net.clone()).catch(()=>{});return net;}catch(_e){const saved=await cache.match(e.request);return saved||Response.error();}
+   }
+   const cached=await cache.match(e.request);
+   try{const net=await fetch(e.request);if(net&&net.ok)await cache.put(e.request,net.clone()).catch(()=>{});return net;}catch(_e){return cached||Response.error();}
+  })());
+  return;
+ }
+ if(u.origin!==scope.origin||!u.pathname.startsWith(scope.pathname))return;
  const file=u.pathname.slice(scope.pathname.length)||'index.html';
  // A migration seed may be deliberately unavailable; leave its existing network-only load path alone.
  if(file==='local-migration/seed-backup.js')return;
@@ -161,3 +182,5 @@ self.addEventListener('fetch',e=>{
   }
  })());
 });
+
+self.addEventListener('message',e=>{if(e&&e.data&&e.data.type==='SKIP_WAITING'&&typeof self.skipWaiting==='function'){self.skipWaiting();}});
