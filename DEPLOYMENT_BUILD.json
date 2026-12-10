@@ -1,84 +1,93 @@
 {
-    "build":  "v15.25-adaptive-20261210-integrated",
-    "cacheKey":  "fa3-v15-25-adaptive-address-20261210-integrated",
-    "status":  "TEST_STAGE_PUBLISHED_PRODUCTION_PENDING",
-    "programBuildId":  "v15.25-adaptive-20261210-integrated",
-    "serviceWorkerCacheKey":  "fa3-v15-25-adaptive-address-20261210-integrated",
-    "version":  "15.25-ADAPTIVE",
-    "buildDate":  "2026-12-09",
-    "releaseName":  "FRAME ATLAS v15.25 ADAPTIVE · Address Precision \u0026 Multi-point Access Refinement",
-    "parentBuild":  "v15.24-final-20261207-637-taxonomy",
-    "baseLineage":  "v15.16-20261207-integrated-r13 (GitHub casio8000/FRAME_ATLAS_STAGE2_TEST_20261207 main @ 87ba8519890c427af8f850df77f259bd8e1efe60)",
-    "releaseNotes":  [
-                         "Rebuilt cleanly from official v15.24 FINAL baseline with unified v15.25-adaptive-20261208 build ID \u0026 cache key.",
-                         "Replaced 62-node bulk chip wall on initial screen with Adaptive Search Board (High Relevance / Needs Review / Insufficient Data).",
-                         "Added Multi-Image Common vs Per-Image vs Conflicting feature separation and focus switching.",
-                         "Unified resultCard image resolution with main place cards (__faAppBridge.resolvePlaceImages + image-library.js).",
-                         "Linked 16 verified actual shoot photo cases (total 48/92 with actualShootImageAssets) reusing existing Asset IDs.",
-                         "Added R09 address research overlay, synchronized researched addresses/status/source evidence into the 637-place catalog, and surfaced distinct multipoint access records in place details.",
-                         "Corrected AYU Space official road/lot address; added Mureung Byeolyucheonji and VA Studio Hanam separate access addresses.",
-                         "Unresolved, restricted and private places remain explicitly unpinned; area/facility references are not represented as verified filming entrances.",
-                         "Follow-up r03 (2026-12-09): Fixed detail workflow toggleComparePlace -\u003e toggleCompare, unified visual-place-search SW cache paths, hardened fallback rental save handler, unified Korean local calendar date calculations, and separated live GitHub Pages vs pending device validation metadata.",
-                         "Follow-up r04 (2026-12-09): Added state.rentalUpdates to JSON backup/snapshot/restore, surfaced personal rental updates in compareFieldValue, removed query string from editorial-reference-gallery.html, added delegated detail workflow actions, compare scouting print/PDF view, and 1-tap rental reconfirm/copy tools.",
-                         "Follow-up r05 candidate (2026-12-09): Fixed locationReference save/unsave in place-save-bridge.js, removed 24-item storage truncation while keeping home display limit, included frameAtlas3SavedMediaItems_v1 and frameAtlas3FavoriteSources_v1 in JSON backup/snapshot/restore with rollback, synced editorial gallery count (412 total / 352 active), added non-destructive rental history backup threshold notice, and updated DEVICE_TEST_GUIDE.txt \u0026 INSTALL_AND_VERIFY.ps1.",
-                         "Follow-up r06 (2026-12-09): Added project budget \u0026 scouting brief print/PDF (unit-separated subtotals, inquiry separation, personal rentalUpdates priority), added home rental needs-recheck filter using shared 30/60/90-day local date logic, deduplicated 50-item rental history toast per session, and extended INSTALL_AND_VERIFY.ps1 with Node.js syntax/HTML/SW/manifest verification.",
-                         "Follow-up r07 (2026-12-09): Persisted rental history 50/100/150+ warning threshold in state.rentalUpdates[placeId].historyWarnedCount, fixed mobile More 2-column grid with full-width audit card, added mobile Field Quick Log bottom sheet (single-transaction save + full rollback across notes/rentalUpdates/fieldChecks/edits), and connected C-12 shootingPermission/parking/productionNotes filters without estimating unknown data.",
-                         "Follow-up r09 (2026-12-09): Fixed fieldChecks permission/parking semantic classification, optimized iPhone detail first-screen hero height (265px), consolidated duplicate detail actions, added 2-second scouting summary bar, added mobile compareTray collapse pill \u0026 keyboard-safe #faFloat hiding, added 1-tap active filter reset button, and aligned detail panel numbering.",
-                         "R4 P0 Integrated Fix (2026-12-09): Fixed ShootCase undefined esc() crash (92/92 cards), expanded main Saved view \u0026 detail save buttons for Place/Editorial/ShootCase with persistent storage \u0026 backup, added dedicated Editorial Detail View (?record=\u003cid\u003e) with per-card 상세보기 button \u0026 list-state restore, made Editorial linked places clickable to Place Detail, and added ?place=\u003cid\u003e fallback handling.",
-                         "Stage24-A Post-R4-P0 Integrated Fix (2026-12-09): Unified build ID \u0026 SW cache key across main/subpages/manifest, added Saved-\u003eProject reference linking (Editorial/ShootCase separated from candidateIds) with memos, added Saved card original source links, integrated Place rental recheck badges in Saved \u0026 Projects, added More-\u003eBuild \u0026 Update Check UX with backup precheck, and preserved ShootCase rendering when count \u003e 92 with unique IDs.",
-                         "Step 1 Personal Data Protection (2026-12-09): Added Safe Update Gate (removed forced install skipWaiting, auto-snapshot to IndexedDB on reg.waiting, dirty-form guard, non-blocking update banner), iPhone Web Share API 1-tap JSON backup, and change-count-based backup nudge (changesSinceBackup \u003e= 5).",
-                         "Step 2 GitHub+Cloudflare Data Separation (2026-12-09): Added DATA_MANIFEST.json (32 data files / 22.42 MB), assets/data-source-config-v15.js dual-mode remote+fallback loader, cloudflare/data-worker.js + wrangler.toml + upload-data-to-r2.ps1 + DEPLOY_CLOUDFLARE_DATA.md, SW remote data caching, and More Admin Cloudflare Data Worker settings.",
-                         "More Menu Reorganization (2026-12-09): Reorganized More menu into 7 General User cards and 6 Admin cards, added deduplicated shoot-project rental-recheck badge, read-only storage \u0026 cache info, and consolidated Admin tools (#qualityAuditPanel, #geoPanel, #imageStoragePanel, #faRuntimeAuditPanel, #faStorageCachePanel, #faVersionDataPanel) while preserving all catalog/shootCase/editorial data and personal backups.",
-                         "Admin \u0026 Quality Audit Integration (2026-12-10): Connected async exportBackup(onDone) to showBackupGate, enforced Fail-Closed __faAdminGuard across all admin write paths, refactored faAuditWorkbench computeCatalogPatch (pure) + #faAuditClear protection + async protectBeforeMutation re-verification + 4-state audit log reliability, unified APP_BUILD_VERSION export names, linked map-coordinates-637-final.js \u0026 photo rights into unified quality audit, fixed 22 editorial structural errors \u0026 synced 354 static gallery cards, and clarified P2 address/storage/Cloudflare states.",
-                         "QA Follow-up r2 (2026-12-10): Fixed #cleanPanel [data-rs] trash restore handler (restoreDeletedPlace) with Fail-Closed __faAdminGuard entry/re-check, confirm cancel audit, saveState() + localStorage readback verification with rollback, 4-state audit logging, and split audit-failure notice."
-                     ],
-    "deploymentState":  {
-                            "liveSiteUrl":  "https://casio8000.github.io/FRAME_ATLAS_STAGE2_TEST_20261207/",
-                            "liveRepository":  "casio8000/FRAME_ATLAS_STAGE2_TEST_20261207",
-                            "liveBranch":  "main",
-                            "liveSitePublished":  true,
-                            "localFollowupPackagePublished":  false,
-                            "liveVsLocalStatus":  "STAGE2_TEST_SITE_PUBLISHED_PRODUCTION_NOT_DEPLOYED",
-                            "githubInspectionNote":  "오프라인/정책 제한 환경으로 GitHub main 커밋 이력 및 공개 사이트 전체 ZIP 파일 단위 일치는 직접 대조하지 못했으며, 이번 정합성 수정분은 외부 배포 금지 지시에 따라 GitHub에 푸시되지 않았습니다.\nStage2 테스트 사이트 1차 게시 성공: commit fb6a5b8475746350fe9a93dd5f6228e5eb96b39d, Pages run #15, 완료 2026-12-10T21:11:12+09:00. 정식 운영 사이트는 미배포.",
-                            "deviceValidationStatus":  {
-                                                           "pcEdge":  "PENDING",
-                                                           "iphoneSafari":  "PENDING"
-                                                       },
-                            "priorLiveSiteUserReportedChecks":  {
-                                                                    "pcEdge":  "USER_REPORTED_ON_PRIOR_LIVE_BUILD (사용자 보고 기반; 본 작업에서 수정된 최신 로컬 통합 패키지에 대한 직접 테스트 아님)",
-                                                                    "iphoneSafari":  "PENDING"
-                                                                },
-                            "testSiteDeployment":  {
-                                                       "published":  true,
-                                                       "url":  "https://casio8000.github.io/FRAME_ATLAS_STAGE2_TEST_20261207/",
-                                                       "repository":  "casio8000/FRAME_ATLAS_STAGE2_TEST_20261207",
-                                                       "branch":  "main",
-                                                       "commitSha":  "fb6a5b8475746350fe9a93dd5f6228e5eb96b39d",
-                                                       "pagesRunNumber":  15,
-                                                       "deployedAt":  "2026-12-10T21:11:12+09:00"
-                                                   },
-                            "productionDeployment":  {
-                                                         "published":  false,
-                                                         "status":  "NOT_DEPLOYED"
-                                                     },
-                            "localR2PackageBaseline":  {
-                                                           "packageName":  "FRAME_ATLAS_v15.25_INTEGRATED_ADMIN_QUALITY_FIXED_20261210_r2.zip",
-                                                           "builtAt":  "2026-12-10T16:15:00+09:00",
-                                                           "sizeBytes":  5463540,
-                                                           "sha256":  "9cac698931ff0890859f953d5c53eb13a95fd16c83689876ba41801daead2c6a"
-                                                       },
-                            "statusHistory":  [
-                                                  {
-                                                      "status":  "TEST_STAGE_PUBLISHED_PRODUCTION_PENDING",
-                                                      "recordedAt":  "2026-12-10T21:19:15+09:00",
-                                                      "contentCommitSha":  "fb6a5b8475746350fe9a93dd5f6228e5eb96b39d",
-                                                      "pagesRunNumber":  15,
-                                                      "deployedAt":  "2026-12-10T21:11:12+09:00"
-                                                  }
-                                              ]
-                        },
-    "builtAt":  "2026-12-10T16:15:00+09:00",
-    "stage":  "stage24b-shoot-projects-verified-r2",
-    "updatedAt":  "2026-12-10",
-    "notes":  "관리자 권한·백업 게이트·감사로그 보호체계 통합 + QA 잔여 결함(#cleanPanel [data-rs] 휴지통 복원 Fail-Closed 권한 검사·저장/재읽기 검증·롤백·4종 감사로그) 수정 및 10개 필수 테스트·회귀 검증 완료 (GitHub 미배포)."
+  "build": "v15.25-adaptive-20261210-integrated",
+  "cacheKey": "fa3-v15-25-adaptive-address-20261210-integrated",
+  "status": "TEST_STAGE_PUBLISHED_PRODUCTION_PENDING",
+  "programBuildId": "v15.25-adaptive-20261210-integrated",
+  "serviceWorkerCacheKey": "fa3-v15-25-adaptive-address-20261210-integrated",
+  "version": "15.25-ADAPTIVE",
+  "buildDate": "2026-12-09",
+  "releaseName": "FRAME ATLAS v15.25 ADAPTIVE · Address Precision & Multi-point Access Refinement",
+  "parentBuild": "v15.24-final-20261207-637-taxonomy",
+  "baseLineage": "v15.16-20261207-integrated-r13 (GitHub casio8000/FRAME_ATLAS_STAGE2_TEST_20261207 main @ 87ba8519890c427af8f850df77f259bd8e1efe60)",
+  "releaseNotes": [
+    "Rebuilt cleanly from official v15.24 FINAL baseline with unified v15.25-adaptive-20261208 build ID & cache key.",
+    "Replaced 62-node bulk chip wall on initial screen with Adaptive Search Board (High Relevance / Needs Review / Insufficient Data).",
+    "Added Multi-Image Common vs Per-Image vs Conflicting feature separation and focus switching.",
+    "Unified resultCard image resolution with main place cards (__faAppBridge.resolvePlaceImages + image-library.js).",
+    "Linked 16 verified actual shoot photo cases (total 48/92 with actualShootImageAssets) reusing existing Asset IDs.",
+    "Added R09 address research overlay, synchronized researched addresses/status/source evidence into the 637-place catalog, and surfaced distinct multipoint access records in place details.",
+    "Corrected AYU Space official road/lot address; added Mureung Byeolyucheonji and VA Studio Hanam separate access addresses.",
+    "Unresolved, restricted and private places remain explicitly unpinned; area/facility references are not represented as verified filming entrances.",
+    "Follow-up r03 (2026-12-09): Fixed detail workflow toggleComparePlace -> toggleCompare, unified visual-place-search SW cache paths, hardened fallback rental save handler, unified Korean local calendar date calculations, and separated live GitHub Pages vs pending device validation metadata.",
+    "Follow-up r04 (2026-12-09): Added state.rentalUpdates to JSON backup/snapshot/restore, surfaced personal rental updates in compareFieldValue, removed query string from editorial-reference-gallery.html, added delegated detail workflow actions, compare scouting print/PDF view, and 1-tap rental reconfirm/copy tools.",
+    "Follow-up r05 candidate (2026-12-09): Fixed locationReference save/unsave in place-save-bridge.js, removed 24-item storage truncation while keeping home display limit, included frameAtlas3SavedMediaItems_v1 and frameAtlas3FavoriteSources_v1 in JSON backup/snapshot/restore with rollback, synced editorial gallery count (412 total / 352 active), added non-destructive rental history backup threshold notice, and updated DEVICE_TEST_GUIDE.txt & INSTALL_AND_VERIFY.ps1.",
+    "Follow-up r06 (2026-12-09): Added project budget & scouting brief print/PDF (unit-separated subtotals, inquiry separation, personal rentalUpdates priority), added home rental needs-recheck filter using shared 30/60/90-day local date logic, deduplicated 50-item rental history toast per session, and extended INSTALL_AND_VERIFY.ps1 with Node.js syntax/HTML/SW/manifest verification.",
+    "Follow-up r07 (2026-12-09): Persisted rental history 50/100/150+ warning threshold in state.rentalUpdates[placeId].historyWarnedCount, fixed mobile More 2-column grid with full-width audit card, added mobile Field Quick Log bottom sheet (single-transaction save + full rollback across notes/rentalUpdates/fieldChecks/edits), and connected C-12 shootingPermission/parking/productionNotes filters without estimating unknown data.",
+    "Follow-up r09 (2026-12-09): Fixed fieldChecks permission/parking semantic classification, optimized iPhone detail first-screen hero height (265px), consolidated duplicate detail actions, added 2-second scouting summary bar, added mobile compareTray collapse pill & keyboard-safe #faFloat hiding, added 1-tap active filter reset button, and aligned detail panel numbering.",
+    "R4 P0 Integrated Fix (2026-12-09): Fixed ShootCase undefined esc() crash (92/92 cards), expanded main Saved view & detail save buttons for Place/Editorial/ShootCase with persistent storage & backup, added dedicated Editorial Detail View (?record=<id>) with per-card 상세보기 button & list-state restore, made Editorial linked places clickable to Place Detail, and added ?place=<id> fallback handling.",
+    "Stage24-A Post-R4-P0 Integrated Fix (2026-12-09): Unified build ID & SW cache key across main/subpages/manifest, added Saved->Project reference linking (Editorial/ShootCase separated from candidateIds) with memos, added Saved card original source links, integrated Place rental recheck badges in Saved & Projects, added More->Build & Update Check UX with backup precheck, and preserved ShootCase rendering when count > 92 with unique IDs.",
+    "Step 1 Personal Data Protection (2026-12-09): Added Safe Update Gate (removed forced install skipWaiting, auto-snapshot to IndexedDB on reg.waiting, dirty-form guard, non-blocking update banner), iPhone Web Share API 1-tap JSON backup, and change-count-based backup nudge (changesSinceBackup >= 5).",
+    "Step 2 GitHub+Cloudflare Data Separation (2026-12-09): Added DATA_MANIFEST.json (32 data files / 22.42 MB), assets/data-source-config-v15.js dual-mode remote+fallback loader, cloudflare/data-worker.js + wrangler.toml + upload-data-to-r2.ps1 + DEPLOY_CLOUDFLARE_DATA.md, SW remote data caching, and More Admin Cloudflare Data Worker settings.",
+    "More Menu Reorganization (2026-12-09): Reorganized More menu into 7 General User cards and 6 Admin cards, added deduplicated shoot-project rental-recheck badge, read-only storage & cache info, and consolidated Admin tools (#qualityAuditPanel, #geoPanel, #imageStoragePanel, #faRuntimeAuditPanel, #faStorageCachePanel, #faVersionDataPanel) while preserving all catalog/shootCase/editorial data and personal backups.",
+    "Admin & Quality Audit Integration (2026-12-10): Connected async exportBackup(onDone) to showBackupGate, enforced Fail-Closed __faAdminGuard across all admin write paths, refactored faAuditWorkbench computeCatalogPatch (pure) + #faAuditClear protection + async protectBeforeMutation re-verification + 4-state audit log reliability, unified APP_BUILD_VERSION export names, linked map-coordinates-637-final.js & photo rights into unified quality audit, fixed 22 editorial structural errors & synced 354 static gallery cards, and clarified P2 address/storage/Cloudflare states.",
+    "QA Follow-up r2 (2026-12-10): Fixed #cleanPanel [data-rs] trash restore handler (restoreDeletedPlace) with Fail-Closed __faAdminGuard entry/re-check, confirm cancel audit, saveState() + localStorage readback verification with rollback, 4-state audit logging, and split audit-failure notice."
+  ],
+  "deploymentState": {
+    "liveSiteUrl": "https://casio8000.github.io/FRAME_ATLAS_STAGE2_TEST_20261207/",
+    "liveRepository": "casio8000/FRAME_ATLAS_STAGE2_TEST_20261207",
+    "liveBranch": "main",
+    "liveSitePublished": true,
+    "localFollowupPackagePublished": false,
+    "liveVsLocalStatus": "STAGE2_TEST_SITE_PUBLISHED_PRODUCTION_NOT_DEPLOYED",
+    "githubInspectionNote": "Stage2 테스트 사이트(casio8000/FRAME_ATLAS_STAGE2_TEST_20261207, main) 1차 갤러리 수정 커밋 fb6a5b8475746350fe9a93dd5f6228e5eb96b39d (Pages #15 성공, 2026-12-10T21:11:12+09:00) 및 2차 메타데이터·매니페스트 커밋 fb6980ff09f53e2b0f133eeaec48915aea248d0c (Pages #16 성공, 2026-12-10T21:24:14+09:00)로 Stage2 테스트 사이트 게시 완료. 정식 운영 사이트 미배포. PC Edge 및 iPhone Safari 실기기 검증 미완료.",
+    "deviceValidationStatus": {
+      "pcEdge": "PENDING",
+      "iphoneSafari": "PENDING"
+    },
+    "priorLiveSiteUserReportedChecks": {
+      "pcEdge": "USER_REPORTED_ON_PRIOR_LIVE_BUILD (사용자 보고 기반; 본 작업에서 수정된 최신 로컬 통합 패키지에 대한 직접 테스트 아님)",
+      "iphoneSafari": "PENDING"
+    },
+    "testSiteDeployment": {
+      "published": true,
+      "url": "https://casio8000.github.io/FRAME_ATLAS_STAGE2_TEST_20261207/",
+      "repository": "casio8000/FRAME_ATLAS_STAGE2_TEST_20261207",
+      "branch": "main",
+      "commitSha": "fb6a5b8475746350fe9a93dd5f6228e5eb96b39d",
+      "pagesRunNumber": 15,
+      "deployedAt": "2026-12-10T21:11:12+09:00"
+    },
+    "productionDeployment": {
+      "published": false,
+      "status": "NOT_DEPLOYED"
+    },
+    "localR2PackageBaseline": {
+      "packageName": "FRAME_ATLAS_v15.25_INTEGRATED_ADMIN_QUALITY_FIXED_20261210_r2.zip",
+      "builtAt": "2026-12-10T16:15:00+09:00",
+      "sizeBytes": 5463540,
+      "sha256": "9cac698931ff0890859f953d5c53eb13a95fd16c83689876ba41801daead2c6a"
+    },
+    "statusHistory": [
+      {
+        "status": "TEST_STAGE_PUBLISHED_PRODUCTION_PENDING",
+        "recordedAt": "2026-12-10T21:19:15+09:00",
+        "contentCommitSha": "fb6a5b8475746350fe9a93dd5f6228e5eb96b39d",
+        "pagesRunNumber": 15,
+        "deployedAt": "2026-12-10T21:11:12+09:00"
+      },
+      {
+        "status": "TEST_STAGE_PUBLISHED_PRODUCTION_PENDING",
+        "recordedAt": "2026-12-10T21:28:00+09:00",
+        "metadataCommitSha": "fb6980ff09f53e2b0f133eeaec48915aea248d0c",
+        "pagesRunNumber": 16,
+        "deployedAt": "2026-12-10T21:24:14+09:00",
+        "note": "2차 메타데이터·매니페스트 게시 완료 확인 (잔여 문구 정정 전 기준)"
+      }
+    ]
+  },
+  "builtAt": "2026-12-10T16:15:00+09:00",
+  "stage": "stage24b-shoot-projects-verified-r2",
+  "updatedAt": "2026-12-10",
+  "notes": "관리자 권한·백업 게이트·감사로그 보호체계 통합 + QA 잔여 결함(#cleanPanel [data-rs] 휴지통 복원 Fail-Closed 권한 검사·저장/재읽기 검증·롤백·4종 감사로그) 수정 및 10개 필수 테스트·회귀 검증 완료 · Stage2 테스트 사이트: 게시 완료 / 정식 운영 사이트: 미배포 / PC Edge·iPhone Safari: 실기기 확인 대기.",
+  "metadataUpdatedAt": "2026-12-10T21:28:00+09:00"
 }
