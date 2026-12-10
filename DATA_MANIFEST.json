@@ -8,11 +8,15 @@
     "places": 637,
     "shootCases": 92,
     "editorialTotal": 412,
-    "editorialActive": 352
+    "editorialRecordStatusActive": 358,
+    "editorialIsActiveCardTrue": 357,
+    "editorialActive": 354,
+    "editorialArchivedOrExcluded": 58,
+    "editorialStaticPreviewCards": 352
   },
   "totalDataFiles": 32,
-  "totalDataBytes": 23508875,
-  "totalDataMB": 22.42,
+  "totalDataBytes": 23805858,
+  "totalDataMB": 22.7,
   "files": {
     "places-200.js": {
       "bytes": 1355949,
@@ -35,16 +39,16 @@
       "sha256": "aaca8c16e30dbf4c04b8f57bc0303eaa9644ba71353c729cb930638407c97441"
     },
     "assets/editorial-reference-library.js": {
-      "bytes": 2543436,
-      "sha256": "02b4c9691c1a9ee2dc4c326b63aa9bd0945f38b8a893480a2976a70e9931c80d"
+      "bytes": 2691914,
+      "sha256": "2202323121f6075b04d4b2e18f86cbfdc105e817f24627134ce2db51887827f2"
     },
     "assets/editorial-reference-master.json": {
       "bytes": 3514829,
       "sha256": "9b8724a087330043915abc001a42d0a0467cabef334b31f96314d45b3a95ec83"
     },
     "assets/editorial-reference-meta.js": {
-      "bytes": 102748,
-      "sha256": "65762fbe4350421a0f7af758496aa03c9e8bae14c103d68cc6d84d84562050df"
+      "bytes": 251253,
+      "sha256": "a1559313aefce47c5ad092cbe83f23adf9bbbde6f4511bca9c6d4e818ac1cc27"
     },
     "assets/editorial-reference-runtime-v14.20-r01.json": {
       "bytes": 2531935,

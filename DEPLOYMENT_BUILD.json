@@ -33,15 +33,22 @@
   "deploymentState": {
     "liveSiteUrl": "https://casio8000.github.io/FRAME_ATLAS_STAGE2_TEST_20261207/",
     "liveRepository": "casio8000/FRAME_ATLAS_STAGE2_TEST_20261207",
+    "liveBranch": "main",
     "liveSitePublished": false,
     "localFollowupPackagePublished": false,
+    "liveVsLocalStatus": "PRIOR_LIVE_SITE_EXISTS_BUT_UPDATED_LOCAL_INTEGRATED_PACKAGE_NOT_PUSHED",
+    "githubInspectionNote": "오프라인/정책 제한 환경으로 GitHub main 커밋 이력 및 공개 사이트 전체 ZIP 파일 단위 일치는 직접 대조하지 못했으며, 이번 정합성 수정분은 외부 배포 금지 지시에 따라 GitHub에 푸시되지 않았습니다.",
     "deviceValidationStatus": {
       "pcEdge": "PENDING",
       "iphoneSafari": "PENDING"
+    },
+    "priorLiveSiteUserReportedChecks": {
+      "pcEdge": "USER_REPORTED_ON_PRIOR_LIVE_BUILD (사용자 보고 기반; 본 작업에서 수정된 최신 로컬 통합 패키지에 대한 직접 테스트 아님)",
+      "iphoneSafari": "PENDING"
     }
   },
-  "builtAt": "2026-12-10T08:50:00+09:00",
+  "builtAt": "2026-12-10T12:45:00+09:00",
   "stage": "stage24b-shoot-projects-verified-r2",
   "updatedAt": "2026-12-10",
-  "notes": "Stage24-B 촬영 프로젝트(자동 임시저장·초안 복구·모바일 빠른 진입·맞춤 템플릿 백업) + Stage24-A 더보기 7+6 재구성 + 전체 앱 통합 안정화(내 저장 목록 검색 필터, 홈 현황 스트립 다크모드/모바일 대응, 깨진 #personalDataPanel 링크 수정, 보조 페이지 빌드·캐시 정합성 동기화)"
+  "notes": "정합성 수정 반영: index.html 메타태그/인라인 safety.js/runtime-audit.js 빌드·캐시 키 통일, DEPLOYMENT_BUILD.json 배포 상태 및 사용자 보고 검증 구분 기록, 에디토리얼 수치(전체 412 / 상태 활성 358 / 동적 노출 354 / 비노출 58 / 정적 미리보기 352) 정합성 정비."
 }
