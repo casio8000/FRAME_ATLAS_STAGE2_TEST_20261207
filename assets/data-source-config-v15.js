@@ -68,6 +68,7 @@
       return { ok: false, reason: '브라우저 저장소에 데이터 서버 주소를 저장하지 못했습니다.' };
     }
     currentBaseUrl = checked.value;
+    saveTestState(null);
     syncGlobalBase(currentBaseUrl);
     return { ok: true, baseUrl: currentBaseUrl, mode: 'cloudflare-split' };
   }
@@ -79,6 +80,7 @@
       return { ok: false, reason: '저장된 데이터 서버 주소를 초기화하지 못했습니다.' };
     }
     currentBaseUrl = '';
+    saveTestState(null);
     syncGlobalBase('');
     return { ok: true, baseUrl: '', mode: 'github-local-integrated' };
   }
@@ -90,11 +92,63 @@
     return currentBaseUrl + '/' + clean;
   }
 
+  var TEST_STATE_KEY = 'fa3CloudflareLastTest_v15';
+  function readTestState() {
+    try {
+      var raw = root.localStorage ? root.localStorage.getItem(TEST_STATE_KEY) : '';
+      return raw ? JSON.parse(raw) : null;
+    } catch (_e) { return null; }
+  }
+  function saveTestState(st) {
+    try {
+      if (root.localStorage) {
+        if (!st) root.localStorage.removeItem(TEST_STATE_KEY);
+        else root.localStorage.setItem(TEST_STATE_KEY, JSON.stringify(st));
+      }
+    } catch (_e) {}
+  }
   function getModeSummary() {
+    if (!currentBaseUrl) {
+      return {
+        mode: 'github-local-integrated',
+        stateCode: 'url-unset',
+        label: 'URL 미설정 · GitHub / 로컬 통합 모드',
+        baseUrl: ''
+      };
+    }
+    var st = readTestState();
+    if (!st || st.baseUrl !== currentBaseUrl) {
+      return {
+        mode: 'cloudflare-configured-untested',
+        stateCode: 'url-saved-untested',
+        label: 'URL 저장됨 · 연결 테스트 미실행',
+        baseUrl: currentBaseUrl
+      };
+    }
+    if (st.ok === false) {
+      return {
+        mode: 'cloudflare-test-failed',
+        stateCode: 'test-failed',
+        label: '연결 테스트 실패 (' + (st.message || '오류') + ')',
+        baseUrl: currentBaseUrl,
+        testedAt: st.at || ''
+      };
+    }
+    if (st.splitVerified) {
+      return {
+        mode: 'cloudflare-split-verified',
+        stateCode: 'split-verified',
+        label: '실제 데이터 분리 운영 확인됨',
+        baseUrl: currentBaseUrl,
+        testedAt: st.at || ''
+      };
+    }
     return {
-      mode: currentBaseUrl ? 'cloudflare-split' : 'github-local-integrated',
-      label: currentBaseUrl ? 'Cloudflare 데이터 분리 모드' : 'GitHub / 로컬 통합 모드',
-      baseUrl: currentBaseUrl
+      mode: 'cloudflare-response-ok',
+      stateCode: 'response-ok',
+      label: '실제 응답 확인됨 (분리 운영 전환 전)',
+      baseUrl: currentBaseUrl,
+      testedAt: st.at || ''
     };
   }
 
@@ -109,6 +163,7 @@
     try {
       var res = await fetch(manifestUrl, { cache: 'no-store', signal: ac ? ac.signal : undefined });
       if (!res.ok) {
+        if (targetBase && targetBase === currentBaseUrl) saveTestState({ ok: false, baseUrl: targetBase, at: new Date().toISOString(), message: 'HTTP ' + res.status });
         return {
           ok: false,
           status: res.status,
@@ -126,6 +181,7 @@
           message: 'DATA_MANIFEST.json 형식 또는 핵심 수량(637장소/92사례)이 일치하지 않습니다.'
         };
       }
+      if (targetBase && targetBase === currentBaseUrl) saveTestState({ ok: true, splitVerified: true, baseUrl: targetBase, at: new Date().toISOString() });
       return {
         ok: true,
         url: manifestUrl,

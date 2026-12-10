@@ -51426,7 +51426,7 @@
         "previewLabel": "발행처 원문 · 더 많은 사진 보기",
         "searchTitle": "Generation Next at the Dongdaemun Design Plaza (DDP)",
         "usageNote": "원문에 명시된 장소 또는 행사 범위 안에서만 연결합니다. 촬영 허가는 별도 확인.",
-        "primarySubcategoryId": "",
+        "primarySubcategoryId": "tax-sub-a01-01",
         "primaryMajorCategoryId": "",
         "secondarySubcategoryIds": [],
         "taxonomyStatus": "v13.30-conservative-top-category-map",
@@ -51495,7 +51495,8 @@
           "fa3-003"
         ],
         "integrationRelease": "v14.02",
-        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01"
+        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01",
+        "primaryCategoryId": "tax-major-a01"
       },
       {
         "title": "Fashion Editorial Photography in Seoul: Beyond the Walls",
@@ -51535,7 +51536,7 @@
         "previewLabel": "발행처 원문 · 더 많은 사진 보기",
         "searchTitle": "Fashion Editorial Photography in Seoul: Beyond the Walls",
         "usageNote": "원문에 명시된 장소 또는 행사 범위 안에서만 연결합니다. 촬영 허가는 별도 확인.",
-        "primarySubcategoryId": "",
+        "primarySubcategoryId": "tax-sub-a05-02",
         "primaryMajorCategoryId": "",
         "secondarySubcategoryIds": [],
         "taxonomyStatus": "v13.30-conservative-top-category-map",
@@ -51668,7 +51669,8 @@
           "서대문형무소역사관"
         ],
         "integrationRelease": "v14.02",
-        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01"
+        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01",
+        "primaryCategoryId": "tax-major-a05"
       },
       {
         "title": "Between Us — PAP Magazine",
@@ -51701,7 +51703,7 @@
         "previewLabel": "발행처 원문 · 더 많은 사진 보기",
         "searchTitle": "Between Us — PAP Magazine",
         "usageNote": "공간·빛·스타일링 참고용이며 실제 촬영 장소가 FRAME ATLAS 내 특정 장소로 확인되었다는 뜻은 아닙니다.",
-        "primarySubcategoryId": "",
+        "primarySubcategoryId": "tax-sub-a03-04",
         "primaryMajorCategoryId": "",
         "secondarySubcategoryIds": [],
         "taxonomyStatus": "v13.30-conservative-top-category-map",
@@ -51765,7 +51767,8 @@
         "appRelease": "v13.35",
         "sourceDataRelease": "v13.35",
         "integrationRelease": "v14.02",
-        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01"
+        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01",
+        "primaryCategoryId": "tax-major-a03"
       },
       {
         "title": "Second Form — PAP Magazine",
@@ -51798,7 +51801,7 @@
         "previewLabel": "발행처 원문 · 더 많은 사진 보기",
         "searchTitle": "Second Form — PAP Magazine",
         "usageNote": "공간·빛·스타일링 참고용이며 실제 촬영 장소가 FRAME ATLAS 내 특정 장소로 확인되었다는 뜻은 아닙니다.",
-        "primarySubcategoryId": "",
+        "primarySubcategoryId": "tax-sub-a11-03",
         "primaryMajorCategoryId": "",
         "secondarySubcategoryIds": [],
         "taxonomyStatus": "v13.30-conservative-top-category-map",
@@ -51862,7 +51865,8 @@
         "appRelease": "v13.35",
         "sourceDataRelease": "v13.35",
         "integrationRelease": "v14.02",
-        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01"
+        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01",
+        "primaryCategoryId": "tax-major-a11"
       },
       {
         "title": "How a Pioneering Garden Designer Inspired Vogue’s Fall Fashion Fantasy",
@@ -51994,7 +51998,7 @@
         "previewLabel": "발행처 원문 · 더 많은 사진 보기",
         "searchTitle": "Sportmax SS26 Campaign",
         "usageNote": "공간·빛·스타일링 참고용이며 실제 촬영 장소가 FRAME ATLAS 내 특정 장소로 확인되었다는 뜻은 아닙니다.",
-        "primarySubcategoryId": "",
+        "primarySubcategoryId": "tax-sub-a02-01",
         "primaryMajorCategoryId": "",
         "secondarySubcategoryIds": [],
         "taxonomyStatus": "v13.30-conservative-top-category-map",
@@ -52058,7 +52062,8 @@
         "appRelease": "v13.35",
         "sourceDataRelease": "v13.35",
         "integrationRelease": "v14.02",
-        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01"
+        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01",
+        "primaryCategoryId": "tax-major-a02"
       },
       {
         "title": "Mariacarla Boscono — Vogue Italia May 2026 cover story",
@@ -52091,7 +52096,7 @@
         "previewLabel": "발행처 원문 · 더 많은 사진 보기",
         "searchTitle": "Mariacarla Boscono — Vogue Italia May 2026 cover story",
         "usageNote": "공간·빛·스타일링 참고용이며 실제 촬영 장소가 FRAME ATLAS 내 특정 장소로 확인되었다는 뜻은 아닙니다.",
-        "primarySubcategoryId": "",
+        "primarySubcategoryId": "tax-sub-a08-03",
         "primaryMajorCategoryId": "",
         "secondarySubcategoryIds": [],
         "taxonomyStatus": "v13.30-conservative-top-category-map",
@@ -52155,7 +52160,8 @@
         "appRelease": "v13.35",
         "sourceDataRelease": "v13.35",
         "integrationRelease": "v14.02",
-        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01"
+        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01",
+        "primaryCategoryId": "tax-major-a08"
       },
       {
         "title": "ETRO Flux SS26 Campaign feature",
@@ -52188,7 +52194,7 @@
         "previewLabel": "발행처 원문 · 더 많은 사진 보기",
         "searchTitle": "ETRO Flux SS26 Campaign feature",
         "usageNote": "공간·빛·스타일링 참고용이며 실제 촬영 장소가 FRAME ATLAS 내 특정 장소로 확인되었다는 뜻은 아닙니다.",
-        "primarySubcategoryId": "",
+        "primarySubcategoryId": "tax-sub-a08-02",
         "primaryMajorCategoryId": "",
         "secondarySubcategoryIds": [],
         "taxonomyStatus": "v13.30-conservative-top-category-map",
@@ -52252,7 +52258,8 @@
         "appRelease": "v13.35",
         "sourceDataRelease": "v13.35",
         "integrationRelease": "v14.02",
-        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01"
+        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01",
+        "primaryCategoryId": "tax-major-a08"
       },
       {
         "title": "Liminal Tides — PAP Magazine",
@@ -52285,7 +52292,7 @@
         "previewLabel": "발행처 원문 · 더 많은 사진 보기",
         "searchTitle": "Liminal Tides — PAP Magazine",
         "usageNote": "공간·빛·스타일링 참고용이며 실제 촬영 장소가 FRAME ATLAS 내 특정 장소로 확인되었다는 뜻은 아닙니다.",
-        "primarySubcategoryId": "",
+        "primarySubcategoryId": "tax-sub-a09-02",
         "primaryMajorCategoryId": "",
         "secondarySubcategoryIds": [],
         "taxonomyStatus": "v13.30-conservative-top-category-map",
@@ -52349,7 +52356,8 @@
         "appRelease": "v13.35",
         "sourceDataRelease": "v13.35",
         "integrationRelease": "v14.02",
-        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01"
+        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01",
+        "primaryCategoryId": "tax-major-a09"
       },
       {
         "title": "Form & Fiber — PAP Magazine",
@@ -52382,7 +52390,7 @@
         "previewLabel": "발행처 원문 · 더 많은 사진 보기",
         "searchTitle": "Form & Fiber — PAP Magazine",
         "usageNote": "공간·빛·스타일링 참고용이며 실제 촬영 장소가 FRAME ATLAS 내 특정 장소로 확인되었다는 뜻은 아닙니다.",
-        "primarySubcategoryId": "",
+        "primarySubcategoryId": "tax-sub-a11-03",
         "primaryMajorCategoryId": "",
         "secondarySubcategoryIds": [],
         "taxonomyStatus": "v13.30-conservative-top-category-map",
@@ -52446,7 +52454,8 @@
         "appRelease": "v13.35",
         "sourceDataRelease": "v13.35",
         "integrationRelease": "v14.02",
-        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01"
+        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01",
+        "primaryCategoryId": "tax-major-a11"
       },
       {
         "title": "Jequitiba — PAP Magazine",
@@ -52479,7 +52488,7 @@
         "previewLabel": "발행처 원문 · 더 많은 사진 보기",
         "searchTitle": "Jequitiba — PAP Magazine",
         "usageNote": "공간·빛·스타일링 참고용이며 실제 촬영 장소가 FRAME ATLAS 내 특정 장소로 확인되었다는 뜻은 아닙니다.",
-        "primarySubcategoryId": "",
+        "primarySubcategoryId": "tax-sub-a11-03",
         "primaryMajorCategoryId": "",
         "secondarySubcategoryIds": [],
         "taxonomyStatus": "v13.30-conservative-top-category-map",
@@ -52543,7 +52552,8 @@
         "appRelease": "v13.35",
         "sourceDataRelease": "v13.35",
         "integrationRelease": "v14.02",
-        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01"
+        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01",
+        "primaryCategoryId": "tax-major-a11"
       },
       {
         "title": "THE ARCHITECTURE OF HER — PAP Magazine",
@@ -52576,7 +52586,7 @@
         "previewLabel": "발행처 원문 · 더 많은 사진 보기",
         "searchTitle": "THE ARCHITECTURE OF HER — PAP Magazine",
         "usageNote": "공간·빛·스타일링 참고용이며 실제 촬영 장소가 FRAME ATLAS 내 특정 장소로 확인되었다는 뜻은 아닙니다.",
-        "primarySubcategoryId": "",
+        "primarySubcategoryId": "tax-sub-a11-03",
         "primaryMajorCategoryId": "",
         "secondarySubcategoryIds": [],
         "taxonomyStatus": "v13.30-conservative-top-category-map",
@@ -52640,7 +52650,8 @@
         "appRelease": "v13.35",
         "sourceDataRelease": "v13.35",
         "integrationRelease": "v14.02",
-        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01"
+        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01",
+        "primaryCategoryId": "tax-major-a11"
       },
       {
         "title": "White Like Rice — PAP Magazine",
@@ -52673,7 +52684,7 @@
         "previewLabel": "발행처 원문 · 더 많은 사진 보기",
         "searchTitle": "White Like Rice — PAP Magazine",
         "usageNote": "공간·빛·스타일링 참고용이며 실제 촬영 장소가 FRAME ATLAS 내 특정 장소로 확인되었다는 뜻은 아닙니다.",
-        "primarySubcategoryId": "",
+        "primarySubcategoryId": "tax-sub-a10-05",
         "primaryMajorCategoryId": "",
         "secondarySubcategoryIds": [],
         "taxonomyStatus": "v13.30-conservative-top-category-map",
@@ -52737,7 +52748,8 @@
         "appRelease": "v13.35",
         "sourceDataRelease": "v13.35",
         "integrationRelease": "v14.02",
-        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01"
+        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01",
+        "primaryCategoryId": "tax-major-a10"
       },
       {
         "title": "Gilded Flesh — PAP Magazine",
@@ -52770,7 +52782,7 @@
         "previewLabel": "발행처 원문 · 더 많은 사진 보기",
         "searchTitle": "Gilded Flesh — PAP Magazine",
         "usageNote": "공간·빛·스타일링 참고용이며 실제 촬영 장소가 FRAME ATLAS 내 특정 장소로 확인되었다는 뜻은 아닙니다.",
-        "primarySubcategoryId": "",
+        "primarySubcategoryId": "tax-sub-a11-03",
         "primaryMajorCategoryId": "",
         "secondarySubcategoryIds": [],
         "taxonomyStatus": "v13.30-conservative-top-category-map",
@@ -52834,7 +52846,8 @@
         "appRelease": "v13.35",
         "sourceDataRelease": "v13.35",
         "integrationRelease": "v14.02",
-        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01"
+        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01",
+        "primaryCategoryId": "tax-major-a11"
       },
       {
         "title": "Vanitas — PAP Magazine",
@@ -52867,7 +52880,7 @@
         "previewLabel": "발행처 원문 · 더 많은 사진 보기",
         "searchTitle": "Vanitas — PAP Magazine",
         "usageNote": "공간·빛·스타일링 참고용이며 실제 촬영 장소가 FRAME ATLAS 내 특정 장소로 확인되었다는 뜻은 아닙니다.",
-        "primarySubcategoryId": "",
+        "primarySubcategoryId": "tax-sub-a04-02",
         "primaryMajorCategoryId": "",
         "secondarySubcategoryIds": [],
         "taxonomyStatus": "v13.30-conservative-top-category-map",
@@ -52931,7 +52944,8 @@
         "appRelease": "v13.35",
         "sourceDataRelease": "v13.35",
         "integrationRelease": "v14.02",
-        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01"
+        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01",
+        "primaryCategoryId": "tax-major-a04"
       },
       {
         "title": "An Exclusive Look Inside Vogue World 2026: Milano",
@@ -53170,7 +53184,7 @@
         "previewLabel": "발행처 원문 · 더 많은 사진 보기",
         "searchTitle": "지창욱이 우리를 바라볼 때 — Vogue Korea",
         "usageNote": "공간·빛·스타일링 참고용이며 실제 촬영 장소가 FRAME ATLAS 내 특정 장소로 확인되었다는 뜻은 아닙니다.",
-        "primarySubcategoryId": "",
+        "primarySubcategoryId": "tax-sub-a03-05",
         "primaryMajorCategoryId": "",
         "secondarySubcategoryIds": [],
         "taxonomyStatus": "v13.30-conservative-top-category-map",
@@ -53234,7 +53248,8 @@
         "appRelease": "v13.35",
         "sourceDataRelease": "v13.35",
         "integrationRelease": "v14.02",
-        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01"
+        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01",
+        "primaryCategoryId": "tax-major-a03"
       },
       {
         "title": "변우석 · ELLE Korea 2026년 4월 인물 화보",
@@ -53267,7 +53282,7 @@
         "previewLabel": "발행처 원문 · 더 많은 사진 보기",
         "searchTitle": "변우석 · ELLE Korea 2026년 4월 인물 화보",
         "usageNote": "공간·빛·스타일링 참고용이며 실제 촬영 장소가 FRAME ATLAS 내 특정 장소로 확인되었다는 뜻은 아닙니다.",
-        "primarySubcategoryId": "",
+        "primarySubcategoryId": "tax-sub-a03-04",
         "primaryMajorCategoryId": "",
         "secondarySubcategoryIds": [],
         "taxonomyStatus": "v13.30-conservative-top-category-map",
@@ -53331,7 +53346,8 @@
         "appRelease": "v13.35",
         "sourceDataRelease": "v13.35",
         "integrationRelease": "v14.02",
-        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01"
+        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01",
+        "primaryCategoryId": "tax-major-a03"
       },
       {
         "title": "당신의 꿈속에서 연준이 보낸 시간 — Vogue Korea / Petra Collins",
@@ -53364,7 +53380,7 @@
         "previewLabel": "발행처 원문 · 더 많은 사진 보기",
         "searchTitle": "당신의 꿈속에서 연준이 보낸 시간 — Vogue Korea / Petra Collins",
         "usageNote": "공간·빛·스타일링 참고용이며 실제 촬영 장소가 FRAME ATLAS 내 특정 장소로 확인되었다는 뜻은 아닙니다.",
-        "primarySubcategoryId": "",
+        "primarySubcategoryId": "tax-sub-a08-04",
         "primaryMajorCategoryId": "",
         "secondarySubcategoryIds": [],
         "taxonomyStatus": "v13.30-conservative-top-category-map",
@@ -53428,7 +53444,8 @@
         "appRelease": "v13.35",
         "sourceDataRelease": "v13.35",
         "integrationRelease": "v14.02",
-        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01"
+        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01",
+        "primaryCategoryId": "tax-major-a08"
       },
       {
         "title": "고미술상가에서 발견한 2026 F/W 맨즈 뉴 룩 — W Korea",
@@ -53461,7 +53478,7 @@
         "previewLabel": "발행처 원문 · 더 많은 사진 보기",
         "searchTitle": "고미술상가에서 발견한 2026 F/W 맨즈 뉴 룩 — W Korea",
         "usageNote": "공간·빛·스타일링 참고용이며 실제 촬영 장소가 FRAME ATLAS 내 특정 장소로 확인되었다는 뜻은 아닙니다.",
-        "primarySubcategoryId": "",
+        "primarySubcategoryId": "tax-sub-a06-01",
         "primaryMajorCategoryId": "",
         "secondarySubcategoryIds": [],
         "taxonomyStatus": "v13.30-conservative-top-category-map",
@@ -53525,7 +53542,8 @@
         "appRelease": "v13.35",
         "sourceDataRelease": "v13.35",
         "integrationRelease": "v14.02",
-        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01"
+        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01",
+        "primaryCategoryId": "tax-major-a06"
       },
       {
         "title": "더 자유롭고 더 담대하게, 박보검 — W Korea × Gucci",
@@ -53559,7 +53577,7 @@
         "previewLabel": "발행처 원문 · 더 많은 사진 보기",
         "searchTitle": "더 자유롭고 더 담대하게, 박보검 — W Korea × Gucci",
         "usageNote": "빛·구도·스타일링·공간 유형 참고용이며 FRAME ATLAS 특정 장소의 대표사진이나 촬영지 확인 사례로 자동 사용하지 않습니다.",
-        "primarySubcategoryId": "",
+        "primarySubcategoryId": "tax-sub-a03-04",
         "primaryMajorCategoryId": "",
         "secondarySubcategoryIds": [],
         "taxonomyStatus": "v13.35-conservative-top-category-map",
@@ -53575,7 +53593,7 @@
           "tax-light-soft-diffused"
         ],
         "colorTagIds": [
-          "tax-material-neutral-stone"
+          "tax-material-earth-tone"
         ],
         "sourceAuditCode": "publisher-page-and-direct-image-preview-opened",
         "sourceAuditStatus": "발행처 원문과 직접 이미지 미리보기 열림; 앱 PC/iPhone 기기 로드 및 사진 재사용 권리는 미확인",
@@ -53634,7 +53652,8 @@
         "rightsStatus": "unconfirmed",
         "directImageRights": "unconfirmed",
         "integrationRelease": "v14.02",
-        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01"
+        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01",
+        "primaryCategoryId": "tax-major-a03"
       },
       {
         "title": "익숙한 모습 너머의 안유진 — W Korea × CHANEL Watches & Fine Jewelry",
@@ -53668,7 +53687,7 @@
         "previewLabel": "발행처 원문 · 더 많은 사진 보기",
         "searchTitle": "익숙한 모습 너머의 안유진 — W Korea × CHANEL Watches & Fine Jewelry",
         "usageNote": "빛·구도·스타일링·공간 유형 참고용이며 FRAME ATLAS 특정 장소의 대표사진이나 촬영지 확인 사례로 자동 사용하지 않습니다.",
-        "primarySubcategoryId": "",
+        "primarySubcategoryId": "tax-sub-a11-03",
         "primaryMajorCategoryId": "",
         "secondarySubcategoryIds": [],
         "taxonomyStatus": "v13.35-conservative-top-category-map",
@@ -53684,7 +53703,7 @@
           "tax-light-soft-diffused"
         ],
         "colorTagIds": [
-          "tax-material-black-white-contrast"
+          "tax-material-monotone-low-saturation"
         ],
         "sourceAuditCode": "publisher-page-and-direct-image-preview-opened",
         "sourceAuditStatus": "발행처 원문과 직접 이미지 미리보기 열림; 앱 PC/iPhone 기기 로드 및 사진 재사용 권리는 미확인",
@@ -53742,7 +53761,8 @@
         "rightsStatus": "unconfirmed",
         "directImageRights": "unconfirmed",
         "integrationRelease": "v14.02",
-        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01"
+        "integrationSource": "other-account v13.47 editorial master · deduplicated against v14.01",
+        "primaryCategoryId": "tax-major-a11"
       }
     ],
     "classificationGuardrails": [
