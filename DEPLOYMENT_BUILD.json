@@ -1,7 +1,7 @@
 {
   "build": "v15.25-adaptive-20261210-integrated",
   "cacheKey": "fa3-v15-25-adaptive-address-20261210-integrated",
-  "status": "TEST_STAGE_PUBLISHED_PRODUCTION_PENDING",
+  "status": "LOCAL_P0_PACKAGE_READY_TEST_REDEPLOY_PENDING",
   "programBuildId": "v15.25-adaptive-20261210-integrated",
   "serviceWorkerCacheKey": "fa3-v15-25-adaptive-address-20261210-integrated",
   "version": "15.25-ADAPTIVE",
@@ -87,7 +87,7 @@
   },
   "builtAt": "2026-12-10T16:15:00+09:00",
   "stage": "stage24b-shoot-projects-verified-r2",
-  "updatedAt": "2026-12-10",
-  "notes": "관리자 권한·백업 게이트·감사로그 보호체계 통합 + QA 잔여 결함(#cleanPanel [data-rs] 휴지통 복원 Fail-Closed 권한 검사·저장/재읽기 검증·롤백·4종 감사로그) 수정 및 10개 필수 테스트·회귀 검증 완료 · Stage2 테스트 사이트: 게시 완료 / 정식 운영 사이트: 미배포 / PC Edge·iPhone Safari: 실기기 확인 대기.",
-  "metadataUpdatedAt": "2026-12-10T21:28:00+09:00"
+  "updatedAt": "2026-12-11T05:58:00+09:00",
+  "notes": "P0-1/P0-2/P0-3 complete (including #faCurationSave admin guard and changePassword async pre-write session re-check); DATA_MANIFEST (32 files) unchanged; MANIFEST_SHA256 (123 files) regenerated. Pending user test deployment and PC Edge / iPhone Safari verification.",
+  "metadataUpdatedAt": "2026-12-11T05:58:00+09:00"
 }
