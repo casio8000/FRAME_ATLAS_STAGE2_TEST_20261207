@@ -1,7 +1,7 @@
 {
   "build": "v15.25-adaptive-20261210-integrated",
   "cacheKey": "fa3-v15-25-adaptive-address-20261210-integrated",
-  "status": "LOCAL_P0_PACKAGE_READY_TEST_REDEPLOY_PENDING",
+  "status": "LOCAL_STAGE1_MOBILE_READY_TEST_REDEPLOY_PENDING",
   "programBuildId": "v15.25-adaptive-20261210-integrated",
   "serviceWorkerCacheKey": "fa3-v15-25-adaptive-address-20261210-integrated",
   "version": "15.25-ADAPTIVE",
@@ -87,7 +87,7 @@
   },
   "builtAt": "2026-12-10T16:15:00+09:00",
   "stage": "stage24b-shoot-projects-verified-r2",
-  "updatedAt": "2026-12-11T05:58:00+09:00",
-  "notes": "P0-1/P0-2/P0-3 complete (including #faCurationSave admin guard and changePassword async pre-write session re-check); DATA_MANIFEST (32 files) unchanged; MANIFEST_SHA256 (123 files) regenerated. Pending user test deployment and PC Edge / iPhone Safari verification.",
-  "metadataUpdatedAt": "2026-12-11T05:58:00+09:00"
+  "updatedAt": "2026-12-11T07:15:00+09:00",
+  "notes": "Stage1 mobile/map fixes applied (D: unified #faBack/#floatingTop without #floatingBack duplication; E: map-view #faFloat left-bottom avoidance + Kakao setDraggable/setZoomable; A: adaptive 34px/44px hit-area card buttons; B: .fa-r092-legacy-fee stacked layout). C & F deferred to Stage2. DATA_MANIFEST (32 files) unchanged; MANIFEST_SHA256 (123 files) regenerated.",
+  "metadataUpdatedAt": "2026-12-11T07:15:00+09:00"
 }
