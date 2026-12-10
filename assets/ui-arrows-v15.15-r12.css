@@ -43,29 +43,30 @@
 .fa-floating-arrow-controls > #returnPrevious{
   order:2!important;
 }
-#faFloat > button,
+html body #faFloat > button,
 .gallery-floating-controls > a,
 .gallery-floating-controls > button,
 .fa-floating-arrow-controls > a,
 .fa-floating-arrow-controls > button{
-  position:static!important;
+  position:relative!important;
   inset:auto!important;
   float:none!important;
-  flex:0 0 44px!important;
+  flex:0 0 34px!important;
   display:grid!important;
   place-items:center!important;
   box-sizing:border-box!important;
-  width:44px!important;
-  min-width:44px!important;
-  max-width:44px!important;
-  height:44px!important;
-  min-height:44px!important;
-  max-height:44px!important;
+  width:34px!important;
+  min-width:34px!important;
+  max-width:34px!important;
+  height:34px!important;
+  min-height:34px!important;
+  max-height:34px!important;
   margin:0!important;
   padding:0!important;
   border-radius:50%!important;
-  font-size:22px!important;
+  font-size:16px!important;
   font-weight:800!important;
+  font-variant-emoji:text!important;
   line-height:1!important;
   text-align:center!important;
   text-decoration:none!important;
@@ -73,6 +74,15 @@
   touch-action:manipulation!important;
   pointer-events:auto!important;
   z-index:auto!important;
+}
+html body #faFloat > button::after,
+.gallery-floating-controls > a::after,
+.gallery-floating-controls > button::after,
+.fa-floating-arrow-controls > a::after,
+.fa-floating-arrow-controls > button::after{
+  content:""!important;
+  position:absolute!important;
+  inset:-5px!important;
 }
 #faFloat > button[hidden],
 .gallery-floating-controls > [hidden],
@@ -87,15 +97,18 @@
     max-width:48px!important;
     gap:8px!important;
   }
-  #faFloat > button,
+  html body #faFloat > button,
   .gallery-floating-controls > a,
   .gallery-floating-controls > button,
   .fa-floating-arrow-controls > a,
   .fa-floating-arrow-controls > button{
-    width:44px!important;
-    min-width:44px!important;
-    height:44px!important;
-    min-height:44px!important;
+    width:34px!important;
+    min-width:34px!important;
+    max-width:34px!important;
+    height:34px!important;
+    min-height:34px!important;
+    max-height:34px!important;
+    font-size:16px!important;
   }
 }
 @media (hover:hover) and (pointer:fine){
@@ -114,4 +127,10 @@
   .gallery-floating-controls > button,
   .fa-floating-arrow-controls > a,
   .fa-floating-arrow-controls > button{transition:none!important;transform:none!important;}
+}
+
+html body #faFloat[data-fa-view="map"]{
+  left:max(10px, env(safe-area-inset-left, 0px))!important;
+  right:auto!important;
+  align-items:flex-start!important;
 }

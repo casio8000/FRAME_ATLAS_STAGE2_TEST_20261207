@@ -151,15 +151,21 @@ html body .fa-subpage-hero>.stats{width:100%!important;max-width:1160px!importan
   .fa-floating-arrow-controls>a,.fa-floating-arrow-controls>button{width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important;}
 }
 
-/* Kakao zoom controls: custom plus/minus with fine-step facade logic and iPhone touch targets. */
-#fa19-national-map.fa-kakao-map-host{position:relative!important;isolation:isolate!important;}
-.fa-kakao-map-zoom{position:absolute!important;right:max(12px,env(safe-area-inset-right))!important;bottom:calc(14px + env(safe-area-inset-bottom))!important;z-index:1200!important;display:flex!important;flex-direction:column!important;gap:6px!important;}
+/* Kakao zoom controls & touch isolation: top-right visibility and scoped map touch-action. */
+#fa19-national-map.fa-kakao-map-host,
+#fa19-national-map.leaflet-container{position:relative!important;isolation:isolate!important;touch-action:none!important;}
+#fa19-national-map.fa-kakao-map-host > div:first-child{touch-action:none!important;}
+#fa19-national-map .fa-kakao-map-zoom,
+#fa19-national-map .fa-kakao-map-zoom button,
+#fa19-national-map .fa-kakao-marker-holder{touch-action:manipulation!important;}
+#fa19-national-map .fa19-kakao-popup-root{touch-action:pan-y!important;}
+.fa-kakao-map-zoom{position:absolute!important;top:12px!important;right:max(12px,env(safe-area-inset-right))!important;bottom:auto!important;left:auto!important;z-index:1500!important;display:flex!important;flex-direction:column!important;gap:6px!important;pointer-events:auto!important;}
 .fa-kakao-map-zoom button{display:grid!important;place-items:center!important;width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important;padding:0!important;border:1px solid #9aa8b8!important;border-radius:8px!important;background:rgba(255,255,255,.96)!important;color:#20344e!important;font-size:25px!important;font-weight:750!important;line-height:1!important;box-shadow:0 2px 8px rgba(0,0,0,.18)!important;touch-action:manipulation!important;cursor:pointer!important;}
 .fa-kakao-map-zoom button:active{transform:scale(.96)!important;background:#e8eef5!important;}
 body.dark .fa-kakao-map-zoom button{background:rgba(28,43,61,.96)!important;border-color:#53667b!important;color:#f4f7fb!important;}
 @media(max-width:640px){
   #fa19-national-map{height:78svh!important;min-height:540px!important;max-height:760px!important;}
-  .fa-kakao-map-zoom{right:max(8px,env(safe-area-inset-right))!important;bottom:calc(10px + env(safe-area-inset-bottom))!important;}
+  .fa-kakao-map-zoom{top:10px!important;right:max(10px,env(safe-area-inset-right))!important;bottom:auto!important;left:auto!important;}
   .fa-kakao-map-zoom button{width:46px!important;height:46px!important;min-width:46px!important;min-height:46px!important;font-size:26px!important;}
 }
 @media(prefers-reduced-motion:reduce){.fa-kakao-map-zoom button{transition:none!important;}}

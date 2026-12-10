@@ -113,11 +113,14 @@
       this._wheelThreshold=Math.max(48,Number(options.wheelPxPerZoomLevel)||64);this._wheelRemainder=0;this._wheelEnabled=options.scrollWheelZoom!==false;this._zoomStep=Math.max(.1,Math.min(.5,Number(options.zoomDelta)||.25));this._requestedLevel=null;this._zoomCommandUntil=0;this._zoomResetTimer=0;this._zoomControlNode=null;
       // Kakao owns the native map. Wheel input is handled here in controlled increments
       // rather than letting the SDK zoom on every small wheel delta.
-      this.native=new km.Map(this.container,{center:new km.LatLng(36.35,127.8),level:9,draggable:options.dragging!==false,scrollwheel:false,disableDoubleClickZoom:options.doubleClickZoom===false});
+      this._draggableRequested=options.dragging!==false;
+      this._zoomableRequested=options.touchZoom!==false;
+      this.native=new km.Map(this.container,{center:new km.LatLng(36.35,127.8),level:9,draggable:this._draggableRequested,scrollwheel:false,disableDoubleClickZoom:options.doubleClickZoom===false});
       this._events={};this._layers=[];this._openPopup=null;this._tilesLoaded=false;
+      this._syncTouchControls();
       var self=this;
       if(km.event&&typeof km.event.addListener==='function'){
-        km.event.addListener(this.native,'tilesloaded',function(){self._tilesLoaded=true;self._emit('tilesloaded',{});});
+        km.event.addListener(this.native,'tilesloaded',function(){self._tilesLoaded=true;self._syncTouchControls();self._emit('tilesloaded',{});});
         km.event.addListener(this.native,'zoom_changed',function(){var actual=Number(self.native.getLevel());if(Number.isFinite(actual)&&Date.now()>=self._zoomCommandUntil)self._requestedLevel=actual;self._emit('zoomend',{});});
         km.event.addListener(this.native,'center_changed',function(){self._clampCenterToBounds();});
       }
@@ -170,6 +173,24 @@
       },560);
       return this;
     };
+    MapFacade.prototype._syncTouchControls=function(){
+      if(!this.native)return this;
+      try{if(typeof this.native.setDraggable==='function')this.native.setDraggable(this._draggableRequested!==false);}catch(_e){}
+      try{if(typeof this.native.setZoomable==='function')this.native.setZoomable(this._zoomableRequested!==false);}catch(_e){}
+      this._touchControlState={
+        draggableRequested:this._draggableRequested!==false,
+        zoomableRequested:this._zoomableRequested!==false,
+        draggableApplied:typeof this.native.getDraggable==='function'?!!this.native.getDraggable():(this._draggableRequested!==false),
+        zoomableApplied:typeof this.native.getZoomable==='function'?!!this.native.getZoomable():(this._zoomableRequested!==false)
+      };
+      return this;
+    };
+    MapFacade.prototype.getTouchState=function(){
+      return {
+        draggable:this.native&&typeof this.native.getDraggable==='function'?!!this.native.getDraggable():!!(this._touchControlState&&this._touchControlState.draggableApplied),
+        zoomable:this.native&&typeof this.native.getZoomable==='function'?!!this.native.getZoomable():!!(this._touchControlState&&this._touchControlState.zoomableApplied)
+      };
+    };
     MapFacade.prototype.zoomIn=function(){return this._changeLevel(-1);};
     MapFacade.prototype.zoomOut=function(){return this._changeLevel(1);};
     MapFacade.prototype.setView=function(point,zoom){this._requestedLevel=null;this._zoomCommandUntil=0;this.native.setCenter(latLng(point));if(Number.isFinite(Number(zoom)))this.native.setLevel(Math.max(this._minLevel,Math.min(this._maxLevel,Math.round(18-Number(zoom)))));return this;};
@@ -201,6 +222,7 @@
         var minAllowedLevel=Math.max(this._minLevel,Math.min(this._maxLevel,Math.round(18-Number(options.maxZoom))));
         if(Number(this.native.getLevel())<minAllowedLevel){this.native.setLevel(minAllowedLevel);}
       }
+      this._syncTouchControls();
       return this;
     };
     MapFacade.prototype.invalidateSize=function(){try{this.native.relayout();}catch(_e){}return this;};
@@ -260,6 +282,7 @@
       [plus,minus].forEach(function(button){['pointerdown','mousedown','touchstart','dblclick'].forEach(function(type){button.addEventListener(type,function(event){event.stopPropagation();},{passive:true});});});
       plus.addEventListener('click',function(event){event.preventDefault();event.stopPropagation();map.zoomIn();});
       minus.addEventListener('click',function(event){event.preventDefault();event.stopPropagation();map.zoomOut();});
+      control.style.zIndex='1500';
       control.appendChild(plus);control.appendChild(minus);host.appendChild(control);map._zoomControlNode=control;
       this.remove=function(){try{control.remove();}catch(_e){}};return this;
     }};}}};

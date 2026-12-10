@@ -170,19 +170,81 @@
     margin: 0 !important;
   }
 
-  /* Make card actions fit without shrinking their touch targets. */
-  html body #appContent .location-card .card-open-side {
+  /* Stage2 A: 5-control single row across 320-760px; ~28px visual height with non-overlapping >=44x44px touch targets. */
+  html body #appContent .location-card .fa-r14-card-action-bar {
     display: flex !important;
-    flex-wrap: wrap !important;
-    align-items: stretch !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 4px !important;
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  html body #appContent .location-card .card-image-search .search-prompt {
+    display: none !important;
+  }
+
+  html body #appContent .location-card .card-image-search {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    flex: 0 0 auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+  }
+
+  html body #appContent .location-card .card-search-icons {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 17px !important;
+    padding-right: 4px !important;
+  }
+
+  html body #appContent .location-card .card-open-side {
+    display: inline-flex !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
     justify-content: flex-start !important;
-    gap: 7px !important;
+    flex: 0 1 auto !important;
+    gap: 4px !important;
     min-width: 0 !important;
   }
 
   html body #appContent .location-card .card-open-side .card-open,
   html body #appContent .location-card .card-open-side .card-compare-btn,
-  html body #appContent .location-card .card-compare-btn,
+  html body #appContent .location-card .card-compare-btn {
+    position: relative !important;
+    flex: 0 0 auto !important;
+    min-width: 44px !important;
+    height: 28px !important;
+    min-height: 28px !important;
+    max-height: 28px !important;
+    padding: 0 7px !important;
+    font-size: 10.5px !important;
+    line-height: 1 !important;
+    letter-spacing: -0.02em !important;
+    white-space: nowrap !important;
+    border-radius: 999px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+  html body #appContent .location-card .card-open-side .card-open::after,
+  html body #appContent .location-card .card-open-side .card-compare-btn::after {
+    content: "" !important;
+    position: absolute !important;
+    inset: -8px 0 !important;
+  }
+
+  html body #appContent .location-card .card-search-icons a[data-search-link]::after {
+    content: "" !important;
+    position: absolute !important;
+    inset: -8px -8px !important;
+  }
+
   html body #appContent .compare-mobile-place-actions .btn {
     flex: 1 1 132px !important;
     min-width: 0 !important;
@@ -201,7 +263,24 @@
   }
 
   html body #appContent .location-card .card-image-search a,
-  html body #appContent .location-card .card-search-icons a[data-search-link],
+  html body #appContent .location-card .card-search-icons a[data-search-link] {
+    position: relative !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 28px !important;
+    height: 28px !important;
+    min-width: 28px !important;
+    min-height: 28px !important;
+    max-width: 28px !important;
+    max-height: 28px !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+  }
+  html body #appContent .location-card .card-search-icons a[data-search-link] .search-logo {
+    width: 15px !important;
+    height: 15px !important;
+  }
   html body #appContent .fa-vps-controls a,
   html body #appContent .gallery-floating-controls a {
     display: inline-flex !important;
@@ -570,5 +649,100 @@
   }
   .rental-update-form {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 359px) {
+  html body #appContent .location-card .card-body {
+    padding: 10px !important;
+  }
+  html body #appContent .location-card .card-open-side .card-open,
+  html body #appContent .location-card .card-open-side .card-compare-btn {
+    padding: 0 6px !important;
+    font-size: 10px !important;
+  }
+  html body #appContent .location-card .card-search-icons {
+    gap: 17px !important;
+    padding-right: 2px !important;
+  }
+}
+@media (min-width: 641px) and (max-width: 900px) {
+  html body #appContent .location-card .fa-r14-card-action-bar {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 4px !important;
+    width: 100% !important;
+  }
+  html body #appContent .location-card .card-image-search .search-prompt {
+    display: none !important;
+  }
+  html body #appContent .location-card .card-open-side {
+    display: inline-flex !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    gap: 4px !important;
+    width: auto !important;
+    min-width: 0 !important;
+  }
+  html body #appContent .location-card .card-open-side .card-open,
+  html body #appContent .location-card .card-open-side .card-compare-btn,
+  html body #appContent .location-card .card-compare-btn {
+    position: relative !important;
+    flex: 0 0 auto !important;
+    min-width: 44px !important;
+    height: 28px !important;
+    min-height: 28px !important;
+    max-height: 28px !important;
+    padding: 0 7px !important;
+    font-size: 10.5px !important;
+    line-height: 1 !important;
+    white-space: nowrap !important;
+    border-radius: 999px !important;
+  }
+  html body #appContent .location-card .card-open-side .card-open::after,
+  html body #appContent .location-card .card-open-side .card-compare-btn::after {
+    content: "" !important;
+    position: absolute !important;
+    inset: -8px 0 !important;
+  }
+  html body #appContent .location-card .card-image-search {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    width: auto !important;
+    margin: 0 !important;
+  }
+  html body #appContent .location-card .card-search-icons {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 17px !important;
+    padding-right: 4px !important;
+  }
+  html body #appContent .location-card .card-image-search a,
+  html body #appContent .location-card .card-search-icons a[data-search-link] {
+    position: relative !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 28px !important;
+    height: 28px !important;
+    min-width: 28px !important;
+    min-height: 28px !important;
+    max-width: 28px !important;
+    max-height: 28px !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+  }
+  html body #appContent .location-card .card-search-icons a[data-search-link]::after {
+    content: "" !important;
+    position: absolute !important;
+    inset: -8px -8px !important;
+  }
+  html body #appContent .location-card .card-search-icons a[data-search-link] .search-logo {
+    width: 15px !important;
+    height: 15px !important;
   }
 }
