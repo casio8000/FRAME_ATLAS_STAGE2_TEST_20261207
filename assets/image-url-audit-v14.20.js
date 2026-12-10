@@ -26,6 +26,7 @@
    img.onerror=function(){finish('load_failed_or_blocked');};
    img.onabort=function(){finish('aborted');};
    timer=setTimeout(function(){finish('timeout');},options.timeoutMs||TIMEOUT_MS);
+   if(window.FRAME_ATLAS_IMAGE_POLICY&&window.FRAME_ATLAS_IMAGE_POLICY.isBlockedImageUrl(url)){finish('blocked_kto_policy');return;}
    try{img.referrerPolicy='strict-origin-when-cross-origin';img.decoding='async';img.src=url;}catch(_e){finish('load_failed_or_blocked');}
   });
  }

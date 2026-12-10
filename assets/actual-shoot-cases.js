@@ -198,6 +198,23 @@ window.FRAME_ATLAS_ACTUAL_SHOOT_CASES = [
     "shootingPermissionNote": "과거 촬영 사례가 현재 촬영 허가, 상업 촬영 가능 여부, 대관 가능 여부 또는 운영 상태를 보장하지 않습니다. 실제 촬영 전 운영 주체에 별도 확인해야 합니다.",
     "placeIds": [
       "fa3-new-219"
+    ],
+    "actualShootImageAssets": [
+      {
+        "assetId": "AST-ED-michael-asmussen-war-memorial-korea-v27-PRIMARY",
+        "placeId": "fa3-new-219",
+        "placeName": "전쟁기념관",
+        "manifestPlaceName": "전쟁기념관",
+        "imageUrl": "https://static.showit.co/1200/aEjp0qPFd38XquG0IZVZ8A/227293/dsc05511_2.jpg",
+        "sourceUrl": "https://michaelasmussen.com/in-route-to-seoul-fashion-week-elegant-luxury-brand-shoot-korea",
+        "sourcePageUrl": "https://michaelasmussen.com/in-route-to-seoul-fashion-week-elegant-luxury-brand-shoot-korea",
+        "imageType": "ACTUAL_SHOOT_IMAGE",
+        "visualPreviewStatus": "SOURCE_PAGE_LINK_PRESENT",
+        "directHttpStatus": "NOT_VERIFIED_IN_CURRENT_SESSION",
+        "localFileStatus": "NOT_DOWNLOADED",
+        "appRenderStatus": "NOT_TESTED",
+        "assignmentNote": "확인된 촬영사례 원문과 동일 에디토리얼 Asset ID(AST-ED-michael-asmussen-war-memorial-korea-v27-PRIMARY) 재사용 연결."
+      }
     ]
   },
   {
@@ -230,6 +247,23 @@ window.FRAME_ATLAS_ACTUAL_SHOOT_CASES = [
     "shootingPermissionNote": "과거 촬영 사례가 현재 촬영 허가, 상업 촬영 가능 여부, 대관 가능 여부 또는 운영 상태를 보장하지 않습니다. 실제 촬영 전 운영 주체에 별도 확인해야 합니다.",
     "placeIds": [
       "fa3-new-180"
+    ],
+    "actualShootImageAssets": [
+      {
+        "assetId": "AST-ED-bazaar-art-in-seoul-2026-PRIMARY",
+        "placeId": "fa3-new-180",
+        "placeName": "박서보미술관",
+        "manifestPlaceName": "박서보미술관",
+        "imageUrl": "https://www.harpersbazaar.co.kr/resources/online/online_image/2026/09/22/95499ba7-e074-4bf3-ba4d-bd236fc6f041.jpg",
+        "sourceUrl": "https://www.harpersbazaar.co.kr/article/1910304",
+        "sourcePageUrl": "https://www.harpersbazaar.co.kr/article/1910304",
+        "imageType": "ACTUAL_SHOOT_IMAGE",
+        "visualPreviewStatus": "SOURCE_PAGE_LINK_PRESENT",
+        "directHttpStatus": "NOT_VERIFIED_IN_CURRENT_SESSION",
+        "localFileStatus": "NOT_DOWNLOADED",
+        "appRenderStatus": "NOT_TESTED",
+        "assignmentNote": "확인된 촬영사례 원문과 동일 에디토리얼 Asset ID(AST-ED-bazaar-art-in-seoul-2026-PRIMARY) 재사용 연결."
+      }
     ]
   },
   {
@@ -258,7 +292,24 @@ window.FRAME_ATLAS_ACTUAL_SHOOT_CASES = [
     ],
     "catalogLinkStatus": "not-in-catalog",
     "rightsNote": "외부 원문 이미지 미리보기입니다. 출처 링크는 촬영 사례 확인용이며 사진의 복제·재배포·상업적 이용 권한을 부여하지 않습니다.",
-    "shootingPermissionNote": "과거 촬영 사례가 현재 촬영 허가, 상업 촬영 가능 여부, 대관 가능 여부 또는 운영 상태를 보장하지 않습니다. 실제 촬영 전 운영 주체에 별도 확인해야 합니다."
+    "shootingPermissionNote": "과거 촬영 사례가 현재 촬영 허가, 상업 촬영 가능 여부, 대관 가능 여부 또는 운영 상태를 보장하지 않습니다. 실제 촬영 전 운영 주체에 별도 확인해야 합니다.",
+    "actualShootImageAssets": [
+      {
+        "assetId": "AST-ED-bazaar-art-in-seoul-2026-PRIMARY",
+        "placeId": null,
+        "placeName": "세화미술관",
+        "manifestPlaceName": "세화미술관",
+        "imageUrl": "https://www.harpersbazaar.co.kr/resources/online/online_image/2026/09/22/2d882ef4-f101-420e-9dec-d8cc8f6994cb.jpg",
+        "sourceUrl": "https://www.harpersbazaar.co.kr/article/1910304",
+        "sourcePageUrl": "https://www.harpersbazaar.co.kr/article/1910304",
+        "imageType": "ACTUAL_SHOOT_IMAGE",
+        "visualPreviewStatus": "SOURCE_PAGE_LINK_PRESENT",
+        "directHttpStatus": "NOT_VERIFIED_IN_CURRENT_SESSION",
+        "localFileStatus": "NOT_DOWNLOADED",
+        "appRenderStatus": "NOT_TESTED",
+        "assignmentNote": "확인된 촬영사례 원문과 동일 에디토리얼 Asset ID(AST-ED-bazaar-art-in-seoul-2026-PRIMARY) 재사용 연결."
+      }
+    ]
   },
   {
     "id": "casa-loewe-seoul-bazaar-art-in-seoul-2026",
@@ -287,7 +338,24 @@ window.FRAME_ATLAS_ACTUAL_SHOOT_CASES = [
     ],
     "catalogLinkStatus": "not-in-catalog",
     "rightsNote": "외부 원문 이미지 미리보기입니다. 출처 링크는 촬영 사례 확인용이며 사진의 복제·재배포·상업적 이용 권한을 부여하지 않습니다.",
-    "shootingPermissionNote": "과거 촬영 사례가 현재 촬영 허가, 상업 촬영 가능 여부, 대관 가능 여부 또는 운영 상태를 보장하지 않습니다. 실제 촬영 전 운영 주체에 별도 확인해야 합니다."
+    "shootingPermissionNote": "과거 촬영 사례가 현재 촬영 허가, 상업 촬영 가능 여부, 대관 가능 여부 또는 운영 상태를 보장하지 않습니다. 실제 촬영 전 운영 주체에 별도 확인해야 합니다.",
+    "actualShootImageAssets": [
+      {
+        "assetId": "AST-ED-bazaar-art-in-seoul-2026-PRIMARY",
+        "placeId": null,
+        "placeName": "까사 로에베 서울",
+        "manifestPlaceName": "까사 로에베 서울",
+        "imageUrl": "https://www.harpersbazaar.co.kr/resources/online/online_image/2026/09/22/de666324-e54a-41b1-ac90-abf86fb0d37c.jpg",
+        "sourceUrl": "https://www.harpersbazaar.co.kr/article/1910304",
+        "sourcePageUrl": "https://www.harpersbazaar.co.kr/article/1910304",
+        "imageType": "ACTUAL_SHOOT_IMAGE",
+        "visualPreviewStatus": "SOURCE_PAGE_LINK_PRESENT",
+        "directHttpStatus": "NOT_VERIFIED_IN_CURRENT_SESSION",
+        "localFileStatus": "NOT_DOWNLOADED",
+        "appRenderStatus": "NOT_TESTED",
+        "assignmentNote": "확인된 촬영사례 원문과 동일 에디토리얼 Asset ID(AST-ED-bazaar-art-in-seoul-2026-PRIMARY) 재사용 연결."
+      }
+    ]
   },
   {
     "id": "yun-hyongkeun-house-bazaar-art-in-seoul-2026",
@@ -316,7 +384,24 @@ window.FRAME_ATLAS_ACTUAL_SHOOT_CASES = [
     ],
     "catalogLinkStatus": "not-in-catalog",
     "rightsNote": "외부 원문 이미지 미리보기입니다. 출처 링크는 촬영 사례 확인용이며 사진의 복제·재배포·상업적 이용 권한을 부여하지 않습니다.",
-    "shootingPermissionNote": "과거 촬영 사례가 현재 촬영 허가, 상업 촬영 가능 여부, 대관 가능 여부 또는 운영 상태를 보장하지 않습니다. 실제 촬영 전 운영 주체에 별도 확인해야 합니다."
+    "shootingPermissionNote": "과거 촬영 사례가 현재 촬영 허가, 상업 촬영 가능 여부, 대관 가능 여부 또는 운영 상태를 보장하지 않습니다. 실제 촬영 전 운영 주체에 별도 확인해야 합니다.",
+    "actualShootImageAssets": [
+      {
+        "assetId": "AST-ED-bazaar-art-in-seoul-2026-PRIMARY",
+        "placeId": null,
+        "placeName": "윤형근의 집",
+        "manifestPlaceName": "윤형근의 집",
+        "imageUrl": "https://www.harpersbazaar.co.kr/resources/online/online_image/2026/09/22/243658e0-9915-43c0-8fe5-910494aa4a27.jpg",
+        "sourceUrl": "https://www.harpersbazaar.co.kr/article/1910304",
+        "sourcePageUrl": "https://www.harpersbazaar.co.kr/article/1910304",
+        "imageType": "ACTUAL_SHOOT_IMAGE",
+        "visualPreviewStatus": "SOURCE_PAGE_LINK_PRESENT",
+        "directHttpStatus": "NOT_VERIFIED_IN_CURRENT_SESSION",
+        "localFileStatus": "NOT_DOWNLOADED",
+        "appRenderStatus": "NOT_TESTED",
+        "assignmentNote": "확인된 촬영사례 원문과 동일 에디토리얼 Asset ID(AST-ED-bazaar-art-in-seoul-2026-PRIMARY) 재사용 연결."
+      }
+    ]
   },
   {
     "id": "futura-seoul-bazaar-art-in-seoul-2026",
@@ -348,6 +433,23 @@ window.FRAME_ATLAS_ACTUAL_SHOOT_CASES = [
     "shootingPermissionNote": "과거 촬영 사례가 현재 촬영 허가, 상업 촬영 가능 여부, 대관 가능 여부 또는 운영 상태를 보장하지 않습니다. 실제 촬영 전 운영 주체에 별도 확인해야 합니다.",
     "placeIds": [
       "fa3-new-188"
+    ],
+    "actualShootImageAssets": [
+      {
+        "assetId": "AST-ED-bazaar-art-in-seoul-2026-PRIMARY",
+        "placeId": "fa3-new-188",
+        "placeName": "푸투라서울 FUTURA SEOUL",
+        "manifestPlaceName": "푸투라서울 FUTURA SEOUL",
+        "imageUrl": "https://www.harpersbazaar.co.kr/resources/online/online_image/2026/09/22/8b25d3ba-49b5-44e2-9b6c-863fbcfb5789.jpg",
+        "sourceUrl": "https://www.harpersbazaar.co.kr/article/1910304",
+        "sourcePageUrl": "https://www.harpersbazaar.co.kr/article/1910304",
+        "imageType": "ACTUAL_SHOOT_IMAGE",
+        "visualPreviewStatus": "SOURCE_PAGE_LINK_PRESENT",
+        "directHttpStatus": "NOT_VERIFIED_IN_CURRENT_SESSION",
+        "localFileStatus": "NOT_DOWNLOADED",
+        "appRenderStatus": "NOT_TESTED",
+        "assignmentNote": "확인된 촬영사례 원문과 동일 에디토리얼 Asset ID(AST-ED-bazaar-art-in-seoul-2026-PRIMARY) 재사용 연결."
+      }
     ]
   },
   {
@@ -380,6 +482,23 @@ window.FRAME_ATLAS_ACTUAL_SHOOT_CASES = [
     "shootingPermissionNote": "과거 촬영 사례가 현재 촬영 허가, 상업 촬영 가능 여부, 대관 가능 여부 또는 운영 상태를 보장하지 않습니다. 실제 촬영 전 운영 주체에 별도 확인해야 합니다.",
     "placeIds": [
       "fa3-new-040"
+    ],
+    "actualShootImageAssets": [
+      {
+        "assetId": "AST-ED-bazaar-art-in-seoul-2026-PRIMARY",
+        "placeId": "fa3-new-040",
+        "placeName": "국제갤러리 삼청",
+        "manifestPlaceName": "국제갤러리 삼청",
+        "imageUrl": "https://www.harpersbazaar.co.kr/resources/online/online_image/2026/09/22/a4735792-e9e7-4d14-aba7-6744fb5d316a.jpg",
+        "sourceUrl": "https://www.harpersbazaar.co.kr/article/1910304",
+        "sourcePageUrl": "https://www.harpersbazaar.co.kr/article/1910304",
+        "imageType": "ACTUAL_SHOOT_IMAGE",
+        "visualPreviewStatus": "SOURCE_PAGE_LINK_PRESENT",
+        "directHttpStatus": "NOT_VERIFIED_IN_CURRENT_SESSION",
+        "localFileStatus": "NOT_DOWNLOADED",
+        "appRenderStatus": "NOT_TESTED",
+        "assignmentNote": "확인된 촬영사례 원문과 동일 에디토리얼 Asset ID(AST-ED-bazaar-art-in-seoul-2026-PRIMARY) 재사용 연결."
+      }
     ]
   },
   {
@@ -409,7 +528,24 @@ window.FRAME_ATLAS_ACTUAL_SHOOT_CASES = [
     ],
     "catalogLinkStatus": "not-in-catalog",
     "rightsNote": "외부 원문 이미지 미리보기입니다. 출처 링크는 촬영 사례 확인용이며 사진의 복제·재배포·상업적 이용 권한을 부여하지 않습니다.",
-    "shootingPermissionNote": "과거 촬영 사례가 현재 촬영 허가, 상업 촬영 가능 여부, 대관 가능 여부 또는 운영 상태를 보장하지 않습니다. 실제 촬영 전 운영 주체에 별도 확인해야 합니다."
+    "shootingPermissionNote": "과거 촬영 사례가 현재 촬영 허가, 상업 촬영 가능 여부, 대관 가능 여부 또는 운영 상태를 보장하지 않습니다. 실제 촬영 전 운영 주체에 별도 확인해야 합니다.",
+    "actualShootImageAssets": [
+      {
+        "assetId": "AST-ED-bazaar-art-in-seoul-2026-PRIMARY",
+        "placeId": null,
+        "placeName": "갤러리현대",
+        "manifestPlaceName": "갤러리현대",
+        "imageUrl": "https://www.harpersbazaar.co.kr/resources/online/online_image/2026/09/22/de7d8535-4329-4b47-a7f6-24c9f7d5ae27.jpg",
+        "sourceUrl": "https://www.harpersbazaar.co.kr/article/1910304",
+        "sourcePageUrl": "https://www.harpersbazaar.co.kr/article/1910304",
+        "imageType": "ACTUAL_SHOOT_IMAGE",
+        "visualPreviewStatus": "SOURCE_PAGE_LINK_PRESENT",
+        "directHttpStatus": "NOT_VERIFIED_IN_CURRENT_SESSION",
+        "localFileStatus": "NOT_DOWNLOADED",
+        "appRenderStatus": "NOT_TESTED",
+        "assignmentNote": "확인된 촬영사례 원문과 동일 에디토리얼 Asset ID(AST-ED-bazaar-art-in-seoul-2026-PRIMARY) 재사용 연결."
+      }
+    ]
   },
   {
     "id": "hermes-maison-dosan-bazaar-art-in-seoul-2026",
@@ -438,7 +574,24 @@ window.FRAME_ATLAS_ACTUAL_SHOOT_CASES = [
     ],
     "catalogLinkStatus": "not-in-catalog",
     "rightsNote": "외부 원문 이미지 미리보기입니다. 출처 링크는 촬영 사례 확인용이며 사진의 복제·재배포·상업적 이용 권한을 부여하지 않습니다.",
-    "shootingPermissionNote": "과거 촬영 사례가 현재 촬영 허가, 상업 촬영 가능 여부, 대관 가능 여부 또는 운영 상태를 보장하지 않습니다. 실제 촬영 전 운영 주체에 별도 확인해야 합니다."
+    "shootingPermissionNote": "과거 촬영 사례가 현재 촬영 허가, 상업 촬영 가능 여부, 대관 가능 여부 또는 운영 상태를 보장하지 않습니다. 실제 촬영 전 운영 주체에 별도 확인해야 합니다.",
+    "actualShootImageAssets": [
+      {
+        "assetId": "AST-ED-bazaar-art-in-seoul-2026-PRIMARY",
+        "placeId": null,
+        "placeName": "에르메스 메종 도산",
+        "manifestPlaceName": "에르메스 메종 도산",
+        "imageUrl": "https://www.harpersbazaar.co.kr/resources/online/online_image/2026/09/22/72ca57d2-9f8d-49cf-b14a-020740b4e70f.jpg",
+        "sourceUrl": "https://www.harpersbazaar.co.kr/article/1910304",
+        "sourcePageUrl": "https://www.harpersbazaar.co.kr/article/1910304",
+        "imageType": "ACTUAL_SHOOT_IMAGE",
+        "visualPreviewStatus": "SOURCE_PAGE_LINK_PRESENT",
+        "directHttpStatus": "NOT_VERIFIED_IN_CURRENT_SESSION",
+        "localFileStatus": "NOT_DOWNLOADED",
+        "appRenderStatus": "NOT_TESTED",
+        "assignmentNote": "확인된 촬영사례 원문과 동일 에디토리얼 Asset ID(AST-ED-bazaar-art-in-seoul-2026-PRIMARY) 재사용 연결."
+      }
+    ]
   },
   {
     "id": "medongol-garden-vogue-fashion-2024",
@@ -468,7 +621,24 @@ window.FRAME_ATLAS_ACTUAL_SHOOT_CASES = [
     ],
     "catalogLinkStatus": "not-in-catalog",
     "rightsNote": "외부 원문 이미지 미리보기입니다. 출처 링크는 촬영 사례 확인용이며 사진의 복제·재배포·상업적 이용 권한을 부여하지 않습니다.",
-    "shootingPermissionNote": "과거 촬영 사례가 현재 촬영 허가, 상업 촬영 가능 여부, 대관 가능 여부 또는 운영 상태를 보장하지 않습니다. 실제 촬영 전 운영 주체에 별도 확인해야 합니다."
+    "shootingPermissionNote": "과거 촬영 사례가 현재 촬영 허가, 상업 촬영 가능 여부, 대관 가능 여부 또는 운영 상태를 보장하지 않습니다. 실제 촬영 전 운영 주체에 별도 확인해야 합니다.",
+    "actualShootImageAssets": [
+      {
+        "assetId": "AST-ED-vogue-medongol-garden-fashion-2024-PRIMARY",
+        "placeId": null,
+        "placeName": "메덩골 정원",
+        "manifestPlaceName": "메덩골 정원",
+        "imageUrl": "https://img.vogue.co.kr/vogue/2024/07/style_669f4e7a347a0-1126x1400.jpg",
+        "sourceUrl": "https://www.vogue.co.kr/2024/07/31/%EC%98%88%EC%88%A0-%EC%A0%95%EC%9B%90-%EA%B7%B8%EB%A6%AC%EA%B3%A0-%ED%8C%A8%EC%85%98%EC%9C%BC%EB%A1%9C-%EB%A7%8C%EB%93%A0-%EC%B9%98%EC%9C%A0%EC%9D%98-%ED%92%8D%EA%B2%BD/",
+        "sourcePageUrl": "https://www.vogue.co.kr/2024/07/31/%EC%98%88%EC%88%A0-%EC%A0%95%EC%9B%90-%EA%B7%B8%EB%A6%AC%EA%B3%A0-%ED%8C%A8%EC%85%98%EC%9C%BC%EB%A1%9C-%EB%A7%8C%EB%93%A0-%EC%B9%98%EC%9C%A0%EC%9D%98-%ED%92%8D%EA%B2%BD/",
+        "imageType": "ACTUAL_SHOOT_IMAGE",
+        "visualPreviewStatus": "SOURCE_PAGE_LINK_PRESENT",
+        "directHttpStatus": "NOT_VERIFIED_IN_CURRENT_SESSION",
+        "localFileStatus": "NOT_DOWNLOADED",
+        "appRenderStatus": "NOT_TESTED",
+        "assignmentNote": "확인된 촬영사례 원문과 동일 에디토리얼 Asset ID(AST-ED-vogue-medongol-garden-fashion-2024-PRIMARY) 재사용 연결."
+      }
+    ]
   },
   {
     "id": "bukchon-hanok-editorial-phjun-2026",
@@ -499,7 +669,24 @@ window.FRAME_ATLAS_ACTUAL_SHOOT_CASES = [
     ],
     "catalogLinkStatus": "venue-not-disclosed",
     "rightsNote": "외부 원문 이미지 미리보기입니다. 출처 링크는 촬영 사례 확인용이며 사진의 복제·재배포·상업적 이용 권한을 부여하지 않습니다.",
-    "shootingPermissionNote": "과거 촬영 사례가 현재 촬영 허가, 상업 촬영 가능 여부, 대관 가능 여부 또는 운영 상태를 보장하지 않습니다. 실제 촬영 전 운영 주체에 별도 확인해야 합니다."
+    "shootingPermissionNote": "과거 촬영 사례가 현재 촬영 허가, 상업 촬영 가능 여부, 대관 가능 여부 또는 운영 상태를 보장하지 않습니다. 실제 촬영 전 운영 주체에 별도 확인해야 합니다.",
+    "actualShootImageAssets": [
+      {
+        "assetId": "AST-ED-phjun-bukchon-hanok-editorial-PRIMARY",
+        "placeId": null,
+        "placeName": "북촌 한옥 리모델링 카페 (시설명 비공개)",
+        "manifestPlaceName": "북촌 한옥 리모델링 카페 (시설명 비공개)",
+        "imageUrl": "https://phjun.co.kr/wp-content/uploads/2026/07/kimjunhyung_fashion_editorial_5.jpg",
+        "sourceUrl": "https://phjun.co.kr/editorial_blog_1/",
+        "sourcePageUrl": "https://phjun.co.kr/editorial_blog_1/",
+        "imageType": "ACTUAL_SHOOT_IMAGE",
+        "visualPreviewStatus": "SOURCE_PAGE_LINK_PRESENT",
+        "directHttpStatus": "NOT_VERIFIED_IN_CURRENT_SESSION",
+        "localFileStatus": "NOT_DOWNLOADED",
+        "appRenderStatus": "NOT_TESTED",
+        "assignmentNote": "확인된 촬영사례 원문과 동일 에디토리얼 Asset ID(AST-ED-phjun-bukchon-hanok-editorial-PRIMARY) 재사용 연결."
+      }
+    ]
   },
   {
     "id": "beyond-the-walls-seodaemun-prison-2026",
@@ -527,7 +714,24 @@ window.FRAME_ATLAS_ACTUAL_SHOOT_CASES = [
     ],
     "catalogLinkStatus": "not-in-catalog",
     "rightsNote": "외부 원문 이미지 미리보기입니다. 출처 링크는 촬영 사례 확인용이며 사진의 복제·재배포·상업적 이용 권한을 부여하지 않습니다.",
-    "shootingPermissionNote": "과거 촬영 사례는 현재 촬영 허가·상업 촬영 가능 여부·대관 또는 운영 상태를 보장하지 않습니다. 실제 촬영 전 운영 주체에 별도 확인해야 합니다."
+    "shootingPermissionNote": "과거 촬영 사례는 현재 촬영 허가·상업 촬영 가능 여부·대관 또는 운영 상태를 보장하지 않습니다. 실제 촬영 전 운영 주체에 별도 확인해야 합니다.",
+    "actualShootImageAssets": [
+      {
+        "assetId": "AST-ED-frame-atlas-v1330-r-ed-002-PRIMARY",
+        "placeId": null,
+        "placeName": "서대문형무소역사관",
+        "manifestPlaceName": "서대문형무소역사관",
+        "imageUrl": "https://i0.wp.com/kisau.com/wp-content/uploads/2026/07/01-B0022097-vn04-768x1024.webp?ssl=1",
+        "sourceUrl": "https://kisau.com/2026/07/20/mei-li-seoul-prison-palace-fashion-storytelling/",
+        "sourcePageUrl": "https://kisau.com/2026/07/20/mei-li-seoul-prison-palace-fashion-storytelling/",
+        "imageType": "ACTUAL_SHOOT_IMAGE",
+        "visualPreviewStatus": "SOURCE_PAGE_LINK_PRESENT",
+        "directHttpStatus": "NOT_VERIFIED_IN_CURRENT_SESSION",
+        "localFileStatus": "NOT_DOWNLOADED",
+        "appRenderStatus": "NOT_TESTED",
+        "assignmentNote": "확인된 촬영사례 원문과 동일 에디토리얼 Asset ID(AST-ED-frame-atlas-v1330-r-ed-002-PRIMARY) 재사용 연결."
+      }
+    ]
   },
   {
     "id": "beyond-the-walls-gyeongbokgung-2026",
@@ -558,6 +762,23 @@ window.FRAME_ATLAS_ACTUAL_SHOOT_CASES = [
     "shootingPermissionNote": "과거 촬영 사례는 현재 촬영 허가·상업 촬영 가능 여부·대관 또는 운영 상태를 보장하지 않습니다. 실제 촬영 전 운영 주체에 별도 확인해야 합니다.",
     "placeIds": [
       "fa3-new-247"
+    ],
+    "actualShootImageAssets": [
+      {
+        "assetId": "AST-ED-frame-atlas-v1330-r-ed-002-PRIMARY",
+        "placeId": "fa3-new-247",
+        "placeName": "경복궁",
+        "manifestPlaceName": "경복궁",
+        "imageUrl": "https://i0.wp.com/kisau.com/wp-content/uploads/2026/07/01-B0022097-vn04-768x1024.webp?ssl=1",
+        "sourceUrl": "https://kisau.com/2026/07/20/mei-li-seoul-prison-palace-fashion-storytelling/",
+        "sourcePageUrl": "https://kisau.com/2026/07/20/mei-li-seoul-prison-palace-fashion-storytelling/",
+        "imageType": "ACTUAL_SHOOT_IMAGE",
+        "visualPreviewStatus": "SOURCE_PAGE_LINK_PRESENT",
+        "directHttpStatus": "NOT_VERIFIED_IN_CURRENT_SESSION",
+        "localFileStatus": "NOT_DOWNLOADED",
+        "appRenderStatus": "NOT_TESTED",
+        "assignmentNote": "확인된 촬영사례 원문과 동일 에디토리얼 Asset ID(AST-ED-frame-atlas-v1330-r-ed-002-PRIMARY) 재사용 연결."
+      }
     ]
   },
   {
@@ -611,6 +832,23 @@ window.FRAME_ATLAS_ACTUAL_SHOOT_CASES = [
         "proposalType": "district reference proposal",
         "notes": "원문은 Free Spirit 인근 거리, 등불 간판, 인형뽑기 아케이드, 자판기형 바 입구를 기록한다. 정확 상호·주소가 없는 거리 장면은 지역 참고로 분리."
       }
+    ],
+    "actualShootImageAssets": [
+      {
+        "assetId": null,
+        "placeId": null,
+        "placeName": "서울역 인근 조형 콘크리트 구조물 · 을지로 Free Spirit 계단 및 주변 거리",
+        "manifestPlaceName": "서울역 인근 조형 콘크리트 구조물 · 을지로 Free Spirit 계단 및 주변 거리",
+        "imageUrl": "https://i0.wp.com/kisau.com/wp-content/uploads/2025/05/plt0001.jpg?ssl=1",
+        "sourceUrl": "https://kisau.com/2025/05/02/clara-barbieri-in-seoul-my-style-my-city/",
+        "sourcePageUrl": "https://kisau.com/2025/05/02/clara-barbieri-in-seoul-my-style-my-city/",
+        "imageType": "ACTUAL_SHOOT_IMAGE",
+        "visualPreviewStatus": "SOURCE_PAGE_LINK_PRESENT",
+        "directHttpStatus": "NOT_VERIFIED_IN_CURRENT_SESSION",
+        "localFileStatus": "NOT_DOWNLOADED",
+        "appRenderStatus": "NOT_TESTED",
+        "assignmentNote": "사진가(Kisau Photography) 원문에서 확인된 실제 촬영 이미지 URL 직접 연결."
+      }
     ]
   },
   {
@@ -648,6 +886,23 @@ window.FRAME_ATLAS_ACTUAL_SHOOT_CASES = [
         "address": "서울특별시 종로구 이화동 일대 · 개별 도로·시설명 미공개",
         "proposalType": "district reference proposal",
         "notes": "사진가 원문은 이화동 내 골목·벽화·언덕길·상점·오토바이 장면을 명시. 개별 시설명 또는 주소가 없어 장소 후보를 특정 ID로 연결하지 않고 지역 참고자료로 유지."
+      }
+    ],
+    "actualShootImageAssets": [
+      {
+        "assetId": null,
+        "placeId": null,
+        "placeName": "서울 이화동 일대 · 언덕 골목·벽화·상점가",
+        "manifestPlaceName": "서울 이화동 일대 · 언덕 골목·벽화·상점가",
+        "imageUrl": "https://i0.wp.com/kisau.com/wp-content/uploads/2025/04/bach-mai-mei-li-seoul-south-korea_plt2102.jpg?ssl=1",
+        "sourceUrl": "https://kisau.com/2025/04/25/bach-mai-mei-li-ihwa-dong-seoul-south-korea/",
+        "sourcePageUrl": "https://kisau.com/2025/04/25/bach-mai-mei-li-ihwa-dong-seoul-south-korea/",
+        "imageType": "ACTUAL_SHOOT_IMAGE",
+        "visualPreviewStatus": "SOURCE_PAGE_LINK_PRESENT",
+        "directHttpStatus": "NOT_VERIFIED_IN_CURRENT_SESSION",
+        "localFileStatus": "NOT_DOWNLOADED",
+        "appRenderStatus": "NOT_TESTED",
+        "assignmentNote": "사진가(Kisau Photography) 원문에서 확인된 실제 촬영 이미지 URL 직접 연결."
       }
     ]
   },
@@ -1760,6 +2015,23 @@ window.FRAME_ATLAS_ACTUAL_SHOOT_CASES = [
         "assignmentNote": "고양시 관광 공식 사이트의 스튜디오 외관 사진. 기생충 장면 자체가 아님.",
         "assetFileName": "",
         "localAssetPath": ""
+      }
+    ],
+    "actualShootImageAssets": [
+      {
+        "assetId": "ASSET-R16-PARASITE-SET-001",
+        "placeId": null,
+        "placeName": "고양아쿠아특수촬영스튜디오",
+        "manifestPlaceName": "고양아쿠아특수촬영스튜디오",
+        "imageUrl": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202212/27/70fe489e-7278-4432-b2b8-2c72557f3254.jpg",
+        "sourceUrl": "https://gipa.or.kr/business/05_4.php",
+        "sourcePageUrl": "https://gipa.or.kr/business/05_4.php",
+        "imageType": "ACTUAL_SHOOT_IMAGE",
+        "visualPreviewStatus": "SOURCE_PAGE_LINK_PRESENT",
+        "directHttpStatus": "NOT_VERIFIED_IN_CURRENT_SESSION",
+        "localFileStatus": "NOT_DOWNLOADED",
+        "appRenderStatus": "NOT_TESTED",
+        "assignmentNote": "기생충 수조 세트 실제 촬영 현장 보도사진(ASSET-R16-PARASITE-SET-001) 연결 동기화."
       }
     ]
   },

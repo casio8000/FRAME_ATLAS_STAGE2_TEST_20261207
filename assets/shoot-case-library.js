@@ -4,21 +4,36 @@ const caseDataWasLoaded=Array.isArray(window.FRAME_ATLAS_ACTUAL_SHOOT_CASES);
 const cases=caseDataWasLoaded?window.FRAME_ATLAS_ACTUAL_SHOOT_CASES:[];
 const $=id=>document.getElementById(id);
 const escapeHTML=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
-const safeURL=(value,base='')=>{const raw=String(value??'').trim();if(!raw)return '';try{if(/^(?:https?:)?\/\//i.test(raw)){const u=new URL(raw,location.href);return ['http:','https:'].includes(u.protocol)?u.href:'';}const page=String(base??'').trim();if(!/^https?:\/\//i.test(page))return '';const b=new URL(page);if(!['http:','https:'].includes(b.protocol))return '';const u=new URL(raw,b);return ['http:','https:'].includes(u.protocol)?u.href:'';}catch(_){return '';}};
+const safeURL=(value,base='')=>{const raw=String(value??'').trim();if(!raw)return '';try{if(/^(?:https?:)?\/\//i.test(raw)){const u=new URL(raw,location.href);return ['http:','https:'].includes(u.protocol)?u.href:'';}const page=String(base??'').trim();if(!/^https?:\/\//i.test(page))return '';const b=new URL(page);if(!['http:','https:'].includes(b.protocol))return '';const u=new URL(raw,b);if(window.FRAME_ATLAS_IMAGE_POLICY&&window.FRAME_ATLAS_IMAGE_POLICY.isBlockedImageUrl(u.href))return '';return ['http:','https:'].includes(u.protocol)?u.href:'';}catch(_){return '';}};
 // Image source validation is deliberately stricter than link validation: a web page can be a valid citation but never an <img> source.
 const safeImageURL=(value,base='')=>{const url=safeURL(value,base);if(!url)return '';try{const u=new URL(url);if(/\.html?$/i.test(u.pathname))return '';if(/(?:^|\/)(?:shoot-case-library|editorial-reference-gallery|index)\.html?$/i.test(u.pathname))return '';return ['http:','https:'].includes(u.protocol)?u.href:'';}catch(_){return '';}};
 function samePublisherHostMirror(imageUrl,sourcePage){try{const image=new URL(imageUrl),page=new URL(sourcePage);if(!/^https?:$/.test(image.protocol)||!/^https?:$/.test(page.protocol)||!/^i[0-3]\.wp\.com$/i.test(image.hostname))return '';const parts=image.pathname.split('/').filter(Boolean);const embedded=(parts.shift()||'').toLowerCase();if(!embedded||embedded!==page.hostname.toLowerCase()||!parts.length)return '';return page.origin+'/'+parts.join('/')+image.search;}catch(_e){return '';}}
 
 const CASE_DATA_EXPECTED_COUNT=92;
 const caseIds=cases.map(c=>String(c?.id||'').trim());
-const caseDataValid=caseDataWasLoaded&&cases.length===CASE_DATA_EXPECTED_COUNT&&caseIds.every(Boolean)&&new Set(caseIds).size===cases.length;
-if(!caseDataValid){
+const emptyCaseIdCount=caseIds.filter(id=>!id).length;
+const seenCaseIds=new Set();
+const duplicateCaseIds=[];
+caseIds.forEach(id=>{if(!id)return;if(seenCaseIds.has(id))duplicateCaseIds.push(id);else seenCaseIds.add(id);});
+const hasCaseIdentityError=!caseDataWasLoaded||cases.length===0||emptyCaseIdCount>0||duplicateCaseIds.length>0;
+const hasCaseCountMismatch=caseDataWasLoaded&&cases.length!==CASE_DATA_EXPECTED_COUNT;
+if(hasCaseIdentityError){
  const total=$('totalCount'),result=$('resultCount'),host=$('caseResults'),more=$('caseLoadMore');
  if(total)total.textContent=String(cases.length);
- if(result)result.textContent=caseDataWasLoaded?`원본 데이터 확인 필요 · ${cases.length}/${CASE_DATA_EXPECTED_COUNT}`:'원본 촬영사례 데이터 파일을 불러오지 못했습니다';
- if(host)host.innerHTML='<div class="no-results data-integrity-error">실제 촬영사례 원장을 읽지 못했거나 92건/고유 ID 기준이 맞지 않습니다.<br>화면을 0건으로 오인하지 않도록 목록 출력을 중지했습니다. 원본 데이터 파일과 빌드 연결을 확인해 주세요.</div>';
+ if(result)result.textContent=caseDataWasLoaded?`원본 데이터 ID 확인 필요 · ${cases.length}건`:'원본 촬영사례 데이터 파일을 불러오지 못했습니다';
+ if(host)host.innerHTML=`<div class="no-results data-integrity-error">실제 촬영사례 원장을 읽지 못했거나 고유 ID 기준이 맞지 않습니다.${emptyCaseIdCount?` (빈 ID ${emptyCaseIdCount}건)`:''}${duplicateCaseIds.length?` (중복 ID ${duplicateCaseIds.length}건: ${escapeHTML(duplicateCaseIds.slice(0,5).join(', '))})`:''}<br>화면을 0건으로 오인하지 않도록 목록 출력을 중지했습니다. 원본 데이터 파일과 빌드 연결을 확인해 주세요.</div>`;
  if(more)more.replaceChildren();
  return;
+}
+if(hasCaseCountMismatch){
+ const host=$('caseResults');
+ if(host&&host.parentNode&&!$('caseCountMismatchNotice')){
+  const warn=document.createElement('div');
+  warn.id='caseCountMismatchNotice';
+  warn.className='notice';
+  warn.innerHTML=`<b>촬영사례 건수 안내:</b> 기준 건수(${CASE_DATA_EXPECTED_COUNT}건)와 현재 로드 건수(${cases.length}건)가 다릅니다. 고유 ID가 확인된 사례는 정상 표시합니다.`;
+  host.parentNode.insertBefore(warn,host);
+ }
 }
 const statusText={'photographer-confirmed':'사진가 원문 확인','portfolio-confirmed':'사진가 포트폴리오 확인','publication-caption':'발행처 이미지 캡션 확인','secondary-report':'언론 보도에서 확인','photographer-process-note':'사진가 촬영 후기 · 시설명 비공개'};
 const placeCatalog=new Map(((window.FRAME_ATLAS_DATA&&window.FRAME_ATLAS_DATA.places)||[]).map(p=>[p.id,p]));
@@ -47,7 +62,7 @@ const archiveReturnContext=readReturnContext(incomingReturnToken);
 const params=new URLSearchParams(archiveReturnContext?archiveReturnContext.archiveSearch:location.search);
 let filter=archiveReturnContext&&['all','linked','review','unlinked','photographer','location'].includes(archiveReturnContext.filter)?archiveReturnContext.filter:'all';
 const requestedPlace=params.get('place')||'';
-const requestedRecord=params.get('record');
+const requestedRecord=params.get('record')||params.get('case');
 const selectedCase=cases.find(c=>c.id===requestedRecord);
 const invalidCaseRecord=!!requestedRecord&&!selectedCase;
 const requestedCaseAnchor=location.hash.startsWith('#case-')?decodeURIComponent(location.hash.slice(6)):'';
@@ -63,7 +78,7 @@ function searchable(c){const refs=[...(c.placeImageAssets||[]),...(c.moodReferen
 function normaliseAssets(c,key,urlKey,sourceKey,kind){
  const list=Array.isArray(c[key])?c[key]:[];
  const caseSource=safeURL(c[sourceKey]||c.sourceUrl);
- if(list.length)return list.map(a=>{const source=safeURL(a.sourcePageUrl||a.sourceUrl||a.imageSourceUrl,caseSource)||caseSource;const url=safeImageURL(a.imageUrl||a.url,source);const displayType=a.displayImageType||a.imageType||'';const shownKind=a.displayImageLabel||(displayType==='MUSIC_VIDEO_PROMOTIONAL_STILL'?'뮤직비디오 공개 프로모션 스틸 · 실제 영상 프레임과 구분':displayType==='OFFICIAL_POSTER'?'공식 영화 포스터 · 장소 참고사진과 구분':displayType==='OFFICIAL_STILL'?'공식 스틸 컷 · 장소 참고사진과 구분':kind);const alternates=Array.isArray(a.alternateImageUrls)?a.alternateImageUrls:Array.isArray(a.alternateUrls)?a.alternateUrls:[];return {url,source:source||safeURL(a.sourcePageUrl||a.sourceUrl||c.sourceUrl),assetId:a.assetId||'',caseId:c.id,label:a.placeName||c.placeName||c.title,placeId:a.placeId||a.place_id||c.placeId||'',note:a.assignmentNote||'',kind:shownKind,imageType:displayType,alternates};}).filter(a=>a.url);
+ if(list.length)return list.map(a=>{const source=safeURL(a.sourcePageUrl||a.sourceUrl||a.imageSourceUrl,caseSource)||caseSource;const url=safeImageURL(a.imageUrl||a.url,source);const displayType=a.displayImageType||a.imageType||'';const shownKind=a.displayImageLabel||(displayType==='MUSIC_VIDEO_PROMOTIONAL_STILL'?'뮤직비디오 공개 프로모션 스틸 · 실제 영상 프레임과 구분':displayType==='OFFICIAL_POSTER'?'공식 영화 포스터 · 장소 참고사진과 구분':displayType==='OFFICIAL_STILL'?'공식 스틸 컷 · 장소 참고사진과 구분':kind);const alternates=(Array.isArray(a.alternateImageUrls)?a.alternateImageUrls:Array.isArray(a.alternateUrls)?a.alternateUrls:[]).filter(u=>!(window.FRAME_ATLAS_IMAGE_POLICY&&window.FRAME_ATLAS_IMAGE_POLICY.isBlockedImageUrl(u)));return {url,source:source||safeURL(a.sourcePageUrl||a.sourceUrl||c.sourceUrl),assetId:a.assetId||'',caseId:c.id,label:a.placeName||c.placeName||c.title,placeId:a.placeId||a.place_id||c.placeId||'',note:a.assignmentNote||'',kind:shownKind,imageType:displayType,alternates};}).filter(a=>a.url);
  const url=safeImageURL(c[urlKey],caseSource);
  return url?[{url,source:caseSource||url,label:c.placeName||c.title,note:'',kind}]:[];
 }
@@ -98,7 +113,7 @@ function card(c,detail=false){
  const contentPlaces=rolePlaceIdsOf(c,'FEATURED_IN_CONTENT');
  const routePlaces=rolePlaceIdsOf(c,'ROUTE_STOP');
  const parentPlaces=rolePlaceIdsOf(c,'PARENT_CONTEXT');
- const linkState=directPlaceIds.length?`${filmingPlaces.length?`<span class="badge">촬영 장소 연결 ${filmingPlaces.length}곳</span>`:''}${contentPlaces.length?`<span class="badge">콘텐츠 장소 연결 ${contentPlaces.length}곳 · 실제 촬영 미확인</span>`:''}${routePlaces.length?`<span class="badge">경로 장소 연결 ${routePlaces.length}곳</span>`:''}`:pendingDirectPlaces.length?`<span class="badge unlinked">촬영·콘텐츠 관계 확인 필요 ${pendingDirectPlaces.length}곳</span>`:'<span class="badge unlinked">직접 촬영·콘텐츠 관계 없음</span>';
+const directPlaceBadges=directPlaceIds.length?`<span class="badge" title="확인된 장소 ID">Place ID: ${escapeHTML(directPlaceIds.join(', '))}</span>`:'';  const linkState=directPlaceIds.length?`${filmingPlaces.length?`<span class="badge">촬영 장소 연결 ${filmingPlaces.length}곳</span>`:''}${contentPlaces.length?`<span class="badge">콘텐츠 장소 연결 ${contentPlaces.length}곳 · 실제 촬영 미확인</span>`:''}${routePlaces.length?`<span class="badge">경로 장소 연결 ${routePlaces.length}곳</span>`:''}${directPlaceBadges}`:pendingDirectPlaces.length?`<span class="badge unlinked">촬영·콘텐츠 관계 확인 필요 ${pendingDirectPlaces.length}곳</span>`:'<span class="badge unlinked">직접 촬영·콘텐츠 관계 없음</span>';
  const parentState=parentPlaces.length?`<span class="badge">상위 시설 맥락 ${parentPlaces.length}곳</span>`:'';
  const visualState=visualRefs.length?`<span class="badge">유사 장소 참고 ${visualRefs.length}곳 · 실제 촬영지 아님</span>`:'';
  const imageSlot=(a)=>{const publisherMirror=samePublisherHostMirror(a.url,a.source);const fallbacks=[...(Array.isArray(a.alternates)?a.alternates:[])];if(publisherMirror&&!fallbacks.includes(publisherMirror))fallbacks.unshift(publisherMirror);const isVideoThumbnail=a.imageType==='VIDEO_THUMBNAIL';const imageKind=(a.kind==='실제 촬영 이미지'||a.imageType==='ACTUAL_SHOOT_IMAGE'||a.imageType==='MUSIC_VIDEO_PROMOTIONAL_STILL'||a.imageType==='OFFICIAL_POSTER'||a.imageType==='OFFICIAL_STILL')?'actual':'reference';const assetId=a.assetId||'';const priorityImage=['r03-kto-06','r03-kto-11','chrome-r01-kto-jayu-ro-nct127-regular'].includes(c.id)||isVideoThumbnail||(Array.isArray(window.FRAME_ATLAS_PRIORITY_CASE_IDS)&&window.FRAME_ATLAS_PRIORITY_CASE_IDS.includes(c.id));const purpose=isVideoThumbnail?'promo':((a.imageType==='MUSIC_VIDEO_PROMOTIONAL_STILL'||a.imageType==='OFFICIAL_POSTER'||a.imageType==='OFFICIAL_STILL')?'promo':imageKind);return `<a class="media-item" href="${escapeHTML(a.source||a.url)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHTML(a.kind)} 원문 열기 (새 탭)"><img src="${escapeHTML(a.url)}" data-fa-case-id="${escapeHTML(c.id)}" data-fa-asset-id="${escapeHTML(assetId)}" data-fa-image-kind="${imageKind}" data-fa-image-purpose="${purpose}" data-fa-display-type="${escapeHTML(a.imageType||'')}" data-fa-image-load="pending" data-fa-fallback-urls="${escapeHTML(JSON.stringify(fallbacks))}" data-source-page-url="${escapeHTML(a.source||'')}" alt="${escapeHTML(a.label)} ${escapeHTML(a.kind)}" loading="${priorityImage?'eager':'lazy'}" ${priorityImage?'fetchpriority="high"':''} decoding="async" referrerpolicy="no-referrer"><span class="image-kind">${escapeHTML(a.kind)}${a.label&&a.kind!=='실제 촬영 이미지'?' · '+escapeHTML(a.label):''}</span>${a.note?`<span class="image-note">${escapeHTML(a.note)}</span>`:''}<span class="image-source-hint">이미지를 클릭하면 원문을 확인할 수 있습니다.</span><span class="fallback">이미지를 불러오지 못했습니다.<br>원문에서 확인해 주세요.</span></a>`;};
@@ -115,7 +130,7 @@ function card(c,detail=false){
  const videoPreviewOnly=!items.length&&videoThumbs.length>0;
  const summaryMedia=inlineMedia.slice(0,1);
  const caseThumb=(summaryMedia[0]&&summaryMedia[0].url)||'';
- const makeCaseSaveButton=(rel,isPrimary)=>{const pid=rel?rel.placeId:'';const name=pid?(relationCases.data.catalog.places[pid]||c.placeName||c.title):(c.title||'촬영사례');const saved=isPrimary?window.FRAME_ATLAS_PLACE_SAVE_BRIDGE?.isSaved?.(pid,'shootCase',c.id):window.FRAME_ATLAS_PLACE_SAVE_BRIDGE?.isSaved?.(pid);return `<button type="button" class="favorite-btn fa-place-save-btn fa-card-place-save-button ${saved?'is-saved':''}" data-fa-save-place="${escapeHTML(pid)}" data-fa-save-place-name="${escapeHTML(name)}" data-fa-save-icon="1" data-fa-save-source-type="${isPrimary?'shootCase':'place'}" data-fa-save-source-id="${escapeHTML(c.id)}" data-fa-save-source-label="${escapeHTML(c.title||'촬영사례')}" data-fa-save-thumb="${escapeHTML(caseThumb)}" data-fa-save-role="${escapeHTML(rel?rel.role:'SHOOT_CASE')}" aria-pressed="${!!saved}" aria-label="${escapeHTML(c.title||name)} ${saved?'저장 해제':'저장'}" title="${escapeHTML(c.title||name)} ${saved?'저장 해제':'저장'}"><span class="fa-place-save-heart" aria-hidden="true">${saved?'♥':'♡'}</span></button>`;};
+ const makeCaseSaveButton=(rel,isPrimary)=>{const pid=rel?rel.placeId:'';const name=pid?(relationCases.data.catalog.places[pid]||c.placeName||c.title):(c.title||'촬영사례');const saved=isPrimary?window.FRAME_ATLAS_PLACE_SAVE_BRIDGE?.isSaved?.(pid,'shootCase',c.id):window.FRAME_ATLAS_PLACE_SAVE_BRIDGE?.isSaved?.(pid);return `<button type="button" class="favorite-btn fa-place-save-btn fa-card-place-save-button ${saved?'is-saved':''}" data-fa-save-place="${escapeHTML(pid)}" data-fa-save-place-name="${escapeHTML(name)}" data-fa-save-icon="1" data-fa-save-source-type="${isPrimary?'shootCase':'place'}" data-fa-save-source-id="${escapeHTML(c.id)}" data-fa-save-source-label="${escapeHTML(c.title||'촬영사례')}" data-fa-save-thumb="${escapeHTML(caseThumb)}" data-fa-save-source-url="${isPrimary?escapeHTML(src):''}" data-fa-save-role="${escapeHTML(rel?rel.role:'SHOOT_CASE')}" aria-pressed="${!!saved}" aria-label="${escapeHTML(c.title||name)} ${saved?'저장 해제':'저장'}" title="${escapeHTML(c.title||name)} ${saved?'저장 해제':'저장'}"><span class="fa-place-save-heart" aria-hidden="true">${saved?'♥':'♡'}</span></button>`;};
  const makeCaseMoreItem=rel=>{const pid=rel.placeId;const name=relationCases.data.catalog.places[pid]||pid;const saved=window.FRAME_ATLAS_PLACE_SAVE_BRIDGE?.isSaved?.(pid);return `<button type="button" class="fa-place-save-more-link ${saved?'is-saved':''}" data-fa-save-place="${escapeHTML(pid)}" data-fa-save-place-name="${escapeHTML(name)}" data-fa-save-source-type="place" data-fa-save-source-id="${escapeHTML(pid)}" data-fa-save-source-label="${escapeHTML(name)}" aria-pressed="${!!saved}"><span class="fa-place-save-more-name">${escapeHTML(name)}</span><span class="fa-place-save-heart" aria-hidden="true">${saved?'♥':'♡'}</span></button>`;};
  const caseSaveMarkup=makeCaseSaveButton(uniqueCaseSaveRelations[0]||null,true);
  const extraCaseSaveRelations=uniqueCaseSaveRelations.slice(1);
@@ -261,6 +276,7 @@ function render(reset=true){
  // Deliberate pagination: do not request all external photo assets just because the page is long.
  bindCaseImageFallbacks();
   updateVisibleCaseImageCount();
+  window.FRAME_ATLAS_PLACE_SAVE_BRIDGE?.refreshButtons?.();
 }
 const caseDetailDialog=$('caseDetailDialog');
 let openedCaseId='';
@@ -273,7 +289,7 @@ function openCaseDetail(id){
  const linkKey=link=>{const target=new URL(link.href,location.href);target.searchParams.sort();return target.href;};
  const mediaTargets=new Set([...content.querySelectorAll('a.media-item[href],a.location-thumb[href],a.similar-thumb[href]')].map(link=>{try{return linkKey(link);}catch(_){return '';} }).filter(Boolean));
  const seenTextTargets=new Set(mediaTargets);content.querySelectorAll('a[href]:not(.media-item):not(.location-thumb):not(.similar-thumb)').forEach(link=>{try{const key=linkKey(link);if(seenTextTargets.has(key)){link.remove();return;}seenTextTargets.add(key);}catch(_){}});
- caseDetailDialog.showModal();caseDetailDialog.scrollTop=0;bindCaseImageFallbacks();scheduleCaseImageFallbackScan();
+ caseDetailDialog.showModal();caseDetailDialog.scrollTop=0;bindCaseImageFallbacks();scheduleCaseImageFallbackScan();window.FRAME_ATLAS_PLACE_SAVE_BRIDGE?.refreshButtons?.();
 }
 caseDetailDialog?.addEventListener('click',event=>{if(event.target===caseDetailDialog)caseDetailDialog.close();});
 renderHoldLeads();
@@ -290,7 +306,7 @@ if(breakdown)breakdown.textContent=`실제 촬영 ${filmedSummary.cases}건·확
 $('actualImageCount').textContent=imageEligibleCases.length;
 $('locationProposalCount').textContent=(window.FRAME_ATLAS_LOCATION_RESOLUTION||[]).filter(x=>(x.proposalDetails||[]).length).length;
 $('similarReferenceCount').textContent=new Set((window.FRAME_ATLAS_LOCATION_RESOLUTION||[]).filter(x=>(x.similarPlaces||[]).length).map(x=>x.caseId)).size;
-$('placeImageCount').textContent=cases.reduce((n,c)=>n+(Array.isArray(c.placeImageAssets)?c.placeImageAssets.length:(c.placeImageUrl?1:0)),0);
+$('placeImageCount').textContent=cases.reduce((n,c)=>n+normaliseAssets(c,'placeImageAssets','placeImageUrl','placeImageSourceUrl','장소 참고사진 · 촬영컷 아님').length,0);
 $('moodImageCount').textContent=cases.reduce((n,c)=>n+(Array.isArray(c.moodReferenceAssets)?c.moodReferenceAssets.length:(c.moodReferenceUrl?1:0)),0);
 $('pageContext').textContent=selectedCase?'촬영사례 상세 · 관계와 근거':requestedPlace?'선택한 장소와 연결된 사례':'사례 및 장소 관계 · 사진이 없어도 근거 확인 가능';
 if(requestedPlace&&!base.length)$('pageContext').textContent='선택한 장소에 연결된 사례 없음';

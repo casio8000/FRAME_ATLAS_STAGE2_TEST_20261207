@@ -8,7 +8,38 @@
   if (!root || root.__FA_R15_IMAGE_RECOVERY__) return;
   root.__FA_R15_IMAGE_RECOVERY__ = true;
 
-  var VERSION = 'R15.2026-12-06-P1';
+  var VERSION = 'R09.2026-12-09-KTO-STOP';
+  var KTO_HOST_RE = /(?:^|\.)(?:visitkorea\.or\.kr|kto\.or\.kr)$/i;
+  function isBlockedImageUrl(value) {
+    var raw = String(value == null ? '' : value).trim();
+    if (!raw) return false;
+    if (raw.indexOf('fa3-upload:') === 0 || raw.indexOf('data:image/') === 0) return false;
+    try {
+      var baseHref = (root.location && root.location.href) ? root.location.href : 'https://frame-atlas.local/';
+      var parsed = new URL(raw, baseHref);
+      if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') return false;
+      return KTO_HOST_RE.test(parsed.hostname || '');
+    } catch (_e) {
+      return /(?:tong|access|cdn|k-mice|english|korean)\.visitkorea\.or\.kr|visitkorea\.or\.kr|kto\.or\.kr/i.test(raw);
+    }
+  }
+  function filterImageUrl(value) {
+    var raw = String(value == null ? '' : value).trim();
+    if (!raw || isBlockedImageUrl(raw)) return '';
+    return raw;
+  }
+  function filterImageUrls(values) {
+    return list(values).filter(function (v) { return v && !isBlockedImageUrl(v); });
+  }
+  root.FRAME_ATLAS_IMAGE_POLICY = {
+    version: 'R09.2026-12-09-KTO-STOP',
+    isKtoImageUrl: isBlockedImageUrl,
+    isBlockedImageUrl: isBlockedImageUrl,
+    filterImageUrl: filterImageUrl,
+    filterImageUrls: filterImageUrls
+  };
+  root.FRAME_ATLAS_R09_KTO_IMAGE_POLICY_ACTIVE = true;
+
   var URLS = {
     sewoon: 'https://mediahub.seoul.go.kr/uploads/mediahub/2024/06/pRHmVdGcCILbOacSRQADBRWGCxygHEIm.jpg',
     sewoonSource: 'https://mediahub.seoul.go.kr/archives/2011520',
@@ -237,7 +268,7 @@
   function retryOriginalWithReferrer(img, fallbackHandler) {
     if (!img) return fallbackHandler ? fallbackHandler(img) : undefined;
     var current = String(img.getAttribute('src') || img.currentSrc || img.src || '');
-    if (!/^https?:\/\//i.test(current)) return fallbackHandler ? fallbackHandler(img) : undefined;
+    if (!/^https?:\/\//i.test(current) || isBlockedImageUrl(current)) return fallbackHandler ? fallbackHandler(img) : undefined;
     if (img.dataset.faR15RetriedUrl !== current) {
       img.dataset.faR15RetriedUrl = current;
       img.dataset.faR15PolicyRetry = 'strict-origin-when-cross-origin';

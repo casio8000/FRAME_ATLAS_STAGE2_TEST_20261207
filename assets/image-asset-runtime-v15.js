@@ -122,6 +122,7 @@
     items.forEach(function (item) {
       if (!item) return;
       var itemSrc = String(item.src || item.imageUrl || '').trim();
+      if (root.FRAME_ATLAS_IMAGE_POLICY && root.FRAME_ATLAS_IMAGE_POLICY.isBlockedImageUrl(itemSrc)) return;
       for (var i = 0; i < verified.length; i++) {
         var v = verified[i];
         if (!inserted[v.assetId] && itemSrc && itemSrc === String(v.originalUrl || '').trim()) {

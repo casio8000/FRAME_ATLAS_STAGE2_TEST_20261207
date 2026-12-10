@@ -125,10 +125,11 @@
     var itemsHtml=scored.map(function(item){
      var o=item.place;
      var img=(typeof root.coverFor==='function')?root.coverFor(o):(o.selectedCoverImage||o.coverImage||'');
+     if(root.FRAME_ATLAS_IMAGE_POLICY&&typeof root.FRAME_ATLAS_IMAGE_POLICY.filterImageUrl==='function')img=root.FRAME_ATLAS_IMAGE_POLICY.filterImageUrl(img);
      var distText=Number.isFinite(item.dist)?(item.dist<1?(Math.round(item.dist*1000)+'m'):(item.dist.toFixed(1)+'km')):(o.region||'유사 무드');
      var badge=Number.isFinite(item.dist)&&item.dist<30?('거리 약 '+distText):('유사 무드 '+item.shared+'개');
      return '<button type="button" class="fa-r14-nearby-card" data-r14-open-place="'+esc(o.id)+'">'+
-      '<span class="fa-r14-nearby-thumb">'+(img?'<img src="'+esc(img)+'" alt="'+esc(o.name)+'" loading="lazy" referrerpolicy="no-referrer">':'')+'</span>'+
+      '<span class="fa-r14-nearby-thumb">'+(img?'<img src="'+esc(img)+'" alt="'+esc(o.name)+'" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display=\'none\'">':'')+'</span>'+
       '<span class="fa-r14-nearby-copy"><strong>'+esc(o.name)+'</strong><small>'+esc([o.regionDetail||o.region,o.category].filter(Boolean).join(' · '))+'</small><span class="fa-r14-nearby-badge">'+esc(badge)+'</span></span>'+
      '</button>';
     }).join('');
