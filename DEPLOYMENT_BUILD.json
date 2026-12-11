@@ -1,9 +1,9 @@
 {
   "build": "v15.25-adaptive-20261210-integrated",
-  "cacheKey": "fa3-v15-25-adaptive-address-20261210-integrated",
-  "status": "LOCAL_STAGE1_MOBILE_READY_TEST_REDEPLOY_PENDING",
+  "cacheKey": "fa3-v15-25-adaptive-address-20261211-map-integrated",
+  "status": "STAGE2_TEST_SITE_PUBLISHED_PRODUCTION_PENDING",
   "programBuildId": "v15.25-adaptive-20261210-integrated",
-  "serviceWorkerCacheKey": "fa3-v15-25-adaptive-address-20261210-integrated",
+  "serviceWorkerCacheKey": "fa3-v15-25-adaptive-address-20261211-map-integrated",
   "version": "15.25-ADAPTIVE",
   "buildDate": "2026-12-09",
   "releaseName": "FRAME ATLAS v15.25 ADAPTIVE · Address Precision & Multi-point Access Refinement",
@@ -30,7 +30,8 @@
     "Step 2 GitHub+Cloudflare Data Separation (2026-12-09): Added DATA_MANIFEST.json (32 data files / 22.42 MB), assets/data-source-config-v15.js dual-mode remote+fallback loader, cloudflare/data-worker.js + wrangler.toml + upload-data-to-r2.ps1 + DEPLOY_CLOUDFLARE_DATA.md, SW remote data caching, and More Admin Cloudflare Data Worker settings.",
     "More Menu Reorganization (2026-12-09): Reorganized More menu into 7 General User cards and 6 Admin cards, added deduplicated shoot-project rental-recheck badge, read-only storage & cache info, and consolidated Admin tools (#qualityAuditPanel, #geoPanel, #imageStoragePanel, #faRuntimeAuditPanel, #faStorageCachePanel, #faVersionDataPanel) while preserving all catalog/shootCase/editorial data and personal backups.",
     "Admin & Quality Audit Integration (2026-12-10): Connected async exportBackup(onDone) to showBackupGate, enforced Fail-Closed __faAdminGuard across all admin write paths, refactored faAuditWorkbench computeCatalogPatch (pure) + #faAuditClear protection + async protectBeforeMutation re-verification + 4-state audit log reliability, unified APP_BUILD_VERSION export names, linked map-coordinates-637-final.js & photo rights into unified quality audit, fixed 22 editorial structural errors & synced 354 static gallery cards, and clarified P2 address/storage/Cloudflare states.",
-    "QA Follow-up r2 (2026-12-10): Fixed #cleanPanel [data-rs] trash restore handler (restoreDeletedPlace) with Fail-Closed __faAdminGuard entry/re-check, confirm cancel audit, saveState() + localStorage readback verification with rollback, 4-state audit logging, and split audit-failure notice."
+    "QA Follow-up r2 (2026-12-10): Fixed #cleanPanel [data-rs] trash restore handler (restoreDeletedPlace) with Fail-Closed __faAdminGuard entry/re-check, confirm cancel audit, saveState() + localStorage readback verification with rollback, 4-state audit logging, and split audit-failure notice.",
+    "2026-12-11 Map / geocoding / Cloudflare validation follow-up: confirmed 638 unique places (169 base + 469 additions), 92 shoot cases, 25 active FILMED_AT relations across 24 shoot cases and 17 unique places; fa3-new-311 remains searchable but unpinned until coordinates are confirmed. Hardened remote manifest and place-ID validation; unified the 2026-12-11 service-worker cache key."
   ],
   "deploymentState": {
     "liveSiteUrl": "https://casio8000.github.io/FRAME_ATLAS_STAGE2_TEST_20261207/",
@@ -39,10 +40,10 @@
     "liveSitePublished": true,
     "localFollowupPackagePublished": false,
     "liveVsLocalStatus": "STAGE2_TEST_SITE_PUBLISHED_PRODUCTION_NOT_DEPLOYED",
-    "githubInspectionNote": "Stage2 테스트 사이트(casio8000/FRAME_ATLAS_STAGE2_TEST_20261207, main) 1차 갤러리 수정 커밋 fb6a5b8475746350fe9a93dd5f6228e5eb96b39d (Pages #15 성공, 2026-12-10T21:11:12+09:00) 및 2차 메타데이터·매니페스트 커밋 fb6980ff09f53e2b0f133eeaec48915aea248d0c (Pages #16 성공, 2026-12-10T21:24:14+09:00)로 Stage2 테스트 사이트 게시 완료. 정식 운영 사이트 미배포. PC Edge 및 iPhone Safari 실기기 검증 미완료.",
+    "githubInspectionNote": "GitHub main commit 681e3107163eff08dd25b4181bcbfd7973fc0686 was recorded 2026-12-11 14:22:58 KST. Public GitHub Pages index.html and sw.js responses were fetched and expose the 2026-12-11 cache key. A specific Pages run number and deployment timestamp could not be verified. Production remains unpublished; PC Edge and iPhone Safari are not tested.",
     "deviceValidationStatus": {
-      "pcEdge": "PENDING",
-      "iphoneSafari": "PENDING"
+      "pcEdge": "NOT TESTED",
+      "iphoneSafari": "NOT TESTED"
     },
     "priorLiveSiteUserReportedChecks": {
       "pcEdge": "USER_REPORTED_ON_PRIOR_LIVE_BUILD (사용자 보고 기반; 본 작업에서 수정된 최신 로컬 통합 패키지에 대한 직접 테스트 아님)",
@@ -53,9 +54,11 @@
       "url": "https://casio8000.github.io/FRAME_ATLAS_STAGE2_TEST_20261207/",
       "repository": "casio8000/FRAME_ATLAS_STAGE2_TEST_20261207",
       "branch": "main",
-      "commitSha": "fb6a5b8475746350fe9a93dd5f6228e5eb96b39d",
-      "pagesRunNumber": 15,
-      "deployedAt": "2026-12-10T21:11:12+09:00"
+      "commitSha": "681e3107163eff08dd25b4181bcbfd7973fc0686",
+      "repositoryCommitAt": "2026-12-11T14:22:58+09:00",
+      "publicRuntimeVerifiedAt": "2026-12-11",
+      "pagesRunNumber": null,
+      "deployedAt": null
     },
     "productionDeployment": {
       "published": false,
@@ -87,7 +90,7 @@
   },
   "builtAt": "2026-12-10T16:15:00+09:00",
   "stage": "stage24b-shoot-projects-verified-r2",
-  "updatedAt": "2026-12-11T07:15:00+09:00",
-  "notes": "Stage1 mobile/map fixes applied (D: unified #faBack/#floatingTop without #floatingBack duplication; E: map-view #faFloat left-bottom avoidance + Kakao setDraggable/setZoomable; A: adaptive 34px/44px hit-area card buttons; B: .fa-r092-legacy-fee stacked layout). C & F deferred to Stage2. DATA_MANIFEST (32 files) unchanged; MANIFEST_SHA256 (123 files) regenerated.",
-  "metadataUpdatedAt": "2026-12-11T07:15:00+09:00"
+  "updatedAt": "2026-12-11",
+  "notes": "Stage1 mobile/map fixes applied (D: unified #faBack/#floatingTop without #floatingBack duplication; E: map-view #faFloat left-bottom avoidance + Kakao setDraggable/setZoomable; A: adaptive 34px/44px hit-area card buttons; B: .fa-r092-legacy-fee stacked layout). C & F deferred to Stage2. 2026-12-11 follow-up: DATA_MANIFEST refreshed for 638 unique places and 32 data files (23,967,711 bytes / 22.86 MiB). MANIFEST_SHA256 now contains 122 existing installer target files; the obsolete missing root desktop.ini entry was removed. Public Pages index.html and sw.js expose the new cache key; specific Pages run number/time remain unverified. PC Edge and iPhone Safari remain NOT TESTED.",
+  "metadataUpdatedAt": "2026-12-11"
 }

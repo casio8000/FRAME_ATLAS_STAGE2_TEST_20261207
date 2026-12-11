@@ -2,10 +2,10 @@
   "app": "FRAME_ATLAS_3",
   "schemaVersion": 1,
   "programBuild": "v15.25-adaptive-20261210-integrated",
-  "cacheKey": "fa3-v15-25-adaptive-address-20261210-integrated",
-  "generatedAt": "2026-12-10",
+  "cacheKey": "fa3-v15-25-adaptive-address-20261211-map-integrated",
+  "generatedAt": "2026-12-11",
   "datasetCounts": {
-    "places": 637,
+    "places": 638,
     "shootCases": 92,
     "editorialTotal": 412,
     "editorialRecordStatusActive": 358,
@@ -13,24 +13,24 @@
     "editorialArchived": 58
   },
   "totalDataFiles": 32,
-  "totalDataBytes": 23959144,
-  "totalDataMB": 22.85,
+  "totalDataBytes": 23967711,
+  "totalDataMB": 22.86,
   "files": {
     "places-200.js": {
       "bytes": 1355949,
       "sha256": "a680a5030a75169c85645bc1cde008ff8e1087530fa01f68db61be8b9a8b86ec"
     },
     "places-additions.js": {
-      "bytes": 4655909,
-      "sha256": "4477f50eca104a7a3f5e08acf22b08ebf117ed19805eb834649f2c3389d0edac"
+      "bytes": 4660977,
+      "sha256": "4d6ced59cf08039a66828d2f504a78521e23f1e3312a34742d504df58afb98d2"
     },
     "catalog-evidence-v12.88.js": {
       "bytes": 42650,
       "sha256": "b3bc7310a8b5acea9b91982e6f5cf254941d800ad2035d6c9291131a14c9738c"
     },
     "assets/actual-shoot-cases.js": {
-      "bytes": 582215,
-      "sha256": "7a455eabe656ca748dcfff334df8715f087c5307097891c37dac36c2dea69fe7"
+      "bytes": 582698,
+      "sha256": "bbb50fb6314b792317eb089a598501687ad6be1e9c3b5b93ab2fa99999572fb6"
     },
     "assets/catalog-provenance-v12.96.json": {
       "bytes": 362136,
@@ -85,8 +85,8 @@
       "sha256": "0260c7c2443503688523dd757849e1edb37c968c79a408d68de5980e3d35d22b"
     },
     "assets/map-coordinates-637-final.js": {
-      "bytes": 74370,
-      "sha256": "b159abf7b3b856535d09794abd1effc6b9d029a52817306a188d5a6cd0e2f78c"
+      "bytes": 74561,
+      "sha256": "7fbebc5786d5ecb0934dcff59f63196716e608fbdf9ebd4a7bab203b5e7f36ce"
     },
     "assets/photo-cover-overrides-stage21.js": {
       "bytes": 249146,
@@ -117,8 +117,8 @@
       "sha256": "589db04235fb73914d05570ad701bfb715205693a5a34251132efcf6d4ba3d68"
     },
     "assets/place-content-relations.js": {
-      "bytes": 588830,
-      "sha256": "d3d8f1aa0d150a03fffe30f6d2f6f97295430ead27bedf00b547e759535e5020"
+      "bytes": 591655,
+      "sha256": "b320c5e1bcdb5f8cf2bc2512a3c22edd2f629e71a17f699cdd086daf2b891ba5"
     },
     "assets/shoot-location-references.js": {
       "bytes": 449428,
