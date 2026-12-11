@@ -2,7 +2,7 @@
 <html lang="ko" class="fa-editorial-refresh">
 <head><script>(function(){
 'use strict';
-window.__FRAME_ATLAS_BUILD__='v15.25-adaptive-20261210-integrated';window.__FRAME_ATLAS_CACHE_KEY__='fa3-v15-25-adaptive-address-20261210-integrated';var __faLocalReviewHost=location.protocol==='http:'&&/^(localhost|127\.0\.0\.1|\[::1\])$/i.test(location.hostname);if(__faLocalReviewHost)document.documentElement.classList.add('fa-local-review');window.__faStartupErrors=window.__faStartupErrors||[];function __faIsOptionalSeedError(t){if(!t)return false;if(t.dataset&&t.dataset.faOptionalSeed==='1')return true;var u=String(t.currentSrc||t.src||t.href||'');return /\/local-migration\/seed-backup\.js(?:$|\?)/i.test(u);}window.addEventListener('error',function(e){var t=e&&e.target;if(t&&(t.tagName==='SCRIPT'||(t.tagName==='LINK'&&String(t.rel||'').toLowerCase()==='stylesheet'))){if(__faIsOptionalSeedError(t))return;window.__faStartupErrors.push({type:'resource-load-error',message:'필수 리소스 로드 실패: '+(t.src||t.href||'(경로 없음)'),filename:t.tagName,at:new Date().toISOString()});}else if(e&&e.message){window.__faStartupErrors.push({type:'script-error',message:e.message,filename:e.filename||'',lineno:e.lineno||0,at:new Date().toISOString()});}},true);window.addEventListener('unhandledrejection',function(e){window.__faStartupErrors.push({type:'unhandledrejection',message:String(e&&e.reason&&e.reason.message||e&&e.reason||'unknown'),filename:'promise',at:new Date().toISOString()});});
+window.__FRAME_ATLAS_BUILD__='v15.25-adaptive-20261210-integrated';window.__FRAME_ATLAS_CACHE_KEY__='fa3-v15-25-adaptive-address-20261211-map-integrated';var __faLocalReviewHost=location.protocol==='http:'&&/^(localhost|127\.0\.0\.1|\[::1\])$/i.test(location.hostname);if(__faLocalReviewHost)document.documentElement.classList.add('fa-local-review');window.__faStartupErrors=window.__faStartupErrors||[];function __faIsOptionalSeedError(t){if(!t)return false;if(t.dataset&&t.dataset.faOptionalSeed==='1')return true;var u=String(t.currentSrc||t.src||t.href||'');return /\/local-migration\/seed-backup\.js(?:$|\?)/i.test(u);}window.addEventListener('error',function(e){var t=e&&e.target;if(t&&(t.tagName==='SCRIPT'||(t.tagName==='LINK'&&String(t.rel||'').toLowerCase()==='stylesheet'))){if(__faIsOptionalSeedError(t))return;window.__faStartupErrors.push({type:'resource-load-error',message:'필수 리소스 로드 실패: '+(t.src||t.href||'(경로 없음)'),filename:t.tagName,at:new Date().toISOString()});}else if(e&&e.message){window.__faStartupErrors.push({type:'script-error',message:e.message,filename:e.filename||'',lineno:e.lineno||0,at:new Date().toISOString()});}},true);window.addEventListener('unhandledrejection',function(e){window.__faStartupErrors.push({type:'unhandledrejection',message:String(e&&e.reason&&e.reason.message||e&&e.reason||'unknown'),filename:'promise',at:new Date().toISOString()});});
 try{const _faReturnParams=new URLSearchParams(location.search);if((_faReturnParams.get('faReturnEditorial')==='1'||_faReturnParams.get('faReturnShootCase')==='1')&&_faReturnParams.get('faReturnPlace'))window.__faEditorialReturnGuard={placeId:_faReturnParams.get('faReturnPlace'),userNavigatedAway:false};}catch(_e){}
 window.__faStartupErrors=Array.isArray(window.__faStartupErrors)?window.__faStartupErrors:[];
 window.__faStartupErrorCaptureReady=true;
@@ -19,7 +19,7 @@ function memoryStore(){var d={};return{getItem:function(k){return Object.prototy
 <link rel="stylesheet" href="assets/r14-design-system.css">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="fa-build" content="v15.25-adaptive-20261210-integrated">
-<meta name="fa-cache-key" content="fa3-v15-25-adaptive-address-20261210-integrated">
+<meta name="fa-cache-key" content="fa3-v15-25-adaptive-address-20261211-map-integrated">
 <meta name="fa-local-review-build" content="v15.25-adaptive-20261210-integrated">
 <meta name="theme-color" content="#102341"><meta name="msapplication-TileColor" content="#102341"><link rel="icon" type="image/x-icon" sizes="16x16 32x32" href="icons/favicon.ico"><link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16.png"><link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="FRAME ATLAS"><meta name="apple-mobile-web-app-status-bar-style" content="default"><title>FRAME ATLAS 3.0 | Photo Location Scout</title>
 <style>
@@ -863,7 +863,7 @@ html.fa-editorial-refresh body.dark .fa19-map-heading h1,html.fa-editorial-refre
 .fa19-map-reset{background:#456cf5!important;color:#fff!important}
 .fa19-region-btn.active{border-color:#456cf5!important;background:#14274a!important;color:#3f66e8!important}
 
-/* legend icon colors managed per pin class */
+.fa19-map-legend i{background:#456cf5!important;box-shadow:0 0 0 4px rgba(69,108,245,.14)!important}
 .fa19-live-dot{background:#36bddc!important;box-shadow:0 0 0 4px rgba(54,189,220,.13)!important}
 @media(max-width:640px){#introScreen .fa19-intro-title{font-size:clamp(47px,11.5vw,72px)!important;line-height:.99!important;margin:10px 0 10px!important}#introScreen .fa19-intro-copy p{font-size:10px!important;line-height:1.58!important}}
 
@@ -1119,7 +1119,7 @@ body.dark .fa-build-kv{background:#152234;border-color:#2a3e58}
 <nav class="bottom-nav" id="bottomNav"><button data-view="home" class="active"><b>⌂</b>홈</button><button data-view="map"><b>⊙</b>지도</button><button data-view="search"><b>⌕</b>검색</button><button data-view="favorites"><b>♡</b>저장</button><button data-view="more"><b>•••</b>더보기</button></nav>
 <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal"><div class="modal-head"><h2 id="modalTitle">장소 등록</h2><button class="modal-close" id="modalClose" aria-label="닫기">×</button></div><div class="modal-body" id="modalBody"></div><div class="modal-footer" id="modalFooter"></div></div></div>
 <div class="toast" id="toast"></div><aside class="compare-tray" id="compareTray" aria-live="polite" aria-label="촬영 장소 비교 목록"></aside>
-<script src="assets/data-source-config-v15.js"></script><script src="assets/actual-shoot-cases.js"></script><script src="assets/location-resolution.R01.js"></script><script src="assets/location-resolution.R09.14.7-visual-reference-additions.js"></script><script src="assets/shoot-location-references.js"></script><script src="assets/photo-mood-references-v14.17.js"></script><script src="assets/place-content-relations.js"></script><script src="assets/place-save-bridge.js"></script><script src="places-200.js"></script><script src="places-additions.js"></script><script src="assets/national-distribution-v1.js"></script><script src="assets/map-coordinates-637-final.js"></script><script>window.__FA_MAP_COORDINATE_LEDGER_LOAD__={loaded:!!(window.FRAME_ATLAS_FINAL_MAP_COORDINATES&&Object.keys(window.FRAME_ATLAS_FINAL_MAP_COORDINATES).length),count:Object.keys(window.FRAME_ATLAS_FINAL_MAP_COORDINATES||{}).length,expected:637};</script><script src="catalog-evidence-v12.88.js"></script>
+<script src="assets/data-source-config-v15.js"></script><script src="assets/actual-shoot-cases.js"></script><script src="assets/location-resolution.R01.js"></script><script src="assets/location-resolution.R09.14.7-visual-reference-additions.js"></script><script src="assets/shoot-location-references.js"></script><script src="assets/photo-mood-references-v14.17.js"></script><script src="assets/place-content-relations.js"></script><script src="assets/place-save-bridge.js"></script><script src="places-200.js"></script><script src="places-additions.js"></script><script src="assets/national-distribution-v1.js"></script><script src="assets/map-coordinates-637-final.js"></script><script>window.__FA_MAP_COORDINATE_LEDGER_LOAD__={loaded:!!(window.FRAME_ATLAS_FINAL_MAP_COORDINATES&&Object.keys(window.FRAME_ATLAS_FINAL_MAP_COORDINATES).length),count:Object.keys(window.FRAME_ATLAS_FINAL_MAP_COORDINATES||{}).length,expected:638};</script><script src="catalog-evidence-v12.88.js"></script>
 <script src="assets/image-library.js"></script><script src="assets/place-image-repairs-r09-14-7.js"></script><script src="assets/photo-external-fallbacks-r09-14-5.js"></script><script src="assets/photo-cover-overrides-stage21.js"></script><script src="assets/photo-cover-overrides-stage22-r08.js"></script><script src="assets/photo-cover-overrides-stage23-r09-5-verified-additions.js"></script><script src="assets/photo-cover-overrides-stage23-r09-6-review-hold.js"></script><script src="assets/photo-cover-address-assignment-stage23-r09-7.js"></script><script src="assets/place-image-selection-r09-14-6.js"></script><script src="assets/place-image-repairs-r09-14-10.js"></script><script src="assets/place-image-workflow-repair-r10.js"></script><script src="assets/place-image-stability-r12.js"></script>
 <script src="assets/place-image-r14-fixes.js"></script><script src="assets/r15-image-recovery.js"></script>
 <script src="assets/image-asset-local-index.js"></script>
@@ -1157,7 +1157,7 @@ window.__faEnsureEditorialReferenceLibrary=function(){
 };
 const INITIAL_PLACES=[...((window.FRAME_ATLAS_DATA&&window.FRAME_ATLAS_DATA.places)||[]),...(window.FRAME_ATLAS_ADDITIONS||[])];
 const INITIAL_PLACE_BY_ID=new Map(INITIAL_PLACES.map(p=>[p.id,p]));
-const BASE_CATALOG_IDS=new Set(INITIAL_PLACES.map(p=>p.id));const EXPECTED_CATALOG_PLACE_COUNT=637;const SOURCE_CATALOG_UNIQUE_COUNT=BASE_CATALOG_IDS.size;if(INITIAL_PLACES.length!==EXPECTED_CATALOG_PLACE_COUNT||SOURCE_CATALOG_UNIQUE_COUNT!==EXPECTED_CATALOG_PLACE_COUNT){console.warn('[FRAME ATLAS] bundled catalog count mismatch', {expected:EXPECTED_CATALOG_PLACE_COUNT,records:INITIAL_PLACES.length,unique:SOURCE_CATALOG_UNIQUE_COUNT});}
+const BASE_CATALOG_IDS=new Set(INITIAL_PLACES.map(p=>p.id));const EXPECTED_CATALOG_PLACE_COUNT=638;const SOURCE_CATALOG_UNIQUE_COUNT=BASE_CATALOG_IDS.size;if(INITIAL_PLACES.length!==EXPECTED_CATALOG_PLACE_COUNT||SOURCE_CATALOG_UNIQUE_COUNT!==EXPECTED_CATALOG_PLACE_COUNT){console.warn('[FRAME ATLAS] bundled catalog count mismatch', {expected:EXPECTED_CATALOG_PLACE_COUNT,records:INITIAL_PLACES.length,unique:SOURCE_CATALOG_UNIQUE_COUNT});}
 const PHOTO_COVER_OVERRIDES=window.FRAME_ATLAS_PHOTO_COVER_OVERRIDES||{};
 const PLACE_ID_MERGES = {"fa3-new-131":"fa3-049","fa3-new-132":"fa3-035","fa3-new-134":"fa3-010","fa3-new-114":"fa3-085","fa3-new-169":"fa3-115","fa3-new-210":"fa3-029"};
 const LEGACY_DUPLICATE_NAMES={"fa3-new-131":"서울서소문성지 역사박물관","fa3-new-132":"부산 흰여울문화마을","fa3-new-134":"서울 노들섬","fa3-new-114":"KT&G 상상마당 춘천 아트센터","fa3-new-169":"서울식물원 마곡문화관","fa3-new-210":"인천 트라이보울 야외 광장"};
@@ -2352,7 +2352,7 @@ ${editMode?`<section class="panel"><div class="panel-kicker">LOCAL EDIT</div><h2
  document.getElementById('backToList')?.addEventListener('click',goBack);document.getElementById('detailFav')?.addEventListener('click',()=>toggleFavorite(p.id));document.getElementById('detailCompare')?.addEventListener('click',()=>toggleCompare(p.id));updateDetailCompareStatus();document.getElementById('detailMap')?.addEventListener('click',()=>openExternal(maps.naver));document.querySelectorAll('[data-imgsearch]').forEach(b=>b.addEventListener('click',()=>openExternal(images[b.dataset.imgsearch])));document.querySelectorAll('[data-select-cover]').forEach(b=>b.addEventListener('click',()=>selectRepresentativePhoto(p.id,b.dataset.selectCover,b.dataset.coverTitle,b.dataset.coverSource,{allowImageEndpoint:true})));document.querySelectorAll('[data-remove-candidate]').forEach(b=>b.addEventListener('click',()=>removeImageCandidate(p.id,b.dataset.removeCandidate)));document.getElementById('addImageCandidate')?.addEventListener('click',()=>addImageCandidate(p.id));document.getElementById('applyShootSuggestions')?.addEventListener('click',()=>{const fields={shootGoal:shootSuggestions.goal,shootMood:shootSuggestions.mood,shootLight:shootSuggestions.light,shootShots:shootSuggestions.shots,shootGear:shootSuggestions.gear,shootStaging:shootSuggestions.staging,shootPlanB:shootSuggestions.planB};let filled=0;for(const [id,val] of Object.entries(fields)){const el=document.getElementById(id);if(el&&!el.value.trim()){el.value=val;filled++;}}toast(filled?`비어 있던 ${filled}개 항목에 이 장소의 촬영 제안을 넣었습니다.`:'이미 작성한 항목은 그대로 두었습니다.');});document.getElementById('saveShootPlan')?.addEventListener('click',()=>{const record={goal:document.getElementById('shootGoal').value,mood:document.getElementById('shootMood').value,light:document.getElementById('shootLight').value,shots:document.getElementById('shootShots').value,gear:document.getElementById('shootGear').value,staging:document.getElementById('shootStaging').value,planB:document.getElementById('shootPlanB').value,updatedAt:new Date().toISOString()};if(persistStateRecord('shootPlans',p.id,record))toast('촬영 계획을 저장했습니다.');});document.getElementById('saveNote')?.addEventListener('click',()=>{const noteText=document.getElementById('personalNote')?.value||'';if(persistStateRecord('notes',p.id,noteText)){const status=document.getElementById('personalMemoSummaryStatus');if(status)status.textContent=String(noteText).trim()?'메모 기록 있음':'아직 작성하지 않음';toast('촬영 메모를 이 기기에 저장했습니다.');}});document.getElementById('saveChecklist')?.addEventListener('click',()=>{const result={...(state.checklists[p.id]||{})};document.querySelectorAll('[data-check-key]').forEach(el=>{const key=el.dataset.checkKey;const note=document.querySelector(`[data-check-note="${key}"]`);result[key]={checked:el.checked,note:note?note.value:''};});if(persistStateRecord('checklists',p.id,result))toast('현장 체크리스트를 저장했습니다.');});document.getElementById('editCurrent')?.addEventListener('click',()=>openPlaceEditor(p.id));document.getElementById('editCurrentSide')?.addEventListener('click',()=>openPlaceEditor(p.id));document.getElementById('deleteCurrent')?.addEventListener('click',()=>deletePlace(p.id));document.getElementById('deleteCurrentSide')?.addEventListener('click',()=>deletePlace(p.id));document.querySelectorAll('[data-check-key]').forEach(el=>el.addEventListener('change',()=>{const total=CHECKLIST_GROUPS.reduce((n,g)=>n+g.items.length,0);const checked=document.querySelectorAll('[data-check-key]:checked').length;const counter=document.querySelector('.checklist-progress');if(counter)counter.textContent=`확인 ${checked} / ${total}`;}));window.FRAME_ATLAS_PLACE_SAVE_BRIDGE?.refreshButtons?.();updateNavigation();}
 document.addEventListener('toggle',function(e){const d=e.target;if(d&&d.matches&&d.matches('.shoot-plan-details')){const s=d.querySelector('summary');if(s)s.textContent=d.open?'촬영 계획 접기':'촬영 계획 펼치기';}},true);
 
-function toggleFavorite(id){const previous=state.favorites.slice();if(state.favorites.includes(id))state.favorites=state.favorites.filter(x=>x!==id);else state.favorites.push(id);if(!saveState()){state.favorites=previous;return;}const active=state.favorites.includes(id);toast(active?'즐겨찾기에 저장했습니다.':'즐겨찾기에서 해제했습니다.');if(view==='detail')renderDetail(placeById(id));else if(view==='favorites')renderFavorites();else if(view==='home'){renderHome({preserveListState:true});}else renderMap();}
+function toggleFavorite(id){const previous=state.favorites.slice();if(state.favorites.includes(id))state.favorites=state.favorites.filter(x=>x!==id);else state.favorites.push(id);if(!saveState()){state.favorites=previous;return;}const active=state.favorites.includes(id);toast(active?'즐겨찾기에 저장했습니다.':'즐겨찾기에서 해제했습니다.');if(view==='detail')renderDetail(placeById(id));else if(view==='favorites')renderFavorites();else if(view==='home'){renderHome({preserveListState:true});}else if(view==='map'&&typeof window.__fa19RefreshMapMarkers==='function'){window.__fa19RefreshMapMarkers();}else renderMap();}
 let savedCollectionTab='all';let savedCollectionQuery='';
 function resolveSavedMediaSourceUrl(item){
  if(!item||typeof item!=='object')return '';
@@ -2676,7 +2676,39 @@ async function lookupExactAddressForPlace(id){const p=placeById(id);if(!p)return
 function multipointCacheKey(point){return 'child:'+String(point&&point.id||'');}
 function multipointCoordinateInfo(point){if(!point)return null;const target=window.FRAME_ATLAS_ADDRESS_MAP?.parseAddress(point.address,{allowNumberedDong:true});if(!target)return null;const cacheKey=multipointCacheKey(point),c=(window.__faKakaoLiveAddressCoordinates||{})[cacheKey]||mapAddressCache[cacheKey];if(!c||c.status!=='matched'||c.addressKey!==target.key)return null;const ll=window.FRAME_ATLAS_ADDRESS_MAP.validLatLng({lat:c.lat,lon:c.lng});if(!ll)return null;return {lat:ll.lat,lng:ll.lng,matchedAddress:String(c.matchedAddress||target.query),provider:String(c.provider||'주소 검색 제공자'),note:point.note||'공개 구간의 등록 주소 좌표이며 실제 촬영 지점 실측은 아닙니다.'};}
 async function lookupExactAddressForChildPoint(point){const target=window.FRAME_ATLAS_ADDRESS_MAP?.parseAddress(point&&point.address,{allowNumberedDong:true});if(!target)return {found:false,excluded:true,reason:'구간별 주소가 없거나 범위 주소라 단일 주소 핀을 만들지 않습니다.'};return lookupExactAddressTarget(multipointCacheKey(point),target,point.name);}
-async function runMapAddressLookup(id){const button=[...document.querySelectorAll('[data-address-map]')].find(b=>b.dataset.addressMap===String(id));if(button)button.disabled=true;const p=placeById(id);const status=document.getElementById('faCoordinateMapStatus');if(status)status.textContent=(p?p.name:'선택 장소')+' 주소를 확인하고 있습니다. 주소가 정확히 일치할 때만 지도에 표시합니다.';const result=await lookupExactAddressForPlace(id);if(view==='map'){mapRouteStatusMessage=result.found?'장소 주소가 정확히 일치해 지도에 반영했습니다. 실제 촬영 입구 확인은 별도입니다.':result.reason||'주소가 일치하지 않아 지도에서 제외했습니다.';renderMap();}else if(view==='detail'&&status)status.textContent=result.reason||'주소 확인이 끝났습니다.';return result;}
+const __faGeocodeQueueState=(window.__FA_GEOCODE_QUEUE_STATE__||(window.__FA_GEOCODE_QUEUE_STATE__={pending:new Set(),done:new Set(),retries:new Map(),chain:Promise.resolve()}));
+function enqueueMapAddressLookup(id){
+ const pid=String(id||'').trim();
+ if(!pid||__faGeocodeQueueState.pending.has(pid)||__faGeocodeQueueState.done.has(pid))return Promise.resolve({skipped:true});
+ __faGeocodeQueueState.pending.add(pid);
+ __faGeocodeQueueState.chain=__faGeocodeQueueState.chain.then(async()=>{
+  try{
+   if(typeof ensureKakaoJsServices==='function'){try{await ensureKakaoJsServices();}catch(_e){}}
+   let waits=0;
+   while(mapAddressLookupBusy&&waits<20){await new Promise(r=>setTimeout(r,120));waits++;}
+   const res=await runMapAddressLookup(pid);
+   __faGeocodeQueueState.pending.delete(pid);
+   if(res&&res.busy){
+    const count=(__faGeocodeQueueState.retries.get(pid)||0)+1;
+    __faGeocodeQueueState.retries.set(pid,count);
+    if(count<3){setTimeout(()=>{if(view==='map')enqueueMapAddressLookup(pid);},650);}
+   }else if(res&&(res.found||res.excluded||(res.reason&&!/실패|오류|초과|시간|network|timeout/i.test(String(res.reason))))){
+    __faGeocodeQueueState.done.add(pid);
+   }else{
+    const count=(__faGeocodeQueueState.retries.get(pid)||0)+1;
+    __faGeocodeQueueState.retries.set(pid,count);
+    if(count>=2)__faGeocodeQueueState.done.add(pid);
+   }
+   return res;
+  }catch(err){
+   __faGeocodeQueueState.pending.delete(pid);
+   return {found:false,reason:String(err&&err.message||err)};
+  }
+ });
+ return __faGeocodeQueueState.chain;
+}
+window.enqueueMapAddressLookup=enqueueMapAddressLookup;
+async function runMapAddressLookup(id){const button=[...document.querySelectorAll('[data-address-map]')].find(b=>b.dataset.addressMap===String(id));if(button)button.disabled=true;const p=placeById(id);const status=document.getElementById('faCoordinateMapStatus');if(status)status.textContent=(p?p.name:'선택 장소')+' 주소를 확인하고 있습니다. 주소가 정확히 일치할 때만 지도에 표시합니다.';const result=await lookupExactAddressForPlace(id);if(view==='map'){mapRouteStatusMessage=result.found?'장소 주소가 정확히 일치해 지도에 반영했습니다. 실제 촬영 입구 확인은 별도입니다.':result.reason||'주소가 일치하지 않아 지도에서 제외했습니다.';if(result.found&&typeof window.__fa19RefreshMapMarkers==='function'&&!window.__fa19MapComposing){window.__fa19RefreshMapMarkers();}else if(result.found){renderMap();}}else if(view==='detail'&&status)status.textContent=result.reason||'주소 확인이 끝났습니다.';return result;}
 function stopNationwideAddressGeocode(){if(!mapNationwideBatch.running)return;mapNationwideBatch.stopRequested=true;updateNationwideAddressGeocodeStatus('중단 요청됨 · 현재 주소 확인 1건이 끝나면 다음 요청을 보내지 않습니다.');}
 function updateNationwideAddressGeocodeStatus(message){['faNationwideGeocodeStatus','faNationwideGeocodeStatusMap'].forEach(id=>{const el=document.getElementById(id);if(el)el.textContent=message;});}
 function buildNationwideAddressBatch(places,children,retryUnmatched=false,includeCoordinateCandidates=true){
@@ -2714,7 +2746,7 @@ window.FRAME_ATLAS_QA_ADDRESS_STATUS_TEXT=function(){
  const pinned=rows.filter(p=>exactIds.has(p.id)),pending=rows.filter(p=>p.state==='pending'&&!exactIds.has(p.id)),excluded=rows.filter(p=>p.state==='excluded');
  const overlap=excluded.filter(p=>exactIds.has(p.id)).map(p=>p.id),foreign=[...exactIds].filter(id=>!ids.has(id));
  const eligible=rows.filter(p=>p.state!=='excluded').length;
- const partition=rows.length===637&&ids.size===637&&entries.length===637&&!overlap.length&&!foreign.length&&pinned.length+pending.length+excluded.length===637;
+ const partition=rows.length===638&&ids.size===638&&entries.length===638&&!overlap.length&&!foreign.length&&pinned.length+pending.length+excluded.length===638;
  const groups=new Map();
  for(const p of pending){const cause=!p.query?'주소 또는 검색어 부족':p.cacheStatus==='ZERO_RESULT'||p.cacheStatus==='zero_result'||p.rawStatus==='ZERO_RESULT'?'카카오 결과 없음(ZERO_RESULT)':p.cacheStatus==='no_match'?'기존 불일치 캐시 (원시 응답 없으면 ZERO_RESULT 여부 미확인)':!p.queued?'대기열 미포함 (추가 사유 미확인)':'대기열 포함 / 원인 미확인';if(!groups.has(cause))groups.set(cause,[]);groups.get(cause).push(p.id);}
  return ['주소 상태 읽기 전용 스냅샷','카탈로그 '+rows.length+' · 고유 ID '+ids.size+' · 지도 배포 엔트리 '+entries.length,
@@ -2884,7 +2916,7 @@ function renderMap(){
   if(document.readyState==='loading'&&(!window.FRAME_ATLAS_MAP_ENGINE_R098||!window.FRAME_ATLAS_PLACE_ADDRESS_RESEARCH)){const host=document.getElementById('appContent');if(host)host.innerHTML='<div class="fa19-map-loading" style="margin:48px auto;text-align:center">전국 장소 분포 지도를 불러오는 중…</div>';if(!window.__faDeferredMapPending){window.__faDeferredMapPending=true;document.addEventListener('DOMContentLoaded',()=>{window.__faDeferredMapPending=false;if(view==='map')renderMap();},{once:true});}return;}
   const dataset=window.FRAME_ATLAS_NATIONAL_DISTRIBUTION;
   const entries=dataset&&Array.isArray(dataset.places)?dataset.places:[];
-  const expected=637;
+  const expected=638;
   const regionOrder=['서울','경기','인천','강원','충북','충남','대전','세종','전북','전남','광주','경북','대구','울산','경남','부산','제주'];
   const counts={};regionOrder.forEach(r=>counts[r]=0);
   entries.forEach(e=>{if(Object.prototype.hasOwnProperty.call(counts,e.region))counts[e.region]++;});
@@ -2897,30 +2929,154 @@ function renderMap(){
   const guardMissingIds=[...guardCatalogIds].filter(id=>!guardDistributionIdSet.has(id)).length;
   const guardForeignIds=[...guardDistributionIdSet].filter(id=>!guardCatalogIds.has(id)).length;
   const mapDistributionIntegrity=Number(dataset&&dataset.meta&&dataset.meta.placeCount)===expected&&entries.length===expected&&catalogPlaces.length===expected&&guardDistributionIds.length===expected&&guardDistributionIdSet.size===expected&&guardCatalogIds.size===expected&&guardMissingIds===0&&guardForeignIds===0&&guardRegionTotal===expected&&guardUnknownRegionCount===0;
-  if(!mapDistributionIntegrity){const host=document.getElementById('appContent');if(host)host.innerHTML=`<section role="alert" style="max-width:760px;margin:48px auto;padding:24px;border:1px solid #dc9b48;border-radius:14px;background:#fff8ec;color:#513b1c"><h1>지도 데이터 정합성 확인 필요</h1><p>지도 표시를 잠시 중단했습니다. 카탈로그 ${catalogPlaces.length}/${expected} · 배포 분포 ${entries.length}/${expected} · 고유 ID ${guardDistributionIdSet.size}/${expected} · 누락 ID ${guardMissingIds} · 추가 ID ${guardForeignIds} · 권역 합계 ${guardRegionTotal}/${expected} · 미분류 ${guardUnknownRegionCount}</p><p>좌표 원장과 캐시는 변경하지 않았습니다.</p></section>`;return;}  const mapCoordinateLedgerStatus=window.__FA_MAP_COORDINATE_LEDGER_LOAD__||{loaded:false,count:Object.keys(window.FRAME_ATLAS_FINAL_MAP_COORDINATES||{}).length,expected:637};
-  const mapCoordinateLedgerReady=mapCoordinateLedgerStatus.loaded===true&&mapCoordinateLedgerStatus.count>=637;
+  if(!mapDistributionIntegrity){const host=document.getElementById('appContent');if(host)host.innerHTML=`<section role="alert" style="max-width:760px;margin:48px auto;padding:24px;border:1px solid #dc9b48;border-radius:14px;background:#fff8ec;color:#513b1c"><h1>지도 데이터 정합성 확인 필요</h1><p>지도 표시를 잠시 중단했습니다. 카탈로그 ${catalogPlaces.length}/${expected} · 배포 분포 ${entries.length}/${expected} · 고유 ID ${guardDistributionIdSet.size}/${expected} · 누락 ID ${guardMissingIds} · 추가 ID ${guardForeignIds} · 권역 합계 ${guardRegionTotal}/${expected} · 미분류 ${guardUnknownRegionCount}</p><p>좌표 원장과 캐시는 변경하지 않았습니다.</p></section>`;return;}
+
+  const mapUiState=window.__FA19_MAP_UI_STATE__||(window.__FA19_MAP_UI_STATE__={category:'all',searchQuery:'',region:'',mobileControlsOpen:false,mobileLegendOpen:false});
+  if(!['all','editorial','filmed','saved'].includes(mapUiState.category))mapUiState.category='all';
+
+  const mapCoordinateLedgerStatus=window.__FA_MAP_COORDINATE_LEDGER_LOAD__||{loaded:false,count:Object.keys(window.FRAME_ATLAS_FINAL_MAP_COORDINATES||{}).length,expected:638};
+  const mapCoordinateLedgerReady=mapCoordinateLedgerStatus.loaded===true&&mapCoordinateLedgerStatus.count>=638;
   const addressEligiblePlaces=catalogPlaces.filter(p=>p&&mapAddressState(p).eligible);
-  // Counts use the same final resolver as rendered individual pins. Legacy distribution
-  // coordinates alone must never inflate the address-pin count or bypass current holds.
   const resolvedAddressPoints=catalogPlaces.map(place=>({place,point:place?mapCoordinateInfo(place):null})).filter(x=>x.point);
   const exactAddressIds=new Set(resolvedAddressPoints.map(x=>String(x.place.id)));
   const exactAddressCount=exactAddressIds.size;
-  const restoredQaCoordinateCount=resolvedAddressPoints.filter(x=>x.point.type==='saved_qa_coordinate').length;
-  const reviewedAddressCoordinateCount=resolvedAddressPoints.filter(x=>x.point.type==='public_address_coordinate').length;
-  const otherResolvedAddressCount=Math.max(0,exactAddressCount-restoredQaCoordinateCount-reviewedAddressCoordinateCount);
   const addressPendingCount=Math.max(0,addressEligiblePlaces.length-exactAddressCount);
   const addressResearchCount=Math.max(0,catalogPlaces.length-addressEligiblePlaces.length);
-  const basePublicRefs=window.FRAME_ATLAS_RESEARCH_REFERENCE_POINTS||[];
-  const qaCoordinateLedger=window.FRAME_ATLAS_FINAL_MAP_COORDINATES||{};
-  const catalogIdSet=new Set(catalogPlaces.map(p=>String(p.id)));
-  const referencePlaceIdSet=new Set(basePublicRefs.map(r=>String(r.place_id||'' )).filter(Boolean));
-  const additionalReferenceSeeds=finalReferenceOnlySeeds.filter(seed=>!referencePlaceIdSet.has(seed.placeId)&&catalogIdSet.has(seed.placeId)&&qaCoordinateLedger[seed.placeId]&&Number.isFinite(Number(qaCoordinateLedger[seed.placeId].lat))&&Number.isFinite(Number(qaCoordinateLedger[seed.placeId].lng)));
-  additionalReferenceSeeds.forEach(seed=>referencePlaceIdSet.add(seed.placeId));
-  const mappedCatalogPlaceIds=new Set([...exactAddressIds,...referencePlaceIdSet].filter(id=>catalogIdSet.has(String(id))));
-  const mapVisiblePlaceCount=mappedCatalogPlaceIds.size;
-  const referenceOnlyPlaceCount=[...referencePlaceIdSet].filter(id=>catalogIdSet.has(String(id))&&!exactAddressIds.has(String(id))).length;
+
+  const isValidLeafletPoint=(point)=>Array.isArray(point)&&point.length>=2&&Number.isFinite(Number(point[0]))&&Number.isFinite(Number(point[1]))&&Number(point[0])>=33&&Number(point[0])<=39&&Number(point[1])>=124&&Number(point[1])<=132;
+  const sameRegion=(value,regionFilterValue)=>{
+    if(!regionFilterValue)return true;
+    const v=String(value||'').replace('경기·수도권','경기').replace('경기특별자치도','경기');
+    return v===regionFilterValue||v.startsWith(regionFilterValue+' ')||v.includes(regionFilterValue);
+  };
+
+  const relApi=window.FRAME_ATLAS_RELATIONS;
+  const shootCasesList=Array.isArray(window.FRAME_ATLAS_ACTUAL_SHOOT_CASES)?window.FRAME_ATLAS_ACTUAL_SHOOT_CASES:[];
+  const shootCaseById=new Map(shootCasesList.map(c=>[c.id,c]));
+  const resolveFilmingPlaceCoord=(pid)=>{
+    const cached=typeof mapAddressCache==='object'&&mapAddressCache?mapAddressCache[pid]:null;
+    if(cached&&cached.status==='matched'&&Number.isFinite(cached.lat)&&Number.isFinite(cached.lng)){
+      return {lat:cached.lat,lng:cached.lng,locationType:'카카오 지오코딩 시설 대표'};
+    }
+    const ledger=window.FRAME_ATLAS_FINAL_MAP_COORDINATES&&window.FRAME_ATLAS_FINAL_MAP_COORDINATES[pid];
+    const lType=String(ledger&&ledger.locationType||'');
+    if(ledger&&Number.isFinite(ledger.lat)&&Number.isFinite(ledger.lng)&&!lType.includes('행정')&&!lType.includes('대기')&&!lType.includes('폴백')){
+      return {lat:ledger.lat,lng:ledger.lng,locationType:lType||'시설 대표'};
+    }
+    return null;
+  };
+
+  // Build unified per-place classification & 1-place-1-pin resolver
+  const computeMapModel=()=>{
+    const qaCoordinateLedger=window.FRAME_ATLAS_FINAL_MAP_COORDINATES||{};
+    const catalogIdSet=new Set(catalogPlaces.map(p=>String(p.id)));
+    const savedPlaces=typeof validFavoritePlaces==='function'?validFavoritePlaces():[];
+    const savedIdSet=new Set(savedPlaces.map(p=>String(p.id)));
+
+    const filmedRelationsByPlace=new Map();
+    if(relApi&&Array.isArray(relApi.data?.relations)){
+      for(const r of relApi.data.relations){
+        if(!relApi.isActive(r)||r.role!=='FILMED_AT')continue;
+        const pid=String(r.placeId||'');
+        if(!catalogIdSet.has(pid))continue;
+        if(!filmedRelationsByPlace.has(pid))filmedRelationsByPlace.set(pid,[]);
+        filmedRelationsByPlace.get(pid).push(r);
+      }
+    }
+    const filmedPinGroups=relApi&&typeof relApi.filmingPinGroups==='function'
+      ? relApi.filmingPinGroups(resolveFilmingPlaceCoord)
+      : (relApi?.filmingPins()||[]).map(({r,point})=>({placeId:r.placeId,point,precision:'shooting_point',relations:[r]}));
+    const filmedPinGroupMap=new Map();
+    for(const g of filmedPinGroups){
+      if(g&&g.placeId&&g.point&&isValidLeafletPoint([Number(g.point.lat),Number(g.point.lng)])){
+        filmedPinGroupMap.set(String(g.placeId),g);
+      }
+    }
+
+    const editorialIdSet=new Set();
+    for(const p of catalogPlaces){
+      if(p&&Array.isArray(p.editorialReferenceIds)&&p.editorialReferenceIds.length>0){
+        editorialIdSet.add(String(p.id));
+      }
+    }
+
+    // Collect public reference points (for places without exact address or filming coordinates)
+    const researchAsset=window.FRAME_ATLAS_PLACE_ADDRESS_RESEARCH||{};
+    const publicRefs=[...(window.FRAME_ATLAS_RESEARCH_REFERENCE_POINTS||[])];
+    for(const seed of finalReferenceOnlySeeds){
+      if(publicRefs.some(r=>String(r.place_id||'')===seed.placeId))continue;
+      const coordinate=qaCoordinateLedger[seed.placeId];
+      const place=placeById(seed.placeId);
+      if(!place||!coordinate)continue;
+      const latitude=Number(coordinate.lat),longitude=Number(coordinate.lng);
+      if(!Number.isFinite(latitude)||!Number.isFinite(longitude)||!isValidLeafletPoint([latitude,longitude]))continue;
+      publicRefs.push({place_id:seed.placeId,name:place.name,region:place.region||'',latitude,longitude,address:place.address||place.regionDetail||'',point_type:seed.pointType,confidence:seed.confidence,source_title:seed.sourceTitle,source_url:seed.sourceUrl,note:seed.note,exactAddress:false,locationType:'AREA_REFERENCE'});
+    }
+    const childPoints=researchAsset.multipointChildren||[];
+    for(const child of childPoints){
+      const cached=multipointCoordinateInfo(child);
+      if(cached&&isValidLeafletPoint([cached.lat,cached.lng])){
+        publicRefs.push({...child,place_id:child.placeId,name:child.name,latitude:cached.lat,longitude:cached.lng,address:cached.matchedAddress,point_type:'CHILD_ADDRESS_MATCH',confidence:'주소 일치',source_title:cached.provider,source_url:child.sourceUrl,note:child.note||cached.note,exactAddress:true});
+      }else if(Number.isFinite(Number(child.latitude))&&Number.isFinite(Number(child.longitude))&&isValidLeafletPoint([Number(child.latitude),Number(child.longitude)])){
+        publicRefs.push({...child,place_id:child.placeId,name:child.name,latitude:Number(child.latitude),longitude:Number(child.longitude),address:child.address,point_type:child.pointType||'MULTIPOINT_REFERENCE',confidence:child.coordinateConfidence||'참고',source_title:child.coordinateSource||'기존 공개 참고 좌표',source_url:child.sourceUrl,note:child.note||'공공 접근 참고점이며 현장 실측은 아님.'});
+      }
+    }
+    publicRefs.sort((a,b)=>Number(!!b.exactAddress)-Number(!!a.exactAddress));
+    const publicRefByPlaceId=new Map();
+    for(const ref of publicRefs){
+      const pid=String(ref&&ref.place_id||'');
+      if(!pid||!catalogIdSet.has(pid)||publicRefByPlaceId.has(pid))continue;
+      const lat=Number(ref.latitude),lng=Number(ref.longitude);
+      if(!isValidLeafletPoint([lat,lng]))continue;
+      publicRefByPlaceId.set(pid,{...ref,lat,lng});
+    }
+
+    const pinByPlaceId=new Map();
+    for(const p of catalogPlaces){
+      const pid=String(p.id);
+      const isFilmed=filmedRelationsByPlace.has(pid);
+      const isSaved=savedIdSet.has(pid);
+      const addressPoint=mapCoordinateInfo(p);
+      const filmingGroup=filmedPinGroupMap.get(pid)||null;
+      const publicRef=(!addressPoint&&!filmingGroup)?(publicRefByPlaceId.get(pid)||null):null;
+      if(isFilmed){
+        if(filmingGroup){
+          pinByPlaceId.set(pid,{place:p,pid,lat:Number(filmingGroup.point.lat),lng:Number(filmingGroup.point.lng),tier:'filmed',isFilmed:true,isSaved,filmingGroup,publicRef:null,addressPoint:null});
+        }
+      }else if(!addressPoint&&publicRef){
+        pinByPlaceId.set(pid,{place:p,pid,lat:publicRef.lat,lng:publicRef.lng,tier:'reference',isFilmed:false,isSaved,filmingGroup:null,publicRef,addressPoint:null});
+      }else if(addressPoint&&isValidLeafletPoint([addressPoint.lat,addressPoint.lng])){
+        pinByPlaceId.set(pid,{place:p,pid,lat:Number(addressPoint.lat),lng:Number(addressPoint.lng),tier:isSaved?'saved':'general',isFilmed:false,isSaved,filmingGroup:null,publicRef:null,addressPoint});
+      }
+    }
+
+    const matchesCategory=(pid,cat)=>{
+      if(cat==='editorial')return editorialIdSet.has(pid);
+      if(cat==='filmed')return filmedRelationsByPlace.has(pid);
+      if(cat==='saved')return savedIdSet.has(pid);
+      return true;
+    };
+
+    const categoryStats={};
+    ['all','editorial','filmed','saved'].forEach(cat=>{
+      let total=0,mapped=0;
+      for(const p of catalogPlaces){
+        const pid=String(p.id);
+        if(!matchesCategory(pid,cat))continue;
+        total++;
+        if(pinByPlaceId.has(pid))mapped++;
+      }
+      categoryStats[cat]={total,mapped};
+    });
+
+    return {savedPlaces,savedIdSet,filmedRelationsByPlace,filmedPinGroupMap,editorialIdSet,publicRefByPlaceId,pinByPlaceId,matchesCategory,categoryStats};
+  };
+
+  let mapModel=computeMapModel();
+  const mapVisiblePlaceCount=mapModel.categoryStats.all.mapped;
+  const referenceOnlyPlaceCount=[...mapModel.pinByPlaceId.values()].filter(x=>x.tier==='reference').length;
   const unmappedCatalogPlaceCount=Math.max(0,catalogPlaces.length-mapVisiblePlaceCount);
-  const referencePointCount=basePublicRefs.length+additionalReferenceSeeds.length;
+  const referencePointCount=mapModel.publicRefByPlaceId.size;
   const r08Queue=(window.FRAME_ATLAS_R08_ADDRESS_QUEUE||{});
   const r08QueuePlaces=(Array.isArray(r08Queue.ids)?r08Queue.ids:[]).map(id=>placeById(id)).filter(Boolean);
   const r08Eligible=r08QueuePlaces.filter(p=>mapAddressState(p).eligible);
@@ -2928,52 +3084,84 @@ function renderMap(){
   const r08Pending=Math.max(0,r08Eligible.length-r08Exact);
   const r08Excluded=Math.max(0,r08QueuePlaces.length-r08Eligible.length);
   const regionRanked=regionOrder.map(region=>({region,count:counts[region]||0})).sort((a,b)=>b.count-a.count||a.region.localeCompare(b.region,'ko'));
+
+  const catLabels={all:'전체 장소',editorial:'에디토리얼 연관',filmed:'실제 촬영지',saved:'내 저장 장소'};
+
   document.getElementById('appContent').innerHTML=`
     <section class="fa19-map-page fa19-map-page-reference fa19-map-page-r098">
       <header class="fa19-map-heading">
-        <div><div class="fa19-eyebrow">FRAME ATLAS / NATIONAL LOCATION INTELLIGENCE</div><h1>전국 촬영 장소 지도</h1><p>대한민국 전국 지도를 중심에 두고, 좌우에서 권역별 장소 수와 선택 지역 정보를 확인합니다.</p></div>
-        <div class="fa19-map-total"><strong>${entries.length.toLocaleString('ko-KR')}</strong><span>CATALOG PLACES</span><small>전국 17개 권역</small></div>
+        <div><div class="fa19-eyebrow">FRAME ATLAS / NATIONAL LOCATION INTELLIGENCE</div><h1>전국 촬영 장소 지도</h1><p>대한민국 전국 지도를 중심에 두고, 4분류 필터와 통합검색으로 촬영지와 저장 장소를 탐색합니다.</p></div>
+        <div class="fa19-map-total"><strong>${entries.length.toLocaleString('ko-KR')}</strong><span>CATALOG PLACES</span><small>지도 표시 ${mapVisiblePlaceCount.toLocaleString('ko-KR')}곳</small></div>
       </header>
       <div class="fa19-map-layout fa19-map-layout-r098">
         <aside class="fa19-map-side fa19-map-side-left" aria-label="권역별 장소 탐색">
           <div class="fa19-side-heading"><div><small>REGION EXPLORER</small><h2>권역별 탐색</h2></div><b>${regionOrder.length}</b></div>
-          <div class="fa19-map-search-row fa19-map-search-row-r098">
-            <label for="fa19-map-search-input">장소 검색</label>
-            <input id="fa19-map-search-input" type="search" autocomplete="off" placeholder="장소명·주소·지역" aria-label="장소명, 주소 또는 지역 검색">
-            <button type="button" id="fa19-map-search-clear">초기화</button>
-          </div>
-          <div id="fa19-map-search-results" class="fa19-map-search-results" aria-live="polite" hidden></div>
           <div class="fa19-region-list-r098" role="group" aria-label="17개 권역 장소 수">
             ${regionOrder.map(region=>`<button type="button" class="fa19-region-btn fa19-region-btn-r098" data-fa19-region="${escapeHtml(region)}"><span>${escapeHtml(region)}</span><b>${Number(counts[region]||0).toLocaleString('ko-KR')}</b></button>`).join('')}
           </div>
         </aside>
         <main class="fa19-map-main-r098">
           <div class="fa19-map-toolbar fa19-map-toolbar-r098">
-            <div class="fa19-map-selection"><span class="fa19-live-dot"></span><b id="fa19-map-current">전국 보기</b><span id="fa19-map-current-count">${entries.length}개 장소</span></div>
-            <div class="fa19-map-toolbar-actions"><button type="button" class="fa19-map-saved-toggle" id="fa19-map-saved-toggle" aria-pressed="true">♥ 저장 핀 ON</button><button type="button" class="fa19-map-reset" id="fa19-map-reset">전국 보기 ↗</button></div>
+            <div class="fa19-map-selection"><span class="fa19-live-dot"></span><b id="fa19-map-current">${escapeHtml(mapUiState.region||'전국 보기')}</b><span id="fa19-map-current-count">${entries.length}개 장소</span></div>
+            <div class="fa19-map-toolbar-actions"><button type="button" class="fa19-map-saved-toggle" id="fa19-map-saved-toggle" aria-pressed="true">♡ 저장 배지 표시</button><button type="button" class="fa19-map-reset" id="fa19-map-reset">전국 보기 ↗</button></div>
           </div>
-          ${mapCoordinateLedgerReady?'':`<div class="fa19-map-ledger-warning" role="alert" style="margin:0 0 12px;padding:12px 14px;border:1px solid #b45309;border-radius:10px;background:#fff7ed;color:#7c2d12;font-size:13px;line-height:1.55"><b>기존 주소 좌표 자료를 완전히 불러오지 못했습니다.</b><br>좌표 원장 ${Number(mapCoordinateLedgerStatus.count||0).toLocaleString('ko-KR')}/637곳 · 기존 QA 좌표가 빠진 상태일 수 있습니다. 이 상태에서는 대기 수를 신규 주소 검색 대상으로 해석하지 말고, 좌표 파일·브라우저 저장 캐시를 먼저 복구해야 합니다.</div>`}
+          <div class="fa19-map-controls-bar" id="fa19-map-controls-bar" data-mobile-open="${mapUiState.mobileControlsOpen?'true':'false'}">
+            <div class="fa19-map-mobile-head">
+              <span class="fa19-map-mobile-cat-pill" id="fa19-map-mobile-cat-pill">${escapeHtml(catLabels[mapUiState.category])}</span>
+              <button type="button" class="fa19-map-mobile-toggle" id="fa19-map-mobile-toggle" aria-expanded="${mapUiState.mobileControlsOpen?'true':'false'}" aria-controls="fa19-map-controls-drawer">필터 · 범례</button>
+            </div>
+            <div class="fa19-map-search-row fa19-map-search-row-unified">
+              <label class="sr-only" for="fa19-map-search-input">통합검색</label>
+              <input id="fa19-map-search-input" type="search" autocomplete="off" value="${escapeHtml(mapUiState.searchQuery||'')}" placeholder="장소명·주소·촬영작품·에디토리얼 검색" aria-label="장소명, 주소, 촬영 작품 또는 에디토리얼 검색">
+              <button type="button" id="fa19-map-search-clear">초기화</button>
+            </div>
+            <div class="fa19-map-controls-drawer" id="fa19-map-controls-drawer">
+              <div class="fa19-map-cat-filters" role="group" aria-label="지도 4분류 필터">
+                <button type="button" class="fa19-map-cat-chip" data-fa19-cat="all" aria-pressed="${mapUiState.category==='all'?'true':'false'}">전체 장소 <b id="fa19-cat-count-all">${mapModel.categoryStats.all.total} · 지도 ${mapModel.categoryStats.all.mapped}</b></button>
+                <button type="button" class="fa19-map-cat-chip" data-fa19-cat="editorial" aria-pressed="${mapUiState.category==='editorial'?'true':'false'}">에디토리얼 연관 <b id="fa19-cat-count-editorial">${mapModel.categoryStats.editorial.total} · 지도 ${mapModel.categoryStats.editorial.mapped}</b></button>
+                <button type="button" class="fa19-map-cat-chip" data-fa19-cat="filmed" aria-pressed="${mapUiState.category==='filmed'?'true':'false'}">실제 촬영지 <b id="fa19-cat-count-filmed">${mapModel.categoryStats.filmed.total} · 지도 ${mapModel.categoryStats.filmed.mapped}</b></button>
+                <button type="button" class="fa19-map-cat-chip" data-fa19-cat="saved" aria-pressed="${mapUiState.category==='saved'?'true':'false'}">내 저장 장소 <b id="fa19-cat-count-saved">${mapModel.categoryStats.saved.total} · 지도 ${mapModel.categoryStats.saved.mapped}</b></button>
+              </div>
+              <div class="fa19-map-mobile-region-row">
+                <label for="fa19-map-mobile-region-select">권역</label>
+                <select id="fa19-map-mobile-region-select" aria-label="모바일 권역 선택">
+                  <option value="">전국 보기 (${entries.length})</option>
+                  ${regionOrder.map(r=>`<option value="${escapeHtml(r)}" ${mapUiState.region===r?'selected':''}>${escapeHtml(r)} (${Number(counts[r]||0)})</option>`).join('')}
+                </select>
+                <button type="button" class="fa19-map-legend-toggle" id="fa19-map-legend-toggle" aria-expanded="${mapUiState.mobileLegendOpen?'true':'false'}" aria-controls="fa19-map-legend">범례</button>
+              </div>
+            </div>
+          </div>
+          <div id="fa19-map-search-results" class="fa19-map-search-results" aria-live="polite" hidden></div>
+          ${mapCoordinateLedgerReady?'':`<div class="fa19-map-ledger-warning" role="alert" style="margin:0 0 12px;padding:12px 14px;border:1px solid #b45309;border-radius:10px;background:#fff7ed;color:#7c2d12;font-size:13px;line-height:1.55"><b>기존 주소 좌표 자료를 완전히 불러오지 못했습니다.</b><br>좌표 원장 ${Number(mapCoordinateLedgerStatus.count||0).toLocaleString('ko-KR')}/638곳 · 기존 QA 좌표가 빠진 상태일 수 있습니다.</div>`}
           <div class="fa19-map-center fa19-map-center-r098">
-            <div id="fa19-national-map" role="application" aria-label="전국 637개 촬영 장소의 권역 분포와 주소 좌표 지도"></div>
-            <div class="fa19-map-legend fa19-map-legend-r098"><span><i class="fa19-map-legend-cluster">3</i>군집 숫자</span><span><i class="fa19-map-legend-pin"></i>일반 장소</span><span><i class="fa19-map-legend-saved" aria-hidden="true"><svg viewBox="0 0 16 16" width="12" height="12"><path d="M8 14s-5-3.4-5-7.2A3.1 3.1 0 0 1 8 4.9a3.1 3.1 0 0 1 5 1.9C13 10.6 8 14 8 14Z" fill="#ffffff"/></svg></i>저장 장소</span><span><i class="fa19-map-legend-filming"></i>촬영지</span><span><i class="fa19-map-legend-reference"></i>공개 참고</span></div>
+            <div id="fa19-national-map" role="application" aria-label="전국 638개 촬영 장소의 권역 분포와 주소 좌표 지도"></div>
+            <div class="fa19-map-legend fa19-map-legend-r098" id="fa19-map-legend" data-mobile-open="${mapUiState.mobileLegendOpen?'true':'false'}">
+              <span><i class="fa19-legend-dot is-filmed"></i>실제 촬영지 (<b id="fa19-legend-count-filmed">0</b>)</span>
+              <span><i class="fa19-legend-dot is-reference"></i>공개 참고·후보 (<b id="fa19-legend-count-reference">0</b>)</span>
+              <span><i class="fa19-legend-dot is-saved"></i>일반 저장 (<b id="fa19-legend-count-saved">0</b>)</span>
+              <span><i class="fa19-legend-dot is-general"></i>일반 장소 (<b id="fa19-legend-count-general">0</b>)</span>
+              <span><i class="fa19-legend-saved-badge">♥</i>촬영/참고 동시 저장</span>
+              <span><i class="fa19-map-legend-cluster">3</i>군집 장소 수</span>
+            </div>
           </div>
-          <div class="fa19-map-foot fa19-map-foot-r098"><span>단일 핀에는 숫자를 표시하지 않습니다. 서로 다른 장소를 행정구역 대표 좌표에 합쳐 표시하지 않습니다.</span><span>주소가 확인된 장소와 공개 참고 위치는 같은 빨간 단일 핀으로 표시합니다. 여러 장소가 모인 군집 핀에만 숫자를 표시하며, 숫자는 포함된 장소 수입니다. 군집은 확대하면 개별 핀으로 풀리고, 동일 좌표의 장소는 최대 확대에서 서로 구분되도록 펼쳐 표시합니다. 공개 참고 핀은 주소 군집 숫자에 포함하지 않습니다. 위치 정확도와 출처는 핀 상세정보에서 확인합니다.</span><span id="fa19-map-coordinate-status" aria-live="polite"></span></div>
+          <div class="fa19-map-foot fa19-map-foot-r098"><span>1장소 1핀 원칙으로 보라(실제 촬영) &gt; 황토(공개 참고) &gt; 파랑(일반 저장) &gt; 빨강(일반 장소) 순으로 표시합니다.</span><span>에디토리얼 연관 장소는 실제 촬영 확인 핀(#653EA1)과 분리해 표시하며, 좌표 미확정 장소는 검색 결과에서 상세 페이지로 바로 이동할 수 있습니다.</span><span id="fa19-map-coordinate-status" aria-live="polite"></span></div>
         </main>
         <aside class="fa19-map-side fa19-map-side-right" aria-label="지도 통계와 선택 지역 정보">
           <section class="fa19-map-metrics fa19-map-metrics-r098" aria-label="전국 장소 현황">
             <article><strong>${entries.length.toLocaleString('ko-KR')}</strong><span>전체 장소</span></article>
             <article><strong>${regionOrder.length}</strong><span>권역</span></article>
             <article><strong>${mapVisiblePlaceCount.toLocaleString('ko-KR')}</strong><span>지도 표시 장소</span></article>
-            <article><strong>${addressPendingCount.toLocaleString('ko-KR')}</strong><span>주소 확인 대기</span><small>${exactAddressCount.toLocaleString('ko-KR')} 주소·QA 좌표 · ${referenceOnlyPlaceCount.toLocaleString('ko-KR')} 참고 전용</small></article>
+            <article><strong>${addressPendingCount.toLocaleString('ko-KR')}</strong><span>주소 확인 대기</span><small>${exactAddressCount.toLocaleString('ko-KR')} 주소·QA · ${referenceOnlyPlaceCount.toLocaleString('ko-KR')} 참고 전용</small></article>
           </section>
           <section class="fa19-map-selection-card-r098" aria-live="polite">
             <small>현재 선택</small><strong id="fa19-map-selected-region-r098">전국 보기</strong><div><b id="fa19-map-selected-count-r098">${entries.length.toLocaleString('ko-KR')}</b><span>개 장소</span></div>
-            <p id="fa19-map-selected-note-r098">17개 권역 전체 분포를 표시합니다.</p>
+            <p id="fa19-map-selected-note-r098">4분류 필터와 권역 선택을 조합해 지도에 표시합니다.</p>
           </section>
           <section class="fa19-map-layer-card-r098">
             <div class="fa19-side-heading"><div><small>MAP LAYERS</small><h2>지도 표시</h2></div></div>
             <div class="fa19-map-layer-filters fa19-map-layer-filters-r098" role="group" aria-label="지도 표시 항목">
-              <div class="fa19-map-layer-note">일반 장소 핀은 숫자 없는 빨간 핀으로 표시합니다. 여러 장소가 모인 경우에만 군집 숫자를 표시합니다. 주소 확정 여부와 공개 참고점의 출처는 핀을 눌러 확인하세요. 행정구역 평균 좌표는 장소 핀으로 표시하지 않습니다.</div>
+              <div class="fa19-map-layer-note">실제 촬영지(보라)와 저장 장소가 겹치면 핀을 중복 생성하지 않고 보라 핀 위에 파란 하트 배지를 함께 표시합니다.</div>
               <button type="button" data-fa19-layer="address" aria-pressed="true"><i class="is-address"></i>장소 핀 표시</button>
             </div>
           </section>
@@ -2988,22 +3176,21 @@ function renderMap(){
               <label for="fa19-kakao-map-key-r098">JavaScript 키 교체 (선택)</label>
               <input id="fa19-kakao-map-key-r098" type="password" autocomplete="off" placeholder="기본 연결 키 사용 중 · 다른 키로 교체할 때만 입력">
               <div><button type="button" id="fa19-kakao-map-key-save-r098">키 변경 후 적용</button><button type="button" id="fa19-kakao-map-key-clear-r098">기본 키 복원</button></div>
-              <small>FRAME ATLAS 전용 JavaScript 키가 기본 연결되어 있습니다. 별도 입력 없이 카카오 지도를 불러옵니다. 다른 키로 교체할 때만 입력하세요. 허용 도메인은 카카오디벨로퍼스에 등록되어 있어야 합니다.</small>
+              <small>FRAME ATLAS 전용 JavaScript 키가 기본 연결되어 있습니다.</small>
               <a href="https://developers.kakao.com/docs/latest/ko/kakaomap/common" target="_blank" rel="noopener noreferrer">공식 키 발급·도메인 등록 안내 ↗</a>
             </details>
           </section>
           <details class="fa19-r08-address-queue fa19-r08-address-queue-r098" aria-label="R08 미지정 163개 후보 주소 확인">
             <summary><b>주소 좌표 일괄 확인</b><span>R08 후보 ${r08QueuePlaces.length}곳 · 대기 ${r08Pending}곳</span></summary>
-            <div><p>단일 주소 확인 가능 ${r08Eligible.length}곳 · 이미 주소 핀 ${r08Exact}곳 · 확인 대기 ${r08Pending}곳 · 단일 핀 제외 ${r08Excluded}곳</p><small>구역·구간 참조 또는 상세 주소 비공개 장소는 단일 주소 핀과 구분합니다.</small></div>
+            <div><p>단일 주소 확인 가능 ${r08Eligible.length}곳 · 이미 주소 핀 ${r08Exact}곳 · 확인 대기 ${r08Pending}곳 · 단일 핀 제외 ${r08Excluded}곳</p></div>
             <div class="fa19-r08-queue-actions"><button type="button" id="faR08AddressGeocodeStart" ${r08Pending?'':'disabled'}>주소 ${r08Pending}곳 위치 확인 시작</button><button type="button" id="faR08AddressGeocodeStop" hidden>중단</button></div>
-            <p id="faR08AddressGeocodeStatus" role="status" aria-live="polite">카카오 지도 JavaScript 주소검색 서비스를 기본 사용합니다. REST Worker 연결은 선택 사항입니다.</p>
+            <p id="faR08AddressGeocodeStatus" role="status" aria-live="polite">카카오 지도 JavaScript 주소검색 서비스를 기본 사용합니다.</p>
           </details>
           <section class="fa19-r08-address-queue fa19-r08-address-queue-r098" aria-label="전국 주소 고정 핀 확인">
             <b>전국 주소 고정 핀 확인</b>
-            <p>지도 표시 ${mapVisiblePlaceCount.toLocaleString('ko-KR')}/${catalogPlaces.length.toLocaleString('ko-KR')}곳 · 주소·QA 좌표 핀 ${exactAddressCount.toLocaleString('ko-KR')}곳 · 공개 참고 전용 장소 ${referenceOnlyPlaceCount.toLocaleString('ko-KR')}곳. 주소·QA 좌표는 건물·필지 기준점이며 실제 출입구·주차장·촬영 위치의 현장 실측을 뜻하지 않습니다.</p>
-            <p>주소 확인 대기 ${addressPendingCount.toLocaleString('ko-KR')}곳 · 주소 기반 단일 핀에서 제외되는 ${addressResearchCount.toLocaleString('ko-KR')}곳도 공개 근거가 있는 대표·시설 참고 핀으로 지도에 표시합니다. 참고 핀은 주소 군집 숫자에 포함하지 않습니다.${unmappedCatalogPlaceCount?` 아직 지도 위치 근거가 없는 장소 ${unmappedCatalogPlaceCount.toLocaleString('ko-KR')}곳이 있습니다.`:' 현재 카탈로그의 모든 장소에 주소·QA 또는 공개 참고 위치가 연결되어 있습니다.'}</p>
+            <p>지도 표시 ${mapVisiblePlaceCount.toLocaleString('ko-KR')}/${catalogPlaces.length.toLocaleString('ko-KR')}곳 · 주소·QA 좌표 핀 ${exactAddressCount.toLocaleString('ko-KR')}곳 · 공개 참고 전용 ${referenceOnlyPlaceCount.toLocaleString('ko-KR')}곳.</p>
             <div class="fa19-r08-queue-actions"><button type="button" id="faNationwideGeocodeStartMap" ${addressPendingCount&&mapCoordinateLedgerReady?'':'disabled'}>주소 ${addressPendingCount.toLocaleString('ko-KR')}곳 위치 확인 시작</button><button type="button" id="faNationwideGeocodeStopMap" hidden>중단</button><button type="button" id="faAddressReadOnlyDiagnostic">불일치 주소 8건 진단</button></div><pre id="faAddressReadOnlyDiagnosticResult" hidden style="white-space:pre-wrap;overflow-wrap:anywhere;max-height:28rem;overflow:auto" aria-live="polite"></pre><section id="faQaAddressStatus"><h3>주소 상태 읽기 전용</h3><pre id="faQaAddressStatusText" style="white-space:pre-wrap;overflow-wrap:anywhere;max-height:38rem;overflow:auto">초기 데이터 로딩 대기</pre></section>
-            <p id="faNationwideGeocodeStatusMap" role="status" aria-live="polite">${mapCoordinateLedgerReady?'기존 좌표 원장 637개 키를 불러왔습니다. 이미 확인된 QA 좌표는 재검색하지 않습니다.':'기존 좌표 원장이 누락되어 주소 일괄 검색을 잠금 처리했습니다. 먼저 앱 파일·캐시를 복구해야 합니다.'}</p>
+            <p id="faNationwideGeocodeStatusMap" role="status" aria-live="polite">${mapCoordinateLedgerReady?'기존 좌표 원장 638개 키를 불러왔습니다.':'기존 좌표 원장이 누락되어 주소 일괄 검색을 잠금 처리했습니다.'}</p>
           </section>
           <section class="fa19-map-saved-summary" id="fa19-map-saved-summary" aria-live="polite"></section>
         </aside>
@@ -3012,325 +3199,479 @@ function renderMap(){
   updateNavigation();
   if(!dataset||entries.length!==expected){
     const el=document.getElementById('fa19-national-map');
-    if(el)el.innerHTML=`<div class="fa19-map-error"><b>전국 분포 자료를 불러오지 못했습니다.</b><span>카탈로그 분포 자료 ${entries.length}개. 자료 파일과 Place ID 일치를 확인해야 합니다.</span></div>`;
+    if(el)el.innerHTML=`<div class="fa19-map-error"><b>전국 분포 자료를 불러오지 못했습니다.</b><span>카탈로그 분포 자료 ${entries.length}개.</span></div>`;
     return;
   }
-  // A cached/mismatched coordinate asset must never be allowed to pass NaN
-  // into Leaflet. Keep all 637 place IDs in their counts and derive a clearly
-  // approximate regional fallback only from valid points in the same region.
-  const isUsableKoreaCoordinate=(lat,lon)=>Number.isFinite(lat)&&Number.isFinite(lon)&&lat>=33&&lat<=39&&lon>=124&&lon<=132;
-  const regionalCoordinateSums=new Map();
-  const nationalCoordinateSums={lat:0,lon:0,count:0};
-  entries.forEach(e=>{
-    const lat=Number(e&&e.lat),lon=Number(e&&e.lon);
-    if(!isUsableKoreaCoordinate(lat,lon))return;
-    nationalCoordinateSums.lat+=lat;nationalCoordinateSums.lon+=lon;nationalCoordinateSums.count++;
-    if(!e.region)return;
-    const item=regionalCoordinateSums.get(e.region)||{lat:0,lon:0,count:0};
-    item.lat+=lat;item.lon+=lon;item.count++;regionalCoordinateSums.set(e.region,item);
-  });
-  const normalizedEntries=entries.map(e=>{
-    let lat=Number(e&&e.lat),lon=Number(e&&e.lon),coordinateFallback=false,coordinateFallbackScope='';
-    if(!isUsableKoreaCoordinate(lat,lon)){
-      const center=regionalCoordinateSums.get(e&&e.region);
-      if(center&&center.count){lat=center.lat/center.count;lon=center.lon/center.count;coordinateFallback=true;coordinateFallbackScope='region';}
-      else if(nationalCoordinateSums.count){lat=nationalCoordinateSums.lat/nationalCoordinateSums.count;lon=nationalCoordinateSums.lon/nationalCoordinateSums.count;coordinateFallback=true;coordinateFallbackScope='national';}
-    }
-    return {...e,lat,lon,coordinateFallback,coordinateFallbackScope};
-  });
-  const byArea=new Map();
-  normalizedEntries.forEach(e=>{
-    if(isSixPlaceMapReview(e.id))return;
-    if(!isUsableKoreaCoordinate(e.lat,e.lon))return;
-    // Address pins are kept as their own map point even when an address happens
-    // to share rounded coordinates with a district centroid.
-    const addressPin=e.pinKind==='address'||e.level==='exact_address';
-    const key=[e.region,e.area,e.lat.toFixed(5),e.lon.toFixed(5),addressPin?'address:'+e.id:'area'].join('|');
-    if(!byArea.has(key))byArea.set(key,{region:e.region,area:e.area,lat:e.lat,lon:e.lon,places:[],level:e.level,pinKind:addressPin?'address':'area',coordinateFallback:false});
-    const group=byArea.get(key);group.places.push(e);group.coordinateFallback=group.coordinateFallback||!!e.coordinateFallback;
-  });
-  const groups=[...byArea.values()].map(g=>({...g,count:g.places.length}));
-  const mappedPlaceCount=groups.reduce((sum,g)=>sum+g.count,0);
-  const mapElement=document.getElementById('fa19-national-map');
-  // These instances must live in renderMap's outer scope because showRegion is
-  // declared outside the asynchronous Leaflet loader callback.
+
   let mapLibrary=null;
   let mapInstance=null;
   let addressPinLayer=null;
-  let savedPinLayer=null;
   let savedPinsVisible=true;
   const mapLayerVisibility={address:true};
   const renderToken=(window.__fa19MapRenderToken||0)+1;
   window.__fa19MapRenderToken=renderToken;
+  const markerByPlaceId=new Map();
+
+  const updateSavedSummaryCard=()=>{
+    const savedSummary=document.getElementById('fa19-map-saved-summary');
+    if(!savedSummary)return;
+    const savedMapped=mapModel.savedPlaces.filter(p=>mapModel.pinByPlaceId.has(String(p.id))).length;
+    const savedUnmapped=mapModel.savedPlaces.filter(p=>!mapModel.pinByPlaceId.has(String(p.id)));
+    const missingRows=savedUnmapped.length?`<details class="fa19-map-saved-unmapped"><summary>아직 지도 핀이 없는 저장 장소 ${savedUnmapped.length}곳 보기</summary><div class="fa19-map-saved-unmapped-list">${savedUnmapped.slice(0,30).map(p=>`<button type="button" data-fa19-open="${escapeHtml(p.id)}"><span>${escapeHtml(p.name)}</span><small>${escapeHtml(p.address||'주소 정보 없음')}</small></button>`).join('')}</div></details>`:'';
+    savedSummary.innerHTML=`<div class="fa19-map-saved-summary-head"><strong>♡ 내 저장 장소</strong><span>총 ${mapModel.savedPlaces.length}곳 · 지도 표시 ${savedMapped}곳 · 좌표 대기 ${savedUnmapped.length}곳</span></div><p>1장소 1핀 원칙으로 표시되며, 실제 촬영지와 겹치는 저장 장소는 보라색 핀 위에 파란 하트 배지를 함께 표시합니다.</p>${missingRows}`;
+    savedSummary.querySelectorAll('[data-fa19-open]').forEach(btn=>btn.addEventListener('click',()=>{const id=btn.dataset.fa19Open;if(placeById(id))openDetail(id,btn);}));
+  };
+  updateSavedSummaryCard();
+
+  const updateCategoryChipsUI=()=>{
+    ['all','editorial','filmed','saved'].forEach(cat=>{
+      const btn=document.querySelector(`[data-fa19-cat="${cat}"]`);
+      if(btn)btn.setAttribute('aria-pressed',mapUiState.category===cat?'true':'false');
+      const cntEl=document.getElementById(`fa19-cat-count-${cat}`);
+      if(cntEl&&mapModel.categoryStats[cat]){
+        cntEl.textContent=`${mapModel.categoryStats[cat].total} · 지도 ${mapModel.categoryStats[cat].mapped}`;
+      }
+    });
+    const pill=document.getElementById('fa19-map-mobile-cat-pill');
+    if(pill)pill.textContent=catLabels[mapUiState.category]||'전체 장소';
+  };
+
   const setRegionButtons=(region)=>{
-    document.querySelectorAll('[data-fa19-region]').forEach(b=>b.classList.toggle('active',b.dataset.fa19Region===region));
+    mapUiState.region=region||'';
+    document.querySelectorAll('[data-fa19-region]').forEach(b=>b.classList.toggle('active',b.dataset.fa19Region===mapUiState.region));
+    const mobileSel=document.getElementById('fa19-map-mobile-region-select');
+    if(mobileSel&&mobileSel.value!==mapUiState.region)mobileSel.value=mapUiState.region;
+    const cat=mapUiState.category;
+    const matchingCatalog=catalogPlaces.filter(p=>p&&mapModel.matchesCategory(String(p.id),cat)&&sameRegion(p.region,mapUiState.region));
+    const matchingMapped=matchingCatalog.filter(p=>mapModel.pinByPlaceId.has(String(p.id)));
     const title=document.getElementById('fa19-map-current');
     const count=document.getElementById('fa19-map-current-count');
     const selectedTitle=document.getElementById('fa19-map-selected-region-r098');
     const selectedCount=document.getElementById('fa19-map-selected-count-r098');
     const selectedNote=document.getElementById('fa19-map-selected-note-r098');
-    const total=region?Number(counts[region]||0):entries.length;
-    if(title)title.textContent=region||'전국 보기';
-    if(count)count.textContent=total.toLocaleString('ko-KR')+'개 장소';
-    if(selectedTitle)selectedTitle.textContent=region||'전국 보기';
-    if(selectedCount)selectedCount.textContent=total.toLocaleString('ko-KR');
-    if(selectedNote)selectedNote.textContent=region?`${region} 권역의 주소 확정 지점과 공개 참고 위치를 숫자 없는 빨간 단일 핀으로 표시합니다. 여러 장소가 모인 군집에만 숫자를 표시합니다.`:'권역별 장소 수는 목록에서 확인하고, 지도 단일 핀에는 숫자를 표시하지 않습니다. 군집 핀에만 포함 장소 수를 표시합니다. 위치의 정확도와 출처는 핀을 눌러 확인하세요.';
+    if(title)title.textContent=(mapUiState.region||'전국 보기')+(cat!=='all'?' · '+catLabels[cat]:'');
+    if(count)count.textContent=`${matchingCatalog.length.toLocaleString('ko-KR')}개 장소 (지도 ${matchingMapped.length.toLocaleString('ko-KR')}곳)`;
+    if(selectedTitle)selectedTitle.textContent=mapUiState.region||'전국 보기';
+    if(selectedCount)selectedCount.textContent=matchingCatalog.length.toLocaleString('ko-KR');
+    if(selectedNote)selectedNote.textContent=`${catLabels[cat]} 분류 · 전체 ${matchingCatalog.length}곳 중 좌표 확정 ${matchingMapped.length}곳을 지도에 표시합니다.`;
   };
-  const isValidLeafletPoint=(point)=>Array.isArray(point)&&point.length>=2&&Number.isFinite(Number(point[0]))&&Number.isFinite(Number(point[1]))&&Number(point[0])>=33&&Number(point[0])<=39&&Number(point[1])>=124&&Number(point[1])<=132;
-  const mapPlaces=typeof allPlaces==='function'?allPlaces():[];
-  const mapPlaceNumberById=new Map(mapPlaces.map((place,index)=>[place.id,String(index+1).padStart(3,'0')]));
-  const mapPlaceNumberFor=id=>mapPlaceNumberById.get(String(id||''))||'---';
-  const mapFavoriteIds=typeof state!=='undefined'&&state&&Array.isArray(state.favorites)?state.favorites:[];
-  const mapSavedPlaces=[...new Set(mapFavoriteIds.filter(x=>typeof x==='string'))].map(id=>placeById(id)).filter(Boolean);
-  const mapSavedStaticExact=(id)=>normalizedEntries.find(e=>e&&e.id===id&&(e.pinKind==='address'||e.level==='exact_address')&&!e.coordinateFallback&&isValidLeafletPoint([Number(e.lat),Number(e.lon)]));
-  const mapResearch=(window.FRAME_ATLAS_PLACE_ADDRESS_RESEARCH||{});
-  const mapResearchChildren=Array.isArray(mapResearch.multipointChildren)?mapResearch.multipointChildren:[];
-  const mapSavedReferencePoints=Array.isArray(window.FRAME_ATLAS_RESEARCH_REFERENCE_POINTS)?window.FRAME_ATLAS_RESEARCH_REFERENCE_POINTS:[];
-  const mapSavedHasReference=(p)=>mapResearchChildren.some(x=>x&&x.placeId===p.id&&isValidLeafletPoint([Number(x.latitude),Number(x.longitude)]))||mapSavedReferencePoints.some(x=>x&&x.place_id===p.id&&isValidLeafletPoint([Number(x.latitude),Number(x.longitude)]));
-  const mapSavedCoordinate=(p)=>typeof mapCoordinateInfo==='function'?mapCoordinateInfo(p):null;
-  const mapSavedExactCount=mapSavedPlaces.filter(p=>!!mapSavedCoordinate(p)||!!mapSavedStaticExact(p.id)).length;
-  const mapSavedReferenceCount=mapSavedPlaces.filter(p=>!mapSavedCoordinate(p)&&mapSavedHasReference(p)).length;
-  const mapSavedUnmapped=mapSavedPlaces.filter(p=>!mapSavedCoordinate(p)&&!mapSavedHasReference(p));
-  const savedSummary=document.getElementById('fa19-map-saved-summary');
-  if(savedSummary){
-    const missingRows=mapSavedUnmapped.length?`<details class="fa19-map-saved-unmapped"><summary>아직 지도 핀이 없는 저장 장소 ${mapSavedUnmapped.length}곳 보기</summary><div class="fa19-map-saved-unmapped-list">${mapSavedUnmapped.slice(0,30).map(p=>`<button type="button" data-fa19-open="${escapeHtml(p.id)}"><span>${escapeHtml(p.name)}</span><small>${escapeHtml(p.address||'주소 정보 없음')}</small></button>`).join('')}${mapSavedUnmapped.length>30?`<small>그 외 ${mapSavedUnmapped.length-30}곳</small>`:''}</div></details>`:'';
-    savedSummary.innerHTML=`<div class="fa19-map-saved-summary-head"><strong>♡ 저장 장소 지도 핀</strong><span>주소 좌표 ${mapSavedExactCount}곳 · 공개 참고 위치 ${mapSavedReferenceCount}곳 · 좌표 대기 ${mapSavedUnmapped.length}곳</span></div><p>저장 장소는 지도에 하트 핀으로 겹쳐 표시합니다. 공개 참고점은 주소의 건물 중심·공개 접근점 등이며 촬영 입구나 현장 실측 좌표를 의미하지 않습니다.</p>${missingRows}`;
-  }
-  let redrawAddressClusters=null;
-  const clearAddressClusterList=()=>{
-    const list=document.getElementById('fa19-map-search-results');
-    if(list?.dataset.addressCluster==='1'){delete list.dataset.addressCluster;delete list.dataset.addressClusterCount;list.hidden=true;list.innerHTML='';}
+
+  let activePinItems=[];
+  const makePinIcon=(tier,isSavedBadge)=>{
+    const colorMap={filmed:'#653EA1',reference:'#C08A16',saved:'#2563EB',general:'#E33F50'};
+    const fill=colorMap[tier]||'#E33F50';
+    const extraCls=tier==='saved'?' fa19-saved-pin-blue':'';
+    const badgeHtml=(isSavedBadge&&savedPinsVisible)?'<span class="fa19-pin-saved-badge" aria-label="저장된 장소">♥</span>':'';
+    const html=`<div class="fa19-unified-map-pin fa19-unified-pin fa19-unified-pin-plain${extraCls}" data-fa19-tier="${escapeHtml(tier)}" aria-hidden="true"><svg viewBox="0 0 34 42" role="presentation"><path d="M17 41C13.6 35.8 2 23.4 2 16.2a15 15 0 1 1 30 0C32 23.4 20.4 35.8 17 41Z" fill="${fill}" stroke="#fff" stroke-width="1.8"/></svg>${badgeHtml}</div>`;
+    return mapLibrary.divIcon({className:`fa19-map-marker fa19-unified-map-pin fa19-tier-${tier}${extraCls}`,html,iconSize:[25,31],iconAnchor:[12.5,30]});
   };
-  const showRegion=(region)=>{
-    setRegionButtons(region||'');
-    const subset=groups.filter(g=>!region||g.region===region);
-    if(!mapInstance||!addressPinLayer)return;
-    const redMapPinHtml=(label='',kind='plain')=>`<div class="fa19-unified-map-pin fa19-unified-pin fa19-unified-pin-${kind}" data-fa19-marker-kind="${kind}" data-fa19-place-number="${kind==='numbered'?escapeHtml(label):''}" aria-hidden="true"><svg viewBox="0 0 34 42" role="presentation"><path d="M17 41C13.6 35.8 2 23.4 2 16.2a15 15 0 1 1 30 0C32 23.4 20.4 35.8 17 41Z" fill="#E33F50" stroke="#fff" stroke-width="1.8"/></svg>${kind==='plain'?'':`<span>${escapeHtml(label)}</span>`}</div>`;
-    const savedMapPinHtml=()=>`<div class="fa19-unified-map-pin fa19-unified-pin fa19-unified-pin-heart fa19-saved-pin-blue" data-fa19-marker-kind="saved" aria-hidden="true"><svg viewBox="0 0 34 42" role="presentation"><path d="M17 41C13.6 35.8 2 23.4 2 16.2a15 15 0 1 1 30 0C32 23.4 20.4 35.8 17 41Z" fill="#2563EB" stroke="#fff" stroke-width="1.8"/><path d="M17 22.8l-1.1-1C11.8 18.1 9.2 15.8 9.2 12.9a4.2 4.2 0 0 1 4.2-4.2c1.5 0 2.9.7 3.6 1.8.7-1.1 2.1-1.8 3.6-1.8a4.2 4.2 0 0 1 4.2 4.2c0 2.9-2.6 5.2-6.7 8.9l-1.1 1Z" fill="#ffffff"/></svg></div>`;
-    const amberMapPinHtml=()=>`<div class="fa19-unified-map-pin fa19-unified-pin fa19-unified-pin-reference" data-fa19-marker-kind="reference" aria-hidden="true"><svg viewBox="0 0 34 42" role="presentation"><path d="M17 41C13.6 35.8 2 23.4 2 16.2a15 15 0 1 1 30 0C32 23.4 20.4 35.8 17 41Z" fill="#C08A16" stroke="#fff" stroke-width="1.8"/></svg></div>`;
-    const redPinIcon=(label='',kind='plain')=>{const value=String(label||'');if(kind==='numbered'&&!/^\d{3}$/.test(value))return null;return mapLibrary.divIcon({className:'fa19-map-marker fa19-unified-map-pin fa19-unified-pin-'+kind,html:redMapPinHtml(value,kind),iconSize:[25,31],iconAnchor:[12.5,30]});};
-    const amberPinIcon=()=>mapLibrary.divIcon({className:'fa19-map-marker fa19-unified-map-pin fa19-unified-pin-reference',html:amberMapPinHtml(),iconSize:[25,31],iconAnchor:[12.5,30]});
-    const markSelectedPin=(marker)=>{document.querySelectorAll('#fa19-national-map .fa19-pin-selected').forEach(el=>el.classList.remove('fa19-pin-selected'));const el=marker&&typeof marker.getElement==='function'?marker.getElement():null;if(el)el.classList.add('fa19-pin-selected');};
-    addressPinLayer.clearLayers();
-    let skippedMarkerCount=0;
-    const sameRegion=(value)=>{const v=String(value||'').replace('경기·수도권','경기').replace('경기특별자치도','경기');return !region||v===region||v.startsWith(region+' ')||v.includes(region);};
-    const addressCandidates=new Map();
-    const addAddressCandidate=(place,lat,lng)=>{
-      if(!place?.id||addressCandidates.has(place.id)||!isValidLeafletPoint([lat,lng]))return;
-      addressCandidates.set(place.id,{place,lat,lng});
-    };
-    // Every visible ordinary pin comes from the same resolver used by the count above.
-    // This prevents stale nationwide-distribution coordinates from overriding the
-    // selected QA coordinate or bypassing current privacy / area / multipoint holds.
-    for(const place of mapPlaces){
-      if(!place||!sameRegion(place.region)||addressCandidates.has(place.id))continue;
-      const point=mapCoordinateInfo(place);
-      if(point)addAddressCandidate(place,point.lat,point.lng);
+
+  const buildPinPopupHtml=(pinItem)=>{
+    const p=pinItem.place;
+    const savedBadge=pinItem.isSaved?'<span class="fa19-popup-saved-chip">♥ 내 저장 장소</span>':'';
+    const saveToggleBtn=`<button type="button" class="fa19-map-popup-save-btn" data-fa19-toggle-save="${escapeHtml(p.id)}">${pinItem.isSaved?'♥ 저장 해제':'♡ 저장하기'}</button>`;
+    if(pinItem.tier==='filmed'&&pinItem.filmingGroup){
+      const group=pinItem.filmingGroup;
+      const isExact=group.precision==='shooting_point';
+      const badgeLabel=isExact?'정밀 촬영 지점':'시설 대표 위치';
+      const caseItems=group.relations.map(r=>{
+        const sc=shootCaseById.get(r.subjectId);
+        const title=sc?.title||r.subjectId;
+        const url=relApi.contentUrl(r.subjectType,r.subjectId,r.placeId);
+        const demolished=!!(r.setDemolished||sc?.setStatus==='demolished');
+        const setBadge=demolished?' <span style="display:inline-block;background:#fef2f2;color:#b91c1c;border:1px solid #fecaca;border-radius:4px;padding:1px 5px;font-size:11px;font-weight:700">세트 철거됨</span>':'';
+        return '<li style="margin:6px 0;list-style:none;padding:6px 8px;background:rgba(101,62,161,0.08);border-radius:6px">'
+          +'<div style="font-weight:600;font-size:12px">'+escapeHtml(title)+setBadge+'</div>'
+          +(url?'<a href="'+escapeHtml(url)+'" style="font-size:11px;display:inline-block;margin-top:3px">콘텐츠 상세 ↗</a>':'')
+          +'</li>';
+      }).join('');
+      return `<div class="fa19-map-popup fa-filming-popup"><div class="fa19-map-popup-badges"><span style="display:inline-block;background:#653EA1;color:#fff;font-size:11px;font-weight:700;padding:2px 7px;border-radius:999px">${escapeHtml(badgeLabel)}</span>${savedBadge}</div><h3>${escapeHtml(p.name)}</h3><p>${escapeHtml(p.address||'주소 정보 없음')}</p><ul style="margin:6px 0 0;padding:0">${caseItems}</ul><div class="fa19-map-popup-list"><button type="button" class="fa19-map-popup-place" data-fa19-open="${escapeHtml(p.id)}"><span>장소 상세보기</span><b>보기 ↗</b></button>${saveToggleBtn}</div></div>`;
     }
-    const clusterMarkers=[];
-    function drawRegisteredPins(){
-      clearAddressClusterList();
-      // Remove only this renderer's markers. Filming pins share the address layer.
-      for(const marker of clusterMarkers.splice(0))addressPinLayer.removeLayer(marker);
-      const zoom=Number(mapInstance.getZoom?.()??0);
-      // Progressive clustering: start at 16px, then tighten the screen grid as zoom rises.
-      // The final split is at zoom 16; at zoom 15 we visually fan out exact-coordinate duplicates.
-      const fullSplitZoom=16;
-      const fanOutZoom=15;
-      const clusterGridPx=zoom>=fullSplitZoom?0:zoom<12?16:zoom<13?12:zoom<14?9:zoom<15?6:3;
-      const step=clusterGridPx>0?360*clusterGridPx/(256*2**zoom):0;
-      const buckets=new Map();
-      const exactCoordinateGroups=new Map();
-      for(const item of addressCandidates.values()){
-        const coordKey=Number(item.lat).toFixed(6)+':'+Number(item.lng).toFixed(6);
-        if(!exactCoordinateGroups.has(coordKey))exactCoordinateGroups.set(coordKey,[]);
-        exactCoordinateGroups.get(coordKey).push(item);
-        const y=180/Math.PI*Math.asinh(Math.tan(item.lat*Math.PI/180));
-        const key=step?Math.floor(item.lng/step)+':'+Math.floor(y/step):'place:'+String(item.place.id);
-        if(!buckets.has(key))buckets.set(key,[]);
-        buckets.get(key).push(item);
+    if(pinItem.tier==='reference'&&pinItem.publicRef){
+      const ref=pinItem.publicRef;
+      const typeLabel=/WATERBODY_REFERENCE/i.test(String(ref.point_type||''))?'수면 위치 참고점':(/AREA|MULTI_POINT|권역|구역/i.test(String(ref.point_type||''))?'구역 대표 참고점':'공개 참고·후보 위치');
+      const sourceUrl=String(ref.source_url||ref.sourceUrl||'');
+      const sourceLink=/^https:\/\//i.test(sourceUrl)?`<a href="${escapeHtml(sourceUrl)}" target="_blank" rel="noopener noreferrer">출처 확인 ↗</a>`:'';
+      return `<div class="fa19-map-popup"><div class="fa19-map-popup-badges"><span class="fa19-map-popup-kicker" style="color:#C08A16">${escapeHtml(typeLabel)}</span>${savedBadge}</div><h3>${escapeHtml(p.name)}</h3><p>${escapeHtml(ref.address||p.address||'주소 정보 없음')}</p><small>${escapeHtml(ref.note||'공개 참고 좌표이며 실제 출입구·촬영 지점 실측은 아닙니다.')}</small><div class="fa19-map-popup-list"><button type="button" class="fa19-map-popup-place" data-fa19-open="${escapeHtml(p.id)}"><span>${escapeHtml(p.name)} 상세보기</span><b>보기 ↗</b></button>${saveToggleBtn}</div>${sourceLink}</div>`;
+    }
+    const tierLabel=pinItem.tier==='saved'?'내 저장 장소':'일반 장소';
+    return `<div class="fa19-map-popup"><div class="fa19-map-popup-badges"><span class="fa19-map-popup-kicker">${escapeHtml(tierLabel)}</span>${savedBadge}</div><h3>${escapeHtml(p.name)}</h3><p>${escapeHtml(p.address||'주소 확인 필요')}</p><div class="fa19-map-popup-list"><button type="button" class="fa19-map-popup-place" data-fa19-open="${escapeHtml(p.id)}"><span>상세보기</span><b>보기 ↗</b></button>${saveToggleBtn}</div></div>`;
+  };
+
+  const clusterMarkers=[];
+  function drawFilteredPins(){
+    if(!mapInstance||!addressPinLayer||!mapLibrary)return;
+    addressPinLayer.clearLayers();
+    clusterMarkers.length=0;
+    markerByPlaceId.clear();
+
+    const legendCounts={filmed:0,reference:0,saved:0,general:0};
+    if(!mapLayerVisibility.address){
+      ['filmed','reference','saved','general'].forEach(k=>{const el=document.getElementById(`fa19-legend-count-${k}`);if(el)el.textContent='0';});
+      return;
+    }
+
+    const zoom=Number(mapInstance.getZoom?.()??7);
+    const fullSplitZoom=16;
+    const fanOutZoom=15;
+    const clusterGridPx=zoom>=fullSplitZoom?0:zoom<12?16:zoom<13?12:zoom<14?9:zoom<15?6:3;
+    const step=clusterGridPx>0?360*clusterGridPx/(256*2**zoom):0;
+
+    // Separate special pins (filmed & reference) so they are always visible by tier color,
+    // while general/saved pins cluster cleanly when zoomed out.
+    const specialItems=[];
+    const clusterableItems=[];
+    for(const item of activePinItems){
+      const effectiveTier=(item.tier==='saved'&&!savedPinsVisible)?'general':item.tier;
+      legendCounts[effectiveTier]=(legendCounts[effectiveTier]||0)+1;
+      if(effectiveTier==='filmed'||effectiveTier==='reference'){
+        specialItems.push({...item,effectiveTier});
+      }else{
+        clusterableItems.push({...item,effectiveTier});
       }
-      // If different places still share the same saved coordinate at close zoom,
-      // fan their display markers around that point. Stored coordinates are untouched.
-      const separatedPointById=new Map();
-      if(zoom>=fanOutZoom){
-        for(const samePointItems of exactCoordinateGroups.values()){
-          if(samePointItems.length<2)continue;
-          const base=samePointItems[0],latRad=base.lat*Math.PI/180;
-          const metersPerPixel=156543.03392*Math.max(.15,Math.cos(latRad))/Math.pow(2,zoom);
-          const radiusMeters=metersPerPixel*24;
-          samePointItems.forEach((item,index)=>{
-            const angle=-Math.PI/2+(Math.PI*2*index/samePointItems.length);
-            const offsetLat=(Math.sin(angle)*radiusMeters)/111320;
-            const offsetLng=(Math.cos(angle)*radiusMeters)/(111320*Math.max(.15,Math.cos(latRad)));
-            separatedPointById.set(String(item.place.id),{lat:item.lat+offsetLat,lng:item.lng+offsetLng});
-          });
-        }
+    }
+    ['filmed','reference','saved','general'].forEach(k=>{
+      const el=document.getElementById(`fa19-legend-count-${k}`);
+      if(el)el.textContent=String(legendCounts[k]||0);
+    });
+
+    // Draw special pins (filmed purple & reference ochre, 1 per place)
+    for(const item of specialItems){
+      const hasSavedBadge=item.isSaved;
+      const icon=makePinIcon(item.effectiveTier,hasSavedBadge);
+      const marker=mapLibrary.marker([item.lat,item.lng],{icon,keyboard:true,title:item.place.name,zIndexOffset:item.effectiveTier==='filmed'?1200:1100});
+      marker.bindPopup(buildPinPopupHtml(item),{maxWidth:320,minWidth:235});
+      addressPinLayer.addLayer(marker);
+      clusterMarkers.push(marker);
+      markerByPlaceId.set(item.pid,marker);
+    }
+
+    // Cluster general & saved pins
+    const buckets=new Map();
+    const exactCoordinateGroups=new Map();
+    for(const item of clusterableItems){
+      const coordKey=Number(item.lat).toFixed(6)+':'+Number(item.lng).toFixed(6);
+      if(!exactCoordinateGroups.has(coordKey))exactCoordinateGroups.set(coordKey,[]);
+      exactCoordinateGroups.get(coordKey).push(item);
+      const y=180/Math.PI*Math.asinh(Math.tan(item.lat*Math.PI/180));
+      const key=step?Math.floor(item.lng/step)+':'+Math.floor(y/step):'place:'+item.pid;
+      if(!buckets.has(key))buckets.set(key,[]);
+      buckets.get(key).push(item);
+    }
+
+    const separatedPointById=new Map();
+    if(zoom>=fanOutZoom){
+      for(const samePointItems of exactCoordinateGroups.values()){
+        if(samePointItems.length<2)continue;
+        const base=samePointItems[0],latRad=base.lat*Math.PI/180;
+        const metersPerPixel=156543.03392*Math.max(.15,Math.cos(latRad))/Math.pow(2,zoom);
+        const radiusMeters=metersPerPixel*24;
+        samePointItems.forEach((item,index)=>{
+          const angle=-Math.PI/2+(Math.PI*2*index/samePointItems.length);
+          const offsetLat=(Math.sin(angle)*radiusMeters)/111320;
+          const offsetLng=(Math.cos(angle)*radiusMeters)/(111320*Math.max(.15,Math.cos(latRad)));
+          separatedPointById.set(item.pid,{lat:item.lat+offsetLat,lng:item.lng+offsetLng});
+        });
       }
-      for(const items of buckets.values()){
-        const {place,lat,lng}=items[0];
-        // A cluster is a set of distinct Place IDs, not a raw marker/coordinate count.
-        const clusterMembers=Array.from(new Map(items
-          .filter(item=>item&&item.place&&item.place.id!=null&&String(item.place.id).trim())
-          .map(item=>[String(item.place.id),item.place])).values());
-        const count=clusterMembers.length;
-        if(!count)continue;
-        const separatedPoint=separatedPointById.get(String(place.id));
-        const markerLat=separatedPoint?separatedPoint.lat:lat;
-        const markerLng=separatedPoint?separatedPoint.lng:lng;
-        const title=count>1?'장소 '+count+'곳 · 클릭하여 핀 위에서 목록 보기':place.name+(separatedPoint?' · 같은 좌표의 다른 장소와 구분해 표시':'');
-        const icon=count>1?mapLibrary.divIcon({className:'fa19-cluster-marker',html:'<span style="display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#e33f50;color:white;border:2px solid white;font-weight:800">'+count+'</span>',iconSize:[36,36],iconAnchor:[18,18]}):redPinIcon('','plain');
-        if(!icon){skippedMarkerCount++;continue;}
-        const marker=mapLibrary.marker([markerLat,markerLng],{icon,keyboard:true,title,zIndexOffset:1000});
-        marker.on('click',()=>{markSelectedPin(marker);
-          const popupRows=clusterMembers.map(p=>'<button type="button" class="fa19-map-popup-place" data-fa19-open="'+escapeHtml(p.id)+'"><span><b>'+escapeHtml(p.name)+'</b><small>'+escapeHtml(p.address||'주소 확인 필요')+'</small></span><b>상세보기 ↗</b></button>').join('');
-          const popupHtml='<div class="fa19-map-popup fa19-map-cluster-popup"><div class="fa19-map-popup-kicker">'+(count===1?'장소 정보':'장소 모음 · '+count+'곳')+'</div><h3>'+(count===1?escapeHtml(place.name):'이 핀에 포함된 장소')+'</h3><div class="fa19-map-popup-list" style="max-height:250px;overflow-y:auto;overscroll-behavior:contain">'+popupRows+'</div></div>';
-          // Both Leaflet and the Kakao adapter anchor their popup to this marker position.
+    }
+
+    for(const items of buckets.values()){
+      const first=items[0];
+      const count=items.length;
+      if(!count)continue;
+      if(count===1){
+        const sep=separatedPointById.get(first.pid);
+        const mLat=sep?sep.lat:first.lat;
+        const mLng=sep?sep.lng:first.lng;
+        const icon=makePinIcon(first.effectiveTier,false);
+        const marker=mapLibrary.marker([mLat,mLng],{icon,keyboard:true,title:first.place.name,zIndexOffset:first.effectiveTier==='saved'?1050:1000});
+        marker.bindPopup(buildPinPopupHtml(first),{maxWidth:320,minWidth:235});
+        addressPinLayer.addLayer(marker);
+        clusterMarkers.push(marker);
+        markerByPlaceId.set(first.pid,marker);
+      }else{
+        const hasSaved=items.some(x=>x.effectiveTier==='saved');
+        const bg=hasSaved&&items.every(x=>x.effectiveTier==='saved')?'#2563EB':'#E33F50';
+        const icon=mapLibrary.divIcon({className:'fa19-cluster-marker',html:`<span style="display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:${bg};color:white;border:2px solid white;font-weight:800">${count}</span>`,iconSize:[36,36],iconAnchor:[18,18]});
+        const marker=mapLibrary.marker([first.lat,first.lng],{icon,keyboard:true,title:`장소 ${count}곳`,zIndexOffset:950});
+        marker.on('click',()=>{
+          const popupRows=items.map(it=>'<button type="button" class="fa19-map-popup-place" data-fa19-open="'+escapeHtml(it.pid)+'"><span><b>'+escapeHtml(it.place.name)+'</b><small>'+escapeHtml(it.place.address||'주소 확인 필요')+'</small></span><b>상세보기 ↗</b></button>').join('');
+          const popupHtml='<div class="fa19-map-popup fa19-map-cluster-popup"><div class="fa19-map-popup-kicker">장소 모음 · '+count+'곳</div><h3>이 핀에 포함된 장소</h3><div class="fa19-map-popup-list" style="max-height:250px;overflow-y:auto;overscroll-behavior:contain">'+popupRows+'</div></div>';
           marker.bindPopup(popupHtml,{maxWidth:340,minWidth:245,autoPan:false});
           if(typeof marker._openPopup==='function')marker._openPopup();
           else if(typeof marker.openPopup==='function')marker.openPopup();
-          else toast('이 핀에 포함된 장소 목록을 열 수 없습니다.');
         });
-        addressPinLayer.addLayer(marker);clusterMarkers.push(marker);
-      }
-      return clusterMarkers.length;
-    }
-    redrawAddressClusters=drawRegisteredPins;
-    drawRegisteredPins();
-    // The Glass House was previously assigned Yumin Museum's shared road-address coordinate.
-    // Recheck its official Goseong-ri 46 parcel once with Kakao; never reuse the stale point.
-    if(!window.__fa19GlassHouseAddressLookupStarted&&(!region||region==='제주')){
-      const glassHouse=placeById('fa3-new-014');
-      if(glassHouse&&mapAddressState(glassHouse).eligible&&!mapCoordinateInfo(glassHouse)){
-        window.__fa19GlassHouseAddressLookupStarted=true;
-        Promise.resolve().then(()=>runMapAddressLookup(glassHouse.id)).catch(error=>{
-          mapRouteStatusMessage='글라스하우스 주소 위치 재확인 실패: '+String(error&&error.message||error);
-        });
+        addressPinLayer.addLayer(marker);
+        clusterMarkers.push(marker);
+        items.forEach(it=>markerByPlaceId.set(it.pid,marker));
       }
     }
-    // Filming markers are separate from ordinary address points and never inherit their coordinates.
-    for(const {r,point} of (window.FRAME_ATLAS_RELATIONS?.filmingPins()||[])){
-      const place=placeById(r.placeId);if(!place||!sameRegion(place.region))continue;
-      const icon=mapLibrary.divIcon({className:'fa-filming-point',html:'<span aria-hidden="true" style="background:#653ea1;color:white;border-radius:50%;padding:3px">촬영</span>',iconSize:[36,26]});
-      const marker=mapLibrary.marker([point.lat,point.lng],{icon,keyboard:true,title:place.name+' · 실제 촬영 지점'});
-      const url=window.FRAME_ATLAS_RELATIONS.contentUrl(r.subjectType,r.subjectId,r.placeId);
-      marker.bindPopup('<b>실제 촬영 지점</b><p>'+escapeHtml(place.name)+'</p><a href="'+escapeHtml(url)+'">콘텐츠 상세 ↗</a>');addressPinLayer.addLayer(marker);
+  }
+
+  const showRegion=(region,options)=>{
+    const opts=options||{};
+    setRegionButtons(region!==undefined?region:mapUiState.region);
+    updateCategoryChipsUI();
+    activePinItems=[];
+    for(const item of mapModel.pinByPlaceId.values()){
+      if(!mapModel.matchesCategory(item.pid,mapUiState.category))continue;
+      if(!sameRegion(item.place.region,mapUiState.region))continue;
+      activePinItems.push(item);
     }
-    // Public reference coordinates share the single red-number layer, but are not treated as verified address pins or counted in address clusters.
-    const researchAsset=window.FRAME_ATLAS_PLACE_ADDRESS_RESEARCH||{};
-    const publicRefs=[...(window.FRAME_ATLAS_RESEARCH_REFERENCE_POINTS||[])];
-    const qaLedgerForReferences=window.FRAME_ATLAS_FINAL_MAP_COORDINATES||{};
-    for(const seed of finalReferenceOnlySeeds){
-      if(publicRefs.some(r=>String(r.place_id||'')===seed.placeId))continue;
-      const place=placeById(seed.placeId),coordinate=qaLedgerForReferences[seed.placeId];
-      if(!place||!coordinate)continue;
-      const latitude=Number(coordinate.lat),longitude=Number(coordinate.lng);
-      if(!Number.isFinite(latitude)||!Number.isFinite(longitude)||!isValidLeafletPoint([latitude,longitude]))continue;
-      publicRefs.push({place_id:seed.placeId,name:place.name,region:place.region||'',latitude,longitude,address:place.address||place.regionDetail||'',point_type:seed.pointType,confidence:seed.confidence,source_title:seed.sourceTitle,source_url:seed.sourceUrl,note:seed.note,exactAddress:false,locationType:'AREA_REFERENCE'});
-    }
-    const refById=new Map();
-    publicRefs.forEach(x=>{const lat=Number(x.latitude),lon=Number(x.longitude);if(!Number.isFinite(lat)||!Number.isFinite(lon)||!isValidLeafletPoint([lat,lon])||!sameRegion(x.region))return;const key=String(x.place_id||'')+'|'+String(x.point_type||'')+'|'+lat+'|'+lon;if(!refById.has(key))refById.set(key,x);});
-    const referenceRecords=[...refById.values()];
-    const pinIdentity=(id,lat,lng)=>JSON.stringify([String(id),Number(lat).toFixed(6),Number(lng).toFixed(6)]);
-    const addressPointKeys=new Set([...addressCandidates.values()].map(({place,lat,lng})=>pinIdentity(place.id,lat,lng)));
-    const referencePointKeys=new Set();
-    const childPoints=researchAsset.multipointChildren||[];
-    childPoints.forEach(child=>{
-      if(!sameRegion((mapPlaces.find(p=>p.id===child.placeId)||{}).region))return;
-      const cached=multipointCoordinateInfo(child);
-      if(cached){referenceRecords.push({...child,place_id:child.placeId,name:child.name,latitude:cached.lat,longitude:cached.lng,address:cached.matchedAddress,point_type:'CHILD_ADDRESS_MATCH',confidence:'주소 일치',source_title:cached.provider,source_url:child.sourceUrl,note:child.note||cached.note,exactAddress:true});}
-      else if(Number.isFinite(Number(child.latitude))&&Number.isFinite(Number(child.longitude)))referenceRecords.push({...child,place_id:child.placeId,name:child.name,latitude:Number(child.latitude),longitude:Number(child.longitude),address:child.address,point_type:child.pointType||'MULTIPOINT_REFERENCE',confidence:child.coordinateConfidence||'참고',source_title:child.coordinateSource||'기존 공개 참고 좌표',source_url:child.sourceUrl,note:child.note||'공공 접근 참고점이며 현장 실측은 아님.'});
-    });
-    // If two references share a point, prefer the exact-address evidence in the popup.
-    referenceRecords.sort((a,b)=>Number(!!b.exactAddress)-Number(!!a.exactAddress)).forEach(x=>{
-      const place=placeById(x.place_id);
-      if(!place||isSixPlaceMapReview(place.id))return;
-      const lat=Number(x.latitude),lon=Number(x.longitude);if(!isValidLeafletPoint([lat,lon]))return;
-      const pointKey=pinIdentity(place.id,lat,lon);
-      if(addressPointKeys.has(pointKey)||referencePointKeys.has(pointKey))return;
-      referencePointKeys.add(pointKey);
-      const isExact=!!x.exactAddress;
-      const isWaterbody=/WATERBODY_REFERENCE/i.test(String(x.point_type||''));
-      const isArea=/AREA|MULTI_POINT|권역|구역/i.test(String(x.point_type||''));
-      const placeNumber=mapPlaceNumberFor(place.id);
-      const icon=isExact?redPinIcon('','plain'):amberPinIcon();
-      if(!icon){skippedMarkerCount++;return;}
-      const marker=mapLibrary.marker([lat,lon],{icon,keyboard:true,title:`${x.name} · ${isExact?'주소 일치 핀':isWaterbody?'수면 위치 참고점':'공개 참고 위치'}`});
-      const sourceUrl=String(x.source_url||x.sourceUrl||'');const sourceLink=/^https:\/\//i.test(sourceUrl)?`<a href="${escapeHtml(sourceUrl)}" target="_blank" rel="noopener noreferrer">출처 확인 ↗</a>`:'';
-      const typeLabel=isExact?'주소 정확 일치':isWaterbody?'수면 위치 참고점':isArea?'구역 대표 참고점':'시설·공공 접근 참고점';
-      const row=place?`<button type="button" class="fa19-map-popup-place" data-fa19-open="${escapeHtml(place.id)}"><span>${escapeHtml(place.name)} 상세보기</span><b>보기 ↗</b></button>`:'';
-      marker.on('click',()=>{markSelectedPin(marker);if(typeof marker._openPopup==='function')marker._openPopup();});
-      marker.bindPopup(`<div class="fa19-map-popup"><div class="fa19-map-popup-kicker">#${placeNumber} · ${typeLabel}</div><h3>${escapeHtml(x.name||'장소 참고 위치')}</h3><p>${escapeHtml(x.address||x.matchedAddress||'주소 정보 없음')}</p><small>${escapeHtml(x.note||'공개 참고 좌표이며 실제 출입구·촬영 지점 실측은 아닙니다.')}</small><div class="fa19-map-popup-list">${row}</div><small>${escapeHtml(x.source_title||x.sourceTitle||'')} · ${escapeHtml(x.confidence||x.coordinateConfidence||'')}</small><div>${sourceLink}</div></div>`,{maxWidth:320,minWidth:235});
-      addressPinLayer.addLayer(marker);
-    });
-    // Favourite markers are a separate overlay. Exact address matches are preferred;
-    // otherwise only already-recorded public multipoint/reference coordinates are used.
-    if(savedPinLayer){
-      savedPinLayer.clearLayers();
-      if(savedPinsVisible){
-        const heartHtml=savedMapPinHtml();
-        const heartIcon=mapLibrary.divIcon({className:'fa19-map-marker fa19-unified-map-pin fa19-saved-pin-icon',html:heartHtml,iconSize:[25,31],iconAnchor:[12.5,30]});
-        mapSavedPlaces.forEach(place=>{
-          if(!sameRegion(place.region))return;
-          const exact=mapSavedCoordinate(place);
-          if(isSixPlaceMapReview(place.id)&&(!exact||mapLayerVisibility.address))return;
-          const targets=[];
-          if(exact&&isValidLeafletPoint([exact.lat,exact.lng]))targets.push({lat:exact.lat,lng:exact.lng,address:exact.matchedAddress||place.address,label:'주소 정확 일치',note:exact.note||'등록 주소와 지오코더 검색 결과가 일치한 위치입니다.',source:exact.source||''});
-          else if(mapSavedStaticExact(place.id)){const q=mapSavedStaticExact(place.id);targets.push({lat:Number(q.lat),lng:Number(q.lon),address:q.address||place.address,label:'기존 주소 고정 핀',note:q.coordinateNote||'카탈로그에 등록된 주소 좌표입니다. 실제 촬영 출입구와는 다를 수 있습니다.',source:q.source||'기존 분포 지도 주소 핀'});}
-          else{
-            mapResearchChildren.filter(x=>x&&x.placeId===place.id&&isValidLeafletPoint([Number(x.latitude),Number(x.longitude)])).forEach(x=>targets.push({lat:Number(x.latitude),lng:Number(x.longitude),address:x.address,label:'공개 하위 참고점',note:x.note||'공개된 하위 접근 참고점이며 촬영 지점 실측은 아닙니다.',source:x.sourceTitle||x.coordinateSource||''}));
-            mapSavedReferencePoints.filter(x=>x&&x.place_id===place.id&&isValidLeafletPoint([Number(x.latitude),Number(x.longitude)])).forEach(x=>targets.push({lat:Number(x.latitude),lng:Number(x.longitude),address:x.address,label:/WATERBODY/i.test(String(x.point_type||''))?'수면 참고점':'공개 시설 참고점',note:x.note||'공개 참고 좌표이며 실제 촬영 지점 실측은 아닙니다.',source:x.source_title||x.source_title||''}));
-          }
-          const visitedSavedPoints=new Set();
-          targets.forEach((t,i)=>{
-            const key=pinIdentity(place.id,t.lat,t.lng);
-            if(visitedSavedPoints.has(key))return;
-            visitedSavedPoints.add(key);
-            const marker=mapLibrary.marker([t.lat,t.lng],{icon:heartIcon,keyboard:true,zIndexOffset:1200,title:`저장 핀 · ${place.name}${targets.length>1?' '+(i+1):''}`});
-            marker.on('click',()=>{markSelectedPin(marker);if(typeof marker._openPopup==='function')marker._openPopup();});
-            marker.bindPopup(`<div class="fa19-map-popup fa19-saved-pin-popup"><div class="fa19-map-popup-kicker">SAVED PLACE PIN · ${escapeHtml(t.label)}</div><h3>${escapeHtml(place.name)}</h3><p>${escapeHtml(t.address||place.address||'주소 정보 없음')}</p><small>${escapeHtml(t.note)}</small><div class="fa19-map-popup-list"><button type="button" class="fa19-map-popup-place" data-fa19-open="${escapeHtml(place.id)}"><span>장소 상세보기</span><b>보기 ↗</b></button></div><small>${escapeHtml(t.source)}</small></div>`,{maxWidth:310,minWidth:230});
-            savedPinLayer.addLayer(marker);
-          });
-        });
-      }
-    }
-    const coords=[];
-    // Bounds use the one visible ordinary-number layer plus the optional saved-heart overlay.
-    [mapLayerVisibility.address?addressPinLayer:null,savedPinsVisible?savedPinLayer:null].filter(Boolean).forEach(layer=>{if(layer&&typeof layer.eachLayer==='function')layer.eachLayer(item=>{try{const ll=item.getLatLng&&item.getLatLng();if(ll&&isValidLeafletPoint([ll.lat,ll.lng]))coords.push([ll.lat,ll.lng]);}catch(_e){}});});
+    if(!mapInstance||!addressPinLayer)return;
+    drawFilteredPins();
+    if(opts.skipBounds)return;
     try{mapInstance.invalidateSize(true);}catch(_e){}
-    if(region){
+    const coords=activePinItems.map(it=>[it.lat,it.lng]);
+    if(mapUiState.region){
       if(coords.length>1){
         try{mapInstance.fitBounds(mapLibrary.latLngBounds(coords),{padding:[24,24],maxZoom:12});}
-        catch(boundsError){console.warn('[FRAME ATLAS] regional bounds fallback',region,boundsError);mapInstance.setView(coords[0]||[36.35,127.8],coords.length===1?11:9);}
-      }else if(coords.length===1)mapInstance.setView(coords[0],12);
-      else{
-        const regional=normalizedEntries.filter(e=>e.region===region&&isValidLeafletPoint([Number(e.lat),Number(e.lon)]));
-        if(regional.length){const center=regional.reduce((a,e)=>({lat:a.lat+Number(e.lat),lng:a.lng+Number(e.lon)}),{lat:0,lng:0});mapInstance.setView([center.lat/regional.length,center.lng/regional.length],7);}
-        else mapInstance.setView([36.1,127.8],6.4);
+        catch(_e){mapInstance.setView(coords[0]||[36.35,127.8],9);}
+      }else if(coords.length===1){
+        mapInstance.setView(coords[0],12);
+      }else{
+        mapInstance.setView([36.1,127.8],6.4);
       }
-    }else{
-      // Nationwide framing always includes every validated catalog center, not only
-      // the subset with exact-address pins. Jeju places use regional reference
-      // coordinates and must remain inside the initial viewport even when no
-      // exact-address pin is currently available on the island.
-      const catalogCoords=normalizedEntries.filter(e=>isValidLeafletPoint([Number(e.lat),Number(e.lon)])).map(e=>[Number(e.lat),Number(e.lon)]);
-      const jejuAnchorCoords=[[33.28,126.25],[38.20,129.35]];
-      const nationwideCoords=[...jejuAnchorCoords,...catalogCoords,...coords];
-      if(nationwideCoords.length>1){
-        try{
-          const hPx=(mapElement&&mapElement.clientHeight)||0;
-          if(hPx>=620){mapInstance.fitBounds([[33.08,126.05],[38.45,129.60]],{padding:[10,10],maxZoom:engine.provider==='kakao'?6:6.4});}
-          else{mapInstance.fitBounds([[33.08,126.05],[38.45,129.60]],{padding:[6,6],maxZoom:6});}
-        }
-        catch(nationalBoundsError){console.warn('[FRAME ATLAS] national bounds fallback',nationalBoundsError);mapInstance.setView([35.85,127.75],6);}
-      }else if(nationwideCoords.length===1){mapInstance.setView(nationwideCoords[0],6.4);}
-      else{mapInstance.setView([36.1,127.8],6.4);}
+    }else if(!opts.keepView){
+      const hPx=(mapElement&&mapElement.clientHeight)||0;
+      try{
+        if(hPx>=620)mapInstance.fitBounds([[33.08,126.05],[38.45,129.60]],{padding:[10,10],maxZoom:6.4});
+        else mapInstance.fitBounds([[33.08,126.05],[38.45,129.60]],{padding:[6,6],maxZoom:6});
+      }catch(_e){mapInstance.setView([35.85,127.75],6);}
     }
-    if(skippedMarkerCount)console.warn(`[FRAME ATLAS] 지도에 넣지 못한 좌표 그룹 ${skippedMarkerCount}개`);
   };
-  if(!mapElement){return;}
+
+  // Trigger serial auto-geocoding for Glass House & unmapped FILMED_AT (e.g. fa3-new-311)
+  if(typeof enqueueMapAddressLookup==='function'){
+    const glassHouse=placeById('fa3-new-014');
+    if(glassHouse&&mapAddressState(glassHouse).eligible&&!mapCoordinateInfo(glassHouse)){
+      enqueueMapAddressLookup(glassHouse.id);
+    }
+    for(const [pid] of mapModel.filmedRelationsByPlace.entries()){
+      if(!mapModel.filmedPinGroupMap.has(pid)){
+        enqueueMapAddressLookup(pid);
+      }
+    }
+  }
+
+  // Unified Search Index & Korean IME handling
+  const buildSearchRecord=(p)=>{
+    const pid=String(p.id);
+    const rels=mapModel.filmedRelationsByPlace.get(pid)||[];
+    const shootIds=new Set([...rels.map(r=>r.subjectId),...(Array.isArray(p.shootCaseIds)?p.shootCaseIds:[])]);
+    const shootTitles=[];
+    shootIds.forEach(sid=>{
+      const sc=shootCaseById.get(sid);
+      if(sc){
+        if(sc.title)shootTitles.push(sc.title);
+        if(sc.workTitle)shootTitles.push(sc.workTitle);
+        if(sc.brand)shootTitles.push(sc.brand);
+      }
+    });
+    const edRefs=window.FRAME_ATLAS_EDITORIAL_REFERENCES||{};
+    const edTitles=[];
+    (Array.isArray(p.editorialReferenceIds)?p.editorialReferenceIds:[]).forEach(eid=>{
+      const ed=edRefs[String(eid)];
+      if(ed){
+        if(ed.title)edTitles.push(ed.title);
+        if(ed.magazine)edTitles.push(ed.magazine);
+      }
+    });
+    if(p.editorialTitle)edTitles.push(p.editorialTitle);
+    return {
+      place:p,
+      pid,
+      nameLower:String(p.name||'').toLocaleLowerCase('ko-KR'),
+      addrLower:[p.address,p.region,p.regionDetail,p.area].filter(Boolean).join(' ').toLocaleLowerCase('ko-KR'),
+      shootList:shootTitles,
+      shootLower:shootTitles.join(' ').toLocaleLowerCase('ko-KR'),
+      edList:edTitles,
+      edLower:edTitles.join(' ').toLocaleLowerCase('ko-KR'),
+      metaLower:[p.spaceCategory,p.summary,...(p.visualTags||[]),...(p.visualStrengths||[])].filter(Boolean).join(' ').toLocaleLowerCase('ko-KR')
+    };
+  };
+  let searchIndex=catalogPlaces.map(buildSearchRecord);
+  window.__fa19RefreshSearchIndex=()=>{
+    searchIndex=catalogPlaces.map(buildSearchRecord);
+    if((mapUiState.searchQuery||'').trim().length>=2)renderMapSearchResults();
+  };
+  if(typeof window.__faEnsureEditorialReferenceLibrary==='function'){
+    window.__faEnsureEditorialReferenceLibrary().then(ok=>{
+      if(ok&&view==='map'&&typeof window.__fa19RefreshSearchIndex==='function')window.__fa19RefreshSearchIndex();
+    }).catch(()=>{});
+  }
+
+  const matchSearchRecord=(rec,q)=>{
+    if(rec.nameLower.includes(q))return {matched:true,reason:'장소명 일치'};
+    if(rec.shootLower.includes(q)){
+      const hit=rec.shootList.find(t=>t.toLocaleLowerCase('ko-KR').includes(q))||'촬영 작품';
+      return {matched:true,reason:'촬영 작품 일치: '+hit};
+    }
+    if(rec.edLower.includes(q)){
+      const hit=rec.edList.find(t=>t.toLocaleLowerCase('ko-KR').includes(q))||'에디토리얼';
+      return {matched:true,reason:'에디토리얼 일치: '+hit};
+    }
+    if(rec.addrLower.includes(q))return {matched:true,reason:'주소·지역 일치'};
+    if(rec.metaLower.includes(q))return {matched:true,reason:'키워드 일치'};
+    return {matched:false,reason:''};
+  };
+
+  const mapSearch=document.getElementById('fa19-map-search-input');
+  const mapSearchResults=document.getElementById('fa19-map-search-results');
+
+  const focusPlaceOnMap=(pid)=>{
+    const pin=mapModel.pinByPlaceId.get(pid);
+    if(!pin||!mapInstance){openDetail(pid);return;}
+    if(!sameRegion(pin.place.region,mapUiState.region)){
+      showRegion('',{skipBounds:true});
+    }
+    const targetZoom=Math.max(Number(mapInstance.getZoom?.()||7),15);
+    mapInstance.setView([pin.lat,pin.lng],targetZoom);
+    setTimeout(()=>{
+      drawFilteredPins();
+      const marker=markerByPlaceId.get(pid);
+      if(marker){
+        if(typeof marker._openPopup==='function')marker._openPopup();
+        else if(typeof marker.openPopup==='function')marker.openPopup();
+      }
+    },80);
+  };
+
+  const renderMapSearchResults=()=>{
+    if(!mapSearch||!mapSearchResults)return;
+    const rawVal=String(mapSearch.value||'');
+    mapUiState.searchQuery=rawVal;
+    const q=rawVal.trim().toLocaleLowerCase('ko-KR');
+    if(q.length<2){mapSearchResults.hidden=true;mapSearchResults.innerHTML='';return;}
+
+    const allMatches=[];
+    const catMatches=[];
+    for(const rec of searchIndex){
+      const m=matchSearchRecord(rec,q);
+      if(!m.matched)continue;
+      const isMapped=mapModel.pinByPlaceId.has(rec.pid);
+      const entry={...rec,reason:m.reason,isMapped,pin:mapModel.pinByPlaceId.get(rec.pid)||null};
+      allMatches.push(entry);
+      if(mapModel.matchesCategory(rec.pid,mapUiState.category))catMatches.push(entry);
+    }
+
+    const mappedInCat=catMatches.filter(x=>x.isMapped).length;
+    const unmappedInCat=catMatches.length-mappedInCat;
+    const showAllBtn=mapUiState.category!=='all'
+      ? `<button type="button" class="fa19-map-search-show-all" id="fa19-map-search-show-all">전체에서 보기 (${allMatches.length}건)</button>`
+      : '';
+
+    const rowsHtml=catMatches.slice(0,15).map(item=>{
+      const p=item.place;
+      const tier=item.pin?item.pin.tier:'unmapped';
+      const actionText=item.isMapped?'지도에서 보기 ↗':'좌표 미확정 · 상세 보기';
+      const attr=item.isMapped?`data-fa19-search-focus="${escapeHtml(p.id)}"`:`data-fa19-search-open="${escapeHtml(p.id)}"`;
+      return `<button type="button" class="fa19-map-search-item is-${escapeHtml(tier)}" ${attr}>
+        <span>
+          <b><i class="fa19-search-tier-dot is-${escapeHtml(tier)}"></i>${escapeHtml(p.name)}</b>
+          <small>${escapeHtml([p.region,p.address||'주소 미등록'].filter(Boolean).join(' · '))}</small>
+          <em class="fa19-search-reason">${escapeHtml(item.reason)}</em>
+        </span>
+        <i class="fa19-search-action-label ${item.isMapped?'is-mapped':'is-unmapped'}">${escapeHtml(actionText)}</i>
+      </button>`;
+    }).join('');
+
+    mapSearchResults.hidden=false;
+    mapSearchResults.innerHTML=`
+      <div class="fa19-map-search-count">
+        <span>${escapeHtml(catLabels[mapUiState.category])} 검색 결과 <b>${catMatches.length}건</b> · 지도 표시 <b>${mappedInCat}건</b>${unmappedInCat?` · 좌표 미확정 ${unmappedInCat}건`:''}</span>
+        ${showAllBtn}
+      </div>
+      ${catMatches.length?rowsHtml:'<div class="fa19-map-search-empty">현재 분류에서 일치하는 장소가 없습니다.</div>'}
+    `;
+
+    document.getElementById('fa19-map-search-show-all')?.addEventListener('click',()=>{
+      mapUiState.category='all';
+      showRegion(mapUiState.region);
+      renderMapSearchResults();
+    });
+
+    const collapseMobileControls=()=>{
+      if(window.innerWidth<=768){
+        mapUiState.mobileControlsOpen=false;
+        const bar=document.getElementById('fa19-map-controls-bar');
+        const toggle=document.getElementById('fa19-map-mobile-toggle');
+        if(bar)bar.dataset.mobileOpen='false';
+        if(toggle)toggle.setAttribute('aria-expanded','false');
+      }
+    };
+
+    mapSearchResults.querySelectorAll('[data-fa19-search-focus]').forEach(btn=>btn.addEventListener('click',()=>{
+      const pid=btn.dataset.fa19SearchFocus;
+      collapseMobileControls();
+      focusPlaceOnMap(pid);
+    }));
+    mapSearchResults.querySelectorAll('[data-fa19-search-open]').forEach(btn=>btn.addEventListener('click',()=>{
+      const pid=btn.dataset.fa19SearchOpen;
+      collapseMobileControls();
+      if(placeById(pid))openDetail(pid,btn);
+    }));
+  };
+
+  if(mapSearch){
+    mapSearch.addEventListener('compositionstart',()=>{window.__fa19MapComposing=true;});
+    mapSearch.addEventListener('compositionend',()=>{window.__fa19MapComposing=false;renderMapSearchResults();});
+    mapSearch.addEventListener('input',()=>{if(!window.__fa19MapComposing)renderMapSearchResults();});
+    mapSearch.addEventListener('keydown',e=>{
+      if(e.key==='Enter'&&!window.__fa19MapComposing){
+        const first=mapSearchResults?.querySelector('[data-fa19-search-focus],[data-fa19-search-open]');
+        if(first)first.click();
+      }
+    });
+    if((mapUiState.searchQuery||'').trim().length>=2)renderMapSearchResults();
+  }
+  document.getElementById('fa19-map-search-clear')?.addEventListener('click',()=>{
+    mapUiState.searchQuery='';
+    if(mapSearch)mapSearch.value='';
+    if(mapSearchResults){mapSearchResults.hidden=true;mapSearchResults.innerHTML='';}
+    mapSearch?.focus();
+  });
+
+  // 4-category filter buttons (preserve search query)
+  document.querySelectorAll('[data-fa19-cat]').forEach(btn=>btn.addEventListener('click',()=>{
+    const cat=btn.dataset.fa19Cat;
+    if(!cat||cat===mapUiState.category)return;
+    mapUiState.category=cat;
+    showRegion(mapUiState.region);
+    if((mapUiState.searchQuery||'').trim().length>=2)renderMapSearchResults();
+  }));
+
+  // Mobile collapsible controls & legend toggles
+  document.getElementById('fa19-map-mobile-toggle')?.addEventListener('click',()=>{
+    mapUiState.mobileControlsOpen=!mapUiState.mobileControlsOpen;
+    const bar=document.getElementById('fa19-map-controls-bar');
+    const btn=document.getElementById('fa19-map-mobile-toggle');
+    if(bar)bar.dataset.mobileOpen=mapUiState.mobileControlsOpen?'true':'false';
+    if(btn)btn.setAttribute('aria-expanded',mapUiState.mobileControlsOpen?'true':'false');
+  });
+  document.getElementById('fa19-map-legend-toggle')?.addEventListener('click',()=>{
+    mapUiState.mobileLegendOpen=!mapUiState.mobileLegendOpen;
+    const legend=document.getElementById('fa19-map-legend');
+    const btn=document.getElementById('fa19-map-legend-toggle');
+    if(legend)legend.dataset.mobileOpen=mapUiState.mobileLegendOpen?'true':'false';
+    if(btn)btn.setAttribute('aria-expanded',mapUiState.mobileLegendOpen?'true':'false');
+  });
+  document.getElementById('fa19-map-mobile-region-select')?.addEventListener('change',e=>{
+    showRegion(e.target.value||'');
+  });
+
+  window.__fa19RefreshMapMarkers=()=>{
+    mapModel=computeMapModel();
+    updateSavedSummaryCard();
+    showRegion(mapUiState.region,{skipBounds:true});
+    if((mapUiState.searchQuery||'').trim().length>=2)renderMapSearchResults();
+  };
+
+  const mapElement=document.getElementById('fa19-national-map');
+  if(!mapElement)return;
+
   document.getElementById('faR08AddressGeocodeStart')?.addEventListener('click',runR08AddressQueueGeocode);
-  document.getElementById('faNationwideGeocodeStartMap')?.addEventListener('click',async()=>{if(await ensureKakaoJsServices()){runNationwideAddressGeocode();return;}updateNationwideAddressGeocodeStatus('카카오 지도 주소검색 서비스를 불러오지 못했습니다. JavaScript 키·허용 도메인·카카오맵 사용 설정을 확인하세요.');});
+  document.getElementById('faNationwideGeocodeStartMap')?.addEventListener('click',async()=>{if(await ensureKakaoJsServices()){runNationwideAddressGeocode();return;}updateNationwideAddressGeocodeStatus('카카오 지도 주소검색 서비스를 불러오지 못했습니다.');});
   document.getElementById('faNationwideGeocodeStopMap')?.addEventListener('click',stopNationwideAddressGeocode);
   document.getElementById('faR08AddressGeocodeStop')?.addEventListener('click',stopR08AddressQueueGeocode);
   const providerStatusEl=document.getElementById('fa19-map-provider-status-r098');
@@ -3344,43 +3685,50 @@ function renderMap(){
   if(mapKeySave)mapKeySave.addEventListener('click',()=>{
     const api=window.FRAME_ATLAS_MAP_ENGINE_R098;
     const result=api&&api.saveKakaoKey?api.saveKakaoKey(mapKeyInput?.value||''):{ok:false,reason:'지도 설정 모듈을 불러오지 못했습니다.'};
-    if(providerStatusEl)providerStatusEl.textContent=result.ok?'새 JavaScript 키를 이 브라우저에 저장했습니다. 카카오 지도를 다시 불러옵니다.':(result.reason||'키를 저장하지 못했습니다.');
+    if(providerStatusEl)providerStatusEl.textContent=result.ok?'새 JavaScript 키를 저장했습니다.':'키를 저장하지 못했습니다.';
     if(result.ok){if(mapKeyInput)mapKeyInput.value='';setTimeout(()=>{if(typeof renderMap==='function')renderMap();},120);}
   });
   if(mapKeyClear)mapKeyClear.addEventListener('click',()=>{
     const api=window.FRAME_ATLAS_MAP_ENGINE_R098;
     const result=api&&api.clearKakaoKey?api.clearKakaoKey():{ok:false,reason:'지도 설정 모듈을 불러오지 못했습니다.'};
-    if(providerStatusEl)providerStatusEl.textContent=result.ok?'패키지에 기본 연결된 JavaScript 키로 복원했습니다. 카카오 지도를 다시 불러옵니다.':(result.reason||'키를 삭제하지 못했습니다.');
+    if(providerStatusEl)providerStatusEl.textContent=result.ok?'기본 키로 복원했습니다.':'키를 삭제하지 못했습니다.';
     if(result.ok)setTimeout(()=>{if(typeof renderMap==='function')renderMap();},120);
   });
+
   const savedToggle=document.getElementById('fa19-map-saved-toggle');
-  if(savedToggle){savedToggle.setAttribute('aria-pressed','true');savedToggle.addEventListener('click',()=>{savedPinsVisible=!savedPinsVisible;savedToggle.setAttribute('aria-pressed',savedPinsVisible?'true':'false');savedToggle.classList.toggle('is-off',!savedPinsVisible);savedToggle.textContent=savedPinsVisible?'♥ 저장 핀 ON':'♡ 저장 핀 OFF';if(mapInstance&&savedPinLayer){if(savedPinsVisible)mapInstance.addLayer(savedPinLayer);else mapInstance.removeLayer(savedPinLayer);}if(savedPinsVisible)showRegion(document.getElementById('fa19-map-current')?.textContent==='전국 보기'?'':document.getElementById('fa19-map-current')?.textContent||'');});}
-  if(savedSummary){savedSummary.querySelectorAll('[data-fa19-open]').forEach(btn=>btn.addEventListener('click',()=>{const id=btn.dataset.fa19Open;if(placeById(id))openDetail(id,btn);}));}
-  const mapSearch=document.getElementById('fa19-map-search-input'),mapSearchResults=document.getElementById('fa19-map-search-results');
-  const renderMapSearchResults=()=>{if(!mapSearch||!mapSearchResults)return;delete mapSearchResults.dataset.addressCluster;delete mapSearchResults.dataset.addressClusterCount;const q=String(mapSearch.value||'').trim().toLocaleLowerCase('ko-KR');if(q.length<2){mapSearchResults.hidden=true;mapSearchResults.innerHTML='';return;}const matches=catalogPlaces.filter(p=>[p.name,p.address,p.region,p.regionDetail,p.spaceCategory,p.summary,...(p.visualTags||[]),...(p.visualStrengths||[])].filter(Boolean).join(' ').toLocaleLowerCase('ko-KR').includes(q)).slice(0,10);mapSearchResults.hidden=false;mapSearchResults.innerHTML=matches.length?`<div class=\"fa19-map-search-count\">검색 결과 ${matches.length}${matches.length===10?'개 이상':''}</div>${matches.map(p=>`<button type=\"button\" data-fa19-search-open=\"${escapeHtml(p.id)}\"><span><b>${escapeHtml(p.name)}</b><small>${escapeHtml([p.region,p.address].filter(Boolean).join(' · '))}</small></span><i>상세보기 ↗</i></button>`).join('')}`:'<div class=\"fa19-map-search-empty\">일치하는 장소가 없습니다. 장소명이나 주소를 다시 확인하세요.</div>';mapSearchResults.querySelectorAll('[data-fa19-search-open]').forEach(btn=>btn.addEventListener('click',()=>{const p=placeById(btn.dataset.fa19SearchOpen);if(p)openDetail(p.id,btn);}));};
-  if(mapSearch){mapSearch.addEventListener('input',renderMapSearchResults);mapSearch.addEventListener('keydown',e=>{if(e.key==='Enter'){const first=mapSearchResults?.querySelector('[data-fa19-search-open]');if(first)first.click();}});}
-  document.getElementById('fa19-map-search-clear')?.addEventListener('click',()=>{if(mapSearch)mapSearch.value='';if(mapSearchResults){mapSearchResults.hidden=true;mapSearchResults.innerHTML='';}mapSearch?.focus();});
-  document.querySelectorAll('[data-fa19-layer]').forEach(button=>button.addEventListener('click',()=>{const key=button.dataset.fa19Layer;if(key!=='address')return;mapLayerVisibility.address=!mapLayerVisibility.address;button.setAttribute('aria-pressed',mapLayerVisibility.address?'true':'false');button.classList.toggle('is-off',!mapLayerVisibility.address);if(mapInstance&&addressPinLayer){if(mapLayerVisibility.address)mapInstance.addLayer(addressPinLayer);else mapInstance.removeLayer(addressPinLayer);}}));
-  const coordinateStatus=document.getElementById('fa19-map-coordinate-status');
-  const regionalFallbackCount=normalizedEntries.filter(e=>e.coordinateFallbackScope==='region').length;
-  const nationalFallbackCount=normalizedEntries.filter(e=>e.coordinateFallbackScope==='national').length;
-  if(coordinateStatus){
-    const fallbackText=(regionalFallbackCount||nationalFallbackCount)?` · 권역 평균 대체점 ${regionalFallbackCount+nationalFallbackCount}곳(주소 고정 핀 아님)`:'';
-    coordinateStatus.textContent=`지도 표시 ${mapVisiblePlaceCount}/${catalogPlaces.length}곳 · 주소·QA 좌표 ${exactAddressCount}곳 · 공개 참고 전용 ${referenceOnlyPlaceCount}곳 · 주소 확인 대기 ${addressPendingCount}곳 · 공개 참고 좌표 ${referencePointCount}건 · 미연결 ${unmappedCatalogPlaceCount}곳`;
+  if(savedToggle){
+    savedToggle.setAttribute('aria-pressed','true');
+    savedToggle.addEventListener('click',()=>{
+      savedPinsVisible=!savedPinsVisible;
+      savedToggle.setAttribute('aria-pressed',savedPinsVisible?'true':'false');
+      savedToggle.classList.toggle('is-off',!savedPinsVisible);
+      savedToggle.textContent=savedPinsVisible?'♡ 저장 배지 표시':'♡ 저장 배지 숨김';
+      showRegion(mapUiState.region,{skipBounds:true});
+    });
   }
+
+  document.querySelectorAll('[data-fa19-layer]').forEach(button=>button.addEventListener('click',()=>{
+    const key=button.dataset.fa19Layer;
+    if(key!=='address')return;
+    mapLayerVisibility.address=!mapLayerVisibility.address;
+    button.setAttribute('aria-pressed',mapLayerVisibility.address?'true':'false');
+    button.classList.toggle('is-off',!mapLayerVisibility.address);
+    drawFilteredPins();
+  }));
+
+  const coordinateStatus=document.getElementById('fa19-map-coordinate-status');
+  if(coordinateStatus){
+    coordinateStatus.textContent=`지도 표시 ${mapVisiblePlaceCount}/${catalogPlaces.length}곳 · 주소·QA 좌표 ${exactAddressCount}곳 · 공개 참고 전용 ${referenceOnlyPlaceCount}곳 · 미확정 ${unmappedCatalogPlaceCount}곳`;
+  }
+
   mapElement.innerHTML='<div class="fa19-map-loading">전국 장소 분포 지도를 불러오는 중…</div>';
   loadPreferredMapEngine().then(engine=>{
     if(renderToken!==window.__fa19MapRenderToken||view!=='map'||!document.getElementById('fa19-national-map'))return;
     const ok=!!(engine&&engine.loaded);
-    if(!ok){mapElement.innerHTML='<div class="fa19-map-error"><b>지도를 불러오지 못했습니다.</b><span>카카오 지도 키·도메인 또는 지도 라이브러리 네트워크 연결을 확인해 주세요.</span></div>';return;}
-    // Keep the original global Leaflet API intact for the separate address-picker map.
-    // The Kakao facade is scoped to this nationwide map only.
-    // One map library instance must own the map, its layer groups, and every marker.
-    // showRegion() is declared outside this async callback, so keep the provider
-    // adapter in the renderMap closure instead of a callback-local const.
+    if(!ok){mapElement.innerHTML='<div class="fa19-map-error"><b>지도를 불러오지 못했습니다.</b><span>카카오 지도 키·도메인 또는 네트워크 연결을 확인해 주세요.</span></div>';return;}
     mapLibrary=engine.provider==='kakao'&&engine.L?engine.L:window.L;
     if(!mapLibrary||typeof mapLibrary.map!=='function'||typeof mapLibrary.marker!=='function'){
-      mapElement.innerHTML='<div class="fa19-map-error"><b>지도 라이브러리 연결 오류</b><span>지도 엔진과 마커 모듈이 서로 다른 공급자를 사용하고 있습니다.</span></div>';
+      mapElement.innerHTML='<div class="fa19-map-error"><b>지도 라이브러리 연결 오류</b><span>지도 엔진과 마커 모듈이 일치하지 않습니다.</span></div>';
       return;
     }
     const L=mapLibrary;
@@ -3389,41 +3737,37 @@ function renderMap(){
     mapInstance=L.map('fa19-national-map',{zoomControl:false,scrollWheelZoom:true,wheelPxPerZoomLevel:64,wheelDebounceTime:90,zoomSnap:engine.provider==='kakao'?1:0.25,zoomDelta:engine.provider==='kakao'?1:0.25,minZoom:5,maxZoom:17,maxBoundsViscosity:0.96,touchZoom:true,doubleClickZoom:true,dragging:true,boxZoom:false,keyboard:true,preferCanvas:true,worldCopyJump:false});
     const southKoreaBounds=L.latLngBounds?L.latLngBounds([[32.7,124.2],[38.85,132.0]]):null;
     if(southKoreaBounds){try{if(typeof mapInstance.setMaxBounds==='function')mapInstance.setMaxBounds(southKoreaBounds);if(typeof mapInstance.setMinZoom==='function')mapInstance.setMinZoom(5);if(typeof mapInstance.setMaxZoom==='function')mapInstance.setMaxZoom(17);}catch(_e){}}
-    // A nationwide fitBounds below replaces this finite bootstrap center.
     mapInstance.setView([36.35,127.8],7);
     window.__fa19NationalMap=mapInstance;
     if(engine.provider!=='kakao')L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(mapInstance);
-    L.control.zoom({position:'topright'}).addTo(mapInstance);
+    L.control.zoom({position:'bottomright'}).addTo(mapInstance);
     const providerStatus=document.getElementById('fa19-map-provider-status-r098');
-    if(providerStatus)providerStatus.textContent=engine.provider==='kakao'?'카카오맵 SDK 로드됨 · 실제 지도 타일 표시 확인 필요':(engine.reason==='kakao_sdk_failed'?'카카오 지도 인증 실패 · JavaScript 키와 허용 도메인을 확인하세요 · 임시 지도 표시 중':'카카오 지도 키 미등록 · 임시 지도(OpenStreetMap) 표시 중');
+    if(providerStatus)providerStatus.textContent=engine.provider==='kakao'?'카카오맵 SDK 로드됨 · 실제 지도 타일 표시 확인 필요':(engine.reason==='kakao_sdk_failed'?'카카오 지도 인증 실패 · 임시 지도 표시 중':'카카오 지도 키 미등록 · 임시 지도 표시 중');
     if(engine.provider==='kakao'&&mapInstance.on){mapInstance.on('tilesloaded',()=>{if(providerStatus)providerStatus.textContent='카카오맵 타일 표시 확인됨';});if(mapInstance._tilesLoaded&&providerStatus)providerStatus.textContent='카카오맵 타일 표시 확인됨';}
-    
     addressPinLayer=L.layerGroup().addTo(mapInstance);
-    savedPinLayer=L.layerGroup().addTo(mapInstance);
-    // One layer owns ordinary red pins: confirmed addresses and public references. Filming markers remain visually distinct within that same layer.
-    // Keep compatibility globals as aliases to the same primary layer; no independent legacy reference layer remains.
-    if(!mapLayerVisibility.address)mapInstance.removeLayer(addressPinLayer);
     window.__fa19NationalLayer=addressPinLayer;
     window.__fa19AddressPinLayer=addressPinLayer;
-    window.__fa19ReferencePinLayer=addressPinLayer;
-    window.__fa19SavedPinLayer=savedPinLayer;
     document.querySelectorAll('[data-fa19-region]').forEach(b=>b.addEventListener('click',()=>showRegion(b.dataset.fa19Region)));
     document.getElementById('fa19-map-reset')?.addEventListener('click',()=>showRegion(''));
     mapInstance.on('zoomend',()=>{
-      if(renderToken===window.__fa19MapRenderToken&&view==='map')redrawAddressClusters?.();
+      if(renderToken===window.__fa19MapRenderToken&&view==='map')drawFilteredPins();
     });
     mapInstance.on('popupopen',e=>{
-      e.popup.getElement()?.querySelectorAll('[data-fa19-open]').forEach(b=>b.addEventListener('click',()=>{const id=b.dataset.fa19Open;if(placeById(id))openDetail(id,b); }));
+      const popupEl=e.popup.getElement?.();
+      if(!popupEl)return;
+      popupEl.querySelectorAll('[data-fa19-open]').forEach(b=>b.addEventListener('click',()=>{const id=b.dataset.fa19Open;if(placeById(id))openDetail(id,b);}));
+      popupEl.querySelectorAll('[data-fa19-toggle-save]').forEach(b=>b.addEventListener('click',()=>{
+        const id=b.dataset.fa19ToggleSave;
+        if(!id||typeof toggleFavorite!=='function')return;
+        toggleFavorite(id);
+      }));
     });
-    // The map route can be opened from a background tab or during a layout
-    // transition. Wait until its container has a real size before fitBounds;
-    // this prevents Leaflet's pixel-to-LatLng conversion from producing NaN.
     let mapLayoutAttempts=0;
     const finalizeMapLayout=()=>{
       if(renderToken!==window.__fa19MapRenderToken||view!=='map'||!mapInstance||!document.getElementById('fa19-national-map'))return;
       let rect=null;try{rect=mapElement.getBoundingClientRect?mapElement.getBoundingClientRect():null;}catch(_e){}
       if(rect&&(!(rect.width>80)||!(rect.height>120))&&mapLayoutAttempts<10){mapLayoutAttempts++;setTimeout(finalizeMapLayout,80);return;}
-      try{mapInstance.invalidateSize(true);showRegion('');}
+      try{mapInstance.invalidateSize(true);showRegion(mapUiState.region);}
       catch(layoutError){
         console.warn('[FRAME ATLAS] map layout initialization fallback',layoutError);
         try{mapInstance.setView([36.1,127.8],6.4);addressPinLayer&&addressPinLayer.clearLayers();}catch(_e){}
@@ -3434,10 +3778,9 @@ function renderMap(){
   }).catch(err=>{
     if(renderToken!==window.__fa19MapRenderToken)return;
     const el=document.getElementById('fa19-national-map');
-    if(el)el.innerHTML='<div class="fa19-map-error"><b>지도 초기화에 실패했습니다.</b><span>좌표 형식과 지도 라이브러리 연결을 다시 확인해야 합니다.</span><small>'+escapeHtml(String(err&&err.message||err))+'</small><button type="button" onclick="renderMap()">지도 다시 불러오기</button></div>';
+    if(el)el.innerHTML='<div class="fa19-map-error"><b>지도 초기화에 실패했습니다.</b><span>'+escapeHtml(String(err&&err.message||err))+'</span><button type="button" onclick="renderMap()">지도 다시 불러오기</button></div>';
   });
 }
-
 
 function photoSaveFailureText(){if(window.__FRAME_ATLAS_STORAGE_FALLBACK__)return '저장하지 못했습니다. 현재 창은 임시 메모리 모드라 변경 내용이 영구 저장되지 않습니다. 이 창에서 새로 입력한 기록이 있다면 먼저 개인 기록 JSON을 내려받으세요. 기존 기록이 보이는 Edge/Chrome 창에서 start_windows.bat을 실행해 실행 창에 표시된 현재 localhost 주소로 다시 연 뒤 수정하세요. index.html 직접 실행은 조회용으로 사용하세요.';if(window.frameAtlasAutoSnapshotStatus?.status==='failed'&&!window.frameAtlasUserConfirmedBackup)return '브라우저 저장에 실패했습니다. 업데이트 전 자동 보호본 생성에도 실패한 상태이므로 「개인 기록 JSON 백업」으로 먼저 보관한 뒤 저장 공간을 확인하세요.';return '브라우저 저장에 실패했습니다. 저장 공간을 확인하고 개인 기록 JSON을 백업한 뒤 다시 시도하세요.';}function setPhotoActionStatus(message,kind){const el=document.getElementById('faPhotoActionStatus');const inline=document.getElementById('pbMsg');if(el){el.textContent=message;el.dataset.kind=kind||'info';el.hidden=false;}if(inline)inline.textContent=message;const backup=document.getElementById('faPhotoBackupButton');if(backup){const need=!!(kind==='error'&&window.frameAtlasAutoSnapshotStatus?.status==='failed'&&!window.frameAtlasUserConfirmedBackup&&!window.__FRAME_ATLAS_STORAGE_FALLBACK__);backup.hidden=!need;backup.onclick=function(){if(typeof window.exportBackup!=='function'){setPhotoActionStatus('백업 안전 모듈을 사용할 수 없어 백업을 중단했습니다. 페이지를 새로고침한 뒤에도 같으면 지원을 요청하세요.','error');return;}window.exportBackup();setTimeout(function(){setPhotoActionStatus('개인 기록 JSON 백업 다운로드를 요청했습니다. 브라우저 다운로드 목록에서 파일 저장을 확인한 뒤 원래 작업을 다시 눌러 저장하세요.','info');},250);};}return !!(el||inline);}window.faPhotoActionStatus=setPhotoActionStatus;window.faPhotoSaveFailureText=photoSaveFailureText;
 function photoCandidateBrief(im,p,flags){const v=[im.visualDescription,im.visual_description,im.description,im.photoDescription,im.caption,im.alt,im.compositionStudy,im.visualSummary].map(x=>String(x||'').trim()).find(Boolean);if(v)return v.length>118?v.slice(0,115)+'…':v;const title=String(im.title||'').replace(/\s*\([^)]*\)\s*$/,'').trim(),parts=title.split(/[·|｜—–]/).map(x=>x.trim()).filter(Boolean),hint=parts.length>1?parts.slice(1).join(' · '):'';if(hint&&hint.length>3&&hint!==p.name)return `사진 제목에서 확인되는 장면: ${hint.slice(0,88)}`;const traits=(Array.isArray(p.visualStrengths)?p.visualStrengths:[]).map(x=>String(x||'').trim()).filter(Boolean).slice(0,2);if(traits.length)return `장소 촬영 포인트: ${traits.join(' · ')}`;if(p.summary)return String(p.summary).slice(0,110);if(flags.isPrevious)return '이전 대표사진으로 자동 보관된 이미지입니다. 필요하면 다시 복원할 수 있습니다.';if(flags.isUploaded)return '직접 업로드한 사진입니다. 장소와 촬영 적합성은 직접 확인해 주세요.';return '사진 설명 미등록 · 원문에서 장면과 실제 장소를 확인해 주세요.';}
@@ -4025,7 +4368,7 @@ window.__faAppBridge={
 };
 
 </script>
-<button type="button" class="floating-top-button" id="floatingTop" aria-label="맨 위로 이동" hidden>↑</button>
+<button type="button" class="floating-top-button" id="floatingTop" aria-label="맨 위로 이동" hidden>↑ 맨 위로</button>
 <script data-fa-inline-source="projects.js">/* FRAME ATLAS 3.0 v14.00 · project-purpose matching & production fit */
 (function(){
 'use strict';
@@ -5085,7 +5428,7 @@ var css=document.createElement('style');css.textContent='@media(min-width:1081px
 +'.in-cap{position:absolute;right:20px;bottom:56px;background:#0f1a33cc;border:1px solid #ffffff30;border-radius:12px;padding:10px 14px;font-size:13px}.in-cap small{display:block;opacity:.7;margin-top:3px}#introScreen footer{position:absolute;bottom:0;left:0;right:0;text-align:center;font-size:10px;padding:10px;background:#0f1a33f2;opacity:.9}';
 css.textContent+='@media(pointer:coarse){.favorite-btn{width:44px!important;height:44px!important}.card-actions button{min-height:42px;padding:8px 14px}.card-image-search a{display:inline-block;padding:11px 10px}.chip{min-height:40px}.bottom-nav button{min-height:48px}}';document.head.appendChild(css);document.addEventListener('click',function(e){var m=e.target.closest&&e.target.closest('#listMore');if(!m)return;e.preventDefault();var grid=document.querySelector('#archiveSection .location-grid');if(!grid)return;var bridge=window.__faAppBridge||{};if(typeof bridge.appendNextPage!=='function'){console.warn('[FRAME ATLAS] 페이지 추가 API가 준비되지 않았습니다.');return;}bridge.appendNextPage(grid,window.scrollX,window.scrollY);});
 document.addEventListener('click',function(e){var r=e.target.closest&&e.target.closest('.recent-item');if(r&&r.dataset.place&&!e.target.closest('[data-fav]')){e.preventDefault();e.stopPropagation();openDetail(r.dataset.place,r);}},true);
-var stack=[],restoringSnap=false,backActionBusy=false,cur={v:'home',id:null,scrollY:0,query:'',regionFilter:'전체',spaceFilter:'전체',moodFilter:'전체 분위기',imageFilter:'전체',listLimit:60},fl=document.createElement('div');fl.id='faFloat';fl.innerHTML='<button id="faBack" type="button" hidden aria-label="이전 화면으로 돌아가기">←</button>';document.body.appendChild(fl);
+var stack=[],restoringSnap=false,backActionBusy=false,cur={v:'home',id:null,scrollY:0,query:'',regionFilter:'전체',spaceFilter:'전체',moodFilter:'전체 분위기',imageFilter:'전체',listLimit:60},fl=document.createElement('div');fl.id='faFloat';fl.innerHTML='<button id="faBack" type="button" hidden aria-label="이전 화면으로 돌아가기">← 이전</button>';document.body.appendChild(fl);
 function screenSnap(){var bridge=window.__faAppBridge||{},safeView='home',safeId=null,navState={};try{safeView=typeof bridge.getView==='function'?bridge.getView():'home';safeId=typeof bridge.getCurrentPlaceId==='function'?bridge.getCurrentPlaceId():null;navState=typeof bridge.getNavigationState==='function'?bridge.getNavigationState()||{}:{};}catch(_e){}return{v:safeView,id:safeView==='detail'?safeId:null,scrollY:window.scrollY,query:typeof navState.query==='string'?navState.query:'',regionFilter:typeof navState.regionFilter==='string'?navState.regionFilter:'전체',spaceFilter:typeof navState.spaceFilter==='string'?navState.spaceFilter:'전체',moodFilter:typeof navState.moodFilter==='string'?navState.moodFilter:'전체 분위기',imageFilter:typeof navState.imageFilter==='string'?navState.imageFilter:'전체',rentalStatusFilter:navState.rentalStatusFilter||'all',rentalUnitFilter:navState.rentalUnitFilter||'all',rentalProductionFilters:Array.isArray(navState.rentalProductionFilters)?navState.rentalProductionFilters.slice():[],listLimit:typeof navState.listLimit==='number'?navState.listLimit:60,lastListState:navState.lastListState&&typeof navState.lastListState==='object'?Object.assign({},navState.lastListState):null};}
 cur=screenSnap();function track(){var snap=screenSnap();if(restoringSnap){cur=snap;return;}if(snap.v!==cur.v||snap.id!==cur.id){if(!stack.length||stack[stack.length-1].v!==cur.v||stack[stack.length-1].id!==cur.id){stack.push(cur);if(stack.length>30)stack.shift();}cur=snap;}else{cur.scrollY=snap.scrollY;cur.query=snap.query;cur.regionFilter=snap.regionFilter;cur.spaceFilter=snap.spaceFilter;cur.moodFilter=snap.moodFilter;cur.imageFilter=snap.imageFilter;cur.rentalStatusFilter=snap.rentalStatusFilter;cur.rentalUnitFilter=snap.rentalUnitFilter;cur.rentalProductionFilters=snap.rentalProductionFilters;cur.listLimit=snap.listLimit;cur.lastListState=snap.lastListState;}}
 function restoreSnap(p){if(!p||typeof p!=='object')throw new Error('이전 화면 기록을 읽을 수 없습니다.');restoringSnap=true;try{var bridge=window.__faAppBridge||{};if(typeof bridge.setNavigationState==='function')bridge.setNavigationState(p);var restored=typeof bridge.restoreNavigationState==='function'?!!bridge.restoreNavigationState(p):false;if(!restored&&typeof bridge.refresh==='function'){bridge.refresh();restored=true;}cur=screenSnap();requestAnimationFrame(function(){requestAnimationFrame(function(){window.scrollTo(0,Math.max(0,Number(p.scrollY)||0));});});return restored;}catch(err){console.error('[FRAME ATLAS 이전 화면 복원]',err);try{var fallback=window.__faAppBridge||{};if(typeof fallback.restoreNavigationState==='function')fallback.restoreNavigationState({v:'home'});else if(typeof fallback.refresh==='function')fallback.refresh();cur=screenSnap();}catch(fallbackErr){console.error('[FRAME ATLAS 홈 복구]',fallbackErr);}try{if(window.__fa&&typeof window.__fa.say==='function')window.__fa.say('이전 화면 복원 중 문제가 발생해 안전한 화면으로 이동했습니다.');}catch(_e){}return false;}finally{setTimeout(function(){restoringSnap=false;cur=screenSnap();upd();},0);}}
@@ -7073,15 +7416,7 @@ body.dark .fa19-map-page-r098 .fa19-map-heading p,body.dark .fa19-map-page-r098 
 /* R09.14.1: exact-address and public-reference locations share the red catalog-number pin style. */
 .fa19-unified-pin-numbered>span{top:6px!important;height:15px!important;font-size:9px!important;line-height:1!important;letter-spacing:-.045em!important;font-variant-numeric:tabular-nums!important;white-space:nowrap!important}
 .fa19-map-layer-note{padding:8px 9px;border:1px solid var(--line);border-radius:8px;background:var(--soft);color:var(--muted);font-size:9px;line-height:1.6}
-.fa19-map-legend-pin{display:inline-block;width:12px;height:12px;border-radius:50%;background:#E33F50!important;border:1.5px solid #fff;box-shadow:0 0 0 1px #c52e43}
-.fa19-map-legend-saved{display:inline-grid!important;place-items:center!important;width:18px!important;height:18px!important;flex:none!important;border-radius:50%!important;background:#2563EB!important;border:1.5px solid #fff!important;box-shadow:0 0 0 1px #1d4ed8!important}
-.fa19-map-legend-filming{display:inline-block!important;width:12px!important;height:12px!important;border-radius:50%!important;background:#653EA1!important;border:1.5px solid #fff!important;box-shadow:0 0 0 1px #4c2d7c!important}
-.fa19-map-legend-reference{display:inline-block!important;width:12px!important;height:12px!important;border-radius:50%!important;background:#C08A16!important;border:1.5px solid #fff!important;box-shadow:0 0 0 1px #92670e!important}
-.fa19-map-saved-toggle{background:#2563EB!important;color:#ffffff!important;border:1px solid #1d4ed8!important;font-weight:800!important;border-radius:999px!important;padding:7px 12px!important;cursor:pointer!important}
-.fa19-map-saved-toggle.is-off{background:var(--soft,#eaf0f5)!important;color:var(--muted,#526274)!important;border-color:var(--line,#cbd5e1)!important}
-body.dark .fa19-map-saved-toggle.is-off{background:#1a2d45!important;color:#a9b8ca!important;border-color:#3a506e!important}
-#fa19-national-map .fa19-pin-selected{outline:2.5px solid #2563EB!important;outline-offset:2px!important;border-radius:999px!important;z-index:1300!important}
-#fa19-national-map .fa19-pin-selected svg{filter:drop-shadow(0 0 6px rgba(37,99,235,.85))!important}
+.fa19-map-legend-pin{display:inline-block;width:10px;height:10px;border-radius:50%;background:#e33f50;border:1px solid #fff;box-shadow:0 0 0 1px #c52e43}
 .fa19-map-legend .fa19-map-legend-cluster{display:inline-grid;place-items:center;width:17px;height:17px;flex:none;border-radius:50%;background:#e33f50;color:#fff;border:1px solid #fff;box-shadow:0 0 0 1px #c52e43;font-size:8px;font-style:normal;font-weight:950;line-height:1}
 .fa19-map-pin-id{display:block;margin-top:4px;color:#68778a;font-size:9px;font-weight:800}
 body.dark .fa19-map-layer-note{background:#1b304b;border-color:#3a5274;color:#dce8f8}
@@ -7125,9 +7460,9 @@ main#appContent.wrap>.fa-atlas-global-footer{padding-top:28px}
   var host=document.getElementById('faFloat'); if(!host)return;
   function label(node,glyph,text){if(!node)return;node.textContent=glyph;node.setAttribute('aria-label',text);node.setAttribute('title',text);}
   var stray=document.getElementById('floatingBack'); if(stray)stray.remove();
-  label(document.getElementById('faBack'),'←','이전 화면으로 돌아가기');
+  label(document.getElementById('faBack'),'← 이전','이전 화면으로 돌아가기');
   var top=document.getElementById('floatingTop'); if(top&&top.parentNode!==host)host.appendChild(top);
-  label(top,'↑','맨 위로 이동');
+  label(top,'↑ 맨 위','맨 위로 이동');
 })();</script>
 <script id="fa-v15-13-cross-tab-favorites">(function(){
   window.addEventListener('storage',function(event){

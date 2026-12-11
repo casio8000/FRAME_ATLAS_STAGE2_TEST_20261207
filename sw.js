@@ -1,5 +1,5 @@
 'use strict';
-const V="fa3-v15-25-adaptive-address-20261210-integrated";
+const V="fa3-v15-25-adaptive-address-20261211-map-integrated";
 const SHELL=[
   "./",
   "index.html",
@@ -106,7 +106,7 @@ const COHORT=new Set(["assets/image-original-archive-g6-r01.js","assets/shootcas
   "assets/r14-design-system.css",
   "assets/r14-smart-features.js",
   "assets/c13-c14-safe-workflow-v1.js","assets/image-asset-trust-v14.25.js","assets/location-resolution.R09.14.7-visual-reference-additions.js","assets/location-resolution.R09.14.7-place-image-index.js","assets/shoot-location-reference-library.js","assets/actual-shoot-cases.js","assets/shoot-location-references.js","assets/mobile-iphone-optimized-r01.css","assets/mobile-iphone-optimized-r02.css","assets/image-asset-local-index.js","assets/image-asset-runtime-v15.js","assets/home-layout-v15.11-r08.css","assets/ui-cleanup-v15.12-r09.css","assets/ui-consistency-v15.13-r10.css",
-  "assets/ui-polish-v15.14-r11.css","assets/ui-arrows-v15.15-r12.css","assets/visual-place-search.css","assets/visual-place-search-engine.js","assets/visual-place-search.js","assets/rental-personal-refresh-v1.js","assets/data-source-config-v15.js"]);
+  "assets/ui-polish-v15.14-r11.css","assets/ui-arrows-v15.15-r12.css","assets/visual-place-search.css","assets/visual-place-search-engine.js","assets/visual-place-search.js","assets/rental-personal-refresh-v1.js","assets/data-source-config-v15.js","assets/stage22-map-project-darkmode.css","places-additions.js","assets/national-distribution-v1.js"]);
 const shellUrl=f=>new URL(f,self.registration.scope).href;
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL.map(f=>new Request(shellUrl(f),{cache:'reload'})))));});
 // Do not take control of documents still open under the older release; delete old caches only after full SHELL verification.

@@ -1970,39 +1970,41 @@ window.FRAME_ATLAS_ACTUAL_SHOOT_CASES = [
   },
   {
     "id": "SC-LINK-CAND-LEGACY-001",
-    "placeId": null,
+    "placeId": "fa3-new-311",
     "placeName": "고양아쿠아특수촬영스튜디오",
     "title": "Parasite (기생충) production-location link candidate",
     "publication": "Filmography / facility portfolio claim",
-    "date": "UNKNOWN",
+    "date": "2018.03~2018.06 (촬영)",
     "credit": "UNKNOWN; UNKNOWN",
     "imageUrl": "",
     "sourceUrl": "https://gipa.or.kr/business/05_4.php",
-    "locationProofStatus": "source-listed-title-candidate",
-    "proofLabel": "시설 필모그래피/목록에 작품명이 기재된 후보; 장면·촬영 유닛 근거는 미완료",
-    "locationEvidence": "GIPA official facility page lists Parasite among works shot; FilmKorea lists it in the facility filmography. Specific scene, tank and set zone not identified in the current sources.",
-    "shootingPoint": "시설명 후보는 있으나 촬영 장면·세트·유닛·일자 미확인",
+    "locationProofStatus": "official-facility-confirmed",
+    "proofLabel": "공공기관·언론 보도 확인 (시설 대표 위치 · 세트 철거됨)",
+    "locationEvidence": "고양산업진흥원(GIPA), KoBiz(2024.05.23), 연합뉴스(2020.02.11) 등 공공기관·언론 자료에서 고양아쿠아특수촬영스튜디오(경기도 고양시 덕양구 통일로396번길 250) 대형 수조 내 기택네 반지하 집·골목 20동 40가구 세트 제작 및 촬영 사실이 확인됩니다. 현재 반지하 세트는 촬영 후 철거되었습니다.",
+    "shootingPoint": "고양아쿠아특수촬영스튜디오 대형 야외 수조(58×24×4m) 내 반지하 세트(촬영 후 철거됨). 시설 대표 주소 기준 안내.",
     "composition": "원문에 명시된 이미지 또는 현장 서술 범위만 보존; 컷별 정확 구도·카메라 위치는 별도 근거가 없으면 특정하지 않음.",
     "lighting": "원문에 촬영 광원·시간대 정보가 없는 경우 미기재로 유지.",
     "styling": "작품/브랜드 스타일링; 세부 크레딧은 원문 미기재 시 추정하지 않음.",
-    "practiceLearning": "현재는 고양아쿠아특수촬영스튜디오와 “기생충”의 장소 연결 후보입니다. 작품이 실제 사용한 세트·구역·장면·촬영일은 아직 확인되지 않았으므로 영감 사례로 확정하지 않고 제작 근거를 더 찾을 조사 리드로만 보존합니다.",
+    "practiceLearning": "고양아쿠아특수촬영스튜디오(fa3-new-311)로 공식 연결된 실제 촬영 사례입니다. 단, 2018년 기생충 반지하 세트는 촬영 후 철거되었으며 일반 관광지가 아니므로 방문 전 고양산업진흥원(031-931-3508) 사전 문의가 필요합니다.",
     "visualTags": [
       "film production",
       "Goyang Aqua Special Shooting Studio",
       "source-listed claim"
     ],
-    "catalogLinkStatus": "research-only",
+    "catalogLinkStatus": "linked",
     "rightsNote": "외부 원문 링크는 근거 추적용이다. 이미지 저작권·복제·재배포·앱 내 공개·AI 처리 권리를 부여하지 않으며 이용권은 별도 확인.",
     "shootingPermissionNote": "과거 촬영 이력은 현재 촬영 허가·대관 가능 여부 또는 권리 승인을 의미하지 않는다. 현재 조건은 별도 확인 필요.",
     "caseOrigin": "r03-image-backfill-pending",
-    "placeIds": [],
+    "placeIds": [
+      "fa3-new-311"
+    ],
     "imageSourceUrl": "",
     "placeImageUrl": "https://newportal.goyang.go.kr/visitgoyang/site/www/images/contents/cts77_img4.jpg",
     "placeImageSourceUrl": "https://newportal.goyang.go.kr/visitgoyang/en/contents.do?key=307",
     "placeImageAssets": [
       {
         "assetId": "ASSET-SC-LINK-CAND-LEGACY-001",
-        "placeId": "",
+        "placeId": "fa3-new-311",
         "placeName": "고양아쿠아특수촬영스튜디오",
         "manifestPlaceName": "고양아쿠아특수촬영스튜디오",
         "imageUrl": "https://newportal.goyang.go.kr/visitgoyang/site/www/images/contents/cts77_img4.jpg",
@@ -2020,7 +2022,7 @@ window.FRAME_ATLAS_ACTUAL_SHOOT_CASES = [
     "actualShootImageAssets": [
       {
         "assetId": "ASSET-R16-PARASITE-SET-001",
-        "placeId": null,
+        "placeId": "fa3-new-311",
         "placeName": "고양아쿠아특수촬영스튜디오",
         "manifestPlaceName": "고양아쿠아특수촬영스튜디오",
         "imageUrl": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202212/27/70fe489e-7278-4432-b2b8-2c72557f3254.jpg",
@@ -2033,11 +2035,13 @@ window.FRAME_ATLAS_ACTUAL_SHOOT_CASES = [
         "appRenderStatus": "NOT_TESTED",
         "assignmentNote": "기생충 수조 세트 실제 촬영 현장 보도사진(ASSET-R16-PARASITE-SET-001) 연결 동기화."
       }
-    ]
+    ],
+    "setStatus": "demolished",
+    "setStatusNote": "2018년 촬영 당시 반지하 세트는 촬영 종료 후 철거되어 현재 남아 있지 않습니다."
   },
   {
     "id": "SC-LINK-CAND-LEGACY-002",
-    "placeId": null,
+    "placeId": "fa3-new-311",
     "placeName": "고양아쿠아특수촬영스튜디오",
     "title": "Myeongryang (명량) production-location link candidate",
     "publication": "Filmography / facility portfolio claim",
@@ -2045,31 +2049,33 @@ window.FRAME_ATLAS_ACTUAL_SHOOT_CASES = [
     "credit": "UNKNOWN; UNKNOWN",
     "imageUrl": "",
     "sourceUrl": "https://gipa.or.kr/business/05_4.php",
-    "locationProofStatus": "source-listed-title-candidate",
-    "proofLabel": "시설 필모그래피/목록에 작품명이 기재된 후보; 장면·촬영 유닛 근거는 미완료",
-    "locationEvidence": "GIPA / FilmKorea listings include Myeongryang among the studio’s production works; Hallyu Map links the facility to Myeongryang. Battle-scene use appears in source, exact tank / set / date / unit unconfirmed.",
-    "shootingPoint": "시설명 후보는 있으나 촬영 장면·세트·유닛·일자 미확인",
+    "locationProofStatus": "official-facility-confirmed",
+    "proofLabel": "공공기관·언론 보도 확인 (시설 대표 위치)",
+    "locationEvidence": "고양산업진흥원(GIPA), 고양특례시 문화관광, KoBiz(2024.05.23), 연합뉴스·SBS 등에서 고양아쿠아특수촬영스튜디오(경기도 고양시 덕양구 통일로396번길 250) 수조 내 <명량> 해전 특수촬영 사실이 확인됩니다.",
+    "shootingPoint": "고양아쿠아특수촬영스튜디오 야외 특수촬영 수조(해전 수중·수면 장면). 시설 대표 주소 기준 안내.",
     "composition": "원문에 명시된 이미지 또는 현장 서술 범위만 보존; 컷별 정확 구도·카메라 위치는 별도 근거가 없으면 특정하지 않음.",
     "lighting": "원문에 촬영 광원·시간대 정보가 없는 경우 미기재로 유지.",
     "styling": "작품/브랜드 스타일링; 세부 크레딧은 원문 미기재 시 추정하지 않음.",
-    "practiceLearning": "현재는 고양아쿠아특수촬영스튜디오와 “명량”의 장소 연결 후보입니다. 작품이 실제 사용한 세트·구역·장면·촬영일은 아직 확인되지 않았으므로 영감 사례로 확정하지 않고 제작 근거를 더 찾을 조사 리드로만 보존합니다.",
+    "practiceLearning": "고양아쿠아특수촬영스튜디오(fa3-new-311)로 공식 연결된 실제 촬영 사례입니다. 일반 관광지가 아니므로 방문·촬영 전 고양산업진흥원(031-931-3508) 사전 문의가 필요합니다.",
     "visualTags": [
       "film production",
       "Goyang Aqua Special Shooting Studio",
       "source-listed claim"
     ],
-    "catalogLinkStatus": "research-only",
+    "catalogLinkStatus": "linked",
     "rightsNote": "외부 원문 링크는 근거 추적용이다. 이미지 저작권·복제·재배포·앱 내 공개·AI 처리 권리를 부여하지 않으며 이용권은 별도 확인.",
     "shootingPermissionNote": "과거 촬영 이력은 현재 촬영 허가·대관 가능 여부 또는 권리 승인을 의미하지 않는다. 현재 조건은 별도 확인 필요.",
     "caseOrigin": "r03-image-backfill-pending",
-    "placeIds": [],
+    "placeIds": [
+      "fa3-new-311"
+    ],
     "imageSourceUrl": "",
     "placeImageUrl": "https://newportal.goyang.go.kr/visitgoyang/site/www/images/contents/cts77_img4.jpg",
     "placeImageSourceUrl": "https://newportal.goyang.go.kr/visitgoyang/en/contents.do?key=307",
     "placeImageAssets": [
       {
         "assetId": "ASSET-SC-LINK-CAND-LEGACY-002",
-        "placeId": "",
+        "placeId": "fa3-new-311",
         "placeName": "고양아쿠아특수촬영스튜디오",
         "manifestPlaceName": "고양아쿠아특수촬영스튜디오",
         "imageUrl": "https://newportal.goyang.go.kr/visitgoyang/site/www/images/contents/cts77_img4.jpg",
