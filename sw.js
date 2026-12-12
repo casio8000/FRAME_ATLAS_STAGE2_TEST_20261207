@@ -1,5 +1,5 @@
 'use strict';
-const V="fa3-v15-25-adaptive-address-20261211-map-integrated";
+const V="fa3-v15-25-black-cherry-luxury-20261212-r4";
 const SHELL=[
   "./",
   "index.html",
@@ -95,6 +95,31 @@ const SHELL=[
   "assets/ui-polish-v15.14-r11.css",
   "assets/ui-arrows-v15.15-r12.css",
   "assets/rental-personal-refresh-v1.js"
+,
+  "assets/fonts/CormorantGaramond-Regular.woff2",
+  "assets/fonts/CormorantGaramond-Italic.woff2",
+  "assets/fonts/CormorantGaramond-Bold.woff2",
+  "assets/fonts/CormorantGaramond-BoldItalic.woff2",
+  "assets/fonts/FONT_LICENSE_NOTICE.txt",
+  "assets/brand-logos/logo-a-wordmark-light.svg",
+  "assets/brand-logos/logo-a-wordmark-dark.svg",
+  "assets/brand-logos/logo-b-monogram-light.svg",
+  "assets/brand-logos/logo-b-monogram-dark.svg",
+  "assets/brand-logos/logo-c-emblem-light.svg",
+  "assets/brand-logos/logo-c-emblem-dark.svg",
+  "assets/brand-logos/logo-abc-comparison.png"
+,
+  "assets/fonts/MaruBuri-Regular.woff2",
+  "assets/fonts/MaruBuri-SemiBold.woff2",
+  "assets/fonts/MaruBuri-Bold.woff2",
+  "assets/fonts/PretendardVariable.woff2",
+  "icons/bcl-apple-touch-icon.png",
+  "icons/bcl-favicon-16.png",
+  "icons/bcl-favicon-32.png",
+  "icons/bcl-favicon.ico",
+  "icons/bcl-icon-192.png",
+  "icons/bcl-icon-512-maskable.png",
+  "icons/bcl-icon-512.png"
 ];
 const COHORT=new Set(["assets/image-original-archive-g6-r01.js","assets/shootcase-evidence-v14.16.js","assets/location-resolution.R01.js","index.html","runtime-audit.js","v14.25-requested-completion.css","assets/map-coordinates-637-final.js","assets/map-engine-kakao-adapter-r0912.js","assets/address-coordinate-overrides-r0914-1-additions.js","shoot-case-library.html","editorial-reference-gallery.html","assets/place-content-relations.js",
   "assets/place-save-bridge.js","assets/shoot-case-library.js","assets/place-image-selection-r09-14-6.js","assets/place-image-repairs-r09-14-7.js",

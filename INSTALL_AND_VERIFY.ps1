@@ -7,7 +7,7 @@ param(
 $ErrorActionPreference = "Stop"
 $SourceDir = Split-Path -Parent $MyInvocation.MyCommand.Path
 $ExpectedBuild = "v15.25-adaptive-20261210-integrated"
-$ExpectedCacheKey = "fa3-v15-25-adaptive-address-20261210-integrated"
+$ExpectedCacheKey = "fa3-v15-25-black-cherry-luxury-20261212-r4"
 
 function Get-Sha256Hex([string]$Path) {
     return (Get-FileHash -Path $Path -Algorithm SHA256).Hash.ToLowerInvariant()

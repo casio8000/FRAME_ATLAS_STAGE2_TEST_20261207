@@ -2,16 +2,53 @@
 <html lang="ko" class="fa-editorial-refresh">
 <head><script>(function(){
 'use strict';
-window.__FRAME_ATLAS_BUILD__='v15.25-adaptive-20261210-integrated';window.__FRAME_ATLAS_CACHE_KEY__='fa3-v15-25-adaptive-address-20261211-map-integrated';var __faLocalReviewHost=location.protocol==='http:'&&/^(localhost|127\.0\.0\.1|\[::1\])$/i.test(location.hostname);if(__faLocalReviewHost)document.documentElement.classList.add('fa-local-review');window.__faStartupErrors=window.__faStartupErrors||[];function __faIsOptionalSeedError(t){if(!t)return false;if(t.dataset&&t.dataset.faOptionalSeed==='1')return true;var u=String(t.currentSrc||t.src||t.href||'');return /\/local-migration\/seed-backup\.js(?:$|\?)/i.test(u);}window.addEventListener('error',function(e){var t=e&&e.target;if(t&&(t.tagName==='SCRIPT'||(t.tagName==='LINK'&&String(t.rel||'').toLowerCase()==='stylesheet'))){if(__faIsOptionalSeedError(t))return;window.__faStartupErrors.push({type:'resource-load-error',message:'필수 리소스 로드 실패: '+(t.src||t.href||'(경로 없음)'),filename:t.tagName,at:new Date().toISOString()});}else if(e&&e.message){window.__faStartupErrors.push({type:'script-error',message:e.message,filename:e.filename||'',lineno:e.lineno||0,at:new Date().toISOString()});}},true);window.addEventListener('unhandledrejection',function(e){window.__faStartupErrors.push({type:'unhandledrejection',message:String(e&&e.reason&&e.reason.message||e&&e.reason||'unknown'),filename:'promise',at:new Date().toISOString()});});
+window.__FRAME_ATLAS_BUILD__='v15.25-adaptive-20261210-integrated';window.__FRAME_ATLAS_CACHE_KEY__='fa3-v15-25-black-cherry-luxury-20261212-r4';var __faLocalReviewHost=location.protocol==='http:'&&/^(localhost|127\.0\.0\.1|\[::1\])$/i.test(location.hostname);if(__faLocalReviewHost)document.documentElement.classList.add('fa-local-review');window.__faStartupErrors=window.__faStartupErrors||[];function __faIsOptionalSeedError(t){if(!t)return false;if(t.dataset&&t.dataset.faOptionalSeed==='1')return true;var u=String(t.currentSrc||t.src||t.href||'');return /\/local-migration\/seed-backup\.js(?:$|\?)/i.test(u);}window.addEventListener('error',function(e){var t=e&&e.target;if(t&&(t.tagName==='SCRIPT'||(t.tagName==='LINK'&&String(t.rel||'').toLowerCase()==='stylesheet'))){if(__faIsOptionalSeedError(t))return;window.__faStartupErrors.push({type:'resource-load-error',message:'필수 리소스 로드 실패: '+(t.src||t.href||'(경로 없음)'),filename:t.tagName,at:new Date().toISOString()});}else if(e&&e.message){window.__faStartupErrors.push({type:'script-error',message:e.message,filename:e.filename||'',lineno:e.lineno||0,at:new Date().toISOString()});}},true);window.addEventListener('unhandledrejection',function(e){window.__faStartupErrors.push({type:'unhandledrejection',message:String(e&&e.reason&&e.reason.message||e&&e.reason||'unknown'),filename:'promise',at:new Date().toISOString()});});
 try{const _faReturnParams=new URLSearchParams(location.search);if((_faReturnParams.get('faReturnEditorial')==='1'||_faReturnParams.get('faReturnShootCase')==='1')&&_faReturnParams.get('faReturnPlace'))window.__faEditorialReturnGuard={placeId:_faReturnParams.get('faReturnPlace'),userNavigatedAway:false};}catch(_e){}
 window.__faStartupErrors=Array.isArray(window.__faStartupErrors)?window.__faStartupErrors:[];
 window.__faStartupErrorCaptureReady=true;
 function record(type,message,filename,lineno,colno){if(!message)return;var item={at:new Date().toISOString(),type:type,message:String(message).slice(0,500),filename:String(filename||'').slice(-240),lineno:Number(lineno)||0,colno:Number(colno)||0};window.__faStartupErrors.push(item);if(window.__faStartupErrors.length>30)window.__faStartupErrors.shift();}
-function show(msg,line){try{var b=document.getElementById('faErr')||document.body&&document.body.appendChild(Object.assign(document.createElement('div'),{id:'faErr'}));if(!b)return;b.style.cssText='position:fixed;left:8px;right:8px;top:8px;z-index:999;background:#fff3f0;color:#a32;border:1px solid #e9a;border-radius:10px;padding:8px 12px;font:12px/1.5 sans-serif;max-height:30vh;overflow:auto';b.textContent='오류: '+msg+' ('+(line||'?')+') — 탭하면 닫힙니다';b.onclick=function(){b.remove();};}catch(_e){}}
+function show(msg,line){if(location.protocol==='file:')return;try{var b=document.getElementById('faErr')||document.body&&document.body.appendChild(Object.assign(document.createElement('div'),{id:'faErr'}));if(!b)return;b.style.cssText='position:fixed;left:8px;right:8px;top:8px;z-index:999;background:#fff3f0;color:#a32;border:1px solid #e9a;border-radius:10px;padding:8px 12px;font:12px/1.5 sans-serif;max-height:30vh;overflow:auto';b.textContent='오류: '+msg+' ('+(line||'?')+') — 탭하면 닫힙니다';b.onclick=function(){b.remove();};}catch(_e){}}
 window.addEventListener('error',function(e){var target=e&&e.target;if(target&&target!==window){if(__faIsOptionalSeedError(target))return;var tag=String(target.tagName||target.nodeName||'').toUpperCase(),isStylesheet=tag==='LINK'&&/stylesheet|manifest/i.test(String(target.rel||''));if(tag==='SCRIPT'||isStylesheet){var failed=String(target.currentSrc||target.src||target.href||tag);record('resource-load-error','필수 리소스 로드 실패: '+failed,failed,0,0);show('필수 리소스 로드 실패: '+failed,0);}return;}if(e&&e.message){record('error',e.message,e.filename,e.lineno,e.colno);show(e.message,e.lineno);}},true);
 window.addEventListener('unhandledrejection',function(e){var r=e&&e.reason;var msg=String(r&&r.message||r||'');if(msg){record('unhandledrejection',msg,'',0,0);show('비동기 오류: '+msg,0);}});
 function memoryStore(){var d={};return{getItem:function(k){return Object.prototype.hasOwnProperty.call(d,k)?d[k]:null;},setItem:function(k,v){d[k]=String(v);},removeItem:function(k){delete d[k];},clear:function(){d={};},key:function(i){return Object.keys(d)[i]||null;},get length(){return Object.keys(d).length;}};}
 ['localStorage','sessionStorage'].forEach(function(n){try{var s=window[n],k='__fa_storage_boot_probe';s.setItem(k,'1');s.removeItem(k);}catch(e){try{Object.defineProperty(window,n,{value:memoryStore(),configurable:true});if(n==='localStorage')window.__FRAME_ATLAS_STORAGE_FALLBACK__=true;}catch(x){if(n==='localStorage')window.__FRAME_ATLAS_STORAGE_FALLBACK__=true;}}});
+if(location.protocol==='file:'){
+ window.__FA_FILE_PROTOCOL_DETECTED__=true;
+ var renderFileGuide=function(){
+  try{
+   if(!document.body||document.getElementById('faFileProtocolGuide'))return;
+   document.body.classList.add('fa-app-ready');
+   var wrap=document.createElement('section');
+   wrap.id='faFileProtocolGuide';
+   wrap.setAttribute('role','dialog');
+   wrap.setAttribute('aria-modal','true');
+   wrap.setAttribute('aria-labelledby','faFileGuideTitle');
+   wrap.style.cssText='position:fixed;inset:0;z-index:2147483500;display:grid;place-items:center;padding:16px;background:rgba(10,19,34,.72);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif';
+   wrap.innerHTML='<div style="width:min(640px,100%);max-height:90vh;overflow:auto;background:#ffffff;color:#142844;border:1px solid #d5e0ec;border-radius:16px;padding:22px 24px;box-shadow:0 24px 64px rgba(0,0,0,.32);line-height:1.65">'
+    +'<div style="display:inline-block;padding:3px 9px;border-radius:999px;background:#fff1eb;color:#b43d1f;font-size:11px;font-weight:700;letter-spacing:.03em;margin-bottom:8px">FILE:// 직접 실행 감지</div>'
+    +'<h2 id="faFileGuideTitle" style="margin:0 0 10px;font-size:19px;line-height:1.35;color:#0f1f38">로컬 서버(start_windows.bat)로 실행해 주세요</h2>'
+    +'<p style="margin:0 0 12px;font-size:14px;color:#334966"><b>원인:</b> <code>index.html</code> 파일을 직접 열면(<code>file://</code>) 브라우저 보안 정책으로 필수 스크립트, 장소 데이터, 서비스 워커가 차단되어 <code>Script error</code> 또는 리소스 로드 실패가 발생합니다.</p>'
+    +'<div style="background:#f4f7fb;border:1px solid #dce5ef;border-radius:12px;padding:13px 15px;margin:0 0 12px;font-size:13.5px;color:#1b3150">'
+    +'<div style="font-weight:700;margin-bottom:6px">올바른 실행 방법</div>'
+    +'<ol style="margin:0;padding-left:18px">'
+    +'<li>압축을 완전히 푼 폴더 안에서 <code>start_windows.bat</code> 파일을 더블클릭하세요.</li>'
+    +'<li>서버 준비가 끝나면 브라우저에서 <code>http://127.0.0.1:63325/</code> 주소가 자동으로 열립니다.</li>'
+    +'<li>수동 실행이 필요하면 해당 폴더에서 <code>python -m http.server 63325 --bind 127.0.0.1</code> 을 실행하세요.</li>'
+    +'</ol></div>'
+    +'<div style="background:#fff9ec;border:1px solid #f2dca8;border-radius:12px;padding:12px 15px;margin:0 0 16px;font-size:13px;color:#5a4312">'
+    +'<b>저장소 및 데이터 안내:</b> <code>file://</code> 직접 실행, 로컬 서버(<code>http://127.0.0.1:63325/</code>), 공개 사이트(<code>https://...</code>)는 브라우저 저장소(<code>localStorage</code>/<code>IndexedDB</code>)가 서로 분리됩니다. 기존 데이터는 자동 이전되지 않으므로, 필요한 경우 기존 환경의 <b>더보기 → 백업·복원</b>에서 JSON으로 내보낸 뒤 새 환경에서 복원해 주세요.'
+    +'</div>'
+    +'<div style="display:flex;justify-content:flex-end;gap:8px">'
+    +'<button type="button" id="faFileGuideClose" style="cursor:pointer;border:1px solid #c4d1e0;background:#ffffff;color:#142844;border-radius:10px;padding:9px 15px;font-size:13px;font-weight:600">안내 닫기</button>'
+    +'</div></div>';
+   document.body.appendChild(wrap);
+   var btn=document.getElementById('faFileGuideClose');
+   if(btn)btn.onclick=function(){wrap.remove();};
+  }catch(_e){}
+ };
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',renderFileGuide,{once:true});
+ else renderFileGuide();
+}
 })();</script>
 <link rel="stylesheet" href="assets/stage21-visual-fixes.css">
 <link rel="stylesheet" href="assets/stage22-map-project-darkmode.css">
@@ -19,9 +56,9 @@ function memoryStore(){var d={};return{getItem:function(k){return Object.prototy
 <link rel="stylesheet" href="assets/r14-design-system.css">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="fa-build" content="v15.25-adaptive-20261210-integrated">
-<meta name="fa-cache-key" content="fa3-v15-25-adaptive-address-20261211-map-integrated">
+<meta name="fa-cache-key" content="fa3-v15-25-black-cherry-luxury-20261212-r4">
 <meta name="fa-local-review-build" content="v15.25-adaptive-20261210-integrated">
-<meta name="theme-color" content="#102341"><meta name="msapplication-TileColor" content="#102341"><link rel="icon" type="image/x-icon" sizes="16x16 32x32" href="icons/favicon.ico"><link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16.png"><link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="FRAME ATLAS"><meta name="apple-mobile-web-app-status-bar-style" content="default"><title>FRAME ATLAS 3.0 | Photo Location Scout</title>
+<meta name="theme-color" content="#102341"><meta name="msapplication-TileColor" content="#102341"><link rel="icon" type="image/x-icon" sizes="16x16 32x32" href="icons/bcl-favicon.ico"><link rel="icon" type="image/png" sizes="16x16" href="icons/bcl-favicon-16.png"><link rel="icon" type="image/png" sizes="32x32" href="icons/bcl-favicon-32.png"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="icons/bcl-apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="FRAME ATLAS"><meta name="apple-mobile-web-app-status-bar-style" content="default"><title>FRAME ATLAS 3.0 | Photo Location Scout</title>
 <style>
 :root{--bg:#f3f7fc;--panel:#fff;--ink:#142844;--muted:#607188;--line:#dce5ef;--navy:#102341;--navy2:#18395f;--accent:#3f66e8;--purple:#6556d9;--orange:#ed6948;--soft:#eaf0fb;--green:#0b7758;--warn:#f4bd4e;--shadow:0 12px 38px rgba(18,40,68,.08);--radius:22px;--navheight:72px}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:96px}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Pretendard","Noto Sans KR","Apple SD Gothic Neo",sans-serif;line-height:1.55}button,input,select,textarea{font:inherit}button,a,select{cursor:pointer}button{border:0}a{color:inherit;text-decoration:none}img{max-width:100%;display:block}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #7e91ff;outline-offset:2px}
@@ -73,7 +110,7 @@ function memoryStore(){var d={};return{getItem:function(k){return Object.prototy
 .leaflet-popup-content .fa-pin-status{margin-top:4px;font-size:10px;font-weight:800}
 body.dark .coordinate-map-shell,body.dark .map-route-planner{background:var(--panel)}
 body.dark .coordinate-map-status,body.dark .map-route-status{background:#223650;color:var(--muted)}
-@media(max-width:640px){#faCoordinateMap{height:320px}.coordinate-map-head{padding:14px 13px 10px;display:block}.coordinate-map-legend{padding:0 13px 10px;gap:9px}.map-route-planner{padding:13px}.map-route-stop{grid-template-columns:28px minmax(0,1fr);gap:8px;padding:9px}.map-route-stop-actions{grid-column:2;justify-content:flex-start}.map-route-head{display:block}.map-route-add-row{grid-template-columns:minmax(0,1fr)}.map-route-add-row .btn{width:100%}.map-route-mode{width:100%;justify-content:space-between}.map-route-mode select{flex:1;max-width:60%}}
+#faManual .mn-mobile-only{display:none}@media(max-width:640px){#faCoordinateMap{height:320px}.coordinate-map-head{padding:14px 13px 10px;display:block}.coordinate-map-legend{padding:0 13px 10px;gap:9px}.map-route-planner{padding:13px}.map-route-stop{grid-template-columns:28px minmax(0,1fr);gap:8px;padding:9px}.map-route-stop-actions{grid-column:2;justify-content:flex-start}.map-route-head{display:block}.map-route-add-row{grid-template-columns:minmax(0,1fr)}.map-route-add-row .btn{width:100%}.map-route-mode{width:100%;justify-content:space-between}.map-route-mode select{flex:1;max-width:60%}}
 
 /* MAP, MORE, MODAL */
 .map-intro{background:var(--navy);color:white;border-radius:20px;padding:25px;display:flex;align-items:center;justify-content:space-between;gap:20px;margin:20px 0}.map-intro h2{margin:0;font-size:26px}.map-intro p{color:#d2dfef;margin:8px 0 0;font-size:13px}.map-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.map-card{display:flex;align-items:center;gap:13px;background:#fff;border:1px solid var(--line);border-radius:15px;padding:14px}.map-thumb{width:76px;height:76px;flex:0 0 76px;overflow:hidden;border-radius:12px;background:#dce5f0}.map-thumb img{width:100%;height:100%;object-fit:cover}.map-card h3{font-size:14px;margin:0 0 3px}.map-card p{font-size:11px;color:var(--muted);margin:0 0 8px}.map-card .link-row{display:flex;gap:7px;flex-wrap:wrap}.map-card .link-row a{font-size:10px;font-weight:900;color:var(--accent)}.more-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.more-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}.more-card h2{font-size:19px;margin:0 0 7px}.more-card p{font-size:12px;color:var(--muted);line-height:1.75}.button-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}.footer{margin:35px auto 110px;text-align:center;color:#8794a6;font-size:10px}.modal-overlay{position:fixed;inset:0;z-index:100;background:rgba(5,16,32,.58);display:none;align-items:center;justify-content:center;padding:16px}.modal-overlay.show{display:flex}.modal{width:min(760px,100%);max-height:min(90vh,900px);overflow:auto;border-radius:20px;background:#fff;box-shadow:0 25px 90px #06122661}.modal-head{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);padding:18px 22px;display:flex;align-items:center;justify-content:space-between;z-index:3}.modal-head h2{font-size:18px;margin:0}.modal-close{width:35px;height:35px;border:1px solid var(--line);background:white;border-radius:10px;font-size:20px}.modal-body{padding:20px 22px}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.form-grid .full{grid-column:1/-1}.modal-footer{position:sticky;bottom:0;background:#fff;border-top:1px solid var(--line);padding:14px 22px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}.toast{position:fixed;left:50%;bottom:92px;z-index:120;transform:translateX(-50%) translateY(18px);opacity:0;pointer-events:none;background:#122540;color:white;padding:12px 18px;border-radius:999px;font-size:12px;font-weight:800;box-shadow:0 10px 30px #10234135;transition:.2s}.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}.bottom-nav{display:none}
@@ -1109,8 +1146,8 @@ body.dark .fa-build-kv{background:#152234;border-color:#2a3e58}
 <script id="fa-r14-early-theme">(function(){try{var raw=localStorage.getItem("frameAtlas3Reference_v5");var st=raw?JSON.parse(raw):null;var isDark=!st||st.darkMode!==false;document.body.classList.toggle("dark",isDark);document.documentElement.style.colorScheme=isDark?"dark":"light";}catch(_e){document.body.classList.add("dark");}})();</script>
 <header class="topbar">
   <a class="brand" href="#" id="brandHome" aria-label="FRAME ATLAS 홈">
-    <span class="brand-mark"><img src="icons/icon-192.png" alt="" aria-hidden="true" width="44" height="44" decoding="async"></span>
-    <span><span class="brand-name">FRAME ATLAS 3.0</span><span class="brand-sub">FIELD NOTES · LOCATION SCOUT</span></span>
+    <span class="brand-mark fa-bcl-brand-mark"><span class="fa-bcl-logo-pc"><img class="fa-logo-light" src="assets/brand-logos/logo-a-wordmark-light.svg" alt="FRAME ATLAS" height="36" decoding="async"><img class="fa-logo-dark" src="assets/brand-logos/logo-a-wordmark-dark.svg" alt="FRAME ATLAS" height="36" decoding="async"></span><span class="fa-bcl-logo-mobile"><img class="fa-logo-light" src="assets/brand-logos/logo-b-monogram-light.svg" alt="FA" width="36" height="36" decoding="async"><img class="fa-logo-dark" src="assets/brand-logos/logo-b-monogram-dark.svg" alt="FA" width="36" height="36" decoding="async"></span></span>
+    <span><span class="brand-name">FRAME ATLAS</span><span class="brand-sub">로케이션 스카우팅 스튜디오</span></span>
   </a>
   <div class="top-actions"><span class="badge-small">PHOTO LOCATION SCOUT</span><button type="button" class="btn btn-outline btn-sm fa-mobile-projects-btn" id="mobileTopProjectsBtn" aria-label="촬영 프로젝트 열기">▣ 프로젝트</button><button type="button" class="btn btn-outline btn-sm" id="topDarkToggle" aria-label="다크/밝은 화면 모드 전환" aria-pressed="false" title="다크 화면으로 전환">◐ 다크</button><button class="btn btn-outline btn-sm" id="editModeBtn">관리자 모드</button><button class="btn btn-orange btn-sm" id="addPlaceBtn">＋ 장소 추가</button></div>
 <nav class="topnav" id="topNav"><button class="nav-btn active" data-view="home"><span>⌂</span>홈</button><button class="nav-btn" data-view="map"><span>⊕</span>지도</button><button class="nav-btn" data-view="favorites"><span>♡</span>저장</button><button class="nav-btn" data-view="projects"><span>▣</span>촬영 프로젝트</button><button class="nav-btn" data-view="more"><span>•••</span>더보기</button></nav>
@@ -1175,7 +1212,7 @@ const CHECKLIST_GROUPS=[
  {name:'스태프·안전',items:['혼잡·소음·위험요소','스태프 집결·휴식 공간','우천·강풍·직광·혼잡 시 대체 계획','청소·원상복구 책임']},
  {name:'근거 기록',items:['담당자 답변·확인 날짜','공식 페이지 URL 기록','미확인 사항 재확인','현장 답사 날짜']}
 ];
-const APP_BUILD_VERSION='v15.25-adaptive-20261210-integrated';const AUTO_PREUPDATE_SNAPSHOT_KEY='frameAtlas3PreUpdateSnapshot_'+APP_BUILD_VERSION.replace(/[^a-z0-9]+/gi,'_');function capturePreUpdateSnapshot(){let sourceKey='',raw='';try{for(const k of [STORE_KEY,'frameAtlas3Reference_v4']){const v=localStorage.getItem(k);if(v){sourceKey=k;raw=v;break;}}if(!raw)return{status:'no-data',key:AUTO_PREUPDATE_SNAPSHOT_KEY,sourceKey:''};const existing=localStorage.getItem(AUTO_PREUPDATE_SNAPSHOT_KEY);if(existing){try{const w=JSON.parse(existing);if(w&&w.app==='FRAME_ATLAS_3_SNAPSHOT'&&typeof w.raw==='string'&&w.buildVersion===APP_BUILD_VERSION)return{status:'already-exists',key:AUTO_PREUPDATE_SNAPSHOT_KEY,createdAt:w.createdAt,sourceKey:w.sourceKey||sourceKey};}catch(_e){}}const deviceContext=window.FA_BACKUP_PREFLIGHT&&window.FA_BACKUP_PREFLIGHT.deviceContext?window.FA_BACKUP_PREFLIGHT.deviceContext(navigator.userAgent,!!(navigator.standalone||(window.matchMedia&&matchMedia('(display-mode: standalone)').matches))):null;const wrapper={app:'FRAME_ATLAS_3_SNAPSHOT',buildVersion:APP_BUILD_VERSION,createdAt:new Date().toISOString(),sourceKey,deviceContext,raw};localStorage.setItem(AUTO_PREUPDATE_SNAPSHOT_KEY,JSON.stringify(wrapper));const check=JSON.parse(localStorage.getItem(AUTO_PREUPDATE_SNAPSHOT_KEY)||'null');if(!check||check.raw!==raw||check.buildVersion!==APP_BUILD_VERSION)throw new Error('자동 스냅샷 확인 실패');return{status:'created',key:AUTO_PREUPDATE_SNAPSHOT_KEY,createdAt:check.createdAt,sourceKey};}catch(e){return{status:'failed',key:AUTO_PREUPDATE_SNAPSHOT_KEY,sourceKey,error:String(e&&e.message||e)};}}window.frameAtlasAutoSnapshotStatus=capturePreUpdateSnapshot();function findCompatiblePreUpdateSnapshot(){const prefix='frameAtlas3PreUpdateSnapshot_';const valid=[];const convert=window.frameAtlasPreUpdateRestoreFile;if(typeof convert!=='function')return null;try{for(let i=0;i<localStorage.length;i++){const key=localStorage.key(i);if(!key||!key.startsWith(prefix))continue;let candidate=null;try{candidate=JSON.parse(localStorage.getItem(key)||'null');}catch(_e){continue;}if(!candidate||candidate.app!=='FRAME_ATLAS_3_SNAPSHOT'||typeof candidate.raw!=='string'||!candidate.buildVersion)continue;const expectedKey=prefix+String(candidate.buildVersion).replace(/[^a-z0-9]+/gi,'_');if(key!==expectedKey)continue;try{convert(candidate);valid.push(candidate);}catch(_e){}}}catch(_e){}const current=valid.find(x=>x.buildVersion===APP_BUILD_VERSION);if(current)return current;valid.sort((a,b)=>(Date.parse(b.createdAt)||0)-(Date.parse(a.createdAt)||0));return valid[0]||null;}function downloadAutoSnapshot(){try{const w=findCompatiblePreUpdateSnapshot();if(!w||typeof window.frameAtlasPreUpdateRestoreFile!=='function')throw new Error('복원 가능한 보호본이 없습니다.');const payload=window.frameAtlasPreUpdateRestoreFile(w);const blob=new Blob([JSON.stringify(payload)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='FRAME_ATLAS_PreUpdate_'+String(w.buildVersion||APP_BUILD_VERSION)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);toast('보호본 다운로드를 요청했습니다. 브라우저 다운로드 목록에서 파일 저장을 확인한 뒤 백업·복구 메뉴에서 병합 미리보기를 여세요.');}catch(e){toast('보호본을 읽지 못했습니다. 개인 기록 JSON 백업을 사용하세요.');}}function autoSnapshotStatusMarkup(){if(window.__FRAME_ATLAS_STORAGE_FALLBACK__)return '<div class="notice danger" role="alert"><b>브라우저 영구 저장소를 사용할 수 없습니다</b> · 현재 임시 메모리 모드입니다. 이 창을 닫거나 새로고침하면 변경 내용이 사라질 수 있으므로 저장 작업을 중단했습니다. 일반 Edge/Chrome 창에서 실행 창에 표시된 현재 localhost 주소로 다시 열고, 기존 기록이 보이는지 확인하세요.</div>';const x=window.frameAtlasAutoSnapshotStatus||{};if(x.status==='failed')return '<div class="notice danger" role="alert"><b>자동 메모 보호본 생성 실패</b> · 브라우저 저장 공간이 부족할 수 있습니다. 현재 메모는 변경하지 않았습니다. 지금 「개인 기록 JSON 백업」을 내려받아 별도로 보관하세요.</div>';if(x.status==='created')return '<div class="notice"><b>업데이트 전 메모 보호본 생성 완료</b> · 기존 기록을 변경하기 전에 원본 저장값을 별도 보관했습니다. 「더보기 → 백업·복구」에서 보호본도 다운로드할 수 있습니다.</div>';if(x.status==='already-exists')return '<div class="notice"><b>이 버전의 메모 보호본이 이미 있습니다.</b> · 이전 보호본을 자동으로 덮어쓰지 않았습니다.</div>';return '';}
+const APP_BUILD_VERSION='v15.25-adaptive-20261210-integrated';const APP_DISPLAY_VERSION_LABEL='FRAME ATLAS v15.25 · BLACK CHERRY LUXURY r4';const AUTO_PREUPDATE_SNAPSHOT_KEY='frameAtlas3PreUpdateSnapshot_'+APP_BUILD_VERSION.replace(/[^a-z0-9]+/gi,'_');function capturePreUpdateSnapshot(){let sourceKey='',raw='';try{for(const k of [STORE_KEY,'frameAtlas3Reference_v4']){const v=localStorage.getItem(k);if(v){sourceKey=k;raw=v;break;}}if(!raw)return{status:'no-data',key:AUTO_PREUPDATE_SNAPSHOT_KEY,sourceKey:''};const existing=localStorage.getItem(AUTO_PREUPDATE_SNAPSHOT_KEY);if(existing){try{const w=JSON.parse(existing);if(w&&w.app==='FRAME_ATLAS_3_SNAPSHOT'&&typeof w.raw==='string'&&w.buildVersion===APP_BUILD_VERSION)return{status:'already-exists',key:AUTO_PREUPDATE_SNAPSHOT_KEY,createdAt:w.createdAt,sourceKey:w.sourceKey||sourceKey};}catch(_e){}}const deviceContext=window.FA_BACKUP_PREFLIGHT&&window.FA_BACKUP_PREFLIGHT.deviceContext?window.FA_BACKUP_PREFLIGHT.deviceContext(navigator.userAgent,!!(navigator.standalone||(window.matchMedia&&matchMedia('(display-mode: standalone)').matches))):null;const wrapper={app:'FRAME_ATLAS_3_SNAPSHOT',buildVersion:APP_BUILD_VERSION,createdAt:new Date().toISOString(),sourceKey,deviceContext,raw};localStorage.setItem(AUTO_PREUPDATE_SNAPSHOT_KEY,JSON.stringify(wrapper));const check=JSON.parse(localStorage.getItem(AUTO_PREUPDATE_SNAPSHOT_KEY)||'null');if(!check||check.raw!==raw||check.buildVersion!==APP_BUILD_VERSION)throw new Error('자동 스냅샷 확인 실패');return{status:'created',key:AUTO_PREUPDATE_SNAPSHOT_KEY,createdAt:check.createdAt,sourceKey};}catch(e){return{status:'failed',key:AUTO_PREUPDATE_SNAPSHOT_KEY,sourceKey,error:String(e&&e.message||e)};}}window.frameAtlasAutoSnapshotStatus=capturePreUpdateSnapshot();function findCompatiblePreUpdateSnapshot(){const prefix='frameAtlas3PreUpdateSnapshot_';const valid=[];const convert=window.frameAtlasPreUpdateRestoreFile;if(typeof convert!=='function')return null;try{for(let i=0;i<localStorage.length;i++){const key=localStorage.key(i);if(!key||!key.startsWith(prefix))continue;let candidate=null;try{candidate=JSON.parse(localStorage.getItem(key)||'null');}catch(_e){continue;}if(!candidate||candidate.app!=='FRAME_ATLAS_3_SNAPSHOT'||typeof candidate.raw!=='string'||!candidate.buildVersion)continue;const expectedKey=prefix+String(candidate.buildVersion).replace(/[^a-z0-9]+/gi,'_');if(key!==expectedKey)continue;try{convert(candidate);valid.push(candidate);}catch(_e){}}}catch(_e){}const current=valid.find(x=>x.buildVersion===APP_BUILD_VERSION);if(current)return current;valid.sort((a,b)=>(Date.parse(b.createdAt)||0)-(Date.parse(a.createdAt)||0));return valid[0]||null;}function downloadAutoSnapshot(){try{const w=findCompatiblePreUpdateSnapshot();if(!w||typeof window.frameAtlasPreUpdateRestoreFile!=='function')throw new Error('복원 가능한 보호본이 없습니다.');const payload=window.frameAtlasPreUpdateRestoreFile(w);const blob=new Blob([JSON.stringify(payload)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='FRAME_ATLAS_PreUpdate_'+String(w.buildVersion||APP_BUILD_VERSION)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);toast('보호본 다운로드를 요청했습니다. 브라우저 다운로드 목록에서 파일 저장을 확인한 뒤 백업·복구 메뉴에서 병합 미리보기를 여세요.');}catch(e){toast('보호본을 읽지 못했습니다. 개인 기록 JSON 백업을 사용하세요.');}}function autoSnapshotStatusMarkup(){if(window.__FRAME_ATLAS_STORAGE_FALLBACK__)return '<div class="notice danger" role="alert"><b>브라우저 영구 저장소를 사용할 수 없습니다</b> · 현재 임시 메모리 모드입니다. 이 창을 닫거나 새로고침하면 변경 내용이 사라질 수 있으므로 저장 작업을 중단했습니다. 일반 Edge/Chrome 창에서 실행 창에 표시된 현재 localhost 주소로 다시 열고, 기존 기록이 보이는지 확인하세요.</div>';const x=window.frameAtlasAutoSnapshotStatus||{};if(x.status==='failed')return '<div class="notice danger" role="alert"><b>자동 메모 보호본 생성 실패</b> · 브라우저 저장 공간이 부족할 수 있습니다. 현재 메모는 변경하지 않았습니다. 지금 「개인 기록 JSON 백업」을 내려받아 별도로 보관하세요.</div>';if(x.status==='created')return '<div class="notice"><b>업데이트 전 메모 보호본 생성 완료</b> · 기존 기록을 변경하기 전에 원본 저장값을 별도 보관했습니다. 「더보기 → 백업·복구」에서 보호본도 다운로드할 수 있습니다.</div>';if(x.status==='already-exists')return '<div class="notice"><b>이 버전의 메모 보호본이 이미 있습니다.</b> · 이전 보호본을 자동으로 덮어쓰지 않았습니다.</div>';return '';}
 function migrateV1287EditorialProfiles(){
  const GENERIC='대표 이미지 후보와 시설 원문을 연결했습니다. 장소의 주요 구조와 인물 스케일을 비교하는 촬영 참고용이며, 촬영 가능 여부는 운영처에 확인해야 합니다.';
  const OLD_ADDR={
@@ -2032,28 +2069,31 @@ function recentMediaSaveItem(m){const url=m.thumb||'';return `<div class="fa-hom
 function recentSavedSectionMarkup(recentFavorites){const mediaItems=(window.FRAME_ATLAS_PLACE_SAVE_BRIDGE?.getSavedItems?.()||[]).slice().reverse().map(m=>({kind:'media',key:m.key,savedAt:Date.parse(m.savedAt)||0,data:m}));const placeItems=recentFavorites.map(p=>({kind:'place',key:'place:'+p.id,savedAt:0,data:p}));const combined=[...mediaItems,...placeItems];const items=combined.slice(0,12);const pages=Math.max(1,Math.ceil(items.length/6));homeSavedPlacesPage=Math.max(0,Math.min(pages-1,homeSavedPlacesPage));const shown=items.slice(homeSavedPlacesPage*6,homeSavedPlacesPage*6+6);return `<section class="section fa-home-recent-favorites" id="recentFavoritesSection"><div class="section-head"><div><div class="eyebrow">YOUR RECENT SAVES</div><h2>최근 저장한 항목</h2></div>${homeGalleryPagerMarkup('saved',homeSavedPlacesPage,items.length,'최근 저장한 항목')}</div>${shown.length?`<div class="fa-home-recent-favorites-grid" aria-label="최근 저장한 항목 ${shown.length}곳 · 최대 12곳 중 ${homeSavedPlacesPage*6+1}~${homeSavedPlacesPage*6+shown.length}번째">${shown.map((entry,i)=>entry.kind==='media'?recentMediaSaveItem(entry.data):recentFavoriteItem(entry.data,i)).join('')}</div>`:'<p class="fa-home-recent-favorites-empty">즐겨찾기한 장소가 있으면 이곳에 최대 12곳까지 표시됩니다.</p>'}</section>`;}
 function photoManagementStats(records){const list=Array.isArray(records)?records:allPlaces();let designated=0,selectable=0,held=0,missing=0;for(const p of list){if(hasDesignatedCover(p)){designated++;continue;}const hasCandidate=candidateImages(p).length>0;if(p.photoHold){if(hasCandidate)held++;else missing++;}else if(hasCandidate)selectable++;else missing++;}return {total:list.length,designated,selectable,held,missing,pending:selectable+held+missing};}
 function homeShootLocationReferenceCount(){const rows=window.FRAME_ATLAS_SHOOT_LOCATION_REFERENCES;if(Array.isArray(rows))return rows.length;const meta=window.FRAME_ATLAS_SHOOT_LOCATION_REFERENCE_META||{};const count=Number(meta.totalRecords);return Number.isFinite(count)&&count>=0?count:0;}
-function renderHome(options={}){const _faReturnGuard=window.__faEditorialReturnGuard||window.__faShootCaseReturnGuard;if(_faReturnGuard&&!_faReturnGuard.userNavigatedAway&&_faReturnGuard.placeId&&placeById(_faReturnGuard.placeId)&&typeof openDetail==='function'){if(view!=='detail'||currentId!==_faReturnGuard.placeId)openDetail(_faReturnGuard.placeId,null,{preserveEditorialCycle:true});return;}if(!options||!options.preserveListState){homeNewPlacesPage=0;homeSavedPlacesPage=0;if(!homeFirstEntryRandomized){sortMode='random';sortAscending=false;ensureSessionRandomRanks();}listLimit=INITIAL_ARCHIVE_BATCH;listSig='';}view='home';currentId=null;const total=allPlaces();lastArchiveTotal=total;lastArchiveFilterSignature=archiveFilterSignature();const sourceBaseCount=window.FRAME_ATLAS_DATA&&Array.isArray(window.FRAME_ATLAS_DATA.places)?window.FRAME_ATLAS_DATA.places.length:0;const sourceAdditionCount=Array.isArray(window.FRAME_ATLAS_ADDITIONS)?window.FRAME_ATLAS_ADDITIONS.length:0;const sourceRowCount=sourceBaseCount+sourceAdditionCount;window.FRAME_ATLAS_CATALOG_DIAGNOSTIC={version:'v14.30',base:sourceBaseCount,additions:sourceAdditionCount,sourceRows:sourceRowCount,expected:EXPECTED_CATALOG_PLACE_COUNT,active:total.length,uniqueSourceIds:BASE_CATALOG_IDS.size,ready:sourceRowCount===EXPECTED_CATALOG_PLACE_COUNT&&total.length===EXPECTED_CATALOG_PLACE_COUNT};const photoCoverage=photoCoverageSummary();const photoWork={total:photoCoverage.total,designated:photoCoverage.active,selectable:photoCoverage.confirmedCandidate+photoCoverage.reviewCandidate,held:photoCoverage.held,missing:photoCoverage.noCandidate,pending:photoCoverage.held+photoCoverage.confirmedCandidate+photoCoverage.reviewCandidate+photoCoverage.noCandidate};const rentalStats=rentalCatalogStats(total);const waitingCover=total.filter(p=>!hasDesignatedCover(p));const waitingCoverWithCandidates=photoWork.selectable+photoWork.held;const waitingCoverWithoutCandidates=photoWork.missing;const filtered=filteredPlaces(total);lastArchiveResults=filtered;lastArchiveResultSignature=archiveStateSignature();if(!homeFirstEntryRandomized){heroSelectionId='';try{sessionStorage.removeItem('fa3_home_random_place_r09');}catch(_e){}homeFirstEntryRandomized=true;}const h=heroPlace(total);const recentOrder=recentPlaces(total);latestOrderSource=total;latestOrderIndex=new Map(recentOrder.map((p,i)=>[p.id,i]));const recentIds=new Set(recentOrder.map(p=>p.id));const recent=sortRecentPlaces(filtered.filter(p=>recentIds.has(p.id)),total,recentOrder);const validFavorites=validFavoritePlaces();const recentFavorites=validFavorites.slice(-12).reverse();const heroUrls=imageUrlsFor(h);const heroDesignatedCover=coverFor(h);const heroCover=heroDesignatedCover||heroUrls[0]||'';const heroCoverIsCandidate=!!heroCover&&!heroDesignatedCover;const photoReviewCount=photoWork.pending;const homeCaseCount=(window.FRAME_ATLAS_ACTUAL_SHOOT_CASES||[]).length;const leadCase=(window.FRAME_ATLAS_ACTUAL_SHOOT_CASES||[]).find(c=>c.id==='ddp-minhee-generation-next-2025'&&Array.isArray(c.actualShootImageAssets)&&c.actualShootImageAssets.some(a=>a.imageType==='ACTUAL_SHOOT_IMAGE'&&a.imageUrl));const leadAsset=leadCase?.actualShootImageAssets?.find(a=>a.imageType==='ACTUAL_SHOOT_IMAGE'&&a.imageUrl);document.getElementById('appContent').innerHTML=`<section class="hero ${heroCover?'':'hero-no-photo'}">${heroCover?`<img class="hero-photo" src="${escapeHtml(heroCover)}" data-fallback-mode="hero" data-scout-original-url="${escapeHtml(heroCover)}" data-fallback-urls="${imageUrlData(h,heroCover)}" alt="${escapeHtml(h?.name||'촬영 장소')} ${heroCoverIsCandidate?'후보 사진 미리보기':'대표사진'}" data-place-id="${escapeHtml(h?.id||'')}" referrerpolicy="no-referrer" onload="scoutImageLoaded(this)" onerror="scoutImageError(this)" onloadstart="scoutImageWatch(this)">`:''}<div class="hero-image-fallback" style="${heroCover?'display:none':'display:grid'}"><strong>${heroCover?'대표 장소 사진을 연결하는 중입니다.':'대표 장소 사진 후보가 아직 없습니다.'}</strong><span>사진이 열리지 않으면 장소명으로 다른 사진을 찾아볼 수 있습니다.</span></div><div class="hero-shade"></div><div class="hero-content"><div class="kicker">PHOTO LOCATION SCOUT · KOREA</div><div class="hero-photo-status ${heroCoverIsCandidate?'is-candidate':(heroCover?'is-designated':'is-empty')}" role="status">${heroCoverIsCandidate?'후보 사진 미리보기 · 대표사진 미지정':(heroCover?'지정 대표사진':'대표사진 미지정 · 후보 없음')}</div><h1><span class="hero-line">좋은 장면은</span><span class="hero-line hero-line-accent">좋은 장소에서</span><span class="hero-line">시작됩니다</span></h1><p class="hero-copy">건축·빛·재료를 기준으로 촬영 장소와 화보 참고자료를 찾고, 촬영 준비까지 연결합니다.</p><section class="fa-r12-home-actions" aria-label="주요 기능 바로가기">
+function renderHome(options={}){const _faReturnGuard=window.__faEditorialReturnGuard||window.__faShootCaseReturnGuard;if(_faReturnGuard&&!_faReturnGuard.userNavigatedAway&&_faReturnGuard.placeId&&placeById(_faReturnGuard.placeId)&&typeof openDetail==='function'){if(view!=='detail'||currentId!==_faReturnGuard.placeId)openDetail(_faReturnGuard.placeId,null,{preserveEditorialCycle:true});return;}if(!options||!options.preserveListState){homeNewPlacesPage=0;homeSavedPlacesPage=0;if(!homeFirstEntryRandomized){sortMode='random';sortAscending=false;ensureSessionRandomRanks();}listLimit=INITIAL_ARCHIVE_BATCH;listSig='';}view='home';currentId=null;const total=allPlaces();lastArchiveTotal=total;lastArchiveFilterSignature=archiveFilterSignature();const sourceBaseCount=window.FRAME_ATLAS_DATA&&Array.isArray(window.FRAME_ATLAS_DATA.places)?window.FRAME_ATLAS_DATA.places.length:0;const sourceAdditionCount=Array.isArray(window.FRAME_ATLAS_ADDITIONS)?window.FRAME_ATLAS_ADDITIONS.length:0;const sourceRowCount=sourceBaseCount+sourceAdditionCount;window.FRAME_ATLAS_CATALOG_DIAGNOSTIC={version:'v14.30',base:sourceBaseCount,additions:sourceAdditionCount,sourceRows:sourceRowCount,expected:EXPECTED_CATALOG_PLACE_COUNT,active:total.length,uniqueSourceIds:BASE_CATALOG_IDS.size,ready:sourceRowCount===EXPECTED_CATALOG_PLACE_COUNT&&total.length===EXPECTED_CATALOG_PLACE_COUNT};const photoCoverage=photoCoverageSummary();const photoWork={total:photoCoverage.total,designated:photoCoverage.active,selectable:photoCoverage.confirmedCandidate+photoCoverage.reviewCandidate,held:photoCoverage.held,missing:photoCoverage.noCandidate,pending:photoCoverage.held+photoCoverage.confirmedCandidate+photoCoverage.reviewCandidate+photoCoverage.noCandidate};const rentalStats=rentalCatalogStats(total);const waitingCover=total.filter(p=>!hasDesignatedCover(p));const waitingCoverWithCandidates=photoWork.selectable+photoWork.held;const waitingCoverWithoutCandidates=photoWork.missing;const filtered=filteredPlaces(total);lastArchiveResults=filtered;lastArchiveResultSignature=archiveStateSignature();if(!homeFirstEntryRandomized){heroSelectionId='';try{sessionStorage.removeItem('fa3_home_random_place_r09');}catch(_e){}homeFirstEntryRandomized=true;}const h=heroPlace(total);const recentOrder=recentPlaces(total);latestOrderSource=total;latestOrderIndex=new Map(recentOrder.map((p,i)=>[p.id,i]));const recentIds=new Set(recentOrder.map(p=>p.id));const recent=sortRecentPlaces(filtered.filter(p=>recentIds.has(p.id)),total,recentOrder);const validFavorites=validFavoritePlaces();const recentFavorites=validFavorites.slice(-12).reverse();const heroUrls=imageUrlsFor(h);const heroDesignatedCover=coverFor(h);const heroCover=heroDesignatedCover||heroUrls[0]||'';const heroCoverIsCandidate=!!heroCover&&!heroDesignatedCover;const photoReviewCount=photoWork.pending;const homeCaseCount=(window.FRAME_ATLAS_ACTUAL_SHOOT_CASES||[]).length;const leadCase=(window.FRAME_ATLAS_ACTUAL_SHOOT_CASES||[]).find(c=>c.id==='ddp-minhee-generation-next-2025'&&Array.isArray(c.actualShootImageAssets)&&c.actualShootImageAssets.some(a=>a.imageType==='ACTUAL_SHOOT_IMAGE'&&a.imageUrl));const leadAsset=leadCase?.actualShootImageAssets?.find(a=>a.imageType==='ACTUAL_SHOOT_IMAGE'&&a.imageUrl);document.getElementById('appContent').innerHTML=`<section class="hero ${heroCover?'':'hero-no-photo'}">${heroCover?`<img class="hero-photo" src="${escapeHtml(heroCover)}" data-fallback-mode="hero" data-scout-original-url="${escapeHtml(heroCover)}" data-fallback-urls="${imageUrlData(h,heroCover)}" alt="${escapeHtml(h?.name||'촬영 장소')} ${heroCoverIsCandidate?'후보 사진 미리보기':'대표사진'}" data-place-id="${escapeHtml(h?.id||'')}" referrerpolicy="no-referrer" onload="scoutImageLoaded(this)" onerror="scoutImageError(this)" onloadstart="scoutImageWatch(this)">`:''}<div class="hero-image-fallback" style="${heroCover?'display:none':'display:grid'}"><strong>${heroCover?'대표 장소 사진을 연결하는 중입니다.':'대표 장소 사진 후보가 아직 없습니다.'}</strong><span>사진이 열리지 않으면 장소명으로 다른 사진을 찾아볼 수 있습니다.</span></div><div class="hero-shade"></div><div class="hero-content"><div class="kicker">대한민국 촬영 로케이션 아카이브</div><div class="hero-photo-status ${heroCoverIsCandidate?'is-candidate':(heroCover?'is-designated':'is-empty')}" role="status">${heroCoverIsCandidate?'후보 사진 미리보기 · 대표사진 미지정':(heroCover?'지정 대표사진':'대표사진 미지정 · 후보 없음')}</div><h1><span class="hero-line">장면이 시작되는</span><span class="hero-line hero-line-accent">특별한 공간</span><span class="hero-line">을 발견하세요.</span></h1><p class="hero-copy">장소를 발견하고, 장면을 기록하고, 촬영 준비와 영감을 한 번에 완성합니다.</p><section class="fa-r12-home-actions" aria-label="주요 기능 바로가기">
 <button type="button" class="fa-r12-action-card fa-r12-action-start" id="startExplore"><strong>시작하기</strong></button>
 <button type="button" class="fa-r12-action-card fa-r12-action-projects" id="heroProjects"><strong>촬영프로젝트</strong></button>
 <a class="fa-r12-action-card fa-r12-action-editorial" href="editorial-reference-gallery.html" aria-label="에디토리얼 참고화보 열기"><strong>에디토리얼</strong></a>
 <a class="fa-r12-action-card fa-r12-action-cases" href="shoot-case-library.html?showAll=1" aria-label="촬영 사례와 장소 참고 열기"><strong>촬영사례</strong></a>
-</section><section class="fa-r14-stats-panel" aria-label="카탈로그 대표사진 상태 및 통계 설명"><div class="fa-r12-home-metrics">
+</section></div><div class="hero-location-caption"><small>오늘의 촬영 장소 후보</small><strong>${escapeHtml(h?.name||'장소를 선택하세요')}</strong><span>${escapeHtml(h?.region||'')} · 오늘의 탐색 시작점</span><button type="button" id="heroShuffleBtn" class="hero-shuffle-btn" onclick="heroSelectionId='';try{sessionStorage.removeItem('fa3_home_random_place_r09');}catch(_e){}renderHome({preserveListState:true});" aria-label="다른 추천 촬영 장소 보기">다른 장소 추천 ↻</button></div></section>
+<section class="fa-r14-stats-panel" aria-label="카탈로그 대표사진 상태 및 통계 설명"><div class="fa-r12-home-metrics">
 <div class="fa-r12-metric"><strong>${total.length}</strong><span>카탈로그 장소</span></div>
 <div class="fa-r12-metric"><strong>${photoWork.designated}</strong><span>대표사진 URL 연결</span></div>
 <div class="fa-r12-metric"><strong>${photoWork.selectable}</strong><span>사진 후보 검토</span></div>
 <div class="fa-r12-metric"><strong>${validFavorites.length}곳</strong><span>내 저장 장소</span></div>
-</div><div class="fa-r12-home-explainer"><p><b>${total.length}곳</b>은 카탈로그에 등록된 전체 장소 수이며, <b>17개</b>는 장소가 묶인 지역 분류 수입니다.</p><p>대표사진 주소 연결은 장소별 대표사진 URL 지정 현황이며 실제 브라우저 표시 성공 건수와는 다릅니다. 현재 URL 연결 <b>${photoWork.designated}곳</b> · 미지정 <b>${photoReviewCount}곳</b>이며, 미지정은 후보 검토 <b>${photoCoverage.reviewCandidate}곳</b> · 근거 확인 보류 <b>${photoCoverage.held}곳</b> · 사진 후보 없음 <b>${photoCoverage.noCandidate}곳</b>으로 구분합니다. 웹 원문에서 장소 일치가 확인된 사진만 지정하고 이용 권리는 별도로 확인합니다.</p></div></section></div><div class="hero-location-caption"><small>오늘의 촬영 장소 후보</small><strong>${escapeHtml(h?.name||'장소를 선택하세요')}</strong><span>${escapeHtml(h?.region||'')} · 오늘의 탐색 시작점</span><button type="button" id="heroShuffleBtn" class="hero-shuffle-btn" onclick="heroSelectionId='';try{sessionStorage.removeItem('fa3_home_random_place_r09');}catch(_e){}renderHome({preserveListState:true});" aria-label="다른 추천 촬영 장소 보기">다른 장소 추천 ↻</button></div></section>
+</div><div class="fa-r12-home-explainer"><p><b>${total.length}곳</b>은 카탈로그에 등록된 전체 장소 수이며, <b>17개</b>는 장소가 묶인 지역 분류 수입니다.</p><p>대표사진 주소 연결은 장소별 대표사진 URL 지정 현황이며 실제 브라우저 표시 성공 건수와는 다릅니다. 현재 URL 연결 <b>${photoWork.designated}곳</b> · 미지정 <b>${photoReviewCount}곳</b>이며, 미지정은 후보 검토 <b>${photoCoverage.reviewCandidate}곳</b> · 근거 확인 보류 <b>${photoCoverage.held}곳</b> · 사진 후보 없음 <b>${photoCoverage.noCandidate}곳</b>으로 구분합니다. 웹 원문에서 장소 일치가 확인된 사진만 지정하고 이용 권리는 별도로 확인합니다.</p></div></section>
 <section class="fa-r13-home-content-pair" aria-label="최근 장소와 저장한 장소">
 <div class="fa-r13-home-content-cell" id="recentSectionHost">${!recentOnlyMode&&recent.length&&recentSectionVisible()?recentSectionMarkup(recent,total.length):'<section class="section fa-r13-empty-content"><h2>새로 추가한 장소</h2><p>새로 추가된 장소가 있으면 이곳에 표시됩니다.</p></section>'}</div>
 <div class="fa-r13-home-content-cell">${recentSavedSectionMarkup(recentFavorites)}</div>
 </section>
-<div class="fa-home-workspace-strip"><span><b>내 촬영 현황</b> · 즐겨찾기 <b>${(state.favorites||[]).length}</b>곳 · 촬영 후보(비교) <b>${(comparePlaceIds||[]).length}</b>곳 · 진행 프로젝트 <b>${(state.shootProjects||[]).length}</b>건</span><span class="fa-home-workspace-actions"><button type="button" class="btn btn-outline" onclick="routeTo('favorites')">즐겨찾기</button><button type="button" class="btn btn-outline" onclick="routeTo('projects')">프로젝트</button></span></div><div class="notice"><strong>FRAME ATLAS 3.0 · v15.25</strong> 개인용 촬영 기획 도구 · 빌드 ${escapeHtml(window.__FRAME_ATLAS_BUILD__||APP_BUILD_VERSION)} · 사진 권리와 촬영 허가는 원문·운영처 확인 · 기록은 기기별 저장, 업데이트 전 JSON 백업 권장.</div>
+<div class="fa-home-workspace-strip"><span><b>내 촬영 현황</b> · 즐겨찾기 <b>${(state.favorites||[]).length}</b>곳 · 촬영 후보(비교) <b>${(comparePlaceIds||[]).length}</b>곳 · 진행 프로젝트 <b>${(state.shootProjects||[]).length}</b>건</span><span class="fa-home-workspace-actions"><button type="button" class="btn btn-outline" onclick="routeTo('favorites')">즐겨찾기</button><button type="button" class="btn btn-outline" onclick="routeTo('projects')">프로젝트</button></span></div><div class="notice"><strong>FRAME ATLAS 3.0 · v15.25</strong> 개인용 촬영 기획 도구 · 버전 ${escapeHtml(APP_DISPLAY_VERSION_LABEL)} · 사진 권리와 촬영 허가는 원문·운영처 확인 · 기록은 기기별 저장, 업데이트 전 JSON 백업 권장.</div>
 ${autoSnapshotStatusMarkup()}<section class="search-panel" id="searchPanel">
 <div class="field search-field"><label for="placeSearch">장소 검색하기</label><div class="search-input-wrap"><span class="search-glyph" aria-hidden="true">⌕</span><input class="input" id="placeSearch" name="fa_place_search_nofill" autocomplete="off" value="${escapeHtml(query)}" placeholder="장소명·지역·분류 키워드 검색" aria-describedby="searchActionStatus"><div class="search-actions"><button type="button" class="search-submit" id="placeSearchButton" aria-label="검색 실행">검색</button><button type="button" class="search-clear" id="clearSearchFilters" aria-label="모든 검색 조건 초기화">초기화</button></div></div><small class="search-taxonomy-hint">장소명·지역·분류를 입력하거나 아래 예시를 눌러 바로 검색하세요.</small><div class="search-example-row" role="group" aria-label="검색어 예시"><span>예시</span><button type="button" data-search-example="블랙박스">블랙박스</button><button type="button" data-search-example="호리존">호리존</button><button type="button" data-search-example="공장 창고">공장·창고</button><button type="button" data-search-example="정원">정원</button><button type="button" data-search-example="수변">수변</button><button type="button" data-search-example="야간">야간</button></div><small class="search-action-status" id="searchActionStatus" aria-live="polite">키워드 입력 또는 촬영 방향 선택</small></div>
+${(()=>{const activeParts=[];if(regionFilter!=='전체')activeParts.push(regionFilter);if(spaceFilter&&spaceFilter!=='전체'&&spaceFilter!=='실내·외 전체')activeParts.push(spaceFilter);if(moodFilter&&moodFilter!=='전체 분위기')activeParts.push(moodFilter);if(imageFilter&&imageFilter!=='전체')activeParts.push(imageFilter);if(rentalStatusFilter&&rentalStatusFilter!=='all')activeParts.push('대관상태');if(rentalUnitFilter&&rentalUnitFilter!=='all')activeParts.push('요금단위');if(permissionFilter&&permissionFilter!=='all')activeParts.push('촬영허가');if(parkingFilter&&parkingFilter!=='all')activeParts.push('주차');if(Array.isArray(rentalProductionFilters)&&rentalProductionFilters.length)activeParts.push('제작조건 '+rentalProductionFilters.length);const cnt=activeParts.length;const isOpen=!!window.__faMobileFiltersOpen;return `<div class="fa-filter-drawer-bar" id="faFilterDrawerBar"><div class="fa-filter-drawer-summary"><span class="fa-filter-drawer-title">세부 필터</span>${cnt?`<span class="fa-filter-count-badge" aria-label="적용된 필터 수">${cnt}개 적용</span>`:''}<span class="fa-filter-summary-text">${escapeHtml(cnt?activeParts.join(' · '):'전체 지역 · 실내·외 · 촬영 방향')}</span></div><div class="fa-filter-drawer-actions">${cnt?`<button type="button" class="btn btn-outline btn-sm fa-filter-reset-btn" id="faMobileFilterReset">초기화</button>`:''}<button type="button" class="btn btn-outline btn-sm fa-filter-toggle-btn" id="faFilterDrawerToggle" aria-expanded="${isOpen?'true':'false'}" aria-controls="faFilterDrawerBody">${isOpen?'필터 접기 ▲':'필터 열기 ▼'}</button></div></div><div class="fa-filter-drawer-body ${isOpen?'is-open':'is-collapsed'}" id="faFilterDrawerBody">`;})()}
 <div class="field"><label for="regionSelect">지역</label><select class="select" id="regionSelect"><option>전체</option>${REGION_LIST.map(r=>`<option ${regionFilter===r?'selected':''}>${r}</option>`).join('')}</select></div>
 <div class="field"><label for="spaceSelect">실내·외 구분</label><select class="select" id="spaceSelect">${SPACE_OPTIONS.map(x=>`<option ${spaceFilter===x?'selected':''}>${x}</option>`).join('')}</select></div>
 <div class="scout-presets integrated-concepts" role="group" aria-label="촬영 방향"><span class="scout-presets-label">촬영 방향</span><button type="button" class="scout-preset ${scoutPresetActive('portrait')?'active':''}" data-scout-preset="portrait" aria-pressed="${scoutPresetActive('portrait')}">인물·프로필</button><button type="button" class="scout-preset ${scoutPresetActive('fashion')?'active':''}" data-scout-preset="fashion" aria-pressed="${scoutPresetActive('fashion')}">패션·에디토리얼</button><button type="button" class="scout-preset ${scoutPresetActive('architecture')?'active':''}" data-scout-preset="architecture" aria-pressed="${scoutPresetActive('architecture')}">건축·조형</button><button type="button" class="scout-preset ${scoutPresetActive('industrial')?'active':''}" data-scout-preset="industrial" aria-pressed="${scoutPresetActive('industrial')}">산업·빈티지</button><button type="button" class="scout-preset ${scoutPresetActive('nature')?'active':''}" data-scout-preset="nature" aria-pressed="${scoutPresetActive('nature')}">자연·수변</button><button type="button" class="scout-preset ${scoutPresetActive('indoor')?'active':''}" data-scout-preset="indoor" aria-pressed="${scoutPresetActive('indoor')}">실내·전시</button><button type="button" class="scout-preset ${scoutPresetActive('night')?'active':''}" data-scout-preset="night" aria-pressed="${scoutPresetActive('night')}">야간·도시</button></div>
 <details class="rental-search-details" id="rentalSearchDetails"><summary><span><strong>대관 조건으로 좁히기</strong><small>등록 ${rentalStats.total}곳 · 요금 공개 ${rentalStats.published} · 일부 공개 ${rentalStats.partial} · 조건 확인 ${rentalStats.inquiry} · 미등록 ${rentalStats.unregistered} · 제작 조건 ${rentalProductionFilters.length}개 선택</small></span><span class="rental-search-summary-mark">필터 열기</span></summary><div class="rental-search-body"><div class="field"><label for="rentalStatusSelect">대관 정보 상태</label><select class="select" id="rentalStatusSelect"><option value="all" ${rentalStatusFilter==='all'?'selected':''}>전체 장소</option><option value="registered" ${rentalStatusFilter==='registered'?'selected':''}>대관 정보 등록 전체 (${rentalStats.total})</option><option value="needs_recheck" ${rentalStatusFilter==='needs_recheck'?'selected':''}>대관료 재확인 필요 (${rentalStats.needs_recheck})</option><option value="published" ${rentalStatusFilter==='published'?'selected':''}>공개 대관 요금 (${rentalStats.published})</option><option value="partial_shoot" ${rentalStatusFilter==='partial_shoot'?'selected':''}>촬영료 일부 공개 · 조건 확인 (${rentalStats.partial_shoot})</option><option value="partial_other" ${rentalStatusFilter==='partial_other'?'selected':''}>촬영료 외 금액만 공개 (${rentalStats.partial_other})</option><option value="partial_deposit" ${rentalStatusFilter==='partial_deposit'?'selected':''}>└ 예약금·보증금만 공개 (${rentalStats.partial_deposit})</option><option value="partial_venue" ${rentalStatusFilter==='partial_venue'?'selected':''}>└ 전시·팝업 등 공간요금 공개 (${rentalStats.partial_venue})</option><option value="partial_admission" ${rentalStatusFilter==='partial_admission'?'selected':''}>└ 일반 입장료 공개 (${rentalStats.partial_admission})</option><option value="entry_fee_separate" ${rentalStatusFilter==='entry_fee_separate'?'selected':''}>입장·관람료 별도 · 촬영료 확인 (${rentalStats.entry_fee_separate})</option><option value="quote" ${rentalStatusFilter==='quote'?'selected':''}>운영처 견적·요금표 미공개 (${rentalStats.quote})</option><option value="approval" ${rentalStatusFilter==='approval'?'selected':''}>사전 신청·심의·승인 필요 (${rentalStats.approval})</option><option value="seasonal" ${rentalStatusFilter==='seasonal'?'selected':''}>시즌·운영일 확인 (${rentalStats.seasonal})</option><option value="operation" ${rentalStatusFilter==='operation'?'selected':''}>운영·대관 상태 재확인 (${rentalStats.operation})</option><option value="conflicting" ${rentalStatusFilter==='conflicting'?'selected':''}>가격 출처 상충 (${rentalStats.conflicting})</option><option value="unregistered" ${rentalStatusFilter==='unregistered'?'selected':''}>대관 정보 미등록 (${rentalStats.unregistered})</option></select></div><div class="field"><label for="rentalUnitSelect">요금 단위</label><select class="select" id="rentalUnitSelect"><option value="all" ${rentalUnitFilter==='all'?'selected':''}>모든 단위</option><option value="hour" ${rentalUnitFilter==='hour'?'selected':''}>시간당 요금</option><option value="day" ${rentalUnitFilter==='day'?'selected':''}>반일·종일·일 단위</option><option value="booking" ${rentalUnitFilter==='booking'?'selected':''}>건별·패키지</option></select></div><div class="field"><label for="permissionFilterSelect">촬영 허가 상태</label><select class="select" id="permissionFilterSelect"><option value="all" ${permissionFilter==='all'?'selected':''}>전체</option><option value="possible" ${permissionFilter==='possible'?'selected':''}>촬영 가능 (${allPlaces().filter(p=>placePermissionMeta(p).status==='possible').length})</option><option value="negotiable" ${permissionFilter==='negotiable'?'selected':''}>사전 협의·승인 (${allPlaces().filter(p=>placePermissionMeta(p).status==='negotiable').length})</option><option value="restricted" ${permissionFilter==='restricted'?'selected':''}>불가·제한 (${allPlaces().filter(p=>placePermissionMeta(p).status==='restricted').length})</option><option value="unknown" ${permissionFilter==='unknown'?'selected':''}>미확인·확인 필요 (${allPlaces().filter(p=>placePermissionMeta(p).status==='unknown').length})</option></select></div><div class="field"><label for="parkingFilterSelect">주차·차량 진입</label><select class="select" id="parkingFilterSelect"><option value="all" ${parkingFilter==='all'?'selected':''}>전체</option><option value="available" ${parkingFilter==='available'?'selected':''}>주차 가능 (${allPlaces().filter(p=>placeParkingMeta(p).status==='available').length})</option><option value="limited" ${parkingFilter==='limited'?'selected':''}>조건부·인근 주차 (${allPlaces().filter(p=>placeParkingMeta(p).status==='limited').length})</option><option value="unavailable" ${parkingFilter==='unavailable'?'selected':''}>주차 불가 (${allPlaces().filter(p=>placeParkingMeta(p).status==='unavailable').length})</option><option value="unknown" ${parkingFilter==='unknown'?'selected':''}>미확인·확인 필요 (${allPlaces().filter(p=>placeParkingMeta(p).status==='unknown').length})</option></select></div><p class="rental-search-note">미등록은 대관 불가가 아니라 확인 자료 없음입니다. 공개 가격도 촬영 허가·예약 가능을 보장하지 않으며 입장료와 촬영료는 별도입니다. 제작 스펙이 확인되지 않은 장소는 해당 필터에 포함되지 않습니다.</p>${productionSpecFilterMarkup()}</div></details>
+</div>
 </section><div class="search-footer" id="searchFooter"><div class="chip-row">${SEARCH_REGION_GROUPS.map(r=>`<button class="chip ${regionFilter===r?'active':''}" data-region="${r}">${r}</button>`).join('')}<button class="chip ${imageFilter==='대표사진 후보 선택'?'active':''}" data-image-filter="대표사진 후보 선택">대표사진 선택 대기</button><button class="chip ${imageFilter==='대표사진 검토 보류'?'active':''}" data-image-filter="대표사진 검토 보류">대표사진 검토 보류</button><button class="chip ${imageFilter==='이미지 검색 필요'?'active':''}" data-image-filter="이미지 검색 필요">이미지 후보 없음</button></div><span class="result-count">현재 필터 결과 <b>${filtered.length}</b>곳 / 전체 카탈로그 <b>${total.length}</b>곳</span></div>${photoWork.pending?`<details class="home-photo-action home-photo-action-details" aria-label="대표사진 관리 현황"><summary class="home-photo-action-summary"><strong>대표사진 관리</strong><span>지정 ${photoWork.designated}곳 · 검토 대기 ${photoReviewCount}곳 · 후보 없음 ${photoWork.missing}곳</span><em>필요할 때 펼치기</em></summary><div class="home-photo-action-expanded"><div class="home-photo-action-copy"><p>대표사진 URL 연결 ${photoWork.designated}곳 · 일치 확인 후보 ${photoCoverage.confirmedCandidate}곳 · 추가 검토 후보 ${photoCoverage.reviewCandidate}곳 · 검증 보류 ${photoWork.held}곳 · 후보 없음 ${photoWork.missing}곳. 장소 일치가 확인된 후보라도 이미지 로딩·이용 권리 검증 전에는 후보로 보존하며 대표사진으로 자동 지정하지 않습니다. 장소가 특정되지 않거나 사진이 다른 장소를 가리키면 지정하지 않고 보류합니다. 사진 출처·이용 권리는 장소 일치와 별도로 확인합니다.</p>${photoCoverageStatusMarkup(photoCoverage)}</div><div class="home-photo-action-buttons">${waitingCover.slice(0,3).map(p=>`<button type="button" class="btn btn-secondary" data-home-photo-review="${escapeHtml(p.id)}">${escapeHtml(p.name)} 확인</button>`).join('')}</div></div></details>`:''}<section class="section" id="archiveSection">${archiveContentMarkup(filtered,total)}</section><footer class="footer">FRAME ATLAS 3.0 · Co-created by 지혜의 쉼터 · © 2026</footer>`;
 renderArchiveInChunks(document.getElementById('archiveSection'),filtered);wireHome();wireSortControls();updateNavigation();const _qSync=document.getElementById('placeSearch');if(_qSync&&_qSync.value!==query)_qSync.value=query;}
 function isNonPlaceSearchInput(raw){const t=String(raw||'').normalize('NFC').trim();if(!t)return false;if(/^(?:https?:\/\/|file:\/\/|github\.com\/)/i.test(t))return true;if(/^[a-zA-Z]:\\|^\/(?:working_dir|Users|home)\//.test(t))return true;if(/^[a-z0-9](?:[a-z0-9-]{0,38})\/[a-z0-9._-]+$/i.test(t))return true;return false;}
@@ -2102,7 +2142,17 @@ if(!window.__faRecentHistoryActionsWired){window.__faRecentHistoryActionsWired=t
  document.querySelectorAll('[data-image-filter]').forEach(b=>b.addEventListener('click',()=>{clearCommittedSearchForBrowse();imageFilter=imageFilter===b.dataset.imageFilter?'전체':b.dataset.imageFilter;renderHome();}));
  document.getElementById('emptyReset')?.addEventListener('click',resetFilters);
  document.getElementById('startExplore')?.addEventListener('click',()=>{document.getElementById('searchPanel')?.scrollIntoView({behavior:'smooth'});setTimeout(()=>document.getElementById('placeSearch')?.focus(),300);});
+ document.getElementById('heroStartSearchBtn')?.addEventListener('click',()=>{document.getElementById('searchPanel')?.scrollIntoView({behavior:'smooth'});setTimeout(()=>document.getElementById('placeSearch')?.focus(),300);});
  document.getElementById('heroProjects')?.addEventListener('click',()=>window.renderProjects&&window.renderProjects());
+ document.getElementById('faFilterDrawerToggle')?.addEventListener('click',()=>{
+  const body=document.getElementById('faFilterDrawerBody');
+  const btn=document.getElementById('faFilterDrawerToggle');
+  const next=!window.__faMobileFiltersOpen;
+  window.__faMobileFiltersOpen=next;
+  if(body){body.classList.toggle('is-open',next);body.classList.toggle('is-collapsed',!next);}
+  if(btn){btn.setAttribute('aria-expanded',next?'true':'false');btn.textContent=next?'필터 접기 ▲':'필터 열기 ▼';}
+ });
+ document.getElementById('faMobileFilterReset')?.addEventListener('click',resetFilters);
 }
 const SCOUT_PRESETS={portrait:{query:'환경인물',mood:'전체 분위기',label:'인물·프로필'},fashion:{query:'정제된 패션',mood:'전체 분위기',label:'패션·에디토리얼'},architecture:{query:'',mood:'건축·조형',label:'건축·조형'},industrial:{query:'',mood:'산업·빈티지',label:'산업·빈티지'},nature:{query:'',mood:'자연·수변',label:'자연·수변'},indoor:{query:'',mood:'실내·전시',label:'실내·전시'},night:{query:'',mood:'야간·도시',label:'야간·도시'}};
 function scoutPresetActive(key){const item=SCOUT_PRESETS[key];return !!item&&query===item.query&&moodFilter===item.mood;}
@@ -3260,10 +3310,12 @@ function renderMap(){
   const makePinIcon=(tier,isSavedBadge)=>{
     const colorMap={filmed:'#653EA1',reference:'#C08A16',saved:'#2563EB',general:'#E33F50'};
     const fill=colorMap[tier]||'#E33F50';
-    const extraCls=tier==='saved'?' fa19-saved-pin-blue':'';
+    const zNow=Number(mapInstance?.getZoom?.()??7);
+    const compactCls=zNow<=8?' fa19-pin-compact':'';
+    const extraCls=(tier==='saved'?' fa19-saved-pin-blue':'')+compactCls;
     const badgeHtml=(isSavedBadge&&savedPinsVisible)?'<span class="fa19-pin-saved-badge" aria-label="저장된 장소">♥</span>':'';
     const html=`<div class="fa19-unified-map-pin fa19-unified-pin fa19-unified-pin-plain${extraCls}" data-fa19-tier="${escapeHtml(tier)}" aria-hidden="true"><svg viewBox="0 0 34 42" role="presentation"><path d="M17 41C13.6 35.8 2 23.4 2 16.2a15 15 0 1 1 30 0C32 23.4 20.4 35.8 17 41Z" fill="${fill}" stroke="#fff" stroke-width="1.8"/></svg>${badgeHtml}</div>`;
-    return mapLibrary.divIcon({className:`fa19-map-marker fa19-unified-map-pin fa19-tier-${tier}${extraCls}`,html,iconSize:[25,31],iconAnchor:[12.5,30]});
+    return mapLibrary.divIcon({className:`fa19-map-marker fa19-unified-map-pin fa19-tier-${tier}${extraCls}`,html,iconSize:[20,25],iconAnchor:[10,25]});
   };
 
   const buildPinPopupHtml=(pinItem)=>{
@@ -3392,12 +3444,12 @@ function renderMap(){
       }else{
         const hasSaved=items.some(x=>x.effectiveTier==='saved');
         const bg=hasSaved&&items.every(x=>x.effectiveTier==='saved')?'#2563EB':'#E33F50';
-        const icon=mapLibrary.divIcon({className:'fa19-cluster-marker',html:`<span style="display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:${bg};color:white;border:2px solid white;font-weight:800">${count}</span>`,iconSize:[36,36],iconAnchor:[18,18]});
+        const icon=mapLibrary.divIcon({className:'fa19-cluster-marker',html:`<span class="fa19-cluster-dot" style="background:${bg}">${count}</span>`,iconSize:[30,30],iconAnchor:[15,15]});
         const marker=mapLibrary.marker([first.lat,first.lng],{icon,keyboard:true,title:`장소 ${count}곳`,zIndexOffset:950});
         marker.on('click',()=>{
           const popupRows=items.map(it=>'<button type="button" class="fa19-map-popup-place" data-fa19-open="'+escapeHtml(it.pid)+'"><span><b>'+escapeHtml(it.place.name)+'</b><small>'+escapeHtml(it.place.address||'주소 확인 필요')+'</small></span><b>상세보기 ↗</b></button>').join('');
           const popupHtml='<div class="fa19-map-popup fa19-map-cluster-popup"><div class="fa19-map-popup-kicker">장소 모음 · '+count+'곳</div><h3>이 핀에 포함된 장소</h3><div class="fa19-map-popup-list" style="max-height:250px;overflow-y:auto;overscroll-behavior:contain">'+popupRows+'</div></div>';
-          marker.bindPopup(popupHtml,{maxWidth:340,minWidth:245,autoPan:false});
+          marker.bindPopup(popupHtml,{maxWidth:340,minWidth:245,autoPan:true,autoPanPadding:[24,24]});
           if(typeof marker._openPopup==='function')marker._openPopup();
           else if(typeof marker.openPopup==='function')marker.openPopup();
         });
@@ -3741,6 +3793,32 @@ function renderMap(){
     window.__fa19NationalMap=mapInstance;
     if(engine.provider!=='kakao')L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(mapInstance);
     L.control.zoom({position:'bottomright'}).addTo(mapInstance);
+    if(engine.provider!=='kakao'){
+      let _faLastMapLatLng=null;
+      mapInstance.on('mousemove',function(ev){
+        const oe=ev&&ev.originalEvent;
+        if(oe&&oe.target&&oe.target.closest&&oe.target.closest('.leaflet-control,.leaflet-control-zoom,.fa-kakao-map-zoom,button'))return;
+        if(ev&&ev.latlng)_faLastMapLatLng=ev.latlng;
+      });
+      const _origZoomIn=mapInstance.zoomIn.bind(mapInstance);
+      const _origZoomOut=mapInstance.zoomOut.bind(mapInstance);
+      mapInstance.zoomIn=function(delta,opts){
+        if(_faLastMapLatLng&&typeof mapInstance.setZoomAround==='function'){
+          const step=Number.isFinite(Number(delta))?Number(delta):(mapInstance.options.zoomDelta||1);
+          const nextZoom=Math.min(mapInstance.getMaxZoom(),mapInstance.getZoom()+step);
+          return mapInstance.setZoomAround(_faLastMapLatLng,nextZoom,opts);
+        }
+        return _origZoomIn(delta,opts);
+      };
+      mapInstance.zoomOut=function(delta,opts){
+        if(_faLastMapLatLng&&typeof mapInstance.setZoomAround==='function'){
+          const step=Number.isFinite(Number(delta))?Number(delta):(mapInstance.options.zoomDelta||1);
+          const nextZoom=Math.max(mapInstance.getMinZoom(),mapInstance.getZoom()-step);
+          return mapInstance.setZoomAround(_faLastMapLatLng,nextZoom,opts);
+        }
+        return _origZoomOut(delta,opts);
+      };
+    }
     const providerStatus=document.getElementById('fa19-map-provider-status-r098');
     if(providerStatus)providerStatus.textContent=engine.provider==='kakao'?'카카오맵 SDK 로드됨 · 실제 지도 타일 표시 확인 필요':(engine.reason==='kakao_sdk_failed'?'카카오 지도 인증 실패 · 임시 지도 표시 중':'카카오 지도 키 미등록 · 임시 지도 표시 중');
     if(engine.provider==='kakao'&&mapInstance.on){mapInstance.on('tilesloaded',()=>{if(providerStatus)providerStatus.textContent='카카오맵 타일 표시 확인됨';});if(mapInstance._tilesLoaded&&providerStatus)providerStatus.textContent='카카오맵 타일 표시 확인됨';}
@@ -3749,8 +3827,14 @@ function renderMap(){
     window.__fa19AddressPinLayer=addressPinLayer;
     document.querySelectorAll('[data-fa19-region]').forEach(b=>b.addEventListener('click',()=>showRegion(b.dataset.fa19Region)));
     document.getElementById('fa19-map-reset')?.addEventListener('click',()=>showRegion(''));
+    let _fa19ZoomPinTimer=0;
     mapInstance.on('zoomend',()=>{
-      if(renderToken===window.__fa19MapRenderToken&&view==='map')drawFilteredPins();
+      if(renderToken!==window.__fa19MapRenderToken||view!=='map')return;
+      if(_fa19ZoomPinTimer)clearTimeout(_fa19ZoomPinTimer);
+      _fa19ZoomPinTimer=setTimeout(()=>{
+        _fa19ZoomPinTimer=0;
+        if(renderToken===window.__fa19MapRenderToken&&view==='map')drawFilteredPins();
+      },75);
     });
     mapInstance.on('popupopen',e=>{
       const popupEl=e.popup.getElement?.();
@@ -3901,8 +3985,15 @@ function renderMore(){
    <article class="more-card" id="userManualPanel">
     <div class="panel-kicker">USER GUIDE &amp; DISPLAY</div><h2>사용자 매뉴얼·화면 설정</h2><p>처음 사용하는 분도 화면별 순서, 버튼 기능, 기록 저장·복원 방법을 따라갈 수 있습니다. 다크 모드는 현재 기기에 저장됩니다.</p>
     <div class="button-row"><button class="btn btn-outline" id="darkToggle">${state.darkMode?'☀ 밝은 화면으로':'◐ 다크 모드'}</button></div>
-    <div class="button-row"><button class="btn btn-primary" data-man="start">처음 시작하기</button><button class="btn btn-outline" data-man="home">홈·검색</button><button class="btn btn-outline" data-man="card">장소 카드</button><button class="btn btn-outline" data-man="detail">상세·메모</button><button class="btn btn-outline" data-man="shoot-project">촬영 프로젝트</button><button class="btn btn-outline" data-man="field-audit">장소 검증 대장</button><button class="btn btn-outline" data-man="map">지도·길찾기</button><button class="btn btn-outline" data-man="saved">저장한 장소</button><button class="btn btn-outline" data-man="more">더보기</button><button class="btn btn-outline" data-man="backup">백업·복원</button><button class="btn btn-outline" data-man="privacySync">PC·iPhone 기록 구분</button><button class="btn btn-outline" data-man="admin">관리자 모드</button><button class="btn btn-outline" data-man="updates">업데이트 이력</button></div>
+    <div class="button-row"><button class="btn btn-primary" id="openMoreManualBtn" data-man="start">사용자 매뉴얼 열기</button><a class="btn btn-outline" href="./assets/manuals/frame-atlas-photographer-casebook.pdf" target="_blank" rel="noopener">실전 촬영 사례집 (PDF)</a></div>
    </article>
+  </div>
+  <details class="fa-more-admin-group" id="faMoreAdminGroup" ${editMode?'open':''}>
+   <summary class="fa-more-admin-summary">
+    <span class="fa-more-admin-summary-main"><strong>관리자 · 시스템 도구</strong><small>장소 편집·품질 진단·주소 좌표·이미지 관리·캐시·버전 (6개)</small></span>
+    <span class="fa-more-admin-badge ${editMode?'is-active':''}">${editMode?'관리자 모드 활성':'필요 시 펼치기'}</span>
+   </summary>
+   <div class="more-grid fa-more-admin-grid">
    <article class="more-card" id="placeAdminAccessPanel">
     <div class="panel-kicker">PLACE ADMINISTRATION</div><h2>관리자 모드 · 장소 편집</h2>
     <p>장소 추가·수정·삭제는 관리자 암호를 확인한 뒤에만 화면에서 실행할 수 있습니다. 관리자 암호는 이 기기에 따로 설정하는 앱 암호입니다.</p>
@@ -3915,7 +4006,7 @@ function renderMore(){
     <p>장소 데이터의 누락·미확인 상태, 장소별 검증 대장, 중복·저가치 장소 정리를 한 곳에서 관리합니다. 검사는 공식 허가나 사진 권리를 자동 인증하지 않으며, 개인 메모·프로젝트 브리프는 보고서에 포함하지 않습니다.</p>
     <div class="more-stat-row"><div class="more-stat"><strong>${placeRecordsForMore.length}</strong><span>장소</span></div><div class="more-stat"><strong>${placeRecordsForMore.filter(p=>hasDesignatedCover(p)).length}</strong><span>대표사진 지정</span></div><div class="more-stat"><strong>${placeRecordsForMore.filter(p=>!p.address&&!p.regionDetail&&!p.mapSearchQuery).length}</strong><span>위치 정보 누락</span></div></div>
     <div class="data-audit-grid"><div class="data-audit-stat"><strong>${placeRecordsForMore.filter(p=>p.regionRaw&&p.regionRaw!==p.region).length}</strong><span>지역 표기 정규화 대상</span></div><div class="data-audit-stat"><strong>${placeRecordsForMore.filter(p=>!String(p.address||'').trim()).length}</strong><span>주소 미입력</span></div><div class="data-audit-stat"><strong>${placeRecordsForMore.filter(p=>!String(p.shootingPermission||'').trim()||/(미확인|확인 필요|문의|협의|담당처|관리 주체|방문 전 확인)/i.test(String(p.shootingPermission||''))).length}</strong><span>촬영 허가 재확인 필요</span></div><div class="data-audit-stat"><strong>${placeRecordsForMore.filter(p=>p.photoHold||/미확인|unverified|재확인/i.test(String(p.photoMatchStatus||''))).length}</strong><span>사진 장소 일치 재검토</span></div></div>
-    <div class="button-row quality-entry-actions"><button class="btn btn-primary" id="openQualityAudit" aria-controls="qualityAuditPanel">전체 품질 진단</button><button class="btn btn-outline" id="openImageRuntimeAudit" aria-controls="qualityAuditPanel">대표사진·후보사진 로딩 검사</button><button class="btn btn-accent" id="openEditorialQualityAudit" aria-controls="editorialQualityPanel" title="참고자료 ID·분류·이미지 URL·시각 태그 일관성 검사">에디토리얼 참고자료 자동 검사 <span aria-hidden="true">↗</span></button><button class="btn btn-outline" data-man="field-audit">장소 검증 대장 열기</button></div>
+    <div class="button-row quality-entry-actions"><button class="btn btn-primary" id="openQualityAudit" aria-controls="qualityAuditPanel">전체 품질 진단</button><button class="btn btn-outline" id="openImageRuntimeAudit" aria-controls="qualityAuditPanel">대표사진·후보사진 로딩 검사</button><button class="btn btn-accent" id="openEditorialQualityAudit" aria-controls="editorialQualityPanel" title="참고자료 ID·분류·이미지 URL·시각 태그 일관성 검사">에디토리얼 참고자료 자동 검사 <span aria-hidden="true">↗</span></button><button class="btn btn-outline" data-man="admin-appendix">장소 검증 대장 안내</button></div>
     <div id="faAuditWorkbenchMount" style="margin-top:14px"></div>
     <details class="fa-address-geocode-tools" id="faCleanPlaceSection"><summary>중복·저가치 장소 정리 및 휴지통</summary><div class="fa-address-geocode-body" id="cleanPanel"></div></details>
    </article>
@@ -3946,8 +4037,17 @@ function renderMore(){
     </section></details>
     <details class="fa-address-geocode-tools" id="faDataSourceTools"><summary>데이터 출처 및 Cloudflare 분리 설정 (${escapeHtml((window.FRAME_ATLAS_DATA_CONFIG&&window.FRAME_ATLAS_DATA_CONFIG.getModeSummary?.().label)||'GitHub / 로컬 통합 운영')})</summary><div class="fa-address-geocode-body"><p>현재 기본 동작: <b>GitHub / 로컬 통합 운영</b> (<code>DATA_MANIFEST.json</code> 기준 32개 데이터 파일 / 22.42 MB). 향후 프로그램(GitHub Pages)과 대용량 데이터(Cloudflare R2 + Worker)를 분리 시험할 때만 아래 서버 주소를 설정합니다. 개인 기록(<code>localStorage</code>/<code>IndexedDB</code>)은 이 기기에만 보관되며 Cloudflare로 전송하지 않습니다.</p><label for="faDataWorkerBaseUrl">Cloudflare 데이터 Worker 주소</label><input id="faDataWorkerBaseUrl" type="url" inputmode="url" autocomplete="url" placeholder="https://frame-atlas-data-worker.<계정>.workers.dev" value="${escapeHtml((window.FRAME_ATLAS_DATA_CONFIG&&window.FRAME_ATLAS_DATA_CONFIG.getDataBaseUrl?.())||'')}"/><div class="button-row"><button type="button" class="btn btn-outline" id="faDataWorkerSave">데이터 서버 저장</button><button type="button" class="btn btn-primary" id="faDataWorkerTest">연결·무결성 테스트</button><button type="button" class="btn btn-outline" id="faDataWorkerReset">GitHub 기본값 복원</button></div><p id="faDataWorkerStatus" class="fa-address-geocode-status" role="status" aria-live="polite">${(window.FRAME_ATLAS_DATA_CONFIG&&window.FRAME_ATLAS_DATA_CONFIG.getDataBaseUrl?.())?'Cloudflare 데이터 분리 모드가 설정되어 있습니다. 연결·무결성 테스트를 실행하세요.':'현재 GitHub / 로컬 통합 운영 상태로 동작 중입니다. (Worker 연결 전까지 로컬 데이터를 그대로 사용합니다)'}</p><p class="note-small">배포 안내: <code>cloudflare/DEPLOY_CLOUDFLARE_DATA.md</code> · R2 업로드: <code>cloudflare/upload-data-to-r2.ps1</code></p></div></details>
    </article>
-  </div>
+   </div>
+  </details>
  </section><footer class="footer">FRAME ATLAS 3.0 · 개인 기록은 이 기기의 브라우저 저장소에 보관됩니다. 업데이트 전 JSON 백업을 권장합니다.</footer>`;
+ document.querySelectorAll('.fa-more-shortcuts a[href^="#"]').forEach(link=>{
+  link.addEventListener('click',()=>{
+   const targetId=link.getAttribute('href')?.slice(1);
+   const targetEl=targetId?document.getElementById(targetId):null;
+   const adminGroup=document.getElementById('faMoreAdminGroup');
+   if(adminGroup&&targetEl&&adminGroup.contains(targetEl)){adminGroup.open=true;}
+  });
+ });
  document.getElementById('faCheckBuildUpdate')?.addEventListener('click',async()=>{
   const statusEl=document.getElementById('faBuildUpdateStatus');
   const remoteEl=document.getElementById('faBuildRemote');
@@ -4024,7 +4124,7 @@ function renderMore(){
  document.getElementById('faAddressAuditExportCsv')?.addEventListener('click',()=>{const q=v=>{let s=String(v??'');if(/^\s*[=+@-]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"';};const rows=buildAddressAuditRows();const csv='\ufeff'+[['장소 ID','장소명','지역','주소','기존 QA 좌표 등급','카탈로그 검증 완료','주소 상태','검색 대기 여부'].map(q).join(','),...rows.map(r=>[r.placeId,r.name,r.region,r.address,r.qaCoordinateType,r.catalogGeoVerified?'Y':'N',r.addressState,r.queuePending?'Y':'N'].map(q).join(','))].join('\r\n');downloadQualityFile(`FRAME_ATLAS_${APP_BUILD_VERSION}_ADDRESS_AUDIT.csv`,csv,'text/csv;charset=utf-8');});
  const dataUrlInput=document.getElementById('faDataWorkerBaseUrl');const dataStatus=document.getElementById('faDataWorkerStatus');
  document.getElementById('faDataWorkerSave')?.addEventListener('click',()=>{const cfg=window.FRAME_ATLAS_DATA_CONFIG||{};const r=typeof cfg.setDataBaseUrl==='function'?cfg.setDataBaseUrl(dataUrlInput?.value||''):{ok:false,reason:'데이터 분리 설정 모듈을 불러오지 못했습니다.'};if(dataStatus)dataStatus.textContent=r.ok?`URL 저장됨 · 연결 테스트 미실행 (${r.baseUrl}). 아직 실제 분리 운영 확인 전입니다. ‘연결·무결성 테스트’를 실행하세요.`:(r.reason||'주소를 저장하지 못했습니다.');});
- document.getElementById('faDataWorkerTest')?.addEventListener('click',async()=>{const cfg=window.FRAME_ATLAS_DATA_CONFIG||{};if(dataStatus)dataStatus.textContent='DATA_MANIFEST.json 연결 및 637장소/92사례 무결성을 확인하고 있습니다...';const candidate=(dataUrlInput?.value||'').trim();const r=typeof cfg.testDataConnection==='function'?await cfg.testDataConnection({baseUrl:candidate||undefined,timeoutMs:8000}):{ok:false,message:'연결 확인 모듈이 없습니다.'};if(dataStatus)dataStatus.textContent=r.ok?`연결 정상 (${r.latencyMs}ms) · ${r.totalDataFiles}개 파일 (${(r.totalDataBytes/1048576).toFixed(2)} MB) · 장소 ${r.datasetCounts.places}곳 / 촬영사례 ${r.datasetCounts.shootCases}건 / 에디토리얼 ${r.datasetCounts.editorialTotal}건 확인`:`연결 실패 · ${r.status?'HTTP '+r.status+' · ':''}${r.message||''}`;});
+ document.getElementById('faDataWorkerTest')?.addEventListener('click',async()=>{const cfg=window.FRAME_ATLAS_DATA_CONFIG||{};if(dataStatus)dataStatus.textContent='DATA_MANIFEST.json 연결 및 '+(typeof PLACES!=='undefined'&&PLACES.length?PLACES.length:638)+'장소/92사례 무결성을 확인하고 있습니다...';const candidate=(dataUrlInput?.value||'').trim();const r=typeof cfg.testDataConnection==='function'?await cfg.testDataConnection({baseUrl:candidate||undefined,timeoutMs:8000}):{ok:false,message:'연결 확인 모듈이 없습니다.'};if(dataStatus)dataStatus.textContent=r.ok?`연결 정상 (${r.latencyMs}ms) · ${r.totalDataFiles}개 파일 (${(r.totalDataBytes/1048576).toFixed(2)} MB) · 장소 ${r.datasetCounts.places}곳 / 촬영사례 ${r.datasetCounts.shootCases}건 / 에디토리얼 ${r.datasetCounts.editorialTotal}건 확인`:`연결 실패 · ${r.status?'HTTP '+r.status+' · ':''}${r.message||''}`;});
  document.getElementById('faDataWorkerReset')?.addEventListener('click',()=>{const cfg=window.FRAME_ATLAS_DATA_CONFIG||{};const r=typeof cfg.clearDataBaseUrl==='function'?cfg.clearDataBaseUrl():{ok:false,reason:'초기화 실패'};if(dataUrlInput)dataUrlInput.value='';if(dataStatus)dataStatus.textContent=r.ok?'GitHub / 로컬 통합 모드로 복원했습니다.':'초기화에 실패했습니다.';});
  document.getElementById('newShootProjectFromMore')?.addEventListener('click',()=>window.renderProjects&&window.renderProjects({newProject:true}));
  document.getElementById('moreBackup')?.addEventListener('click',()=>{if(typeof window.exportBackup==='function'){window.exportBackup();return;}toast('백업 안전 모듈을 사용할 수 없어 백업을 중단했습니다. 페이지를 새로고침한 뒤에도 같으면 지원을 요청하세요.');});
@@ -4034,7 +4134,6 @@ function renderMore(){
  document.getElementById('moreEditMode')?.addEventListener('click',()=>{const b=document.getElementById('editModeBtn');if(b)b.click();});
  document.getElementById('moreAddPlace')?.addEventListener('click',()=>{if(!editMode){toast('먼저 관리자 모드 입장을 완료한 뒤 장소 추가를 다시 누르세요.');const b=document.getElementById('editModeBtn');if(b)b.click();return;}openPlaceEditor(null);});
  document.getElementById('openBackupManual')?.addEventListener('click',()=>openManual('backup'));
- document.getElementById('showGuide')?.addEventListener('click',()=>openManual('start'));
  document.querySelectorAll('[data-man]').forEach(b=>b.addEventListener('click',()=>openManual(b.dataset.man)));
  document.getElementById('sourceInfo')?.addEventListener('click',()=>toast('기본 장소 데이터는 프로그램에 포함됩니다. 즐겨찾기·메모·사용자 편집은 이 기기의 브라우저에 따로 저장됩니다.'));
  document.getElementById('reviewPhotoCandidates')?.addEventListener('click',()=>{query='';regionFilter='전체';spaceFilter='전체';moodFilter='전체 분위기';imageFilter='대표사진 후보 선택';routeTo('home');});document.getElementById('reviewPhotoHold')?.addEventListener('click',()=>{query='';regionFilter='전체';spaceFilter='전체';moodFilter='전체 분위기';imageFilter='대표사진 검토 보류';routeTo('home');});document.getElementById('findMissingImages')?.addEventListener('click',()=>{query='';regionFilter='전체';spaceFilter='전체';moodFilter='전체 분위기';imageFilter='이미지 검색 필요';routeTo('home');});
@@ -4368,7 +4467,7 @@ window.__faAppBridge={
 };
 
 </script>
-<button type="button" class="floating-top-button" id="floatingTop" aria-label="맨 위로 이동" hidden>↑ 맨 위로</button>
+<button type="button" class="floating-top-button" id="floatingTop" aria-label="맨 위로 이동" title="맨 위로 이동" hidden>↑</button>
 <script data-fa-inline-source="projects.js">/* FRAME ATLAS 3.0 v14.00 · project-purpose matching & production fit */
 (function(){
 'use strict';
@@ -5153,7 +5252,7 @@ function renderProjects(options={}){
  <nav class="project-section-jumpbar" aria-label="프로젝트 영역 빠른 이동"><button type="button" class="project-jump-btn" data-project-jump="projSecBrief">① 브리프</button><button type="button" class="project-jump-btn" data-project-jump="projSecLocations">② 후보 장소·레퍼런스</button><button type="button" class="project-jump-btn" data-project-jump="projSecRoute">③ 동선·시간표</button><button type="button" class="project-jump-btn" data-project-jump="projSecChecklist">④ 체크리스트·출력</button></nav>
  <div id="projSecBrief" class="project-form-grid">${field('프로젝트명 *','projectTitle',draft.title,'브랜드 캠페인 / 에디토리얼',{required:true})}${field('촬영 유형','projectType',draft.shootType,'',{select:typeOptions})}${field('진행 상태','projectStatus',draft.status,'',{select:statusOptions})}${field('촬영일','projectDate',draft.date,'',{type:'date'})}${field('촬영 시간대·콜타임','projectTimeWindow',draft.timeWindow,'예: 06:00 집결 · 07:00 촬영')}${field('선호 지역','projectRegion',draft.region,'',{select:['전체','서울','경기·수도권','인천','부산','대구','대전','광주','울산','세종','강원','충북','충남','전북','전남','경북','경남','제주']})}${field('주요 피사체','projectSubject',draft.subject,'예: 모델 1명 · 아우터')}${field('핵심 브리프','projectBrief',draft.brief,'촬영 목적·핵심 장면',{textarea:true,wide:true,rows:3})}<details class="project-ops-details"><summary>팀·필수 컷 <span>콜시트 · 장면 순서</span></summary><div class="project-form-grid">${field("스태프·콜시트","projectCrewSheet",draft.crewSheet,"모델 07:30 · 스타일 08:00 · 촬영팀 08:30",{textarea:true,wide:true,rows:3})}${field("필수 컷·장면 순서","projectShotList",draft.shotList,"전신 3컷 · 디테일 2컷 · 무빙 1컷",{textarea:true,wide:true,rows:3})}</div></details><details class="fa-project-advanced"><summary><span>세부 촬영 조건 <small>선택 입력</small></span><span class="fa-project-advanced-note">선택 항목</span></summary><div class="project-form-grid fa-project-advanced-grid">${field('의뢰인·브랜드 (선택)','projectClient',draft.client,'예: 개인 작업 / 브랜드명')}${field('분위기·시각 언어','projectMood',draft.mood,'저채도 · 구조적 · 미니멀',{textarea:true})}${field('빛·시간·날씨 조건','projectLight',draft.light,'측광 · 확산광 · 블루아워',{textarea:true})}${field('필요 장비','projectGear',draft.gear,'바디 · 렌즈 · 조명 · 전원',{textarea:true})}${field('납품물·규격','projectDeliverables',draft.deliverables,'가로 12컷 · 세로 6컷',{textarea:true})}${field('제약·확인할 조건','projectConstraints',draft.constraints,'인원 · 플래시 · 동선 · 예산',{textarea:true})}${field('대체 계획 / Plan B','projectBackupPlan',draft.backupPlan,'우천 · 혼잡 · 허가 불가 시 대안',{textarea:true})}${field('프로젝트 메모','projectNotes',draft.notes,'담당자 답변, 우선순위, 레퍼런스 메모',{textarea:true,wide:true})}</div></details>${projectRequirementsEditor(draft)}${projectOpsMiniMarkup(draft)}</div>
  ${(()=>{const staleSummary=selected.length?`<span class="project-rental-summary ${staleCount?'':'is-ok'}">${staleCount?`대관료 재확인 필요 후보 ${staleCount}곳`:'후보 대관료 확인 양호'}</span>`:'';return `<section id="projSecLocations" class="project-subsection"><div class="project-subsection-title"><div><h3>촬영 장소</h3></div><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">${staleSummary}<span class="project-candidate-count">${selected.length}곳</span></div></div>`;})()}
- <div class="project-place-picker"><div class="project-place-picker-controls"><input type="search" id="projectPlaceSearchInput" class="input" value="${e(projectPlaceSearchText)}" placeholder="637개 장소 실시간 검색 (장소명·지역·분류·주소)" aria-label="촬영 후보 장소 실시간 검색"><select id="projectPlaceRegionFilter" class="select" aria-label="지역 필터">${['전체',...REGION_LIST].map(r=>`<option value="${e(r)}" ${projectPlaceRegionFilter===r?'selected':''}>${e(r)}</option>`).join('')}</select><button type="button" class="btn btn-outline" id="projectImportFavorites" ${favEligible.length?'':'disabled'}>즐겨찾기 불러오기 (${favEligible.length})</button></div><div class="project-place-picker-meta"><span id="projectPlaceSearchMeta">검색 결과 ${pickerData.eligible.length}곳 (기존 후보 ${selected.length}곳 자동 제외)</span><button type="button" class="btn btn-outline btn-sm" id="projectImportCompare" ${safeArr(comparePlaceIds).length?'':'disabled'}>비교 목록 (${safeArr(comparePlaceIds).length})</button></div><div class="project-place-results" id="projectPlaceSearchResults">${pickerData.shownHtml}</div></div>
+ <div class="project-place-picker"><div class="project-place-picker-controls"><input type="search" id="projectPlaceSearchInput" class="input" value="${e(projectPlaceSearchText)}" placeholder="${(typeof PLACES!=='undefined'&&PLACES.length?PLACES.length:638)}개 장소 실시간 검색 (장소명·지역·분류·주소)" aria-label="촬영 후보 장소 실시간 검색"><select id="projectPlaceRegionFilter" class="select" aria-label="지역 필터">${['전체',...REGION_LIST].map(r=>`<option value="${e(r)}" ${projectPlaceRegionFilter===r?'selected':''}>${e(r)}</option>`).join('')}</select><button type="button" class="btn btn-outline" id="projectImportFavorites" ${favEligible.length?'':'disabled'}>즐겨찾기 불러오기 (${favEligible.length})</button></div><div class="project-place-picker-meta"><span id="projectPlaceSearchMeta">검색 결과 ${pickerData.eligible.length}곳 (기존 후보 ${selected.length}곳 자동 제외)</span><button type="button" class="btn btn-outline btn-sm" id="projectImportCompare" ${safeArr(comparePlaceIds).length?'':'disabled'}>비교 목록 (${safeArr(comparePlaceIds).length})</button></div><div class="project-place-results" id="projectPlaceSearchResults">${pickerData.shownHtml}</div></div>
  <div class="project-candidate-add"><select id="projectCandidateSelect" class="select"><option value="">장소 선택 · ${pickerData.eligible.length}곳</option>${pickerData.eligible.map(p=>`<option value="${e(p.id)}">${e(p.region)} · ${e(p.name)}</option>`).join('')}</select><button type="button" class="btn btn-outline" id="projectAddCandidate">장소 추가</button></div><div class="project-candidate-list">${selected.length?selected.map((id,i)=>candidateMarkup(id,i,selected.length,draft)).join(''):`<div class="project-empty-candidates"><b>후보 장소 없음</b><p>위 검색창에서 장소를 찾거나 즐겨찾기·비교 목록을 불러오세요.</p><button type="button" class="btn btn-outline" id="projectExplorePlaces">장소 탐색으로 이동</button></div>`}</div><div class="project-fit-comparison-slot">${projectFitComparisonMarkup(draft)}</div></section>
  ${(()=>{
  const refs=normalizeReferenceItems(draft.referenceItems);draft.referenceItems=refs;
@@ -5428,7 +5527,7 @@ var css=document.createElement('style');css.textContent='@media(min-width:1081px
 +'.in-cap{position:absolute;right:20px;bottom:56px;background:#0f1a33cc;border:1px solid #ffffff30;border-radius:12px;padding:10px 14px;font-size:13px}.in-cap small{display:block;opacity:.7;margin-top:3px}#introScreen footer{position:absolute;bottom:0;left:0;right:0;text-align:center;font-size:10px;padding:10px;background:#0f1a33f2;opacity:.9}';
 css.textContent+='@media(pointer:coarse){.favorite-btn{width:44px!important;height:44px!important}.card-actions button{min-height:42px;padding:8px 14px}.card-image-search a{display:inline-block;padding:11px 10px}.chip{min-height:40px}.bottom-nav button{min-height:48px}}';document.head.appendChild(css);document.addEventListener('click',function(e){var m=e.target.closest&&e.target.closest('#listMore');if(!m)return;e.preventDefault();var grid=document.querySelector('#archiveSection .location-grid');if(!grid)return;var bridge=window.__faAppBridge||{};if(typeof bridge.appendNextPage!=='function'){console.warn('[FRAME ATLAS] 페이지 추가 API가 준비되지 않았습니다.');return;}bridge.appendNextPage(grid,window.scrollX,window.scrollY);});
 document.addEventListener('click',function(e){var r=e.target.closest&&e.target.closest('.recent-item');if(r&&r.dataset.place&&!e.target.closest('[data-fav]')){e.preventDefault();e.stopPropagation();openDetail(r.dataset.place,r);}},true);
-var stack=[],restoringSnap=false,backActionBusy=false,cur={v:'home',id:null,scrollY:0,query:'',regionFilter:'전체',spaceFilter:'전체',moodFilter:'전체 분위기',imageFilter:'전체',listLimit:60},fl=document.createElement('div');fl.id='faFloat';fl.innerHTML='<button id="faBack" type="button" hidden aria-label="이전 화면으로 돌아가기">← 이전</button>';document.body.appendChild(fl);
+var stack=[],restoringSnap=false,backActionBusy=false,cur={v:'home',id:null,scrollY:0,query:'',regionFilter:'전체',spaceFilter:'전체',moodFilter:'전체 분위기',imageFilter:'전체',listLimit:60},fl=document.createElement('div');fl.id='faFloat';fl.innerHTML='<button id="faBack" type="button" hidden aria-label="이전 화면으로 돌아가기" title="이전 화면으로 돌아가기">←</button>';document.body.appendChild(fl);
 function screenSnap(){var bridge=window.__faAppBridge||{},safeView='home',safeId=null,navState={};try{safeView=typeof bridge.getView==='function'?bridge.getView():'home';safeId=typeof bridge.getCurrentPlaceId==='function'?bridge.getCurrentPlaceId():null;navState=typeof bridge.getNavigationState==='function'?bridge.getNavigationState()||{}:{};}catch(_e){}return{v:safeView,id:safeView==='detail'?safeId:null,scrollY:window.scrollY,query:typeof navState.query==='string'?navState.query:'',regionFilter:typeof navState.regionFilter==='string'?navState.regionFilter:'전체',spaceFilter:typeof navState.spaceFilter==='string'?navState.spaceFilter:'전체',moodFilter:typeof navState.moodFilter==='string'?navState.moodFilter:'전체 분위기',imageFilter:typeof navState.imageFilter==='string'?navState.imageFilter:'전체',rentalStatusFilter:navState.rentalStatusFilter||'all',rentalUnitFilter:navState.rentalUnitFilter||'all',rentalProductionFilters:Array.isArray(navState.rentalProductionFilters)?navState.rentalProductionFilters.slice():[],listLimit:typeof navState.listLimit==='number'?navState.listLimit:60,lastListState:navState.lastListState&&typeof navState.lastListState==='object'?Object.assign({},navState.lastListState):null};}
 cur=screenSnap();function track(){var snap=screenSnap();if(restoringSnap){cur=snap;return;}if(snap.v!==cur.v||snap.id!==cur.id){if(!stack.length||stack[stack.length-1].v!==cur.v||stack[stack.length-1].id!==cur.id){stack.push(cur);if(stack.length>30)stack.shift();}cur=snap;}else{cur.scrollY=snap.scrollY;cur.query=snap.query;cur.regionFilter=snap.regionFilter;cur.spaceFilter=snap.spaceFilter;cur.moodFilter=snap.moodFilter;cur.imageFilter=snap.imageFilter;cur.rentalStatusFilter=snap.rentalStatusFilter;cur.rentalUnitFilter=snap.rentalUnitFilter;cur.rentalProductionFilters=snap.rentalProductionFilters;cur.listLimit=snap.listLimit;cur.lastListState=snap.lastListState;}}
 function restoreSnap(p){if(!p||typeof p!=='object')throw new Error('이전 화면 기록을 읽을 수 없습니다.');restoringSnap=true;try{var bridge=window.__faAppBridge||{};if(typeof bridge.setNavigationState==='function')bridge.setNavigationState(p);var restored=typeof bridge.restoreNavigationState==='function'?!!bridge.restoreNavigationState(p):false;if(!restored&&typeof bridge.refresh==='function'){bridge.refresh();restored=true;}cur=screenSnap();requestAnimationFrame(function(){requestAnimationFrame(function(){window.scrollTo(0,Math.max(0,Number(p.scrollY)||0));});});return restored;}catch(err){console.error('[FRAME ATLAS 이전 화면 복원]',err);try{var fallback=window.__faAppBridge||{};if(typeof fallback.restoreNavigationState==='function')fallback.restoreNavigationState({v:'home'});else if(typeof fallback.refresh==='function')fallback.refresh();cur=screenSnap();}catch(fallbackErr){console.error('[FRAME ATLAS 홈 복구]',fallbackErr);}try{if(window.__fa&&typeof window.__fa.say==='function')window.__fa.say('이전 화면 복원 중 문제가 발생해 안전한 화면으로 이동했습니다.');}catch(_e){}return false;}finally{setTimeout(function(){restoringSnap=false;cur=screenSnap();upd();},0);}}
@@ -5444,32 +5543,33 @@ try{if(sessionStorage.getItem('fa_intro_v1516_r13'))return;}catch(e){}
 var d=document.createElement('div');d.id='introScreen';
 d.innerHTML=`<div class="fa-r10-intro-shell">
   <header class="fa-r10-intro-header">
-    <img class="fa-r10-intro-logo" src="icons/icon-192.png" alt="FRAME ATLAS 로고" width="48" height="48" decoding="async">
-    <div class="fa-r10-intro-brand"><strong>FRAME ATLAS</strong><span>3.0 · LOCATION ARCHIVE</span></div>
+    <img class="fa-r10-intro-logo fa-bcl-intro-wordmark" src="assets/brand-logos/logo-a-wordmark-dark.svg" alt="FRAME ATLAS 로고" height="44" decoding="async">
+    <div class="fa-r10-intro-brand"><strong>FRAME ATLAS</strong><span>로케이션 스카우팅 스튜디오</span></div>
   </header>
   <main class="fa-r10-intro-main">
     <div class="fa-r10-intro-photo" id="inBg" aria-hidden="true"></div>
     <div class="fa-r10-intro-shade" aria-hidden="true"></div>
     <section class="fa-r10-intro-copy">
-      <h1>장면이 시작되는<br><em>장소를 찾다.</em></h1>
-      <p>전국의 촬영 장소와 공간의 분위기를 탐색하세요.</p>
-      <button id="inStart" class="fa-r10-intro-start" type="button">장소 탐색 시작하기 <span aria-hidden="true">↗</span></button>
+      <div class="fa-r10-intro-kicker">대한민국 촬영 로케이션 아카이브</div>
+      <h1>장면이 시작되는<br><em>특별한 공간</em>을<br>발견하세요.</h1>
+      <p>장소를 발견하고, 장면을 기록하고, 영감을 완성하다.</p>
+      <button id="inStart" class="fa-r10-intro-start" type="button">시작하기 <span aria-hidden="true">›</span></button>
     </section>
   </main>
-  <footer class="fa-r10-intro-footer"><span>FRAME ATLAS 3.0 · Co-created by 지혜의 쉼터 · © 2026</span></footer>
+  <footer class="fa-r10-intro-footer"><img class="fa-bcl-emblem-badge" src="assets/brand-logos/logo-c-emblem-dark.svg" alt="FRAME ATLAS 엠블럼" width="28" height="28" decoding="async"><span>FRAME ATLAS 3.0 · Co-created by 지혜의 쉼터 · © 2026</span></footer>
 </div>`;
-document.body.appendChild(d);
+document.documentElement.classList.add('fa-intro-active');document.body.classList.add('fa-intro-active');document.body.appendChild(d);
 var introStart=d.querySelector('#inStart');
 var introLeaving=false;
 function go(){
  if(introLeaving||!d.isConnected)return;
  introLeaving=true;
- try{sessionStorage.setItem('fa_intro_v1516_r13','1');}catch(e){}
+ try{sessionStorage.setItem('fa_intro_v1516_r13','1');}catch(e){}document.documentElement.classList.remove('fa-intro-active');document.body.classList.remove('fa-intro-active');
  introStart.disabled=true;
  d.setAttribute('aria-hidden','true');
  requestAnimationFrame(function(){d.classList.add('out');});
  var removed=false;
- function removeIntro(){if(removed)return;removed=true;if(d.isConnected)d.remove();}
+ function removeIntro(){if(removed)return;removed=true;document.documentElement.classList.remove('fa-intro-active');document.body.classList.remove('fa-intro-active');if(d.isConnected)d.remove();}
  d.addEventListener('transitionend',function(e){if(e.target===d&&e.propertyName==='opacity')removeIntro();},{once:true});
  setTimeout(removeIntro,700);
 }
@@ -6067,74 +6167,371 @@ window.__faFieldAudit={categories:CATEGORIES,buildTasks:buildTasks,refresh:refre
 })();</script><script data-fa-inline-source="manual.js">
 (function(){
 'use strict';
-var SECTIONS=[
-{id:'start',title:'처음 시작하기',html:'<p class="mn-lead">FRAME ATLAS는 관광 안내 앱이 아니라 촬영 장소를 찾고, 장면을 기획하고, 현장 정보를 기록하는 개인용 도구입니다.</p><ol><li>「시작하기」를 눌러 장소 목록으로 이동합니다.</li><li>검색창은 장소명·주소 및 에디토리얼 대·중·소분류에 연결된 키워드와 장소명·주소를 함께 검색합니다. 지역은 실제 지역값, 공간 유형은 장소의 실내·외 속성을 우선하며 속성이 미상일 때만 분류를 보조 근거로 사용합니다. 촬영 분위기는 에디토리얼 분류 ID와 분위기 태그를 함께 참조합니다. 여러 조건은 AND 방식으로 결합됩니다.</li><li>상단 「새로 추가한 장소」에는 통합·신규 등록 장소를 포함해 PC에서는 6곳, iPhone에서는 3곳이 나옵니다. 전체 장소는 목록 정렬 기능을 이용하세요.<br>장소 카드를 눌러 상세 화면을 확인합니다.</li><li>마음에 드는 장소는 저장(♡)하고, 개인 메모와 촬영 계획을 기록합니다.</li></ol><div class="mn-note"><b>핵심:</b> 장소 정보는 사전 조사용입니다. 운영시간·출입·촬영 허가는 방문 전에 공식 출처로 확인하세요.</div>'},
-{id:'detail',title:'장소 상세 화면',html:'<h3>공간의 시각적 특징</h3><p>건축선, 표면 재료, 빛, 배경의 깊이처럼 촬영 판단에 필요한 단서만 간단히 보여줍니다. 상세 화면의 요약은 촬영 전 빠른 검토용입니다.</p><h3>에디토리얼 참고자료</h3><p>각 장소에는 그 장소에 지정한 FRAME ATLAS 대·중·소분류와 일치하는 활성 패션 화보를 최대 2개 연결합니다. 화보가 현재 장소에서 촬영되었다는 뜻은 아닙니다.</p><ul><li>사진이 로드되면 누를 때 앱 안에서 크게 미리 볼 수 있습니다. 발행처 원문은 카드의 「발행처 원문 ↗」 링크로 따로 엽니다.</li><li>「다른 사진 ↻」 버튼으로 동일한 에디토리얼의 다른 사진 후보를 차례로 볼 수 있습니다. 장소를 다시 열면 분류에 맞는 참고자료 조합도 순환합니다.</li><li>대표 이미지 아래의 「앱 내부 갤러리 보기」를 누르면 해당 장소에 지정된 분류 ID에 맞는 참고자료만 필터링된 앱 내부 갤러리가 열립니다. 갤러리에서 「전체 갤러리 보기」를 선택하면 필터를 해제할 수 있습니다.</li><li>원문에서 더 많은 사진을 확인할 수 있습니다.</li><li>화보는 구도·빛·스타일링의 참고용이며, 이미지 재사용 허가는 별도입니다.</li></ul><h3>지도와 길찾기</h3><p>상세 화면 상단의 「지도 보기」, 「길찾기 · 네이버」 또는 「티맵 길찾기」를 사용합니다. 정확 주소 좌표가 있으면 시설 건물 위치를 목적지로 전달하고, 좌표가 없으면 장소명·주소 검색으로 전환합니다. 여러 촬영 후보는 각 목적지를 순서대로 열어야 하며, 한 번의 다중 경유지 길안내는 아닙니다. 하단의 중복 지도 패널과 좌표 입력란은 정리했습니다. 장소명·주소로 검색한 뒤 실제 출입구와 촬영 위치를 확인하세요.</p><h3>개인 촬영 메모·현장 체크리스트</h3><p>오른쪽 열에서 개인 촬영 메모가 현장 촬영 체크리스트보다 먼저 표시됩니다. 두 항목은 제목 줄을 눌러 필요한 때만 펼칩니다. 저장된 개인 메모가 있으면 접힌 제목 줄에서 기록 유무를 볼 수 있으며, 「메모 저장」 후 상태 표시가 갱신됩니다.</p><h3>사전 촬영기획</h3><p>처음에는 콘셉트, 빛 방향, 필수 컷만 적으면 됩니다. 세부 항목은 필요할 때 열어 작성하고 「촬영 계획 저장」을 누릅니다.</p>'},
-{id:'photos',title:'대표사진과 내 사진 후보',html:'<p class="mn-lead">대표사진은 장소 카드와 상세화면에서 공간을 빠르게 인식하기 위한 기본 이미지입니다. 사진 1장과 대안 후보 최대 3장을 합쳐 장소별 총 4장까지만 관리합니다.</p><h3>현재 대표사진 확인하기</h3><ol><li>장소 상세화면의 「대표사진 변경」 영역은 항상 펼쳐져 있습니다. 처음 열면 현재 대표사진이 「현재 대표사진」 표시와 함께 첫 번째 카드로 보입니다.</li><li>그 아래 대안 사진은 아직 대표사진으로 사용하지 않는 후보입니다. 후보 카드는 사진 미리보기, 이름, 원문 링크, 「이 사진으로 대표사진 변경」 및 「후보 삭제」로 구성됩니다.</li><li>대표사진을 바꾸려면 원하는 후보 카드에서 「이 사진으로 대표사진 변경」을 누릅니다. 검색하거나 후보로 보관하는 것만으로 대표사진은 바뀌지 않습니다.</li></ol><h3>내 컴퓨터·휴대전화의 사진 파일을 후보로 추가</h3><ol><li>「내 사진 파일을 후보로 추가」에서 「사진 파일 선택」을 누릅니다. JPG·PNG·WebP를 지원하며, 원본은 20MB 이하여야 합니다.</li><li>앱은 브라우저 안에서 사진의 긴 변을 최대 1,280px로 줄이고 WebP/JPEG로 압축합니다. 파일당 최대 120KB, 업로드 사진 전체 합계 최대 400KB로 제한합니다. 목표는 파일당 약 100KB입니다.</li><li>압축 미리보기·용량·해상도를 확인하고 「압축 사진을 후보로 저장」을 누릅니다. 저장되기 전에는 개인 기록에 추가되지 않습니다.</li><li>직접 올린 사진은 사용자가 제공한 이미지로 기록되며 장소 적합성이나 사진 속 장소의 일치 여부를 자동 판정하지 않습니다. 본인이 사용 권한이 있는 사진을 올리세요.</li><li>후보가 이미 4장(대표사진 포함)이라면 먼저 대안 후보를 삭제해야 새 사진을 등록할 수 있습니다.</li></ol><h3>대표사진을 원래 사진으로 되돌리기</h3><p>대표사진을 변경하면 교체 전 대표사진이 「이전 대표사진으로 복원」 후보로 자동 보관됩니다. 대표사진을 포함해 이미 4장이 보관되어 있고 새 사진이 기존 후보가 아니라면, 기존 후보를 몰래 덮어쓰지 않도록 대표사진 변경을 중단합니다. 먼저 더 이상 필요하지 않은 후보에서 「후보 삭제」를 누른 뒤 다시 변경하세요. 대안 목록에서 이전 사진을 골라 다시 대표사진으로 지정할 수 있습니다.</p><h3>후보 삭제와 저장 공간</h3><p>「후보 삭제」는 현재 대표사진이 아닌 사진만 제거합니다. 앱에 저장된 직접 업로드 사진이 다른 대표사진·후보에서 더 이상 참조되지 않으면 압축 이미지 데이터도 함께 지워 저장 공간을 회수합니다. 외부 URL 후보를 삭제해도 원본 사이트의 파일은 삭제되지 않습니다.</p><div class="mn-note"><b>백업:</b> 「더보기 → 백업·복구 → 개인 기록 JSON 백업」에는 직접 올려 압축한 사진이 포함됩니다. 사진이 들어가면 백업 파일 크기가 커질 수 있으니 다운로드가 끝났는지 확인하고 다른 폴더나 iCloud Drive에 보관하세요. PC와 iPhone은 자동 동기화되지 않으므로 각각 관리해야 합니다.</div>'},
-{id:'editorial',title:'에디토리얼 참고자료 활용',html:'<p class="mn-lead">전문 촬영자는 화보를 그대로 복제하기보다 장소에 맞게 구조·빛·포즈를 재해석합니다.</p><ul><li><b>공간:</b> 수직·수평선, 반복 패턴, 프레임 안의 프레임을 봅니다.</li><li><b>빛:</b> 역광, 하드 라이트, 반사, 그림자 경계를 확인합니다.</li><li><b>인물:</b> 공간 속 크기와 위치, 의상 실루엣의 대비를 살핍니다.</li><li><b>현장 적용:</b> 실제 장소의 허용 구역과 빛 방향에 맞춰 와이드·인물·디테일 컷으로 변환합니다.</li></ul><p>장소별 연결은 최대 2건을 기본으로 합니다. 로드된 사진은 눌러 앱 안에서 확대하고, 발행처 원문은 별도 링크로 엽니다. 「다른 사진 ↻」로 보조 후보를 넘겨볼 수 있습니다. 매칭 근거가 부족한 장소는 억지로 화보를 연결하지 않습니다.</p>'},
-{id:'save',title:'저장·메모·촬영 계획',html:'<ul><li><b>저장 장소:</b> 다시 볼 장소를 즐겨찾기에 추가합니다.</li><li><b>개인 메모:</b> 답사 결과, 촬영 가능한 위치, 운영자 답변을 기록합니다.</li><li><b>촬영 계획:</b> 목적·분위기·빛·필수 컷·장비·대체 계획을 기록합니다.</li><li><b>체크리스트:</b> 촬영 전·현장·촬영 후 확인 사항을 체크합니다.</li></ul><p>개인 기록은 현재 브라우저에 저장됩니다. PC와 아이폰 사이에 자동 동기화되지 않습니다.</p>'},
-{id:'backup',title:'백업과 복원',html:'<ol><li>「더보기」에서 「백업·복구」를 엽니다.</li><li>개인 기록 JSON을 다운로드해 별도 폴더 또는 iCloud Drive에 보관합니다.</li><li>복원할 때는 먼저 기록 개수를 확인합니다.</li><li>「병합」은 기존 기록을 유지하며 추가하고, 「전체 교체」는 현재 기록을 백업 시점으로 바꿉니다.</li></ol><div class="mn-note"><b>중요:</b> PC와 아이폰은 각각 백업하세요. 최신 기록이 있을 때 오래된 백업으로 전체 교체하지 마세요.</div>'},
-{id:'localhost-migration',title:'file://에서 localhost로 전환',html:'<p class="mn-lead">Edge에서 파일을 직접 여는 <code>file://</code> 방식은 기본 저장 기능 일부가 동작하더라도 서비스 워커와 오프라인 캐시 등록이 제한됩니다. 진단 결과 이 앱은 localhost에서 다시 실행하는 방식이 적절합니다.</p><ol><li><b>먼저 기존 앱에서 백업:</b> 현재 file://로 열어 둔 앱에서 「더보기 → 내 기록 관리」의 「개인 기록 JSON 백업」을 내려받습니다. 백업에는 즐겨찾기·메모·프로젝트·촬영 계획 등 개인 기록이 포함될 수 있으므로 별도로 안전하게 보관합니다.</li><li>최신 전체 ZIP을 새 폴더에 압축 해제하고 Windows에서 <code>start_windows.bat</code>을 더블클릭합니다. Python 3가 필요합니다.</li><li>열린 브라우저 주소가 <code>실행 창에 표시된 현재 localhost 주소</code>인지 확인합니다. <code>file:///...</code> 주소가 나오면 아직 전환된 것이 아닙니다.</li><li>localhost 앱에서 「더보기 → 내 기록 관리」 또는 「백업·복구」로 이동해 이전에 받은 개인 기록 JSON을 복원합니다. file://와 localhost는 서로 다른 브라우저 저장 영역이므로 자동 이동하지 않습니다.</li><li>페이지를 새로고침하고 「더보기 → 실행 환경·저장 안전 진단」을 다시 실행합니다. 서비스 워커 등록 후 첫 탭이 아직 제어되지 않으면 한 번 더 새로고침하고 재검사합니다.</li><li>기본 포트 8765를 유지하세요. 다른 포트로 바꾸면 브라우저가 별도 저장 영역으로 취급할 수 있습니다. 서버를 종료할 때는 검은색 콘솔 창에서 Ctrl+C를 누릅니다.</li></ol><div class="mn-note"><b>중요:</b> localhost 전환 전에 기존 JSON을 다운로드하지 않으면 file://의 개인 기록이 새 주소에 자동으로 나타나지 않을 수 있습니다. 기존 폴더와 백업 파일은 전환 확인이 끝날 때까지 삭제하지 마세요.</div>'},
-{id:'update',title:'프로그램 업데이트',html:'<ol><li>업데이트 전 개인 기록 JSON을 백업합니다.</li><li>제공된 최신 전체 ZIP을 기준 버전과 확인한 뒤 사용합니다.</li><li>PC는 강력 새로고침(Ctrl+F5), 아이폰은 Safari에서 페이지를 다시 엽니다.</li><li>장소 수, 이미지 표시, 상세 화면, 매뉴얼, 백업·복원을 확인합니다.</li></ol><p>관리자 모드에서 편집한 내용이 공통 웹사이트에 자동 반영되는 것은 아닙니다. 공통 데이터 반영은 프로그램 파일을 수정한 뒤 다시 배포해야 합니다.</p>'},
-{id:'trouble',title:'문제가 있을 때',html:'<h3>사진이 보이지 않음</h3><p>미리보기는 먼저 다른 이미지 주소와 무참조 요청으로 재시도합니다. 실패하면 갤러리의 「미리보기 다시 시도 ↻」 또는 다른 후보를 이용하고, 「발행처 원문 ↗」을 별도로 열어 확인합니다. 원문 페이지에서 사진이 보이더라도 앱 미리보기 성공이나 사진 재사용 권리가 자동 확정되는 것은 아닙니다.</p><h3>화면이 예전 버전처럼 보임</h3><p>PC는 Ctrl+F5, 아이폰은 Safari 탭을 다시 열어 확인합니다. 앱 파일과 개인 기록 백업은 별개입니다.</p><h3>저장한 기록이 사라짐</h3><p>같은 사이트 주소와 브라우저인지 확인한 뒤, 백업 JSON이 있으면 기록 개수를 비교하고 복원합니다.</p>'}
 
-,{id:'sort-and-editorial',title:'장소 정렬과 에디토리얼 참고자료',html:'<p>장소 목록 위의 정렬 버튼에서 랜덤·최신순·번호순·가나다순·지역순·공간 유형·촬영 분위기·촬영 잠재력을 선택할 수 있습니다. 랜덤을 다시 누르면 순서가 새로 섞이고, 다른 활성 정렬을 다시 누르면 정렬 방향이 바뀝니다.</p><p>신규 장소는 적합한 에디토리얼 대·중·소분류와 유형 참고자료를 함께 연결합니다. 대표 이미지 클릭은 앱 안에서 확대 미리보기로 열리고, “발행처 원문 ↗”은 별도 링크입니다. “앱 내부 갤러리 보기”는 내부 분류 갤러리로 이동합니다. 발행처에 따라 로그인 또는 유료 멤버십이 필요할 수 있습니다. 이미지 참고 권한은 사진의 재사용 권한을 뜻하지 않습니다.</p>'},
-{id:'memo-safe-update',title:'개인 메모를 안전하게 보관하기',html:'<p>즐겨찾기·메모·촬영 계획은 브라우저별 로컬 저장공간에 보관되며 PC와 iPhone 사이에서 자동 동기화하지 않습니다. 두 기기 모두에 메모가 있다면 각 기기에서 별도로 개인 기록 JSON을 내보내 보관하세요.</p><p>v13.70에서는 국립기상박물관·삼성화재 모빌리티뮤지엄·국립광주과학관·세종 국립어린이박물관·울산 대왕암공원 출렁다리·천리포수목원 등 신규 장소 6곳과 FENDI·HUNTER·FRAME·MUGLER·VERSACE 캠페인 유형 참고자료 5건을 후보로만 추가했으며, 대표사진·촬영 허가·재사용 권리가 자동 확정되지 않습니다. 이번 버전은 기존 저장 키(frameAtlas3Reference_v5)와 스키마 3을 유지합니다. 앱이 열릴 때 상태를 정규화하거나 다시 저장하기 전에 기존 localStorage 원문을 버전별 키(현재 버전의 frameAtlas3PreUpdateSnapshot_v12_74 같은 개별 키)에 복사하고 저장값이 동일한지 다시 읽어 확인합니다. 「더보기 → 개인 기록 JSON 백업」은 현재 정상화된 기록을 저장하며, 「업데이트 전 원본 보호본 다운로드」는 기존 원문을 JSON으로 내려받습니다. 각 버전은 별도 보호본 키를 사용하므로 과거 버전 보호본을 자동으로 덮어쓰지 않습니다. 새 버전에서 자동 보호본 생성에 실패하면 경고를 표시하고 개인 기록 저장을 잠시 막아 기존 메모를 덮어쓰지 않도록 합니다. 이때 먼저 「개인 기록 JSON 백업」을 눌러 다운로드를 시작하면 이후 저장을 다시 허용합니다.</p><p><b>중요한 한계:</b> 저장 공간 부족·브라우저/사생활 보호 모드·브라우저 데이터 삭제·사이트 도메인 변경·다른 기기에서는 자동 보호본이 없거나 생성되지 않을 수 있습니다. PC와 아이폰은 서로 별도 저장소이므로 각 기기에서 개인 기록 JSON을 각각 보관해야 합니다.</p>'}
-,{id:'v1398-editorial-preview-photo-repair',title:'에디토리얼 적용 메모와 사진 미리보기 · v13.98',html:'<p class="mn-lead">에디토리얼 자료의 목적은 사진을 그대로 복제하는 것이 아니라 공간·빛·구도·인물 배치의 아이디어를 실제 촬영 환경에 맞게 해석하는 것입니다.</p><h3>1. 적용 메모를 펼쳐 보기</h3><ol><li>장소 상세의 에디토리얼 참고자료 카드에서 요약 설명 아래 <b>「적용 메모 · 눌러서 펼치기 ↓」</b> 표시를 찾습니다.</li><li>이 표시를 누르면 장소에 적용할 구도·빛·스타일링 등의 메모가 펼쳐집니다. 다시 누르면 접힙니다. 카드 요약은 빠르게 훑고, 적용 메모는 실제 콘셉트를 구체화할 때 읽으세요.</li></ol><h3>2. 사진 미리보기와 발행처 원문</h3><ol><li>카드 이미지가 정상적으로 보이면 이미지를 눌러 앱 안에서 큰 화면으로 확인합니다. 확대 화면에서 <b>「발행처 원문 ↗」</b>은 별도 링크입니다.</li><li>이미지 로딩이 실패하면 앱은 같은 주소를 무참조 방식으로 다시 요청하고, 다음 등록 이미지 후보도 순서대로 시도합니다.</li><li>전체 에디토리얼 갤러리에서 계속 실패하면 <b>「미리보기 다시 시도 ↻」</b>를 누르거나 원문·다른 이미지 후보 링크를 사용합니다.</li><li>원문 페이지에서 이미지를 볼 수 있어도 앱에서 직접 미리보기가 가능한 것, 사진이 해당 장소에서 촬영된 것, 사진을 복제·재배포·상업적으로 사용할 수 있는 것은 각각 다른 문제입니다.</li></ol><h3>3. 대표사진과 후보사진의 차이</h3><p>대표사진은 장소 카드와 상세 상단을 대표하는 사진입니다. 후보사진은 검토를 위해 보관한 대안으로, 사용자가 직접 「이 사진으로 대표사진 변경」을 누르기 전에는 대표사진이 바뀌지 않습니다. 장소 일치가 확인되어도 사진 재사용 권리는 별도 확인해야 합니다.</p><h3>4. 사진 보완 장소와 대표사진 변경 화면</h3><p>v13.98에서 서울 서포트스튜디오 1장, 오스프리 스튜디오 1장, 아이빅아트센터 3장, 송삼이네 4장을 후보로 추가했습니다. 송삼이네는 200×200 미리보기여서 고해상도 원본 확인 전 대표사진으로 쓰지 않는 것이 좋습니다. 9장 모두 재사용 권리는 미확인이고 대표사진으로 자동 지정하지 않았습니다.</p><p>대표사진 관리 영역에는 현재 장소명이 표시됩니다. 장소를 다시 확인하려고 화면 위로 이동하지 않아도 되며, 후보의 <b>「이 사진으로 대표사진 변경」</b>을 직접 누르기 전까지 현재 대표사진은 유지됩니다.</p><div class="mn-note"><b>이 기능이 필요한 이유:</b> 요약 설명만 보다가 적용 메모를 놓치지 않게 하고, 원문 페이지로 이탈하지 않고 사진을 비교할 수 있게 하며, 장소 확인과 사진 사용 권한을 섞어 판단하지 않도록 합니다.</div>'}
+var MENU_DIAGRAM_SVG = '<div class="mn-diagram"><div class="mn-diagram-title">[안내 도식] FRAME ATLAS v15.25 전체 메뉴 및 업무 흐름</div>' +
+  '<svg viewBox="0 0 680 185" width="100%" role="img" aria-label="전체 메뉴 및 업무 흐름 도식" xmlns="http://www.w3.org/2000/svg">' +
+  '<defs><marker id="mnArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#476a9a"/></marker></defs>' +
+  '<rect x="14" y="16" width="136" height="52" rx="8" fill="#102341"/><text x="82" y="38" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">1. 장소 찾기</text><text x="82" y="55" text-anchor="middle" fill="#cbd8eb" font-size="10">검색·필터·참고보드</text>' +
+  '<line x1="150" y1="42" x2="180" y2="42" stroke="#476a9a" stroke-width="2" marker-end="url(#mnArr)"/>' +
+  '<rect x="184" y="16" width="136" height="52" rx="8" fill="#edf4fb" stroke="#9db6d8"/><text x="252" y="38" text-anchor="middle" fill="#102341" font-size="12" font-weight="700">2. 상세·지도</text><text x="252" y="55" text-anchor="middle" fill="#3a5273" font-size="10">사진·메모·핀·길찾기</text>' +
+  '<line x1="320" y1="42" x2="350" y2="42" stroke="#476a9a" stroke-width="2" marker-end="url(#mnArr)"/>' +
+  '<rect x="354" y="16" width="136" height="52" rx="8" fill="#edf4fb" stroke="#9db6d8"/><text x="422" y="38" text-anchor="middle" fill="#102341" font-size="12" font-weight="700">3. 저장·비교</text><text x="422" y="55" text-anchor="middle" fill="#3a5273" font-size="10">보관함·최대 3곳 비교</text>' +
+  '<line x1="490" y1="42" x2="520" y2="42" stroke="#476a9a" stroke-width="2" marker-end="url(#mnArr)"/>' +
+  '<rect x="524" y="16" width="142" height="52" rx="8" fill="#1f4e8c"/><text x="595" y="38" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">4. 촬영 프로젝트</text><text x="595" y="55" text-anchor="middle" fill="#dce8f8" font-size="10">4단계 · PDF/CSV/TXT</text>' +
+  '<rect x="14" y="102" width="306" height="62" rx="8" fill="#f7f9fc" stroke="#cbd8e7"/><text x="167" y="125" text-anchor="middle" fill="#102341" font-size="12" font-weight="700">더보기 (백업 · 복원 · 업데이트 · 관리자)</text><text x="167" y="145" text-anchor="middle" fill="#475569" font-size="10">JSON 백업/복원 · 6시간 자동 스냅샷 · 버전 점검 · 품질 진단</text>' +
+  '<rect x="354" y="102" width="312" height="62" rx="8" fill="#fff8eb" stroke="#e2b45e"/><text x="510" y="125" text-anchor="middle" fill="#7c4a03" font-size="12" font-weight="700">실전 촬영 사례집 (PDF 별도 연결)</text><text x="510" y="145" text-anchor="middle" fill="#8a5a12" font-size="10">사례 1~6 현장 기획·동선·출처 보존본 (새 창 열람/저장)</text>' +
+  '<line x1="167" y1="68" x2="167" y2="98" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3"/>' +
+  '<line x1="595" y1="68" x2="595" y2="98" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3"/>' +
+  '</svg></div>';
 
+var PROJECT_DIAGRAM_SVG = '<div class="mn-diagram"><div class="mn-diagram-title">[안내 도식] 촬영 프로젝트 4단계 작업 흐름</div>' +
+  '<svg viewBox="0 0 680 112" width="100%" role="img" aria-label="촬영 프로젝트 4단계 흐름 도식" xmlns="http://www.w3.org/2000/svg">' +
+  '<defs><marker id="mnArr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1f4e8c"/></marker></defs>' +
+  '<rect x="10" y="18" width="146" height="72" rx="8" fill="#102341"/><text x="83" y="42" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">① 브리프</text><text x="83" y="61" text-anchor="middle" fill="#cbd8eb" font-size="10">빠른 템플릿 4종</text><text x="83" y="76" text-anchor="middle" fill="#cbd8eb" font-size="10">기본정보 · 팀/컷</text>' +
+  '<line x1="156" y1="54" x2="178" y2="54" stroke="#1f4e8c" stroke-width="2" marker-end="url(#mnArr2)"/>' +
+  '<rect x="182" y="18" width="148" height="72" rx="8" fill="#edf4fb" stroke="#9db6d8"/><text x="256" y="42" text-anchor="middle" fill="#102341" font-size="12" font-weight="700">② 후보·레퍼런스</text><text x="256" y="61" text-anchor="middle" fill="#3a5273" font-size="10">비교함 장소 연결</text><text x="256" y="76" text-anchor="middle" fill="#3a5273" font-size="10">Editorial·ShootCase</text>' +
+  '<line x1="330" y1="54" x2="352" y2="54" stroke="#1f4e8c" stroke-width="2" marker-end="url(#mnArr2)"/>' +
+  '<rect x="356" y="18" width="146" height="72" rx="8" fill="#edf4fb" stroke="#9db6d8"/><text x="429" y="42" text-anchor="middle" fill="#102341" font-size="12" font-weight="700">③ 동선·시간표</text><text x="429" y="61" text-anchor="middle" fill="#3a5273" font-size="10">일정 · 좌표 설정</text><text x="429" y="76" text-anchor="middle" fill="#3a5273" font-size="10">이동·체류 시간 계산</text>' +
+  '<line x1="502" y1="54" x2="524" y2="54" stroke="#1f4e8c" stroke-width="2" marker-end="url(#mnArr2)"/>' +
+  '<rect x="528" y="18" width="142" height="72" rx="8" fill="#1f4e8c"/><text x="599" y="42" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">④ 체크리스트·출력</text><text x="599" y="61" text-anchor="middle" fill="#dce8f8" font-size="10">자동 임시저장·복구</text><text x="599" y="76" text-anchor="middle" fill="#dce8f8" font-size="10">PDF 3종·CSV·TXT</text>' +
+  '</svg></div>';
+
+var SECTIONS = [
+  {
+    id: 'start',
+    title: '1. 시작하기와 화면 이해',
+    html: '<p class="mn-lead">FRAME ATLAS는 전국 촬영 장소를 탐색·비교하고, 개인 메모·사진·체크리스트와 4단계 촬영 프로젝트까지 한 흐름으로 준비하는 정적 웹 애플리케이션입니다.</p>' +
+      MENU_DIAGRAM_SVG +
+      '<h3>핵심 화면 구조 (PC · 모바일)</h3><ol class="mn-steps">' +
+      '<li><b>상단/하단 내비게이션</b>: PC에서는 상단 탭(<b>홈 · 전국 지도 · 내 저장 · 비교 · 촬영 프로젝트 · 더보기</b>)으로 이동하며, 모바일에서는 하단 고정 탭과 상단 <b>매뉴얼</b> 버튼을 사용합니다.</li>' +
+      '<li><b>상황별 매뉴얼 바로가기</b>: 상단 <b>매뉴얼</b> 버튼은 현재 보고 있는 화면(검색, 상세, 지도, 저장, 비교, 프로젝트, 더보기, 품질 진단)에 맞는 장을 바로 열어줍니다.</li>' +
+      '<li><b>화면 설정과 외부 사례집</b>: <b>더보기 → 사용자 매뉴얼·화면 설정</b>에서 다크 모드를 켜거나 <b>실전 촬영 사례집 (PDF)</b>을 새 창으로 열 수 있습니다.</li>' +
+      '</ol>' +
+      '<details class="mn-acc"><summary>자세한 설명 · 기기별 차이 및 오프라인 안내</summary>' +
+      '<div class="mn-acc-body"><ul>' +
+      '<li><b>기기 간 독립 저장</b>: 즐겨찾기, 메모, 촬영 프로젝트, 사용자 업로드 사진은 현재 기기 브라우저에만 저장되며 PC와 모바일이 자동 동기화되지 않습니다.</li>' +
+      '<li><b>검색창 활용</b>: 매뉴얼 상단 검색창에 <i>대관, 핀, 비교, 백업, 스냅샷</i> 같은 키워드를 입력하면 일치하는 장으로 즉시 이동하고 세부 아코디언이 자동으로 펼쳐집니다.</li>' +
+      '<li><b>촬영 사례 연계</b>: 실제 작가 사례와 에디토리얼 원문은 <b>실전 촬영 사례집 (PDF)</b> 또는 외부 GitHub 참고 링크를 통해 열람하며, 앱 내부 매뉴얼은 기능 조작 절차에 집중합니다.</li>' +
+      '</ul></div></details>'
+  },
+  {
+    id: 'search-filter',
+    title: '2. 촬영 장소 찾기',
+    html: '<p class="mn-lead">홈 화면의 통합 검색, 다중 필터, 참고이미지 보드를 조합하면 콘셉트·지역·대관 조건에 맞는 촬영 후보를 빠르게 좁힐 수 있습니다.</p>' +
+      '<h3>장소 탐색 기본 순서</h3><ol class="mn-steps">' +
+      '<li><b>키워드 검색</b>: 장소명, 지역명, 공간 특징, 태그를 검색창에 입력해 즉시 목록을 좁힙니다.</li>' +
+      '<li><b>조건 필터 적용</b>: <b>17개 권역</b>, <b>공간 유형</b>, <b>분위기</b>, <b>실내·외 구분</b>, <b>대관/허가·대관료 필터</b>, <b>이미지 상태 필터</b>를 조합합니다.</li>' +
+      '<li><b>참고이미지 보드</b>: 시안이나 레퍼런스 이미지를 보드에 올려두고 톤과 분위기가 비슷한 장소를 탐색할 수 있습니다.</li>' +
+      '</ol>' +
+      '<details class="mn-acc"><summary>자세한 설명 · 정렬, 카드 빠른 작업, 필터 초기화</summary>' +
+      '<div class="mn-acc-body"><ul>' +
+      '<li><b>정렬 기준</b>: 기본순, 최신 반영순, 이름순 등 현재 목적에 맞게 목록 순서를 바꿀 수 있습니다.</li>' +
+      '<li><b>카드 빠른 조작</b>: 카드에서 저장(즐겨찾기), 비교함 담기(최대 3곳), 상세 열기를 바로 실행할 수 있습니다.</li>' +
+      '<li><b>초기화</b>: 조건이 겹쳐 결과가 적게 나올 때는 필터 초기화 버튼으로 전체 목록으로 되돌립니다.</li>' +
+      '</ul></div></details>'
+  },
+  {
+    id: 'detail',
+    title: '3. 장소 상세정보 활용',
+    html: '<p class="mn-lead">장소 상세 화면에서는 기본 공간 정보와 대관·촬영 허가 안내를 확인하고, 내 사진·메모·촬영 계획·체크리스트를 직접 기록합니다.</p>' +
+      '<h3>상세 화면 활용 순서</h3><ol class="mn-steps">' +
+      '<li><b>기본정보·허가 확인</b>: 주소, 공간 유형, 실내·외 구분, 대관 조건·허가 안내, 참고 링크를 확인합니다.</li>' +
+      '<li><b>사진 확인 및 개인 사진 추가</b>: 대표사진과 후보사진을 살펴보고, 필요하면 내 기기 사진을 직접 업로드해 참고 이미지로 보관합니다.</li>' +
+      '<li><b>메모·계획·체크리스트·퀵로그</b>: 현장 특이사항, 촬영 시간대 메모, 준비물 체크리스트, 촬영 완료 여부(퀵로그)를 저장합니다.</li>' +
+      '</ol>' +
+      '<details class="mn-acc"><summary>자세한 설명 · 개인 사진 업로드 용량 및 개수 제한</summary>' +
+      '<div class="mn-acc-body"><ul>' +
+      '<li><b>원본 파일 제한</b>: 업로드 전 원본 이미지 파일 크기는 최대 <b>20MB</b>까지 허용됩니다.</li>' +
+      '<li><b>자동 압축 기준</b>: 업로드 시 긴 변 최대 <b>1,280px</b>로 리사이즈되며 목표 용량 <b>100KB</b>(파일당 최대 <b>120KB</b>)로 압축 저장됩니다.</li>' +
+      '<li><b>전체 저장 한도</b>: 브라우저 전체 사용자 업로드 사진 합계는 최대 <b>400KB</b>, 시스템 전체 최대 <b>100장</b>까지입니다(일반적인 ~100KB 압축 사진 기준 400KB 한도가 먼저 도달하며, 장소별 별도 장수 제한은 없습니다).</li>' +
+      '<li><b>길찾기 연계</b>: 상세 화면의 네이버 지도·티맵 버튼을 누르면 해당 장소 주소로 바로 길찾기를 실행할 수 있습니다.</li>' +
+      '</ul></div></details>'
+  },
+  {
+    id: 'map',
+    title: '4. 지도와 촬영 위치 탐색',
+    html: '<p class="mn-lead">전국 지도 화면에서 17개 권역별 장소 분포를 한눈에 확인하고, 핀 색상으로 저장·촬영 완료·공공 참고점 상태를 구분합니다.</p>' +
+      '<h3>지도 탐색 및 길찾기</h3><ol class="mn-steps">' +
+      '<li><b>권역·클러스터 탐색</b>: 지도를 확대·축소하면 밀집 구역이 숫자가 표시된 클러스터로 묶이거나 개별 핀으로 풀립니다.</li>' +
+      '<li><b>핀 클릭 미리보기</b>: 핀을 선택하면 하단/측면 요약 카드가 열리며 상세 화면 이동, 저장, 비교함 추가를 바로 실행할 수 있습니다.</li>' +
+      '<li><b>길찾기 실행</b>: 카드나 상세 화면에서 <b>네이버 지도</b> 또는 <b>티맵</b>으로 연결해 현장 이동 경로를 확인합니다.</li>' +
+      '</ol>' +
+      '<details class="mn-acc"><summary>자세한 설명 · 지도 핀 4종 색상 범례 및 공공 참고점 주의사항</summary>' +
+      '<div class="mn-acc-body"><ul>' +
+      '<li><b>일반 장소 핀</b> (<code>#E33F50</code> 빨강): 기본 카탈로그에 등록된 일반 촬영 장소입니다.</li>' +
+      '<li><b>저장된 장소 핀</b> (<code>#2563EB</code> 파랑, 다크 모드 <code>#3B82F6</code>): 즐겨찾기에 저장한 후보 장소입니다.</li>' +
+      '<li><b>촬영 완료 핀</b> (<code>#653EA1</code> 보라): 퀵로그 또는 상태로 촬영 완료를 표시한 장소입니다.</li>' +
+      '<li><b>공공 참고점 핀</b> (<code>#C08A16</code> 황토): 공원·캠퍼스·단지 등 넓은 구역의 시설·출입구·구역 참고용 핀으로, <b>경로 및 거리 계산에서는 제외</b>됩니다.</li>' +
+      '</ul></div></details>'
+  },
+  {
+    id: 'saved-archive',
+    title: '5. 저장 목록과 참고자료',
+    html: '<p class="mn-lead">관심 장소를 즐겨찾기로 모아두고, 검색·상태 필터로 후보군을 정리하며, 촬영 사례·에디토리얼 참고자료를 함께 열람합니다.</p>' +
+      '<h3>저장 목록 관리 순서</h3><ol class="mn-steps">' +
+      '<li><b>저장 목록 필터링</b>: <b>내 저장</b> 화면에서 저장한 장소를 키워드·지역·기록 보유 여부로 다시 걸러냅니다.</li>' +
+      '<li><b>비교함·프로젝트 전달</b>: 저장된 장소 중 최종 후보를 비교함에 담거나 촬영 프로젝트 후보로 연결합니다.</li>' +
+      '<li><b>촬영 사례·에디토리얼 열람</b>: 아카이브의 실제 촬영 사례와 에디토리얼 레퍼런스를 확인하고, 심화 사례는 <b>실전 촬영 사례집 (PDF)</b>으로 이어서 볼 수 있습니다.</li>' +
+      '</ol>' +
+      '<details class="mn-acc"><summary>자세한 설명 · 외부 촬영 사례 자료와의 역할 구분</summary>' +
+      '<div class="mn-acc-body"><ul>' +
+      '<li><b>앱 내부 저장 목록</b>: 내가 직접 찜한 장소, 메모, 체크리스트 등 개인 작업 데이터를 관리하는 공간입니다.</li>' +
+      '<li><b>외부 참고자료(GitHub/PDF)</b>: 실제 촬영 사례, 에디토리얼 분석, 출처 링크는 별도 사례집 PDF 및 외부 게시 자료에서 상세히 제공합니다.</li>' +
+      '</ul></div></details>'
+  },
+  {
+    id: 'compare',
+    title: '6. 촬영 장소 비교와 선정',
+    html: '<p class="mn-lead">후보 장소가 여러 곳일 때 비교함에 최대 3곳까지 담아 조건을 나란히 대조하고 최종 촬영지를 결정할 수 있습니다.</p>' +
+      '<h3>장소 비교 절차</h3><ol class="mn-steps">' +
+      '<li><b>비교함 담기</b>: 홈 카드, 지도 미리보기, 상세 화면 또는 내 저장 목록에서 <b>비교</b> 버튼을 눌러 최대 3곳을 추가합니다.</li>' +
+      '<li><b>핵심 항목 나란히 대조</b>: 비교 화면에서 지역, 실내·외 구분, 공간 유형, 대관/허가 조건, 내가 적은 메모와 체크리스트를 한 표에서 확인합니다.</li>' +
+      '<li><b>최종 선정 후 프로젝트 연결</b>: 확정된 장소를 <b>촬영 프로젝트</b> 2단계(후보·레퍼런스)로 넘겨 동선과 시간표를 짭니다.</li>' +
+      '</ol>' +
+      '<details class="mn-acc"><summary>자세한 설명 · 비교함 교체 및 초기화</summary>' +
+      '<div class="mn-acc-body"><ul>' +
+      '<li><b>3곳 초과 시</b>: 이미 3곳이 차 있으면 기존 장소를 1곳 이상 제거한 뒤 새 후보를 담을 수 있습니다.</li>' +
+      '<li><b>비교 비우기</b>: 비교가 끝나면 개별 해제 또는 전체 비우기로 다음 촬영 준비를 위해 정리할 수 있습니다.</li>' +
+      '</ul></div></details>'
+  },
+  {
+    id: 'shoot-project',
+    title: '7. 촬영 프로젝트와 현장 준비',
+    html: '<p class="mn-lead">선정한 장소를 바탕으로 브리프 작성부터 레퍼런스 연결, 동선·시간표 계산, 체크리스트 및 PDF·CSV·TXT 출력까지 4단계로 완성합니다.</p>' +
+      PROJECT_DIAGRAM_SVG +
+      '<h3>4단계 프로젝트 작성 흐름</h3><ol class="mn-steps">' +
+      '<li><b>① 브리프</b>: 빠른 템플릿 4종 또는 사용자 맞춤 템플릿을 불러와 프로젝트명, 일정, 팀 구성, 목표 컷을 입력합니다.</li>' +
+      '<li><b>② 후보·레퍼런스</b>: 비교함이나 저장 목록의 장소를 연결하고 Editorial·ShootCase 참고자료를 붙입니다.</li>' +
+      '<li><b>③ 동선·시간표</b>: 방문 순서를 정하고 이동·체류 시간을 계산해 현장 타임테이블을 구성합니다.</li>' +
+      '<li><b>④ 체크리스트·출력</b>: 현장 준비물·허가 사항을 점검한 뒤 <b>PDF 3종, CSV, TXT</b>로 내보내 팀과 공유합니다.</li>' +
+      '</ol>' +
+      '<details class="mn-acc"><summary>자세한 설명 · 자동 임시저장, 초안 복구, 맞춤 템플릿 백업</summary>' +
+      '<div class="mn-acc-body"><ul>' +
+      '<li><b>자동 임시저장·초안 복구</b>: 작성 중 브라우저를 닫거나 새로고침해도 임시저장된 초안을 감지해 복구할 수 있습니다.</li>' +
+      '<li><b>맞춤 템플릿</b>: 자주 쓰는 팀·장비·체크 항목 구성을 나만의 템플릿으로 저장하고 JSON 백업에도 함께 포함합니다.</li>' +
+      '</ul></div></details>'
+  },
+  {
+    id: 'backup',
+    title: '8. 개인 자료 보호와 앱 관리',
+    html: '<p class="mn-lead">FRAME ATLAS의 개인 기록은 서버에 전송되지 않고 현재 기기 브라우저에만 저장됩니다. 기기 이동이나 업데이트 전에는 JSON 백업을 권장합니다.</p>' +
+      '<h3>백업 · 복원 · 업데이트 핵심 절차</h3><ol class="mn-steps">' +
+      '<li><b>개인 기록 JSON 백업</b>: <b>더보기 → 내 기록·안전 백업</b>에서 <code>FRAME_ATLAS_Backup_날짜_시간.json</code>을 내려받습니다. (소스 코드 백업인 <code>FULL_BACKUP ZIP</code>과 다릅니다.)</li>' +
+      '<li><b>백업 파일 복원 (병합 vs 전체 교체)</b>: <b>병합 복원</b>은 기존 기록을 유지한 채 없는 항목을 합치고, <b>전체 교체 복원</b>은 사전 점검(<code>FA_BACKUP_PREFLIGHT</code>) 후 현재 기록을 백업 내용으로 바꿉니다.</li>' +
+      '<li><b>버전 확인 및 안전 새로고침</b>: <b>더보기 → 버전 확인 및 업데이트</b>에서 배포 메타데이터(<code>DEPLOYMENT_BUILD.json</code>)와 현재 빌드를 비교하고 캐시를 안전하게 갱신합니다.</li>' +
+      '</ol>' +
+      '<details class="mn-acc"><summary>자세한 설명 · 6시간 자동 스냅샷, 실패 시 롤백, 기기별 복원 제한</summary>' +
+      '<div class="mn-acc-body"><ul>' +
+      '<li><b>6시간 자동 스냅샷</b>: 브라우저에 저장된 개인 데이터가 있고 진행 중인 작업이 없으며, 마지막 스냅샷이 없거나 6시간이 지났거나 직전 스냅샷이 실패한 경우 IndexedDB에 자동 스냅샷을 저장합니다.</li>' +
+      '<li><b>복원 실패 시 롤백 범위</b>: <code>saveState()</code>, 보조 기록 저장(<code>photoCurationReviews</code>·<code>adminAuditLog</code>), 또는 재읽기 검증이 실패하면 메모리 상태·<code>localStorage</code>·보조 기록을 직전 상태로 되돌립니다. 단, 이미 내려받은 외부 JSON 파일, 지오코더 캐시, 저장 전 임시 입력값은 롤백 대상에 포함되지 않습니다.</li>' +
+      '<li><b>기기·인스턴스 제한</b>: 백업 파일의 <code>deviceClass</code>가 현재 기기와 다르면 복원이 차단됩니다. <code>storageInstanceId</code>가 다른 백업을 복원할 때는 현재 기기의 개인 메모(<code>notes</code>)와 업로드 사진(<code>photoUploads</code>)을 보존합니다.</li>' +
+      '<li><b>구버전 v2 백업</b>: v2 형식 백업 파일은 전체 교체가 불가하며 <b>병합 복원</b>만 허용됩니다.</li>' +
+      '</ul></div></details>'
+  }
 ];
 
-/* v13.42: integrated place/editorial data and action-based comparison-ready prompt. */
-try{const extra=[
-{id:'photo-storage-undo-v1337',title:'사진 저장량과 이전 대표사진 복원',html:'<p>대표사진 관리 영역의 저장량 표시에서 직접 올린 압축 사진의 합계와 400KB 한도를 확인할 수 있습니다. 이 수치는 직접 업로드한 사진만 계산하며 외부 URL 후보는 포함하지 않습니다.</p><ol><li>대표사진을 변경하면 기존 사진은 「이전 대표사진으로 복원」 후보로 남습니다.</li><li>대안 후보가 이미 3장인 경우 새 검색 사진으로 대표사진을 바로 바꾸지 않습니다. 먼저 필요 없는 후보를 삭제한 뒤 다시 선택하세요. 이렇게 해야 기존 후보가 묻지도 않고 사라지지 않습니다.</li><li>직접 업로드한 사진은 압축 사진으로 저장되며 다른 장소에서 같은 업로드 ID를 사용 중이면 삭제해도 데이터는 유지됩니다. 마지막 참조가 제거됐을 때만 압축 파일 데이터가 정리됩니다.</li><li>사진 저장량이 한도에 가까워지면 후보 삭제, 작은 사진 재압축, 개인 기록 JSON 백업으로 관리하세요.</li></ol><div class="mn-note">대표사진 변경과 후보 저장은 다른 동작입니다. 검색 결과는 자동으로 저장되지 않으며, 실제 변경/후보 보관 버튼을 눌러야 기록됩니다. 「내가 올린 사진 저장량」 표시에는 직접 업로드한 압축 사진만 포함되며 외부 이미지 URL은 용량 합계에 포함되지 않습니다. 400KB에 도달하면 기존 업로드 후보를 삭제해 공간을 확보하세요.</div>'},{id:'workflow-v1336',title:'처음부터 촬영 계획까지 한 번에',html:'<p class="mn-lead">FRAME ATLAS는 장소를 발견하는 화면(A), 촬영 일정·현장 확인을 정리하는 화면(B), 누락과 변경을 기록하는 품질 관리(C)를 연결해 쓰는 도구입니다.</p><ol><li><b>장소 찾기:</b> 시작하기에서 장소명·지역·실내외 유형·촬영 분위기를 함께 사용해 후보를 좁힙니다. 아무 조건 없이 둘러볼 때는 정렬 버튼으로 최신순·지역순·공간 유형을 바꿔 보세요.</li><li><b>후보 저장:</b> 하트 「저장하기」는 다시 검토할 장소를 즐겨찾기에 넣습니다. 이것은 대표사진이나 장소 데이터 자체를 수정하는 기능이 아닙니다.</li><li><b>비교하기:</b> 두세 장소의 상세화면에서 「비교에 담기」를 누른 후 「촬영장소 나란히 비교」에서 사진과 시각적 특징, 촬영 조건을 같이 확인합니다. 비교는 자동으로 최선의 장소를 고르는 점수표가 아니라 판단 보조입니다.</li><li><b>참고사진 조사:</b> 에디토리얼 참고자료는 공간·빛·질감·포즈에 관한 아이디어입니다. 현재 장소에서 찍힌 화보임을 입증하지 않습니다. 사진을 눌러 발행처 원문을 확인하세요.</li><li><b>현장 준비:</b> 촬영 계획에는 목표·분위기·빛·필수 컷·장비·인물 배치·대체안을 입력합니다. 체크리스트에는 허가·운영시간·주차·장비 하차·비용처럼 확인이 필요한 정보를 기록합니다.</li><li><b>기록 보호:</b> 작업을 마치면 개인 기록 JSON을 백업합니다. 사진 파일을 직접 올린 경우 압축 이미지도 백업 JSON에 포함됩니다. 다른 기기로는 자동 공유되지 않습니다.</li></ol><div class="mn-note">처음에는 장소 2~3곳만 비교해 보고, 실제 촬영·답사를 마친 후 메모와 체크리스트를 갱신하는 작은 흐름부터 시작하세요.</div>'},
-{id:'compare-v1336',title:'촬영 장소 나란히 비교 활용법',html:'<p class="mn-lead">비교 화면은 여러 장소 상세를 계속 오가며 기억으로 비교하는 수고를 줄이는 기능입니다.</p><ol><li>비교할 장소 각각의 상세화면에서 「비교에 담기」를 누릅니다. 선택된 장소가 2곳 이상이면 「촬영장소 나란히 비교」로 이동해 차이를 확인합니다.</li><li>사진은 같은 3:4 세로 카드 비율로 보여줍니다. 프레이밍을 빠르게 비교할 수 있지만, 가로형 건축사진은 일부 잘릴 수 있으므로 원본이 필요하면 장소 상세화면에서 대표사진을 눌러 전체 비율을 확인하세요.</li><li>사진만 보지 말고 공간의 시각적 특징, 촬영 콘셉트, 허가·운영시간·주차·비용·정보 미확인 항목도 함께 봅니다.</li><li>마지막에는 「분위기에 더 적합한 장소」와 「실행하기 쉬운 장소」를 나눠 생각합니다. 둘이 다를 수 있습니다. 실행 가능성이 높은 곳이 예술적 콘셉트에 맞는다는 뜻은 아닙니다.</li></ol><h3>사용자가 얻는 점</h3><ul><li>배경의 깊이·빛·재료·인물 프레이밍을 빠르게 비교</li><li>장소별 촬영 허가나 주차 등 미확인 사항을 발견</li><li>답사 우선순위를 정하고 촬영 프로젝트 후보로 연결</li></ul><div class="mn-note">비교는 전문 사진가의 판단을 대체하지 않으며, 촬영 허가·이미지 권리 또는 장소 적합성을 자동 확정하지 않습니다.</div>'},
-{id:'photo-upload-storage-v1336',title:'직접 올린 사진과 용량 관리',html:'<p>직접 올린 사진은 대표사진 후보를 직접 만들기 위한 보조 기능입니다. 네 개의 정면·측면 주소를 따로 관리할 필요 없이 파일 하나를 선택하고 압축 결과를 확인한 뒤 후보로 저장합니다.</p><ol><li>지원 형식은 JPG·PNG·WebP입니다. 원본 파일은 20MB 이하로 선택하세요.</li><li>브라우저에서 긴 변 최대 1,280px로 축소하고 WebP/JPEG로 압축합니다. 파일당 최대 120KB, 직접 업로드 사진 전체는 400KB 한도입니다.</li><li>파일은 서버에 전송되지 않고 현재 브라우저의 개인 기록 데이터에 저장됩니다. PC의 localhost와 게시 웹사이트, 다른 기기는 서로 별도 저장 공간입니다.</li><li>사진 파일은 개인 기록 JSON 백업에 포함되며 백업 크기가 커질 수 있습니다. 필요 없는 업로드 후보를 삭제하면 다른 곳에서 쓰지 않는 경우 압축 이미지 데이터도 제거됩니다.</li><li>직접 올린 사진은 앱이 장소 적합성을 자동 판정하지 않습니다. 사용자 본인이 사진의 장소·사용 권한을 확인하세요.</li></ol><div class="mn-note">저장 공간 부족 오류가 나면 후보를 삭제하거나 크기가 작은 이미지로 다시 시도하세요. 오류가 난 상태에서 새로고침하지 말고 먼저 개인 기록 JSON을 백업하세요.</div>'},
-{id:'manual-search-v1336',title:'장소 검색·필터·정렬',html:'<h3>검색과 필터</h3><p>장소명·주소·키워드를 검색한 뒤 지역, 실내·실외 유형, 촬영 분위기 필터를 결합합니다. 결과가 너무 적으면 필터 하나씩 해제해 원인을 확인하세요.</p><h3>정렬</h3><p>최신순은 최근 추가한 후보를 찾을 때, 지역순은 같은 날 답사할 장소를 묶을 때, 공간 유형과 촬영 분위기는 콘셉트를 구체화할 때 유용합니다. 랜덤은 계획 없이 새로운 장소를 발견할 때 사용합니다.</p><h3>검색 결과 사진이란?</h3><p>대표사진 후보 있음은 자료가 등록되었다는 뜻이지, 해당 장소와 일치하거나 허가·사용권이 검증되었다는 뜻은 아닙니다. 대표사진과 에디토리얼 참고자료를 구분해서 판단하세요.</p>'},
-{id:'diagnostics-v1336',title:'데이터 품질 진단은 어떻게 쓰나요?',html:'<p>데이터 품질 진단은 앱이 자동으로 장소를 인증하는 기능이 아닙니다. 좌표·주소·사진 URL·분류·출처의 누락을 찾고, 무엇을 사람이 확인해야 하는지 보여주는 작업대입니다.</p><ol><li>「더보기」에서 「데이터 안전 점검」과 「장소별 검증 대장」을 엽니다.</li><li>미확인 또는 재확인 필요 항목을 우선 확인하고 공식 운영기관·현장·원문 출처에서 근거를 찾습니다.</li><li>확인한 날짜와 근거를 기록합니다. 실제 장소 데이터의 수정은 별도 반영 옵션을 선택했을 때만 실행합니다.</li><li>오류가 없다는 결과는 사진 권리, 실제 위치, 촬영 허가를 보증하지 않습니다. 사람의 확인이 필요한 항목은 체크리스트에 남겨 두세요.</li></ol>'},
-{id:'manual-layout-and-device-v1336',title:'기기별 기록과 업데이트',html:'<p>즐겨찾기·메모·프로젝트·촬영 계획·사용자 업로드 사진은 브라우저와 사이트 주소별로 저장됩니다. Windows localhost에서 올린 사진은 iPhone이나 게시 사이트에 자동으로 나타나지 않습니다.</p><ol><li>Windows에서는 최신 전체 ZIP을 새 폴더에 압축 해제하고 <code>start_windows.bat</code>를 실행합니다.</li><li><code>index.html</code>을 직접 열면 file:// 주소에서 동작하며, localhost·HTTPS 사이트와 다른 저장 영역이 됩니다. 개인 기록을 유지해야 할 때는 실행 주소를 한 가지로 통일하세요.</li><li>업데이트 전 개인 기록 JSON을 백업합니다. 새 버전을 실행한 뒤 기존 기록이 보이는지 확인하고, 사진 업로드를 했다면 작은 테스트 파일 1장을 후보로 저장해 봅니다.</li><li>업데이트 후 문제가 있으면 브라우저 사이트 데이터를 지우지 말고, 오류 메시지·앱 버전·실행 주소를 기록해 주세요.</li></ol>'}
-];extra.forEach(function(sec){if(!SECTIONS.some(function(s){return s.id===sec.id;}))SECTIONS.push(sec);});}catch(e){}
+var ADMIN_SECTION = {
+  id: 'admin-appendix',
+  title: '[관리자 전용 부록] 관리자 기능 · 품질 진단',
+  html: '<p class="mn-lead">이 영역은 일반 촬영자가 아닌 카탈로그 관리자용 기능 안내입니다. 장소 편집, 데이터 품질 통합 진단, 주소·좌표 관리, 이미지·미디어 관리는 <b>더보기</b> 하단 관리자 패널에서 실행합니다.</p>' +
+    '<h3>관리자 핵심 절차</h3><ol class="mn-steps">' +
+    '<li><b>관리자 모드 입장</b>: 상단 또는 <b>더보기 → 관리자 모드 · 장소 편집</b>에서 기기 내 관리자 암호를 입력해 편집 모드로 전환합니다. 편집 권한은 15분간 입력이 없으면 자동으로 잠깁니다.</li>' +
+    '<li><b>품질 진단 실행</b>: <b>더보기 → 데이터 품질 관리</b>에서 전체 품질 진단, 대표사진·후보사진 로딩 검사, 에디토리얼 참고자료 자동 검사, 장소별 검증 대장(<code>faAuditWorkbench</code>)을 확인합니다.</li>' +
+    '<li><b>반영 범위 및 보안 원칙</b>: 화면에서 수정한 내용은 현재 기기 브라우저에만 저장되며, 공통 카탈로그 반영은 소스 검수 후 별도 배포로 진행합니다.</li>' +
+    '</ol>' +
+    '<details class="mn-acc"><summary>자세한 설명 · 관리자 작업별 백업 보호 차이 및 보안 주의사항</summary>' +
+    '<div class="mn-acc-body"><ul>' +
+    '<li><b>읽기 전용 진단</b>: 전체 품질 진단, 이미지 로딩 검사, 에디토리얼 자동 검사는 데이터를 수정하지 않으므로 관리자 암호 가드나 백업 게이트 없이 실행됩니다.</li>' +
+    '<li><b>단건 수정·삭제·되돌리기</b>: 편집창 저장(<code>openEditor</code>), 검증 기록 초기화, 카탈로그 패치 되돌리기, 실내·외 구분 변경 등은 관리자 인증(15분 유휴 잠금)과 워크벤치 진입 시 백업 안내 게이트를 거치지만, 건별 실행 직전 자동 백업(<code>protectBeforeMutation</code>)은 수행하지 않습니다.</li>' +
+    '<li><b>CSV·카탈로그 일괄 반영</b>: <code>applyBatchReview</code> 및 <code>applyCatalogBatch</code> 등 대량 일괄 반영 작업은 관리자 인증에 더해 작업 직전 자동 백업 보호(<code>protectBeforeMutation</code>)와 실패 시 롤백이 적용됩니다.</li>' +
+    '<li><b>주소·좌표 관리</b>: Kakao 지도 SDK 주소검색 결과는 현재 화면 세션에서만 표시되며 저장되지 않고, REST Worker를 연결한 경우에만 브라우저 주소 캐시를 사용합니다.</li>' +
+    '<li><b>보안 주의</b>: 이 앱은 정적 웹사이트이므로 프런트엔드 코드나 입력창에 <b>GitHub 비밀번호 또는 Personal Access Token을 절대 입력·저장하지 마세요.</b></li>' +
+    '</ul></div></details>'
+};
 
-var css=document.createElement('style');css.id='fa-manual-style-v1242';css.textContent='#faManual{position:fixed;inset:0;z-index:250;background:rgba(8,17,33,.66);display:grid;place-items:center;padding:12px;padding-top:max(12px,env(safe-area-inset-top));padding-bottom:max(12px,env(safe-area-inset-bottom));box-sizing:border-box}#faManual *{box-sizing:border-box}#faManual .mn-shell{background:#fff;color:#17283e;border-radius:16px;width:min(920px,100%);height:min(760px,calc(100dvh - 24px));display:flex;flex-direction:column;overflow:hidden;box-shadow:0 24px 70px rgba(0,0,0,.25)}#faManual .mn-head{display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid #dce3ec}#faManual .mn-head b{font-size:15px}#faManual .mn-close{margin-left:auto;width:42px;height:42px;border:0;border-radius:50%;background:#edf2f8;color:#17283e;font-size:22px;font-weight:800}#faManual .mn-layout{display:flex;min-height:0;flex:1}#faManual .mn-nav{flex:0 0 220px;overflow:auto;padding:10px;border-right:1px solid #dce3ec;background:#f7f9fc}#faManual .mn-nav button{display:block;width:100%;text-align:left;border:0;border-radius:8px;padding:10px;margin:2px 0;background:transparent;color:#22334a;font:600 13px/1.4 system-ui;cursor:pointer}#faManual .mn-nav button[aria-current=true]{background:#102341;color:#fff}#faManual .mn-body{flex:1;min-width:0;min-height:0;overflow:auto;padding:18px 22px;font:14px/1.75 system-ui}#faManual .mn-body h2{margin:0 0 12px;font-size:21px}#faManual .mn-body h3{margin:18px 0 6px;font-size:15px}#faManual .mn-body p{margin:8px 0}#faManual .mn-body ol,#faManual .mn-body ul{padding-left:22px;margin:8px 0 14px}#faManual .mn-body li{margin:5px 0}#faManual .mn-lead{padding:12px;background:#edf4fb;border-radius:9px;font-weight:650}#faManual .mn-note{margin:13px 0;padding:11px 13px;border-left:4px solid #476a9a;background:#eef3f8;border-radius:6px}@media(max-width:640px){#faManual{padding:0}#faManual .mn-shell{width:100%;height:100dvh;max-height:100dvh;border-radius:0;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}#faManual .mn-head{padding:8px 12px}#faManual .mn-layout{flex-direction:column}#faManual .mn-nav{flex:0 0 auto;display:flex;overflow-x:auto;overflow-y:hidden;gap:5px;padding:7px 9px;border-right:0;border-bottom:1px solid #dce3ec;white-space:nowrap}#faManual .mn-nav button{width:auto;flex:0 0 auto;padding:8px 10px;font-size:12px;min-height:38px}#faManual .mn-body{padding:14px 16px;font-size:14px}#faManual .mn-body h2{font-size:19px}}';document.head.appendChild(css);
-function close(){var d=document.getElementById('faManual');if(d)d.remove();document.removeEventListener('keydown',keyHandler)}function keyHandler(e){if(e.key==='Escape')close()}
-function openManual(id){close();var active=SECTIONS.find(function(s){return s.id===id})||SECTIONS[0];var d=document.createElement('div');d.id='faManual';d.innerHTML='<section class="mn-shell" role="dialog" aria-modal="true" aria-label="사용자 매뉴얼"><header class="mn-head"><b>FRAME ATLAS 3.0 · 사용자 매뉴얼 v13.98</b><button class="mn-close" type="button" aria-label="매뉴얼 닫기">×</button></header><div class="mn-layout"><nav class="mn-nav" aria-label="매뉴얼 항목"></nav><article class="mn-body" tabindex="0"></article></div></section>';document.body.appendChild(d);var nav=d.querySelector('.mn-nav'),body=d.querySelector('.mn-body');function render(section){nav.innerHTML=SECTIONS.map(function(s){return '<button type="button" data-topic="'+s.id+'" aria-current="'+(s.id===section.id?'true':'false')+'">'+s.title+'</button>'}).join('');body.innerHTML='<h2>'+section.title+'</h2>'+section.html;body.scrollTop=0;nav.querySelectorAll('[data-topic]').forEach(function(b){b.addEventListener('click',function(){var next=SECTIONS.find(function(s){return s.id===b.dataset.topic});if(next)render(next)})})}render(active);d.querySelector('.mn-close').addEventListener('click',close);d.addEventListener('click',function(e){if(e.target===d)close()});document.addEventListener('keydown',keyHandler)}
-// v12.49: 체육관·경기장 에디토리얼 분류와 SLR 대표사진 교정 안내를 매뉴얼에 추가합니다.
-try{const sec={id:'editorial-sports-venue-v1249',title:'체육관·경기장 참고자료와 대표사진',html:'<p><b>장소 상세 → 에디토리얼 참고자료 → 앱 내부 갤러리 보기</b>는 해당 장소에 지정된 카테고리 범위 안에서만 자료를 찾습니다. 새 분류 ‘실내 체육관·경기장·스포츠 아레나’는 고척스카이돔, 서울월드컵경기장, 장충체육관, KBS아레나, 인스파이어 아레나 같은 경기·아레나 유형에 연결됩니다.</p><p>Harper’s Bazaar Korea의 미야오 가원·산드로 화보는 파리의 오래된 체육관을 배경으로 했다고 원문에서 설명하지만, 시설명과 주소는 공개되지 않았습니다. 따라서 특정 장소의 촬영 사례로 단정하지 않고 유형 참고자료로만 사용합니다.</p><p>서울 SLR 렌탈 시네 스튜디오의 대표 이미지는 치수 도면에서 실제 화이트 호리존 전경으로 교체했습니다. 사용 중 사진이 보이지 않으면 상세화면의 사진 후보 또는 발행처 원문을 확인하고, 사진의 재사용 권한과 현장 촬영 허가는 별도로 확인하세요.</p>'}; if(!SECTIONS.some(s=>s.id===sec.id))SECTIONS.push(sec);}catch(e){}
-try{const sec={id:'route-planner',title:'촬영 동선·좌표 점검',html:'<p class="mn-lead">촬영 프로젝트에서 후보 장소 순서를 기준으로 구간별 지도 열기와 좌표·직선거리 확인을 수행합니다.</p><ol><li>프로젝트에 후보 장소를 2곳 이상 추가하고 촬영 순서를 위/아래 버튼으로 정합니다.</li><li>각 장소의 위도·경도는 지도에서 실제 출입구 또는 집결 위치를 확인하여 입력할 수 있습니다. 좌표 출처와 확인 수준을 함께 기록하세요.</li><li>「외부 출처에서 좌표 후보 찾기」는 사용자의 동의 후 해당 장소의 공개 장소명·주소를 위키백과 또는 OpenStreetMap에 조회합니다. 프로젝트 브리프와 개인 메모는 전송하지 않습니다.</li><li>검색 좌표는 근사 후보이며 자동 검증되지 않습니다. 실제 장소와 출입구가 일치하는지 지도를 열어 확인하고, 확인 수준은 사용자가 직접 갱신하세요.</li><li>좌표가 있는 구간은 두 좌표 사이의 직선거리만 계산합니다. 이는 실제 도로·도보 거리나 예상 이동시간이 아닙니다. 구간별 길찾기 링크를 눌러 외부 지도에서 경로를 다시 확인하세요.</li><li>좌표와 직선거리 소계는 프로젝트 TXT, 답사 시트 CSV, 인쇄/PDF에 포함됩니다.</li></ol><div class="mn-note"><b>외부 조회 안내:</b> 좌표 후보 검색에는 인터넷이 필요합니다. 위키백과 또는 OpenStreetMap으로 공개 장소명·주소가 전송될 수 있으며 결과는 현장 입구와 다를 수 있습니다. 대량 자동 조회가 아니라 한 장소씩 사용자가 요청하는 방식입니다.</div>'};if(!SECTIONS.some(function(s){return s.id===sec.id;}))SECTIONS.push(sec);}catch(e){}
-try{const sec={id:'field-audit',title:'장소별 검증 대장',html:'<p class="mn-lead">장소별 검증 대장은 앱이 정보를 자동 인증하는 기능이 아니라, 전문 사진작가가 직접 확인해야 할 누락·불확실성을 정리하고 확인 근거를 기록하는 작업대입니다.</p><ol><li>「더보기」의 「장소별 검증 대장」에서 미완료 과제를 확인합니다. 주소·진입구, 지도 좌표, 촬영 허가, 운영시간, 주차·장비 하차, 비용, 사진과 장소의 일치, 사진 이용 권리, 정보 출처, 현장 답사로 나눠 표시합니다.</li><li>검색어와 검증 항목 필터로 촬영할 장소나 관심 항목을 좁힙니다. 「장소 상세」에서 기존 정보를 검토하고 지도 링크를 별도로 열어 위치를 비교합니다.</li><li>공식 홈페이지, 관리 담당자 답변 또는 실제 현장 답사로 확인한 뒤 항목 카드를 열어 기록합니다. 「확인 완료」는 출처·근거를 반드시 기록하고, 확인 메모에는 날짜, 담당처, 출입구, 허가 범위와 장비 제한을 적습니다. 주소·좌표·허가·운영·주차·비용·사진 일치·이용조건·공식 출처·답사 날짜는 확인된 값을 입력할 수 있습니다. 좌표는 실제 지도 핀을 확인한 뒤 기록하세요.</li><li>아직 확실하지 않다면 「재확인 필요」로 두세요. 해당 항목이 장소에 적용되지 않는 경우에만 「해당 없음」을 선택합니다. 근거만 기록하면 검증 기록만 저장됩니다. 실제 장소 데이터도 수정하려면 확인된 값을 입력한 뒤 「위 입력값을 이 기기의 장소 데이터에도 반영」을 직접 선택하세요. 변경 전 값은 기록에 보관되며, 되돌리기를 선택하면 해당 수정만 복구합니다. 이후 동일 필드를 별도로 수정했다면 안전을 위해 자동 되돌리기가 중단될 수 있습니다.</li><li>현재 필터 결과를 「현재 결과 CSV」로 내려받아 답사표나 현장 체크리스트로 사용할 수 있습니다. CSV에는 확인 항목, 현재 앱 기록값, 상태, 근거, 메모, 권고가 포함됩니다.</li></ol><div class="mn-note"><b>해석 주의:</b> 자동 탐지에서 누락된 항목이 없다고 정보가 최신·정확하다는 뜻은 아닙니다. 장소 정보의 최신성, 상업촬영 허가, 실제 사진 일치와 재사용 권리는 공식 출처 또는 현장에서 별도로 확인하세요. 검증 기록은 개인 기록 JSON 백업·복원에 포함됩니다.</div>'};if(!SECTIONS.some(function(s){return s.id===sec.id;}))SECTIONS.push(sec);}catch(e){}
-const compareNavSection={id:'compare-navigation-v1338',title:'비교 화면에서 상세 확인 후 돌아오기',html:'<p class="mn-lead">비교표에서 장소별 사진과 핵심 정보를 살펴본 뒤, 상세 정보가 필요하면 해당 장소의 상세 화면을 열어 추가 확인할 수 있습니다.</p><ol><li>장소 카드나 상세 화면에서 두 곳 이상을 비교에 담고 ‘비교 결과 보기’를 누릅니다.</li><li>비교표 상단에서 ‘상세 보기’를 누르면 해당 장소 상세화면으로 이동합니다.</li><li>상세화면 최상단의 ‘나란히 비교 화면으로 돌아가기’를 누르면 직전 비교표로 돌아와 다른 장소와 계속 비교합니다.</li><li>상세화면에서 두 번째 장소를 비교에 담으면 ‘시각적 특징·촬영 조건·주소 등 핵심 항목을 표로 비교합니다.’ 안내가 나타납니다.</li></ol><div class="mn-note">비교에서 제외는 비교 목록만 변경하며 장소 자체를 삭제하지 않습니다. ‘비교 목록 비우기’는 선택한 비교 후보 전체를 제거합니다.</div>'};if(!SECTIONS.some(function(s){return s.id===compareNavSection.id;}))SECTIONS.push(compareNavSection);
-try{const sec={id:'compare-insights-v1339',title:'비교표 차이 보기·확인 요약·순서 변경',html:'<p class="mn-lead">비교표는 두세 후보의 다른 점과 촬영 전 확인할 조건을 빠르게 찾는 작업 도구입니다.</p><ol><li>비교 화면의 「차이만 보기」를 켜면 선택 장소들의 값이 같은 행은 숨기고 차이가 있는 항목만 남깁니다. 다시 끄면 전체 표가 돌아옵니다.</li><li>「촬영 전 확인 요약」에서 허가·운영시간·주차·비용·주소·공식 출처·지도 위치의 미기재 또는 확인 안내를 장소별로 봅니다. 이 표시가 없더라도 실제 허가를 보증하지 않으므로 공식 출처를 확인하세요.</li><li>각 장소 열의 「↑ 왼쪽」과 「↓ 오른쪽」을 누르면 비교 순서를 바꿀 수 있습니다. 이 순서는 현재 탭의 비교 목록에 유지됩니다.</li><li>「사진 위주 보기」는 표 본문을 숨기고 장소 사진·이름·상세보기 버튼을 남깁니다. 「전체 비교표 보기」를 눌러 촬영 조건 표로 돌아올 수 있습니다. 모바일에서는 표를 좌우로 스크롤할 수 있습니다.</li></ol><div class="mn-note">비교 기능은 자동 점수로 최선의 장소를 지정하지 않습니다. 사진 분위기와 실제 실행 가능성을 별도로 판단하고, 불확실한 항목은 답사·운영처 문의로 확인하세요.</div>'};if(!SECTIONS.some(function(s){return s.id===sec.id;}))SECTIONS.push(sec);}catch(e){}
-try{const sec={id:'more-screen-layout-v1339',title:'더보기 화면에서 기능 찾기',html:'<p class="mn-lead">「더보기」는 일반 촬영 작업과 설정·진단 도구를 구분해 정리했습니다.</p><ul><li><b>촬영·기록·도구</b>: 촬영 프로젝트, 개인 기록/백업, 매뉴얼, 변경 이력 등 일상적으로 사용하는 기능입니다.</li><li><b>설정·자료·관리</b>: 실행 환경·저장 안전, 사진 주소 진단, 품질 검사, 좌표 및 관리자 도구입니다. 문제가 있거나 데이터를 검토할 때만 필요한 기능을 여세요.</li><li>각 카드는 내용이 길면 내부에서 별도로 표시됩니다. 카드를 열어도 다른 카드의 위치가 바뀌지 않도록 좌우 열을 구분했습니다.</li></ul><div class="mn-note">일반적인 작업은 왼쪽의 프로젝트·기록부터 시작하고, 오른쪽 진단 도구는 오류가 생기거나 정보를 확인할 때 사용하세요.</div>'};if(!SECTIONS.some(function(s){return s.id===sec.id;}))SECTIONS.push(sec);}catch(e){}
-    
-try{const sec={id:'compare-detail-feedback-v1340',title:'상세화면에서 비교에 담기와 이전 화면 복귀',html:'<p class="mn-lead">비교에 담기는 장소를 임시 후보에 보관하는 기능입니다. 두 번째 장소를 담은 다음 안내창에서 비교 화면을 열어야 합니다.</p><ol><li>첫 번째 장소 상세에서 「비교에 담기」를 누릅니다. 이때는 후보에 추가되며 화면에 추가 완료 상태가 표시됩니다.</li><li>다른 장소 상세에서 두 번째로 「비교에 담기」를 누르면 두 장소 이름이 표시된 비교 안내창이 나타납니다. 「지금 비교 화면 보기」를 누르면 비교표가 열리고, 「계속 둘러보기」를 누르면 현재 상세화면에 머뭅니다.</li><li>비교 화면에서 장소의 「상세 보기」를 연 경우 상세 상단의 「← 나란히 비교 화면으로 돌아가기」를 눌러 비교를 이어갑니다.</li><li>비교 화면의 「← 이전 화면으로」는 비교를 시작하기 직전 화면으로 돌아갑니다.</li></ol><div class="mn-note"><b>안내창이 나타나지 않을 때</b><br>앱 버전이 v13.44인지 확인한 뒤 Ctrl+F5로 강력 새로고침하세요. 첫 번째 장소가 아니라 두 번째 장소를 추가한 순간에 비교 안내창이 나타나야 합니다. 여전히 실패하면 현재 화면의 URL과 브라우저 종류를 기록해 문제 재현에 사용하세요.</div>'};if(!SECTIONS.some(s=>s.id===sec.id))SECTIONS.push(sec);}catch(e){}
-try{const sec={id:'more-layout-v1340',title:'더보기 화면의 기능 찾기',html:'<p class="mn-lead">더보기 화면의 두 열은 카드 높이에 따라 자동으로 균형 배치됩니다. 좁은 화면에서는 한 열로 표시됩니다.</p><ul><li><b>촬영·기록·도구:</b> 프로젝트, 개인 기록, 매뉴얼, 저장 관리처럼 촬영 작업을 진행할 때 필요한 기능을 찾습니다.</li><li><b>설정·자료·관리:</b> 화면 설정, 데이터 품질, 안전 진단, 관리자·좌표 등 점검과 관리 기능을 찾습니다.</li></ul><p>각 카드의 자체 제목을 기준으로 기능을 확인하세요. 카드의 좌우 위치는 카드 높이에 맞춰 재배치될 수 있으므로 특정 위치보다 제목과 설명을 기준으로 찾는 것이 안전합니다.</p>'};if(!SECTIONS.some(s=>s.id===sec.id))SECTIONS.push(sec);}catch(e){}
-try{const sec={id:'new-place-editorials-v1340',title:'신규 장소와 에디토리얼 참고자료',html:'<p>신규 장소 상세에는 해당 장소의 시각적 유형과 맞는 활성 에디토리얼 참고자료가 연결되어 있습니다. 참고자료는 공간선·재료·빛·인물 배치의 아이디어를 얻기 위한 스타일 참고이며, 해당 장소에서 실제 촬영된 화보라는 뜻은 아닙니다.</p><p>장소 대표 이미지의 직접 로딩과 재사용 권리, 상업촬영 허가는 별도로 확인해야 합니다. 이미지 주소가 표시된다고 해서 재사용 권리나 촬영 허가가 인증된 것은 아닙니다.</p>'};if(!SECTIONS.some(s=>s.id===sec.id))SECTIONS.push(sec);}catch(e){}
+var ALL_SECTIONS = SECTIONS.concat([ADMIN_SECTION]);
 
-try{const sec={id:'field-workflow-v1344',title:'추천 사용 흐름·신규 장소·대표사진 확인',html:'<p class="mn-lead">이 앱은 촬영 콘셉트에 맞는 장소를 빠르게 찾고, 참고 화보로 시각 언어를 정한 뒤 후보를 비교·답사·기록하는 작업 도구입니다.</p><h3>1. 장소 발굴에서 비교까지</h3><ol><li>홈에서 패션·에디토리얼, 건축·조형, 산업·빈티지, 야간·도시 등 목적 필터를 눌러 원하는 장면 유형을 좁힙니다. 장소 이름보다 사진에서 필요한 구조·빛·질감·인물 배치를 먼저 정하면 탐색이 빨라집니다.</li><li>「새로 추가한 장소」는 통합·신규 등록 장소를 포함해 PC에서는 6곳, iPhone에서는 3곳을 표시하며 전체 목록은 장소 아카이브에서 확인합니다. 전체 목록은 검색과 지역·공간 유형 필터로 탐색하세요.</li><li>상세 화면의 「공간의 시각적 특징」에서 구도와 재료·빛을 확인하고, 에디토리얼 참고자료에서는 그대로 복제할 사진보다 적용할 아이디어(인물 크기, 선의 방향, 그림자, 재료 대비)를 골라 메모합니다.</li><li>두 번째 장소를 「비교에 담기」로 추가하면 두 장소를 비교할 안내창에서 「지금 비교 화면 보기」를 누릅니다. 차이만 보기로 후보의 다른 점을 확인하고, 자동 순위가 아니라 실제 촬영 조건과 콘셉트에 맞춰 선택합니다.</li><li>선택한 후보를 촬영 프로젝트에 가져와 브리프·현장 순서·답사 메모와 체크리스트를 연결합니다.</li></ol><h3>2. 대표사진 확인이 필요한 장소</h3><p>홈에 표시되는 「대표사진 확인 필요」는 기술 통계가 아니라 바로 조치할 작업입니다. 현재 팩토리2의 이전 서촌 이미지가 새문안로 소재지와 일치하는지 확인되지 않아 대표사진 지정을 보류 중입니다. 이 경우 「장소 확인하기」를 눌러 상세화면에서 공식 최신 출처를 열고 현 장소 사진인지 확인하세요. 새 사진을 찾더라도 장소 일치, 사진 재사용 권리, 상업 촬영 허가는 각각 별도로 확인합니다. 아직 확인되지 않았다면 억지로 대표사진으로 지정하지 않는 것이 맞습니다.</p><h3>3. 에디토리얼 자료를 가치 있게 활용하는 법</h3><ul><li><b>구조:</b> 기둥, 아치, 반복선, 계단, 곡면을 프레임 선으로 사용합니다.</li><li><b>빛:</b> 입사 방향과 그림자 경계를 메모해 현장에서 촬영 시간과 인물 위치를 정합니다.</li><li><b>인물:</b> 인물과 건축의 크기 대비, 프레임 안에서의 위치, 전신·미디엄·디테일 컷을 나눕니다.</li><li><b>현장 적용:</b> 참고 화보는 해당 장소에서 촬영됐다는 증거가 아닙니다. 실제 촬영 가능한 구역과 운영 조건을 확인한 뒤 장면을 재해석하세요.</li></ul><h3>4. 더보기 메뉴의 추천 사용 순서</h3><ol><li><b>촬영 준비·프로젝트:</b> 의뢰 목적과 핵심 브리프를 등록하고 후보 장소를 연결합니다.</li><li><b>내 기록·백업:</b> 즐겨찾기·메모·프로젝트를 저장하고 업데이트 전에 개인 기록 JSON을 내려받습니다.</li><li><b>사용 흐름 안내:</b> 화면에서 무엇을 먼저 눌러야 할지 모를 때 기능별 설명을 확인합니다.</li><li><b>자료 점검·품질:</b> 주소·사진·출처·에디토리얼 연결에 문제가 있을 때 사용합니다. 자동 진단 통과는 현장 정보·권리·촬영 허가가 검증되었다는 뜻이 아닙니다.</li></ol><h3>5. 촬영 결과를 다음 작업에 활용</h3><p>답사 후에는 실제 빛, 배경 혼잡, 운영자 답변, 진입구, 주차·장비 하차, 촬영 허용 범위를 장소 메모와 프로젝트 체크리스트에 기록합니다. 다음 번 동일 콘셉트 촬영 시 이 기록이 검색·비교보다 더 가치 있는 개인 참조가 됩니다. 끝난 뒤에는 백업 JSON을 보관하세요. PC와 iPhone 기록은 자동 동기화되지 않습니다.</p><div class="mn-note"><b>권장 업무 흐름:</b> 장소 찾기 → 2–3곳 비교 → 프로젝트 등록 → 운영처 문의·답사 → 현장 체크 → 결과 메모 → 개인 기록 백업.</div>'};if(!SECTIONS.some(s=>s.id===sec.id))SECTIONS.push(sec);}catch(e){}
-window.FA_MANUAL=SECTIONS;window.openManual=openManual;
+var LEGACY_TOPIC_ALIAS = {
+  'home': 'search-filter',
+  'card': 'detail',
+  'saved': 'saved-archive',
+  'save-compare': 'saved-archive',
+  'more': 'backup',
+  'privacySync': 'backup',
+  'updates': 'backup',
+  'export-archive': 'shoot-project',
+  'admin': 'admin-appendix'
+};
+
+var css = document.createElement('style');
+css.id = 'fa-manual-style-v1525';
+css.textContent =
+  '#faManual{position:fixed;inset:0;z-index:25000;background:rgba(12,20,33,.62);display:flex;align-items:center;justify-content:center;padding:12px;box-sizing:border-box}' +
+  '#faManual *{box-sizing:border-box}' +
+  '#faManual .mn-shell{background:#fff;color:#17283e;border-radius:16px;width:min(960px,100%);height:min(790px,calc(100dvh - 24px));display:flex;flex-direction:column;overflow:hidden;box-shadow:0 24px 70px rgba(0,0,0,.28)}' +
+  '#faManual .mn-head{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid #dce3ec;flex-wrap:wrap}' +
+  '#faManual .mn-head b{font-size:15px;color:#102341}' +
+  '#faManual .mn-ver-badge{font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;background:#edf4fb;color:#1f4e8c;border:1px solid #c9dcf2}' +
+  '#faManual .mn-close{margin-left:auto;width:38px;height:38px;border:0;border-radius:50%;background:#edf2f8;color:#17283e;font-size:21px;font-weight:800;cursor:pointer}' +
+  '#faManual .mn-search-bar{padding:8px 16px;border-bottom:1px solid #e5ebf3;background:#f8fafd;display:flex;gap:8px;align-items:center}' +
+  '#faManual .mn-search-input{flex:1;padding:7px 11px;border:1px solid #cbd5e1;border-radius:8px;font-size:13px;outline:none}' +
+  '#faManual .mn-search-input:focus{border-color:#1f4e8c}' +
+  '#faManual .mn-layout{display:flex;min-height:0;flex:1}' +
+  '#faManual .mn-nav{flex:0 0 235px;overflow:auto;padding:10px;border-right:1px solid #dce3ec;background:#f7f9fc;display:flex;flex-direction:column;gap:3px}' +
+  '#faManual .mn-nav button{display:block;width:100%;text-align:left;border:0;border-radius:8px;padding:9px 10px;background:transparent;color:#22334a;font:600 13px/1.4 system-ui;cursor:pointer}' +
+  '#faManual .mn-nav button:hover{background:#e9f0fa}' +
+  '#faManual .mn-nav button[aria-current=true]{background:#102341;color:#fff}' +
+  '#faManual .mn-casebook-card{margin-top:8px;padding:10px;border-radius:10px;background:#fff8eb;border:1px solid #e5c687;font-size:12px;line-height:1.45}' +
+  '#faManual .mn-casebook-card strong{display:block;color:#7c4a03;margin-bottom:4px}' +
+  '#faManual .mn-casebook-card a{display:inline-block;margin-top:6px;padding:5px 9px;border-radius:6px;background:#8a5a12;color:#fff;text-decoration:none;font-weight:700;font-size:11.5px}' +
+  '#faManual .mn-admin-acc{margin-top:8px;border:1px solid #d8e1ec;border-radius:8px;background:#fff;padding:6px 8px;font-size:12px}' +
+  '#faManual .mn-admin-acc summary{cursor:pointer;font-weight:700;color:#475569;list-style:none}' +
+  '#faManual .mn-admin-acc button{margin-top:6px;font-size:12px;padding:7px 8px}' +
+  '#faManual .mn-body{flex:1;min-width:0;min-height:0;overflow:auto;padding:18px 22px;font:14px/1.7 system-ui}' +
+  '#faManual .mn-body h2{margin:0 0 12px;font-size:20px;color:#102341}' +
+  '#faManual .mn-body h3{margin:16px 0 8px;font-size:15px;color:#102341}' +
+  '#faManual .mn-lead{padding:12px 14px;background:#edf4fb;border-left:4px solid #1f4e8c;border-radius:8px;font-weight:600;margin:0 0 12px}' +
+  '#faManual .mn-steps{padding-left:20px;margin:8px 0 14px}' +
+  '#faManual .mn-steps li{margin:6px 0}' +
+  '#faManual .mn-acc{margin:14px 0;border:1px solid #d4dfec;border-radius:10px;background:#f9fbfd;overflow:hidden}' +
+  '#faManual .mn-acc summary{padding:11px 14px;cursor:pointer;font-weight:700;font-size:13.5px;color:#1f4e8c;background:#f1f6fc;user-select:none}' +
+  '#faManual .mn-acc[open] summary{border-bottom:1px solid #d4dfec}' +
+  '#faManual .mn-acc-body{padding:10px 14px;font-size:13.5px;line-height:1.65}' +
+  '#faManual .mn-acc-body ul{padding-left:18px;margin:4px 0}' +
+  '#faManual .mn-acc-body li{margin:6px 0}' +
+  '#faManual .mn-diagram{margin:12px 0 14px;padding:10px 12px;border:1px solid #d8e2ef;border-radius:10px;background:#fbfdff}' +
+  '#faManual .mn-diagram-title{font-size:12px;font-weight:700;color:#334e6f;margin-bottom:6px}' +
+  '#faManual .mn-err{padding:14px;border-radius:10px;background:#fef2f2;border:1px solid #fecaca;color:#991b1b;font-weight:600;line-height:1.6}' +
+  '#faManual .mn-err-btn{display:inline-block;margin-top:10px;padding:7px 12px;border-radius:8px;border:1px solid #991b1b;background:#fff;color:#991b1b;font:700 12.5px/1.2 system-ui;cursor:pointer}' +
+  '#faManual .mn-mobile-only{display:none}' +
+  '@media(max-width:640px){' +
+  '#faManual{padding:0}#faManual .mn-shell{width:100%;height:100dvh;max-height:100dvh;border-radius:0;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}' +
+  '#faManual .mn-layout{flex-direction:column}' +
+  '#faManual .mn-nav{flex:0 0 auto;max-height:none;flex-direction:row;flex-wrap:nowrap;overflow-x:auto;border-right:0;border-bottom:1px solid #dce3ec;padding:8px}' +
+  '#faManual .mn-nav button{flex:0 0 auto;width:auto;white-space:nowrap;padding:7px 10px;font-size:12px}' +
+  '#faManual .mn-casebook-card,#faManual .mn-admin-acc{display:none}#faManual .mn-mobile-only{display:block}' +
+  '#faManual .mn-body{padding:14px 16px}' +
+  '}';
+var oldStyle = document.getElementById('fa-manual-style-v1242');
+if (oldStyle) oldStyle.remove();
+var prevStyle = document.getElementById('fa-manual-style-v1525');
+if (prevStyle) prevStyle.remove();
+document.head.appendChild(css);
+
+var cachedBuildLabel = 'v15.25 (기본 표시)';
+function syncBuildVersion(el) {
+  if (!el) return;
+  el.textContent = cachedBuildLabel;
+  try {
+    fetch('./DEPLOYMENT_BUILD.json', { cache: 'no-store' })
+      .then(function(res){ return res.ok ? res.json() : null; })
+      .then(function(data){
+        if (data && (data.version || data.build)) {
+          cachedBuildLabel = (data.version ? 'v' + data.version : '') + (data.build ? ' (' + data.build + ')' : '');
+          if (el && document.body.contains(el)) el.textContent = cachedBuildLabel;
+        }
+      }).catch(function(){});
+  } catch (e) {}
+}
+
+function close() {
+  var d = document.getElementById('faManual');
+  if (d) d.remove();
+  document.removeEventListener('keydown', keyHandler);
+}
+function keyHandler(e) { if (e.key === 'Escape') close(); }
+
+function openManual(id) {
+  close();
+  var rawId = id || 'start';
+  var targetId = Object.prototype.hasOwnProperty.call(LEGACY_TOPIC_ALIAS, rawId) ? LEGACY_TOPIC_ALIAS[rawId] : rawId;
+  var active = ALL_SECTIONS.find(function(s){ return s.id === targetId; });
+  var isUnknown = !active;
+  if (isUnknown) {
+    console.error('[FRAME ATLAS manual] Unknown manual topic ID:', rawId);
+  }
+
+  var d = document.createElement('div');
+  d.id = 'faManual';
+  d.innerHTML =
+    '<section class="mn-shell" role="dialog" aria-modal="true" aria-label="사용자 매뉴얼">' +
+    '<header class="mn-head"><b>FRAME ATLAS 3.0 · 사용자 매뉴얼</b><span class="mn-ver-badge" id="faManualVer"></span><button class="mn-close" type="button" aria-label="매뉴얼 닫기">×</button></header>' +
+    '<div class="mn-search-bar"><input type="search" class="mn-search-input" id="faManualSearch" placeholder="매뉴얼 키워드 검색 (예: 대관, 핀, 비교, 백업, 스냅샷, 관리자)"></div>' +
+    '<div class="mn-layout">' +
+      '<nav class="mn-nav" aria-label="매뉴얼 항목"></nav>' +
+      '<article class="mn-body" tabindex="0"></article>' +
+    '</div></section>';
+
+  document.body.appendChild(d);
+  syncBuildVersion(d.querySelector('#faManualVer'));
+
+  var nav = d.querySelector('.mn-nav');
+  var body = d.querySelector('.mn-body');
+  var searchInput = d.querySelector('#faManualSearch');
+
+  function renderNav(currentId, filterText) {
+    var q = (filterText || '').trim().toLowerCase();
+    var matched = SECTIONS.filter(function(s){
+      return !q || s.title.toLowerCase().indexOf(q) !== -1 || s.html.toLowerCase().indexOf(q) !== -1;
+    });
+    var navHtml = matched.map(function(s){
+      return '<button type="button" data-topic="' + s.id + '" aria-current="' + (s.id === currentId ? 'true' : 'false') + '">' + s.title + '</button>';
+    }).join('');
+    if (!matched.length && q) {
+      navHtml = '<div style="padding:8px;font-size:12px;color:#64748b">일치하는 기본 주제가 없습니다.</div>';
+    }
+    navHtml += '<div class="mn-casebook-card"><strong>실전 촬영 사례집 (PDF)</strong>사례 1~6 현장 기획·동선·출처 보존본<br><a href="./assets/manuals/frame-atlas-photographer-casebook.pdf" target="_blank" rel="noopener">사례집 PDF 열기 ↗</a></div>';
+    navHtml += '<details class="mn-admin-acc"' + (currentId === 'admin-appendix' ? ' open' : '') + '><summary>관리자 전용 안내 ▾</summary><button type="button" data-topic="admin-appendix" aria-current="' + (currentId === 'admin-appendix' ? 'true' : 'false') + '">관리자 기능 · 품질 진단</button></details>';
+    nav.innerHTML = navHtml;
+    nav.querySelectorAll('[data-topic]').forEach(function(b){
+      b.addEventListener('click', function(){
+        var next = ALL_SECTIONS.find(function(s){ return s.id === b.dataset.topic; });
+        if (next) renderBody(next, searchInput.value);
+      });
+    });
+  }
+
+  function renderBody(section, filterText) {
+    renderNav(section ? section.id : '', filterText);
+    if (!section) {
+      body.innerHTML = '<div class="mn-err">오류: 요청한 매뉴얼 항목 ID(<code>' + String(rawId).replace(/</g,'&lt;') + '</code>)를 찾을 수 없습니다. 좌측 목차에서 주제를 직접 선택하거나 아래 버튼을 눌러 시작 화면으로 이동하세요.<br><button type="button" class="mn-err-btn" data-jump-start="1">1. 시작하기와 화면 이해 열기</button></div>';
+      var startBtn = body.querySelector('[data-jump-start]');
+      if (startBtn) {
+        startBtn.addEventListener('click', function(){ renderBody(SECTIONS[0], searchInput.value); });
+      }
+      return;
+    }
+    var mobileCasebookLink = '<div class="mn-mobile-only" style="margin-top:16px;padding:12px;border-radius:10px;background:#fff8eb;border:1px solid #e5c687;font-size:13px"><b>실전 촬영 사례집 (PDF)</b> — 사례 1~6 현장 기획·동선·출처 보존본: <a href="./assets/manuals/frame-atlas-photographer-casebook.pdf" target="_blank" rel="noopener" style="font-weight:700;color:#8a5a12">PDF 열기 / 저장 ↗</a></div>';
+    var adminQuickLink = section.id !== 'admin-appendix' ? '<div class="mn-mobile-only" style="margin-top:10px;font-size:12.5px;color:#64748b">관리자 모드·데이터 품질 진단은 <button type="button" data-jump="admin-appendix" style="border:0;background:none;color:#1f4e8c;text-decoration:underline;cursor:pointer;font-weight:700;padding:0">관리자 전용 부록</button>에서 확인할 수 있습니다.</div>' : '';
+    body.innerHTML = '<h2>' + section.title + '</h2>' + section.html + mobileCasebookLink + adminQuickLink;
+    if ((filterText || '').trim()) {
+      body.querySelectorAll('details.mn-acc').forEach(function(det){ det.open = true; });
+    }
+    var jumpBtn = body.querySelector('[data-jump="admin-appendix"]');
+    if (jumpBtn) {
+      jumpBtn.addEventListener('click', function(){ renderBody(ADMIN_SECTION, searchInput.value); });
+    }
+    body.scrollTop = 0;
+  }
+
+  renderBody(isUnknown ? null : active, '');
+
+  searchInput.addEventListener('input', function(){
+    var q = searchInput.value.trim().toLowerCase();
+    var firstMatch = ALL_SECTIONS.find(function(s){
+      return !q || s.title.toLowerCase().indexOf(q) !== -1 || s.html.toLowerCase().indexOf(q) !== -1;
+    });
+    renderBody(firstMatch || (active || SECTIONS[0]), searchInput.value);
+  });
+
+  d.querySelector('.mn-close').addEventListener('click', close);
+  d.addEventListener('click', function(e){ if (e.target === d) close(); });
+  document.addEventListener('keydown', keyHandler);
+}
+
+window.FA_MANUAL = ALL_SECTIONS;
+window.openManual = openManual;
 })();
-
-// v12.50: 검색 회귀 방지 및 3장 일괄 사진 후보 등록 안내.
-try{const sec={id:'search-and-photo-batch-v1250',title:'검색과 대표사진 변경',html:'<h3>Enter 없이 바로 검색</h3><p>검색창에 장소명이나 키워드를 입력하면 결과가 즉시 갱신됩니다. Enter나 검색 버튼은 선택 사항입니다. 검색 결과가 표시된 상태에서 전체·다른 지역·공간 유형·촬영 분위기 필터를 누르면 검색어가 자동 해제되고 선택한 범위의 장소가 다시 표시됩니다. 초기화 버튼을 누를 필요가 없습니다.</p><h3>대안 사진은 최대 3장(대표사진 포함 총 4장) 관리</h3><ol><li>장소 상세의 ‘대표사진 바꾸기’를 눌러 후보 관리 창을 엽니다. 필요할 때만 Google·네이버·Bing 이미지 검색을 이용합니다.</li><li>검색 결과에서 쓸 사진을 각각 열고 이미지 파일의 직접 주소를 복사합니다. 검색 결과 페이지 주소만 복사하면 안 됩니다.</li><li>직접 URL 입력은 선택 사항이며, 자동 검색이 실패한 경우에만 「직접 이미지 주소로 후보 추가」를 펼쳐 한 장씩 등록합니다. 가능하면 「내 사진 파일을 후보로 추가」를 이용하세요.</li><li>대표사진 1장과 후보사진 최대 3장(전체 최대 4장)을 관리합니다. 아이폰에서는 한 줄에 2장씩 최대 2줄(총 4장)로 표시하며, 실제 등록된 사진만 표시하므로 2장 이하일 때 두 번째 줄은 나타나지 않습니다. PC는 한 줄에 3장씩 표시하고 네 번째 후보가 있으면 같은 줄에서 좌우로 이동해 확인합니다. 카드에는 제목과 간략 설명이 표시되고, 설명이 등록되지 않은 이미지는 장소 촬영 포인트 또는 설명 미등록 안내가 표시됩니다. 현재 대표사진은 자동 변경되지 않습니다. 대표사진을 바꾸려면 후보 카드에서 「이 사진으로 대표사진 변경」을 직접 누릅니다.</li></ol><div class="mn-note">외부 이미지 검색 페이지의 사진을 자동으로 읽어 오지는 않습니다. 브라우저의 교차 출처 보안 제한 때문에 직접 이미지 URL을 선택해 붙여넣어야 합니다. 장소 일치와 사진 재사용 허가는 별도로 확인하세요.</div>'};if(!SECTIONS.some(s=>s.id===sec.id))SECTIONS.push(sec);}catch(e){}
-
-// v12.62: cross-place shoot project workflow
-try{const sec={id:'shoot-project',title:'촬영 프로젝트·브리프·현장 체크리스트',html:'<p class="mn-lead">장소 한 곳의 촬영 계획과 달리, 프로젝트는 한 건의 촬영 의뢰와 여러 후보 장소를 함께 관리합니다.</p><ol><li>홈 화면의 「촬영 프로젝트」 또는 상단 메뉴에서 프로젝트 화면을 엽니다.</li><li>프로젝트명과 촬영 유형을 입력하고 의뢰의 핵심 브리프, 피사체, 분위기, 빛 조건, 장비, 납품물, 제약과 대체 계획을 기록합니다.</li><li>「후보 촬영 장소」에서 목록을 선택해 추가합니다. 홈에서 장소 2~3곳을 비교한 뒤 비교표의 「촬영 프로젝트로 가져가기」를 누르면 비교 후보를 한 번에 연결할 수도 있습니다.</li><li>후보 카드에서 「현장 답사 메모」를 펼쳐 답사 날짜, 진입구·집결, 주차·장비 하역, 실제 빛, 구도 포인트, 혼잡, 시설, 담당자·허가, 대체 지점을 기록합니다. 「↑ 순서」·「↓ 순서」로 촬영 순서를 조정하고 「지도 열기」로 지도 검색을 확인할 수 있습니다.</li><li>현장 준비 체크리스트와 담당자 답변·확인 날짜를 기록한 뒤 「프로젝트 저장」을 누릅니다.</li><li>「답사 시트 CSV」는 프로젝트 후보별 기본 정보와 현장 메모를 Excel용 CSV로 내보냅니다. 「TXT 저장」과 「인쇄 / PDF」에도 후보별 검증 기록 요약과 답사 메모가 포함됩니다.</li></ol><div class="mn-note"><b>주의:</b> 프로젝트는 이 기기의 로컬 기록입니다. 다른 기기에서 사용하려면 더보기 → 개인 기록 JSON 백업을 내려받고 새 기기에서 복원하세요. 장소의 촬영 허가, 운영시간, 주소, 이미지 권리는 자동 보증되지 않습니다. 미확인 항목은 반드시 담당처나 현장에서 확인하세요.</div>'};const list=window.FA_MANUAL||[];if(!list.some(x=>x.id===sec.id))list.push(sec);window.FA_MANUAL=list;}catch(e){}
-
-// v13.44 — 사용자 관점 더보기 메뉴별 활용 가이드
-try{const sec={id:'more-items-v1344',title:'더보기 메뉴의 각 항목과 활용법',html:`<p class="mn-lead">더보기는 모든 기능을 펼쳐 보는 곳이 아니라, 촬영 작업을 준비하고 기록을 보존하거나 자료 문제를 해결할 때 쓰는 작업 도구함입니다.</p><h3>촬영 준비 · 프로젝트</h3><p>한 건의 촬영 의뢰를 기준으로 프로젝트를 만들고, 핵심 콘셉트·필요한 장면·후보 장소·촬영 순서·현장 체크리스트를 연결합니다. 여러 장소를 검토 중이라면 먼저 비교 화면에서 2–3곳의 차이를 확인한 뒤 프로젝트에 가져오세요. 프로젝트 메모에는 답사 결과와 담당자 확인 내용도 남겨 재촬영이나 다음 유사 작업에서 재사용합니다.</p><h3>내 기록 · 백업</h3><p>즐겨찾기는 다시 검토할 장소, 개인 메모는 직접 확인한 빛·혼잡·구도·진입구·운영자 답변, 프로젝트와 체크리스트는 실행 계획을 보관하는 데 씁니다. 앱 코드 ZIP과 개인 기록 백업 JSON은 다릅니다. 앱 업데이트나 기기 변경 전에는 개인 기록 JSON을 내려받아 별도로 보관하고, 복원 전에는 대상 기기에 이미 있는 기록을 확인하세요.</p><h3>사용 흐름 안내 / 사용자 매뉴얼</h3><p>메뉴 이름만으로 역할을 알기 어렵거나 처음 쓰는 기능이 있다면 먼저 이 매뉴얼을 여세요. 각 화면에서는 무엇을 입력하고, 어떤 결과가 생기며, 그 결과를 촬영 업무에 어떻게 활용하는지 확인합니다. 기능이 보이지 않는 경우 화면을 새로고침하기 전에 앱 버전도 확인합니다.</p><h3>프로그램 업데이트 / 변경 이력</h3><p>최근 수정 기능과 알려진 제한을 확인하는 곳입니다. 업데이트 내역은 변경 사항을 알릴 뿐, 실제 기기의 모든 브라우저에서 해당 동작이 수용시험을 통과했다는 뜻은 아닙니다. 업데이트 후에는 비교 팝업, 대표사진 변경, 프로젝트 저장·복원처럼 본인이 자주 쓰는 흐름을 한 번 확인하세요.</p><h3>화면 설정</h3><p>장시간 장소·사진을 검토할 때 읽기 쉬운 테마와 화면 표시를 조정합니다. 설정을 바꿔도 장소의 실제 운영 정보나 대표사진 지정 상태가 달라지는 것은 아닙니다.</p><h3>관리자 모드 · 장소 편집</h3><p>장소명·주소·좌표·참고 메모를 직접 수정하거나 사용자가 추가한 장소를 정리할 때 사용합니다. 수정 전에는 공식 출처를 확인하고, 기존 장소와 중복되지 않는지 검색하세요. 운영자에게 확인하지 않은 촬영 허가·요금·주차·운영시간을 확정값처럼 입력하지 말고 ‘확인 필요’로 남깁니다. 로컬 앱에서 편집한 내용이 자동으로 GitHub나 다른 기기에 올라가는 것은 아닙니다.</p><h3>데이터 품질 진단 · 장소 데이터 점검 현황</h3><p>주소 누락, 좌표, 중복 ID, 참조 자료 연결, 대표사진 보류 같은 데이터 문제를 찾아내는 데 사용합니다. 진단 수치는 무엇을 확인해야 할지 알려주는 참고 지표이지, 사진의 장소 일치·재사용 권리·상업 촬영 허가를 자동 인증하는 기능이 아닙니다. 이상이 발견되면 해당 장소 상세를 열어 출처와 실제 현장 정보를 확인한 뒤 수정합니다.</p><h3>사진과 출처 관리 · 대표사진 바꾸기</h3><p>후보 이미지는 대표사진과 구별됩니다. 후보가 있다는 이유만으로 대표사진 개수에 포함되지 않으며, 실제 장소와 일치하는 사진이면 이미지 권리 확인 여부와 별개로 대표사진 후보/지정 대상이 됩니다. 다른 장소 사진이나 장소 일치가 불명확한 사진은 대표사진으로 지정하지 않습니다. 권리·재사용 조건은 별도 메타데이터로 기록합니다. 오래된 건물 사진, 이전 주소 사진 또는 장소가 특정되지 않은 이미지가 연결되어 있으면 대표사진을 억지로 지정하지 말고 보류 상태로 유지합니다.</p><h3>에디토리얼 참고자료 자동 검사</h3><p>참고자료의 ID 중복, 분류 누락, 활성 자료와 갤러리 카드 연결 등의 구조적 문제를 확인하는 데 사용합니다. 검사가 통과해도 이미지가 현재 장소와 동일한지, 원문 출처가 권리를 허용하는지, 현장 촬영이 가능한지는 검증되지 않습니다. 원문 출처에서 실제 촬영 콘셉트와 설명을 읽고, 참고할 요소를 구도·빛·재료·인물 배치로 나누어 메모하세요.</p><h3>저장 안전 · 백업 복원</h3><ol><li>주요 촬영 계획을 수정한 뒤에는 개인 기록 JSON을 저장합니다.</li><li>기기 교체나 브라우저 원본 데이터 정리 전에는 백업 파일이 실제로 열리는지와 날짜를 확인합니다.</li><li>복원할 때는 현재 기록을 먼저 백업한 뒤 진행하고, 복원 후 즐겨찾기·메모·프로젝트·체크리스트 수를 확인합니다.</li></ol><div class="mn-note"><b>권장 순서:</b> 장소 탐색 → 두세 장소 비교 → 프로젝트에 후보 연결 → 운영처 문의·답사 → 현장 체크리스트 기록 → 개인 기록 백업. 품질 진단은 문제가 있을 때 열어 확인하고, 평소 촬영 흐름은 장소와 프로젝트 중심으로 사용하세요.</div>`};const list=window.FA_MANUAL||[];if(!list.some(x=>x.id===sec.id))list.push(sec);window.FA_MANUAL=list;}catch(e){}
-
-// v13.99 — 촬영 제작 스펙 및 대관 필터 안내
-try{const sec={id:'production-specs-v1399',title:'촬영 제작 스펙·대관 조건 필터 · v13.99',html:`<p class="mn-lead">대관 가격만으로는 대형 패션·에디토리얼 촬영에 적합한 공간인지 판단하기 어렵습니다. 제작 스펙은 호리존 크기, 차량 반입, 전력, 채광, 암막, 분장·피팅 공간과 주차 조건을 확인해 장소 후보를 좁히는 기능입니다.</p><h3>1. 어디에서 사용하나요?</h3><ol><li>홈의 <b>장소 검색하기</b>에서 대관·렌탈 조건을 펼칩니다.</li><li>기본 대관 상태·요금 단위 아래 <b>제작 스펙으로 좁히기</b>에 있는 조건 칩을 선택합니다.</li><li>조건을 두 개 이상 선택하면 선택한 조건을 <b>모두 충족하는 장소</b>만 남습니다. 결과가 적으면 칩을 하나씩 해제해 범위를 넓히세요.</li><li>장소 상세화면에서 <b>촬영 제작 스펙</b> 영역을 확인하고, 비교 화면에서도 호리존·전력·반입·채광·스태프 지원 차이를 나란히 검토합니다.</li></ol><h3>2. 현재 제공하는 조건</h3><ul><li><b>호리존 8×6m 이상:</b> 가로·세로 치수가 모두 확인되고 한 축 8m, 다른 축 6m 이상인 공간.</li><li><b>차량 실내 진입:</b> 차량이 촬영 공간 내부까지 진입한다고 원문에 명시된 장소. 스튜디오 앞 접근과 구분합니다.</li><li><b>3.5톤 차량 접근:</b> 3.5톤 차량 접근 가능이 명시된 장소. 실내 진입을 뜻하지 않습니다.</li><li><b>전력 40kW 이상 / 삼상 전력:</b> 공개 자료에 용량 또는 전력 종류가 확인된 경우만 표시합니다.</li><li><b>자연광 / 암막 가능:</b> 자연광 방향 또는 암막 장치가 공개된 경우만 표시합니다.</li><li><b>분장·피팅 공간:</b> 분장실과 피팅 공간이 모두 확인된 장소.</li><li><b>주차 5대 이상:</b> 주차 가능 대수가 수치로 공개된 경우만 표시합니다.</li></ul><h3>3. 확인되지 않은 정보와 출처 차이</h3><p>정보가 없다는 이유로 조건을 충족한다고 추정하지 않습니다. 미기재·운영처 확인 필요인 시설은 해당 필터에 포함되지 않습니다. 장소 상세의 원문 링크에서 원자료를 확인하고, 가격·수치 차이가 있으면 차이 자체를 표시합니다.</p><p>예를 들어 빌트스튜디오는 두 공개 출처의 호리존 높이가 6m와 7m, 전력이 40kW와 50kW로 달라 확정값 대신 6~7m·40~50kW 범위와 출처 차이를 기록했습니다. 예약 전에 운영처에 현재 조건을 다시 확인하세요.</p><h3>4. 정보의 성격과 사용 시 주의</h3><p>제작 스펙은 2026년 10월 31일 기준 공개 웹자료를 구조화한 것입니다. 현장 실측·답사나 운영자 서면 확인을 대신하지 않습니다. 차량 진입은 도로 폭·회전 반경·진입 높이·바닥 하중을, 전력은 회로·콘센트·동시 사용 부하를, 호리존은 실제 촬영 거리와 장비 위치를 따로 확인하세요. 가격·촬영 허가·대관 가능일은 이 스펙과 별개입니다.</p><div class="mn-note"><b>권장 사용 흐름:</b> 콘셉트·필수 컷 정리 → 제작 스펙 필터로 후보 축소 → 상세 원문 확인 → 운영처에 팀 규모·차량·전력·촬영시간 전달 → 테크 스카우트 → 프로젝트 현장 체크리스트에 확정 조건 기록.</div>`};const list=window.FA_MANUAL||[];if(!list.some(x=>x.id===sec.id))list.push(sec);window.FA_MANUAL=list;}catch(e){}
-
-
-// v14.00 — 프로젝트별 촬영 목적·제작조건 자동 대조 안내
-try{const sec={id:'project-purpose-fit-v1400',title:'프로젝트별 장소 적합성 비교 · v14.00',html:`<p class="mn-lead">프로젝트가 요구하는 인원·공간·호리존·차량·전력·채광·지원시설을 후보 장소의 공개 제작 스펙과 대조합니다. 사진가의 시각적 판단과 실제 현장 확인을 대체하지 않는 제작조건 체크 도구입니다.</p><h3>1. 어디에서 사용하나요?</h3><ol><li><b>촬영 프로젝트</b>에서 프로젝트를 새로 만들거나 기존 프로젝트를 엽니다.</li><li>촬영 유형을 선택하고 촬영 장소 후보를 추가합니다.</li><li>프로젝트 기본 정보 아래의 <b>촬영 목적 · 장소 제작 조건</b>을 펼칩니다.</li><li>필요한 최소 조건만 입력합니다. 필요하지 않은 항목은 비워 둡니다.</li><li>후보별 판정과 비교표가 즉시 갱신됩니다. 상세 판정은 각 장소의 <b>자동 제작조건 대조 · 출처 근거</b>에서 확인할 수 있습니다.</li></ol><h3>2. 판정 읽는 법</h3><ul><li><b>충족:</b> 공개된 수치·시설 정보가 입력한 요구 조건을 충족합니다.</li><li><b>조건부:</b> 공개 수치가 범위로 제공되거나 최소 예약 인원 등 별도 조건이 있어 운영처 확인이 필요합니다.</li><li><b>미충족:</b> 공개 자료에서 요구 기준에 미달하거나 필수 시설이 없다고 확인된 경우입니다.</li><li><b>미확인:</b> 자료가 없거나 출처에서 확인할 수 없습니다. 촬영 불가라는 뜻은 아닙니다.</li><li><b>조건 미설정:</b> 사용자가 아직 비교할 제작 요구 조건을 입력하지 않은 상태입니다.</li></ul><h3>3. 촬영 목적 근거는 추천 점수가 아닙니다</h3><p>장소의 카테고리·공간 유형·콘셉트·시각적 특징·검색어·에디토리얼 분류에 프로젝트 촬영 유형과 연결되는 표현이 등록되어 있는지 보여줍니다. 분류·키워드 근거가 없더라도 부적합으로 판정하지 않습니다. AI가 사진을 보고 장소의 미적 적합성을 이해하는 기능은 아니며, 자동 점수나 순위를 만들지 않습니다.</p><h3>4. 사진가 4축 평가는 별도로 유지됩니다</h3><p><b>사진가 4축 평가</b>는 시각적 적합도, 촬영 실행 가능성, 동선 편의, 데이터 신뢰도를 사람이 근거와 함께 기록하는 항목입니다. 자동 제작조건 대조와 합산하거나 평균 점수로 만들지 않습니다. 공개 스펙의 기계적 대조와 사진가의 미적·현장 판단을 분리하기 위한 설계입니다.</p><h3>5. 저장·출력</h3><p>입력 조건은 프로젝트에 저장됩니다. 기존 프로젝트에는 빈 요구 조건이 기본 적용되며 기존 프로젝트 내용은 초기화하지 않습니다. 전체 문서 PDF·TXT·답사 CSV에도 제작 요구 조건 또는 장소별 대조 결과가 포함됩니다.</p><h3>6. 확인할 사항</h3><p>비교 결과는 공개 웹자료를 구조화한 참고치이며 현장 실측·운영자 서면 확인·예약 가능 여부를 보증하지 않습니다. 차량 진입 높이·회전 반경·바닥 하중, 전기 회로·동시 사용 부하, 호리존 실사용 거리, 실제 팀 수용 인원, 주차·엘리베이터 크기와 촬영 허가는 예약 전에 운영처에 확인하세요.</p><div class="mn-note"><b>권장 흐름:</b> 브리프·필수 컷 정의 → 최소 제작 조건 입력 → 후보별 자동 대조 → 출처·미확인 항목 확인 → 사진가 4축 평가 → 운영처 질의·테크 스카우트 → 확정 조건을 현장 체크리스트에 기록.</div>`};const list=window.FA_MANUAL||[];if(!list.some(x=>x.id===sec.id))list.push(sec);window.FA_MANUAL=list;}catch(e){}
-
-// v14.01 — 신규 렌탈 촬영공간 활용법
-try{const sec={id:'rental-studio-catalog-v1401',title:'신규 렌탈 촬영공간 · v14.01',html:`<p class="mn-lead">이번 업데이트에서 대관 플랫폼의 공개 정보가 확인된 촬영공간 9곳을 추가했습니다. 가격·공간 치수·장비·주차는 원문 게시 당시의 자료이며 현장 실측이나 예약 확정 정보가 아닙니다.</p><h3>1. 새로 추가된 공간</h3><ul><li>이스터에그 1층 그린 크로마키 / 2층 화이트 호리존</li><li>STUDO BATIR · 삼성동</li><li>솔파스튜디오 논현점 / 학동점</li><li>스튜디오심 · 일산</li><li>스튜디오 퍼블릭스 · 광주 첨단</li><li>YEP 스튜디오 · 대전 도안</li><li>소울마켓 호리존 · 대구</li></ul><h3>2. 대관료 확인</h3><p>장소 상세의 <b>렌탈·대관 가격</b>과 <b>촬영 제작 스펙</b>에서 시간당 요금, 최소 예약시간, 기본 인원, 옵션 요금과 원문 링크를 확인합니다. 금액이 공개되지 않은 공간은 0원으로 표시하지 않고 운영처 문의로 분류합니다. YEP처럼 장비 포함/미포함 요금이 다른 경우 옵션을 별도 비교합니다.</p><h3>3. 원문 정보가 다른 경우</h3><p>솔파 학동점은 페이지 상단 요금과 본문 6시간 요금이 다르고 주차 안내도 3대·7대로 차이가 있어 상충 상태로 기록했습니다. 운영처에 최신 조건을 확인하기 전 어느 한 값을 확정 가격으로 간주하지 마세요.</p><h3>4. 사진과 대표사진</h3><p>원문에서 확보한 이미지는 후보 사진으로만 연결했습니다. 대표사진은 자동 변경되지 않습니다. 후보 사진의 출처 링크를 확인하고 장소가 맞는지 직접 검토한 후 대표사진으로 선택하세요. 사진이 연결되지 않은 장소는 대표사진 미지정 상태를 유지합니다.</p><h3>5. 지역과 건물 내 공간 구분</h3><p>이스터에그 1층과 2층은 같은 건물 주소를 사용하지만 배경·규격·대관 조건이 다른 별도 촬영면이므로 별도 장소로 등록했습니다. 서로 다른 플랫폼에 중복 게시된 1층 매물은 한 장소로 통합하고 출처만 복수로 기록했습니다.</p><h3>6. 자료 한계</h3><p>예약 가능일, 영업 중 여부, 상업촬영 승인, 장비 재고, 전기 동시부하, 실제 차량 진입 높이·회전 반경, 주차 배정은 플랫폼 정보만으로 보장되지 않습니다. 예약 전에 운영처에 확인하세요. 대관 페이지의 이미지 출처 기록은 이미지 재사용 권리를 뜻하지 않습니다.</p><div class="mn-note"><b>권장 흐름:</b> 프로젝트 제작조건 입력 → 장소 검색 → 제작 스펙 대조 → 대관 원문 확인 → 운영처에 최종 조건 확인 → 예약·테크 스카우트.</div>`};const list=window.FA_MANUAL||[];if(!list.some(x=>x.id===sec.id))list.push(sec);window.FA_MANUAL=list;}catch(e){}
-
-
-// v14.04 — 교차 계정 장소 연구 통합·iPhone 비교·사진 중복 정리
-try{const sec={id:'cross-account-iphone-photo-dedupe-v1404',title:'교차 계정 장소 통합과 iPhone 최적화 · v14.04',html:`<p class="mn-lead">이번 버전은 신규 장소 사진의 실제 열림 여부와 장소 일치 상태를 다시 검토하고, 검색과 참고이미지보드의 역할을 분리했습니다.</p><h3>1. 사진이 보이지 않을 때</h3><ul><li>후보 사진은 대표사진과 다릅니다. 출처 페이지와 원본 이미지가 열려도 대표사진으로 자동 지정되지 않습니다.</li><li>이번 검토에서 직접 열림과 장소 일치 근거를 다시 확인한 7개 장소의 사진은 수동 선택 후보로 갱신했습니다. 사진 관리에서 미리보기한 뒤 직접 대표사진으로 지정하세요.</li><li>원본 서버 오류, 지나치게 작은 썸네일, 로고·연락처 시트·콜라주, 장소 일치 불확실 자료는 검증 보류로 관리합니다.</li><li>브라우저에서 원본 URL이 열리는 것과 실제 PC·iPhone 앱에서 로딩되는 것, 사진 재사용 권리는 서로 다른 검증 항목입니다.</li><li>신규 장소 카드에 사진이 비어 있는 것은 대표사진 자동 지정을 막은 의도된 상태일 수 있습니다. 사진 관리에서 후보를 확인하세요.</li></ul><h3>2. 촬영 방향과 세부 시각 조건</h3><ul><li>검색창의 7개 촬영 방향(인물·프로필, 패션·에디토리얼, 건축·조형, 산업·빈티지, 자연·수변, 실내·전시, 야간·도시)은 촬영 결과의 상위 목적을 고릅니다.</li><li>검색창의 <b>실내·외 구분</b>은 장소의 물리적 개방 형태만 구분합니다.</li><li>참고이미지보드는 세부 탐색용입니다. <b>공간 구조·장소 유형</b>은 콘크리트 벙커·공장·갤러리·정원·수변 등 실제 배경 구조를, 구도와 공간감·빛과 조명·재료와 색감은 프레임 구성과 시각적 특성을 좁힙니다.</li><li>예전의 포괄적인 ‘공간 분위기’ 태그는 촬영 방향과 중복되어 보드에서 제거했습니다. 촬영 방향을 먼저 고르고, 필요할 때 보드의 세부 조건을 추가하세요.</li></ul><h3>3. 대관 정보</h3><p>서울패션창작스튜디오는 제품 촬영용 스튜디오와 사전 심의를 거치는 행사 스테이지를 분리해 확인해야 합니다. B CODE PLAN은 공간 단독 대관료와 사진가 패키지 요금, 기본 조명·인원·주차 조건을 각각 표시합니다. 게시 요금은 예약 가능일이나 촬영 허가를 보장하지 않으므로 문의 후 확정하세요.</p><h3>4. iPhone 화면과 후보 사진 관리</h3><ul><li>촬영 장소 비교는 iPhone에서 두 장소 사진을 2열로 동시에 표시합니다. 세 번째 장소를 추가하면 아래 행에 표시되며 좌우 슬라이드 없이 비교합니다.</li><li>장소 상세의 ‘공간의 시각적 특징’ 태그는 한 줄에 가능한 만큼 배치하고, 패널·간격·설명을 줄여 스크롤을 줄였습니다.</li><li>대표사진 변경 및 후보사진 관리는 기본 접힘 상태입니다. 사진을 실제로 교체하거나 추가할 때 ‘사진 변경·후보 관리’를 펼치세요.</li><li>사진 URL의 크기·추적 파라미터가 다른 경우와 직접 업로드한 같은 이미지는 중복을 검사해 후보를 한 장만 남깁니다. 다른 도메인에 복제된 외부 이미지의 픽셀 동일성은 CORS 제약으로 자동 확정할 수 없으므로 수동 확인이 필요합니다.</li></ul><div class="mn-note"><b>권장 순서:</b> 촬영 방향 선택 → 필요 시 실내·외 구분 → 참고이미지보드에서 공간 구조·구도·빛·재료 선택 → 후보 비교 → 사진·대관 원문 확인 → 운영처 문의·답사.</div>`};const list=window.FA_MANUAL||[];if(!list.some(x=>x.id===sec.id))list.push(sec);window.FA_MANUAL=list;}catch(e){}
 </script><script data-fa-inline-source="ux.js">/* FRAME ATLAS v11 UX: 관리자 암호 · 백업 버튼 이동 · 외부 팝업 · 길찾기(네이버/티맵) · 매뉴얼 · 새 장소 표시 · 시드 */
 (function(){'use strict';
 var F=window.__fa||{};function $(i){return document.getElementById(i);}function say(m){try{toast(m);}catch(e){alert(m);}}
@@ -6200,22 +6597,7 @@ sync();
 /* 새로 추가한 장소를 먼저 */
 /* v13.43: preserve canonical imported-first recent-place ordering; the former compatibility wrapper masked integrated places. */
 var rp0=window.recentPlaces;window.recentPlaces=function(total){return rp0(total);};
-/* v12.99: More-page manual card; the dedicated admin-mode.js module owns admin UI. */
-var rm=window.renderMore;
-window.renderMore=function(){
- var r=rm.apply(this,arguments);
- try{
-  var g=document.querySelector('.more-grid');
-  if(g){Array.from(g.querySelectorAll('article')).forEach(function(a){
-   var h=a.querySelector('h2');
-   if(h&&/사용자 안내/.test(h.textContent)){
-    a.innerHTML='<div class="panel-kicker">USER MANUAL</div><h2>사용자 매뉴얼</h2><p>처음 쓰는 분도 따라 할 수 있게 화면별로 설명합니다. 상단의 「매뉴얼」 버튼은 지금 보는 화면의 설명을 바로 열어 줍니다.</p><div class="button-row"><button class="btn btn-primary" data-man="start">처음 시작하기</button><button class="btn btn-outline" data-man="home">홈·카드</button><button class="btn btn-outline" data-man="detail">상세·사진</button><button class="btn btn-outline" data-man="craft">촬영기법·장소선정</button><button class="btn btn-outline" data-man="backup">백업·복원</button><button class="btn btn-outline" data-man="admin">관리자 모드</button></div>';
-    a.querySelectorAll('[data-man]').forEach(function(b){b.onclick=function(){openManual(b.dataset.man);};});
-   }
-  });}
- }catch(e){console.error('[FRAME ATLAS manual card]',e);}
- return r;
-};
+/* v15.25: #userManualPanel in renderMore owns the manual card directly; duplicate overwrite removed. */
 var rd=window.renderDetail;
 window.renderDetail=function(p){
  var r=rd.apply(this,arguments);
@@ -6230,7 +6612,7 @@ window.renderDetail=function(p){
  return r;
 };
 /* 상단 매뉴얼 버튼(현재 화면 설명으로 이동) */
-(function(){var box=document.querySelector('.top-actions');if(!box||$('manualBtn'))return;var b=document.createElement('button');b.className='btn btn-outline btn-sm';b.id='manualBtn';b.textContent='매뉴얼';b.onclick=function(){openManual({home:'home',detail:'detail',map:'map',favorites:'saved',more:'more'}[view]||'start');};box.insertBefore(b,box.firstChild.nextSibling);})();
+(function(){var box=document.querySelector('.top-actions');if(!box||$('manualBtn'))return;var b=document.createElement('button');b.className='btn btn-outline btn-sm';b.id='manualBtn';b.textContent='매뉴얼';b.onclick=function(){openManual({home:'search-filter',detail:'detail',map:'map',favorites:'saved-archive',compare:'compare',projects:'shoot-project',more:'backup',quality:'admin-appendix'}[view]||'start');};box.insertBefore(b,box.firstChild.nextSibling);})();
 /* Initial route/home rendering is performed once by the late route-restore script. */
 })();
 </script><script data-fa-inline-source="runtime-audit.js">/* FRAME ATLAS 3.0 v12.91 · runtime diagnostics
@@ -7460,9 +7842,9 @@ main#appContent.wrap>.fa-atlas-global-footer{padding-top:28px}
   var host=document.getElementById('faFloat'); if(!host)return;
   function label(node,glyph,text){if(!node)return;node.textContent=glyph;node.setAttribute('aria-label',text);node.setAttribute('title',text);}
   var stray=document.getElementById('floatingBack'); if(stray)stray.remove();
-  label(document.getElementById('faBack'),'← 이전','이전 화면으로 돌아가기');
+  label(document.getElementById('faBack'),'←','이전 화면으로 돌아가기');
   var top=document.getElementById('floatingTop'); if(top&&top.parentNode!==host)host.appendChild(top);
-  label(top,'↑ 맨 위','맨 위로 이동');
+  label(top,'↑','맨 위로 이동');
 })();</script>
 <script id="fa-v15-13-cross-tab-favorites">(function(){
   window.addEventListener('storage',function(event){

@@ -1,9 +1,9 @@
 {
   "build": "v15.25-adaptive-20261210-integrated",
-  "cacheKey": "fa3-v15-25-adaptive-address-20261211-map-integrated",
+  "cacheKey": "fa3-v15-25-black-cherry-luxury-20261212-r4",
   "status": "STAGE2_TEST_SITE_PUBLISHED_PRODUCTION_PENDING",
   "programBuildId": "v15.25-adaptive-20261210-integrated",
-  "serviceWorkerCacheKey": "fa3-v15-25-adaptive-address-20261211-map-integrated",
+  "serviceWorkerCacheKey": "fa3-v15-25-black-cherry-luxury-20261212-r4",
   "version": "15.25-ADAPTIVE",
   "buildDate": "2026-12-09",
   "releaseName": "FRAME ATLAS v15.25 ADAPTIVE · Address Precision & Multi-point Access Refinement",
@@ -92,5 +92,6 @@
   "stage": "stage24b-shoot-projects-verified-r2",
   "updatedAt": "2026-12-11",
   "notes": "Stage1 mobile/map fixes applied (D: unified #faBack/#floatingTop without #floatingBack duplication; E: map-view #faFloat left-bottom avoidance + Kakao setDraggable/setZoomable; A: adaptive 34px/44px hit-area card buttons; B: .fa-r092-legacy-fee stacked layout). C & F deferred to Stage2. 2026-12-11 follow-up: DATA_MANIFEST refreshed for 638 unique places and 32 data files (23,967,711 bytes / 22.86 MiB). MANIFEST_SHA256 now contains 122 existing installer target files; the obsolete missing root desktop.ini entry was removed. Public Pages index.html and sw.js expose the new cache key; specific Pages run number/time remain unverified. PC Edge and iPhone Safari remain NOT TESTED.",
-  "metadataUpdatedAt": "2026-12-11"
+  "metadataUpdatedAt": "2026-12-11",
+  "displayLabel": "FRAME ATLAS v15.25 · BLACK CHERRY LUXURY r4"
 }

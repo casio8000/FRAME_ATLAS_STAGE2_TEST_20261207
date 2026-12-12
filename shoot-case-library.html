@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="fa-build" content="v15.25-adaptive-20261210-integrated">
-<meta name="fa-cache-key" content="fa3-v15-25-adaptive-address-20261210-integrated">
+<meta name="fa-cache-key" content="fa3-v15-25-black-cherry-luxury-20261212-r4">
 <meta name="fa-local-review-build" content="v15.25-adaptive-20261210-integrated">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#101b2b">
@@ -89,6 +89,9 @@ a{color:var(--accent)}.shell{width:min(1120px,calc(100% - 32px));margin:0 auto;p
 .location-ref-gallery-item .location-ref-media-fallback{background:rgba(10,18,29,.92)}
 @media(max-width:420px){.location-ref-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.location-ref-gallery-item .location-ref-media{min-height:78px}}
 
+
+.hero.fa-subpage-hero{text-align:left!important;}
+.hero.fa-subpage-hero .stats{justify-content:flex-start!important;}
 </style>
 
 <style id="fa-stage21-archive-balance">
@@ -238,6 +241,178 @@ dialog#caseDetailDialog::backdrop{background:rgba(2,8,16,.78);backdrop-filter:bl
 .fa-place-save-toast.is-visible{opacity:1;transform:translate(-50%,0)}
 @media(max-width:600px){.fa-place-save-actions{gap:5px}.fa-place-save-btn{min-height:42px;padding:8px;font-size:11px}.fa-place-save-btn small{font-size:9px}}
 </style>
+<style id="fa-bcl-aux-theme">
+@font-face{font-family:"Maru Buri";src:url("assets/fonts/MaruBuri-Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;}
+@font-face{font-family:"Maru Buri";src:url("assets/fonts/MaruBuri-SemiBold.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap;}
+@font-face{font-family:"Maru Buri";src:url("assets/fonts/MaruBuri-Bold.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;}
+@font-face{font-family:"Pretendard";src:url("assets/fonts/PretendardVariable.woff2") format("woff2");font-weight:45 920;font-style:normal;font-display:swap;}
+@font-face{font-family:"Cormorant Garamond";src:url("assets/fonts/CormorantGaramond-Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;}
+@font-face{font-family:"Cormorant Garamond";src:url("assets/fonts/CormorantGaramond-Italic.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap;}
+@font-face{font-family:"Cormorant Garamond";src:url("assets/fonts/CormorantGaramond-Bold.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;}
+@font-face{font-family:"Cormorant Garamond";src:url("assets/fonts/CormorantGaramond-BoldItalic.woff2") format("woff2");font-weight:700;font-style:italic;font-display:swap;}
+:root{
+  --fa-serif:"Cormorant Garamond","Maru Buri","Playfair Display","Noto Serif KR","Batang",Georgia,serif;
+  --fa-sans:"Pretendard","SUIT",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",sans-serif;
+  --bg:#F0ECE6;--paper:#FBF9F5;--panel:#FBF9F5;--card:#FBF9F5;--soft:#E4DAD0;--line:#D8CEC4;
+  --ink:#302725;--muted:#766B65;--accent:#702C3D;--gold:#80613D;--gold-bright:#A98A59;
+  --fa-shadow:0 12px 32px rgba(48,39,37,.06);
+}
+html.fa-bcl-dark body,body.dark{
+  --bg:#141113;--paper:#211A1C;--panel:#211A1C;--card:#211A1C;--soft:#302327;--line:#403236;
+  --ink:#F4EEE7;--muted:#C5B9B2;--accent:#8B4657;--gold:#C6A978;--gold-bright:#C6A978;
+  --fa-shadow:0 16px 36px rgba(0,0,0,.38);
+}
+body{background:var(--bg)!important;color:var(--ink)!important;font-family:var(--fa-sans)!important;}
+h1,h2,.hero h1,.card-title{font-family:var(--fa-serif)!important;}
+
+/* Shared Top Navigation Bar */
+.top.fa-page-nav{
+  position:sticky;top:0;z-index:30;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  padding:12px clamp(16px,4vw,36px);
+  background:rgba(251,249,245,.92)!important;
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line)!important;
+}
+html.fa-bcl-dark .top.fa-page-nav,body.dark .top.fa-page-nav{
+  background:rgba(20,17,19,.92)!important;
+}
+.top.fa-page-nav .brand.fa-page-brand{
+  font-family:var(--fa-serif)!important;font-size:18px!important;font-weight:700!important;
+  letter-spacing:.08em!important;color:var(--ink)!important;text-decoration:none!important;
+}
+.top.fa-page-nav .fa-page-links{display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+.top.fa-page-nav .back,
+.top.fa-page-nav .home{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:8px 14px;border-radius:999px;font-size:12px;font-weight:700;
+  background:var(--paper)!important;color:var(--ink)!important;
+  border:1px solid var(--line)!important;text-decoration:none!important;cursor:pointer;
+}
+.top.fa-page-nav .back:hover,
+.top.fa-page-nav .home:hover{
+  border-color:var(--gold-bright)!important;color:var(--accent)!important;
+}
+
+/* Unified Subpage Hero Header (Light & Dark Contrast Fixed) */
+.hero.fa-subpage-hero{
+  max-width:1320px!important;margin:18px auto 18px!important;
+  padding:28px clamp(20px,3vw,32px)!important;
+  border-radius:20px!important;
+  background:var(--card)!important;
+  color:var(--ink)!important;
+  border:1px solid var(--line)!important;
+  box-shadow:var(--fa-shadow)!important;
+}
+.hero.fa-subpage-hero .eyebrow,
+.eyebrow,.panel-kicker{
+  color:var(--gold)!important;
+  font-size:11px!important;font-weight:800!important;letter-spacing:.16em!important;text-transform:uppercase!important;
+}
+.hero.fa-subpage-hero h1{
+  color:var(--ink)!important;
+  font-size:clamp(26px,3.6vw,40px)!important;line-height:1.18!important;margin:8px 0 10px!important;
+}
+.hero.fa-subpage-hero > p{
+  color:var(--muted)!important;max-width:860px!important;margin:0!important;font-size:13.5px!important;line-height:1.65!important;
+}
+.hero.fa-subpage-hero .archive-reference-note{
+  margin-top:12px!important;font-size:12px!important;color:var(--muted)!important;
+}
+
+/* Unified Stats Pills */
+.hero.fa-subpage-hero .stats{
+  display:flex!important;flex-wrap:wrap!important;gap:9px!important;margin-top:18px!important;margin-bottom:0!important;
+  background:transparent!important;border:0!important;padding:0!important;box-shadow:none!important;
+}
+.hero.fa-subpage-hero .stat{
+  display:inline-flex!important;align-items:baseline!important;gap:6px!important;
+  padding:8px 12px!important;border-radius:10px!important;font-size:12px!important;
+  background:var(--soft)!important;color:var(--muted)!important;
+  border:1px solid var(--line)!important;
+}
+.hero.fa-subpage-hero .stat b{
+  display:inline!important;font-size:15px!important;font-weight:800!important;color:var(--ink)!important;margin-right:2px!important;
+}
+.hero.fa-subpage-hero .stat span{
+  font-size:12px!important;color:var(--muted)!important;
+}
+
+/* Collapsible Details inside Editorial Header */
+.fa-subpage-details{
+  margin-top:16px;
+  border:1px solid var(--line);
+  border-radius:14px;
+  background:var(--soft);
+  overflow:hidden;
+}
+.fa-subpage-details > summary{
+  list-style:none;
+  cursor:pointer;
+  padding:11px 16px;
+  font-size:12.5px;font-weight:700;
+  color:var(--accent);
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+}
+.fa-subpage-details > summary::-webkit-details-marker{display:none;}
+.fa-subpage-details > summary::after{
+  content:"▾";font-size:14px;color:var(--gold);transition:transform .2s ease;
+}
+.fa-subpage-details[open] > summary::after{transform:rotate(180deg);}
+.fa-subpage-details-body{
+  padding:14px 16px 16px;
+  border-top:1px solid var(--line);
+  background:var(--paper);
+  display:grid;gap:12px;
+}
+.fa-subpage-details-body .notice,
+.fa-subpage-details-body .shoot-case-discovery,
+.fa-subpage-details-body .policy-panel,
+.fa-subpage-details-body .roadmap-panel{
+  margin:0!important;max-width:none!important;
+  background:var(--card)!important;color:var(--ink)!important;
+  border:1px solid var(--line)!important;border-radius:12px!important;padding:12px 14px!important;
+}
+.fa-subpage-details-body .notice,
+.fa-subpage-details-body .policy-panel p,
+.fa-subpage-details-body .roadmap-panel p,
+.fa-subpage-details-body .shoot-case-discovery small{
+  color:var(--muted)!important;
+}
+.fa-subpage-details-body .shoot-case-discovery a{
+  background:var(--accent)!important;color:#F4EEE7!important;border-color:var(--accent)!important;
+}
+.fa-subpage-details-body .policy-chips span{
+  background:var(--soft)!important;color:var(--ink)!important;border:1px solid var(--line)!important;
+}
+.fa-subpage-details-body .roadmap-table th,
+.fa-subpage-details-body .roadmap-table td{
+  border-color:var(--line)!important;color:var(--ink)!important;
+}
+.fa-subpage-details-body .roadmap-table th{
+  background:var(--soft)!important;color:var(--ink)!important;
+}
+
+/* Cards, Toolbars, Filters & Buttons */
+.card,.case-card,.ref-card,.panel,.toolbar,.filter-bar,.filters{
+  background:var(--card)!important;border-color:var(--line)!important;border-radius:16px!important;color:var(--ink)!important;
+}
+.filter,.chip,.btn,.back,select,input{
+  background:var(--paper)!important;border-color:var(--line)!important;color:var(--ink)!important;
+}
+.filter.active,.chip.active,.btn-primary,button.active{
+  background:var(--accent)!important;border-color:var(--accent)!important;color:#F4EEE7!important;
+}
+</style>
+<script>(function(){try{var r=localStorage.getItem("frameAtlas3Reference_v5");var s=r?JSON.parse(r):null;var d=!s||s.darkMode!==false;if(d){document.documentElement.classList.add("fa-bcl-dark");document.documentElement.style.colorScheme="dark";if(document.body)document.body.classList.add("dark");}}catch(_e){}})();</script>
+<link rel="icon" type="image/x-icon" sizes="16x16 32x32" href="icons/bcl-favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="icons/bcl-favicon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/bcl-favicon-32.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/bcl-apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="FRAME ATLAS">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 </head>
 <body>
 <script>(function(){try{var raw=localStorage.getItem('frameAtlas3Reference_v5');var st=raw?JSON.parse(raw):null;var isDark=!st||st.darkMode!==false;document.body.classList.toggle('dark',isDark);document.documentElement.style.colorScheme=isDark?'dark':'light';}catch(_e){document.body.classList.add('dark');}})();</script>
