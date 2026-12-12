@@ -1,3 +1,60 @@
+@font-face {
+  font-family: "Maru Buri";
+  src: url("../assets/fonts/MaruBuri-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Maru Buri";
+  src: url("../assets/fonts/MaruBuri-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Maru Buri";
+  src: url("../assets/fonts/MaruBuri-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pretendard";
+  src: url("../assets/fonts/PretendardVariable.woff2") format("woff2");
+  font-weight: 45 920;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("../assets/fonts/CormorantGaramond-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("../assets/fonts/CormorantGaramond-Italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("../assets/fonts/CormorantGaramond-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("../assets/fonts/CormorantGaramond-BoldItalic.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
 /* FRAME ATLAS v15.15 R12 — enforce non-overlapping vertical floating navigation. */
 /* All page-level floating navigation uses the same stack: top first, previous second. */
 #faFloat,
@@ -43,30 +100,29 @@
 .fa-floating-arrow-controls > #returnPrevious{
   order:2!important;
 }
-html body #faFloat > button,
+#faFloat > button,
 .gallery-floating-controls > a,
 .gallery-floating-controls > button,
 .fa-floating-arrow-controls > a,
 .fa-floating-arrow-controls > button{
-  position:relative!important;
+  position:static!important;
   inset:auto!important;
   float:none!important;
-  flex:0 0 34px!important;
+  flex:0 0 44px!important;
   display:grid!important;
   place-items:center!important;
   box-sizing:border-box!important;
-  width:34px!important;
-  min-width:34px!important;
-  max-width:34px!important;
-  height:34px!important;
-  min-height:34px!important;
-  max-height:34px!important;
+  width:44px!important;
+  min-width:44px!important;
+  max-width:44px!important;
+  height:44px!important;
+  min-height:44px!important;
+  max-height:44px!important;
   margin:0!important;
   padding:0!important;
   border-radius:50%!important;
-  font-size:16px!important;
+  font-size:22px!important;
   font-weight:800!important;
-  font-variant-emoji:text!important;
   line-height:1!important;
   text-align:center!important;
   text-decoration:none!important;
@@ -74,15 +130,6 @@ html body #faFloat > button,
   touch-action:manipulation!important;
   pointer-events:auto!important;
   z-index:auto!important;
-}
-html body #faFloat > button::after,
-.gallery-floating-controls > a::after,
-.gallery-floating-controls > button::after,
-.fa-floating-arrow-controls > a::after,
-.fa-floating-arrow-controls > button::after{
-  content:""!important;
-  position:absolute!important;
-  inset:-5px!important;
 }
 #faFloat > button[hidden],
 .gallery-floating-controls > [hidden],
@@ -97,18 +144,15 @@ html body #faFloat > button::after,
     max-width:48px!important;
     gap:8px!important;
   }
-  html body #faFloat > button,
+  #faFloat > button,
   .gallery-floating-controls > a,
   .gallery-floating-controls > button,
   .fa-floating-arrow-controls > a,
   .fa-floating-arrow-controls > button{
-    width:34px!important;
-    min-width:34px!important;
-    max-width:34px!important;
-    height:34px!important;
-    min-height:34px!important;
-    max-height:34px!important;
-    font-size:16px!important;
+    width:44px!important;
+    min-width:44px!important;
+    height:44px!important;
+    min-height:44px!important;
   }
 }
 @media (hover:hover) and (pointer:fine){
@@ -129,8 +173,1015 @@ html body #faFloat > button::after,
   .fa-floating-arrow-controls > button{transition:none!important;transform:none!important;}
 }
 
-html body #faFloat[data-fa-view="map"]{
-  left:max(10px, env(safe-area-inset-left, 0px))!important;
-  right:auto!important;
-  align-items:flex-start!important;
+/* ==========================================================================
+   FRAME ATLAS v15.25 — BLACK CHERRY LUXURY Design System & Full-Screen UX (v2 Specificity-Fixed)
+   Light: #F0ECE6 (bg) · #FBF9F5 (card) · #E4DAD0 (alt) · #302725 (ink) · #766B65 (muted) · #702C3D (burgundy) · #A98A59 / #80613D (gold) · #D8CEC4 (line)
+   Dark:  #141113 (bg) · #211A1C (card) · #302327 (alt) · #F4EEE7 (ink) · #C5B9B2 (muted) · #8B4657 (burgundy) · #C6A978 (gold) · #403236 (line)
+   Note: Map pin semantic colors (#E33F50, #2563EB/#3B82F6, #653EA1, #C08A16) are strictly preserved.
+   ========================================================================== */
+:root, html.fa-editorial-refresh, html.fa-editorial-refresh body:not(.dark) {
+  --fa-serif: "Cormorant Garamond", "Maru Buri", "Playfair Display", "Noto Serif KR", "Batang", Georgia, serif;
+  --fa-sans: "Pretendard", "SUIT", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+  --bg: #F0ECE6;
+  --panel: #FBF9F5;
+  --soft: #E4DAD0;
+  --line: #D8CEC4;
+  --ink: #302725;
+  --muted: #766B65;
+  --navy: #302725;
+  --navy2: #4A3935;
+  --accent: #702C3D;
+  --gold: #A98A59;
+  --gold-small: #80613D;
+  --r14-bg: #F0ECE6;
+  --r14-surface: #FBF9F5;
+  --r14-surface-alt: #E4DAD0;
+  --r14-surface-elevated: #FFFFFF;
+  --r14-border: #D8CEC4;
+  --r14-border-strong: rgba(112, 44, 61, 0.45);
+  --r14-text: #302725;
+  --r14-text-muted: #766B65;
+  --r14-accent: #702C3D;
+  --r14-accent-strong: #561F2D;
+  --r14-accent-soft: rgba(112, 44, 61, 0.1);
+  --r14-teal: #80613D;
+  --r14-teal-soft: rgba(169, 138, 89, 0.14);
+  --r14-heart: #702C3D;
+  --r14-link: #702C3D;
+  --r14-link-hover: #561F2D;
+  --r14-shadow: 0 14px 36px -14px rgba(48, 39, 37, 0.12);
+}
+
+html.fa-editorial-refresh body.dark, html body.dark {
+  --bg: #141113;
+  --panel: #211A1C;
+  --surface: #211A1C;
+  --surface-2: #302327;
+  --soft: #302327;
+  --ink: #F4EEE7;
+  --muted: #C5B9B2;
+  --line: #403236;
+  --navy: #1E1719;
+  --navy2: #302327;
+  --accent: #8B4657;
+  --gold: #C6A978;
+  --gold-small: #C6A978;
+  --r14-bg: #141113;
+  --r14-surface: #211A1C;
+  --r14-surface-alt: #302327;
+  --r14-surface-elevated: #2A2023;
+  --r14-border: #403236;
+  --r14-border-strong: rgba(198, 169, 120, 0.45);
+  --r14-text: #F4EEE7;
+  --r14-text-muted: #C5B9B2;
+  --r14-accent: #8B4657;
+  --r14-accent-strong: #C6A978;
+  --r14-accent-soft: rgba(139, 70, 87, 0.22);
+  --r14-teal: #C6A978;
+  --r14-teal-soft: rgba(198, 169, 120, 0.16);
+  --r14-heart: #C6A978;
+  --r14-link: #C6A978;
+  --r14-link-hover: #E0C79B;
+  --r14-shadow: 0 22px 48px -16px rgba(0, 0, 0, 0.72);
+}
+
+/* Override stage21 body.dark (#0b1422) and base background */
+html,
+html body,
+html.fa-editorial-refresh body:not(.dark),
+html.fa-editorial-refresh body.dark,
+html body:not(.dark),
+html body.dark {
+  background: var(--r14-bg) !important;
+  color: var(--r14-text) !important;
+  font-family: var(--fa-sans) !important;
+}
+
+/* Brand & Display Serif Typography (beats home-layout-r08 & stage21) */
+html body .brand-name,
+html body #appContent > section.hero h1,
+html body #appContent .detail-head h1,
+html body #appContent .section-head h2,
+html body #appContent .more-card h2,
+html body #appContent .project-card h3 {
+  font-family: var(--fa-serif) !important;
+  letter-spacing: -0.015em;
+}
+html body .brand-name {
+  font-size: clamp(17px, 1.8vw, 22px) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.05em !important;
+  color: var(--r14-text) !important;
+}
+html body .brand-sub {
+  color: var(--gold-small) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.14em !important;
+}
+
+/* Header & Bottom Navigation */
+html body:not(.dark) .topbar {
+  background: rgba(240, 236, 230, 0.94) !important;
+  border-bottom: 1px solid var(--r14-border) !important;
+  backdrop-filter: blur(14px);
+}
+html body.dark .topbar {
+  background: rgba(20, 17, 19, 0.94) !important;
+  border-bottom: 1px solid var(--r14-border) !important;
+  backdrop-filter: blur(14px);
+}
+html body .topnav .nav-btn {
+  color: var(--r14-text) !important;
+}
+html body .topnav .nav-btn.active {
+  background: var(--r14-accent) !important;
+  color: #F4EEE7 !important;
+  border-color: var(--r14-accent) !important;
+}
+html body:not(.dark) nav.bottom-nav,
+html body:not(.dark) #bottomNav.bottom-nav {
+  background: rgba(251, 249, 245, 0.97) !important;
+  border-top: 1px solid var(--r14-border) !important;
+}
+html body.dark nav.bottom-nav,
+html body.dark #bottomNav.bottom-nav {
+  background: rgba(20, 17, 19, 0.97) !important;
+  border-top: 1px solid var(--r14-border) !important;
+}
+html body:not(.dark) #bottomNav.bottom-nav button {
+  color: #766B65 !important;
+}
+html body:not(.dark) #bottomNav.bottom-nav button.active {
+  color: #702C3D !important;
+  background: rgba(112, 44, 61, 0.08) !important;
+}
+html body.dark #bottomNav.bottom-nav button {
+  color: #C5B9B2 !important;
+}
+html body.dark #bottomNav.bottom-nav button.active {
+  color: #C6A978 !important;
+  background: rgba(198, 169, 120, 0.12) !important;
+}
+
+/* Editorial Hero (beats stage21, stage22, r14, home-layout-r08) */
+html.fa-editorial-refresh body #appContent > section.hero,
+html body #appContent > section.hero {
+  min-height: 360px !important;
+  height: clamp(360px, 38vw, 480px) !important;
+  max-height: 480px !important;
+  border-radius: 22px !important;
+  border: 1px solid rgba(169, 138, 89, 0.3) !important;
+  box-shadow: var(--r14-shadow) !important;
+  background: #1B1517 !important;
+}
+html.fa-editorial-refresh body #appContent > section.hero .hero-shade,
+html body #appContent > section.hero .hero-shade {
+  background: linear-gradient(100deg, rgba(20, 17, 19, 0.88) 0%, rgba(33, 26, 28, 0.56) 46%, rgba(20, 17, 19, 0.10) 100%) !important;
+}
+html body #appContent > section.hero .kicker {
+  color: #C6A978 !important;
+  letter-spacing: 0.18em !important;
+  font-weight: 700 !important;
+}
+html body #appContent > section.hero h1 {
+  font-size: clamp(32px, 4.4vw, 54px) !important;
+  line-height: 1.06 !important;
+  color: #F4EEE7 !important;
+  letter-spacing: -0.02em !important;
+}
+html body #appContent > section.hero h1 .hero-line-accent {
+  color: #C6A978 !important;
+}
+html body #appContent > section.hero .hero-copy {
+  color: rgba(244, 238, 231, 0.9) !important;
+  font-family: var(--fa-serif) !important;
+  max-width: 540px !important;
+  line-height: 1.55 !important;
+}
+html body #appContent > section.hero .hero-location-caption {
+  background: rgba(20, 17, 19, 0.84) !important;
+  border-color: rgba(198, 169, 120, 0.35) !important;
+  color: #F4EEE7 !important;
+}
+html body #appContent > section.hero .hero-photo-status {
+  background: rgba(20, 17, 19, 0.86) !important;
+  border-color: rgba(198, 169, 120, 0.35) !important;
+  color: #F4EEE7 !important;
+}
+
+.fa-bcl-hero-cta-row {
+  margin: 12px 0 14px;
+}
+.fa-bcl-hero-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 10px 24px;
+  border-radius: 999px;
+  border: 1px solid rgba(198, 169, 120, 0.35);
+  background: #702C3D;
+  color: #F4EEE7;
+  font: 700 14px/1.2 var(--fa-sans);
+  cursor: pointer;
+  box-shadow: 0 10px 24px -8px rgba(0, 0, 0, 0.45);
+  transition: transform 0.18s ease, filter 0.18s ease;
+}
+html body.dark .fa-bcl-hero-cta {
+  background: #C6A978;
+  color: #141113;
+}
+.fa-bcl-hero-cta:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.07);
+}
+
+/* Home Action Cards: Burgundy / Espresso-Plum / Warm Parchment (beats home-layout-r08 #3f66e8!) */
+html body #appContent > section.hero .fa-r12-home-actions {
+  gap: 10px !important;
+}
+html body #appContent > section.hero .fa-r12-action-card {
+  border-radius: 14px !important;
+  border: 1px solid rgba(198, 169, 120, 0.28) !important;
+  box-shadow: none !important;
+}
+html body #appContent > section.hero .fa-r12-action-card strong {
+  color: inherit !important;
+}
+html body #appContent > section.hero .fa-r12-action-start {
+  background: linear-gradient(145deg, #702C3D, #561F2D) !important;
+  border-color: rgba(198, 169, 120, 0.4) !important;
+  color: #F4EEE7 !important;
+}
+html body:not(.dark) #appContent > section.hero .fa-r12-action-projects,
+html body.dark #appContent > section.hero .fa-r12-action-projects,
+html body:not(.dark) #appContent > section.hero .fa-r12-action-cases,
+html body.dark #appContent > section.hero .fa-r12-action-cases {
+  background: linear-gradient(145deg, #302327, #211A1C) !important;
+  border-color: rgba(198, 169, 120, 0.28) !important;
+  color: #F4EEE7 !important;
+}
+html body:not(.dark) #appContent > section.hero .fa-r12-action-editorial {
+  background: #E4DAD0 !important;
+  border-color: #D8CEC4 !important;
+  color: #302725 !important;
+}
+html body.dark #appContent > section.hero .fa-r12-action-editorial {
+  background: #302327 !important;
+  border-color: #403236 !important;
+  color: #F4EEE7 !important;
+}
+
+/* Separated Stats Panel (beats r14 & home-layout-r08 navy dashboard) */
+html body #appContent > .fa-r14-stats-panel {
+  width: 100% !important;
+  margin: 14px 0 0 !important;
+  padding: 16px 18px !important;
+  border-radius: 18px !important;
+  background: var(--r14-surface) !important;
+  border: 1px solid var(--r14-border) !important;
+  box-shadow: var(--r14-shadow) !important;
+  color: var(--r14-text) !important;
+}
+html body #appContent > .fa-r14-stats-panel .fa-r12-metric {
+  background: var(--r14-surface-alt) !important;
+  border: 1px solid var(--r14-border) !important;
+  border-radius: 14px !important;
+}
+html body #appContent > .fa-r14-stats-panel .fa-r12-metric strong {
+  font-family: var(--fa-serif) !important;
+  font-size: 24px !important;
+  color: var(--r14-accent) !important;
+}
+html body.dark #appContent > .fa-r14-stats-panel .fa-r12-metric strong {
+  color: #C6A978 !important;
+}
+html body #appContent > .fa-r14-stats-panel .fa-r12-metric span,
+html body #appContent > .fa-r14-stats-panel .fa-r12-home-explainer,
+html body #appContent > .fa-r14-stats-panel .fa-r12-home-explainer p {
+  color: var(--r14-text-muted) !important;
+  background: transparent !important;
+  border-color: var(--r14-border) !important;
+}
+
+/* Workspace Strip (#E4DAD0 light / #302327 dark) */
+html body #appContent .fa-home-workspace-strip {
+  background: var(--r14-surface-alt) !important;
+  border: 1px solid var(--r14-border) !important;
+  color: var(--r14-text) !important;
+  border-radius: 14px !important;
+}
+
+/* Unified Buttons & Chips */
+html body .btn-primary,
+html body .search-submit {
+  background: var(--r14-accent) !important;
+  border-color: var(--r14-accent) !important;
+  color: #F4EEE7 !important;
+}
+html body .btn-outline,
+html body .search-clear {
+  background: var(--r14-surface) !important;
+  border-color: var(--r14-border) !important;
+  color: var(--r14-text) !important;
+}
+html body .chip,
+html body .scout-preset {
+  background: var(--r14-surface-alt) !important;
+  border-color: var(--r14-border) !important;
+  color: var(--r14-text) !important;
+  border-radius: 999px !important;
+}
+html body .chip.active,
+html body .scout-preset.active {
+  background: var(--r14-accent) !important;
+  border-color: var(--r14-accent) !important;
+  color: #F4EEE7 !important;
+}
+
+/* Fix v14.25 light-blue card-open button in dark mode */
+html body.dark #appContent .location-card .card-open-side button.card-open[data-open] {
+  background: #302327 !important;
+  color: #F4EEE7 !important;
+  border-color: #C6A978 !important;
+}
+html body.dark #appContent .location-card .card-open-side button.card-open[data-open]:hover {
+  background: #8B4657 !important;
+  color: #F4EEE7 !important;
+}
+
+/* All Screen Cards, Panels, Inputs (Home, Search, Detail, Map, Projects, More) */
+html body #appContent .location-card,
+html body #appContent .detail-card,
+html body #appContent .saved-card,
+html body #appContent .compare-card,
+html body #appContent .project-card,
+html body #appContent .map-card,
+html body #appContent .more-card,
+html body #appContent .search-panel,
+html body #appContent .fa-r13-home-content-cell > .section,
+html body #appContent .coordinate-map-shell,
+html body #appContent .fa-home-recent-favorite,
+html.fa-editorial-refresh body:not(.dark) #appContent .location-card,
+html.fa-editorial-refresh body.dark #appContent .location-card,
+html body.dark #appContent .location-card,
+html body.dark #appContent .detail-card,
+html body.dark #appContent .saved-card,
+html body.dark #appContent .compare-card,
+html body.dark #appContent .project-card,
+html body.dark #appContent .map-card,
+html body.dark #appContent .more-card,
+html body.dark #appContent .search-panel,
+html body.dark #appContent .fa-r13-home-content-cell > .section,
+html body.dark #appContent .coordinate-map-shell,
+html body.dark #appContent .fa-home-recent-favorite {
+  background: var(--r14-surface) !important;
+  border-color: var(--r14-border) !important;
+  border-radius: 18px !important;
+  box-shadow: var(--r14-shadow) !important;
+  color: var(--r14-text) !important;
+}
+html body #appContent .location-card h3 {
+  font-family: var(--fa-serif) !important;
+  font-size: 18px !important;
+  color: var(--r14-text) !important;
+}
+html body #appContent .location-card .card-meta,
+html body #appContent .muted {
+  color: var(--r14-text-muted) !important;
+}
+html body .panel-kicker,
+html body .eyebrow {
+  color: var(--gold-small) !important;
+  letter-spacing: 0.14em !important;
+  font-weight: 800 !important;
+}
+html body .input,
+html body .select,
+html body textarea,
+html body.dark .field input,
+html body.dark .field select,
+html body.dark .field textarea {
+  background: var(--r14-surface) !important;
+  color: var(--r14-text) !important;
+  border-color: var(--r14-border) !important;
+}
+html body.dark .input,
+html body.dark .select,
+html body.dark textarea,
+html body.dark .field input,
+html body.dark .field select,
+html body.dark .field textarea {
+  background: #1B1517 !important;
+}
+
+/* Dark Mode Override for stage21/stage22 Navy Surfaces (Map Pin Colors Untouched!) */
+html body.dark .search-footer,
+html body.dark .modal,
+html body.dark .modal-head,
+html body.dark .modal-body,
+html body.dark .modal-footer,
+html body.dark .notice,
+html body.dark .fa-more-flow,
+html body.dark .fa-more-explainer,
+html body.dark .fa-more-shortcuts a,
+html body.dark .fa-address-geocode-tools,
+html body.dark .project-page,
+html body.dark .project-list-panel,
+html body.dark .project-editor,
+html body.dark .fa19-map-toolbar,
+html body.dark .fa19-region-rail,
+html body.dark .fa19-map-legend,
+html body.dark .fa19-map-foot,
+html body.dark .fa19-map-controls-bar,
+html body.dark .fa19-map-search-results,
+html body.dark .leaflet-popup-content-wrapper,
+html body.dark .leaflet-popup-tip,
+html body.dark #fa19-national-map .fa19-kakao-popup-root {
+  background: #211A1C !important;
+  color: #F4EEE7 !important;
+  border-color: #403236 !important;
+}
+html body.dark .fa19-map-popup-kicker {
+  color: #C6A978 !important;
+}
+html body.dark .fa19-region-btn,
+html body.dark .fa19-map-reset,
+html body.dark .fa19-map-cat-chip {
+  background: #302327 !important;
+  color: #F4EEE7 !important;
+  border-color: #403236 !important;
+}
+html body.dark .fa19-region-btn.active {
+  background: #8B4657 !important;
+  border-color: #C6A978 !important;
+  color: #F4EEE7 !important;
+}
+html body.dark .detail-layout a,
+html body.dark #appContent .detail-layout a {
+  color: #C6A978 !important;
+}
+
+/* Desktop: Keep Filter Drawer Transparent inside Grid */
+.fa-filter-drawer-bar {
+  display: none;
+}
+.fa-filter-drawer-body {
+  display: contents;
+}
+
+/* More Menu: Collapsible Admin/System Tools Group */
+.fa-more-admin-group {
+  margin-top: 22px;
+  border: 1px solid var(--r14-border);
+  border-radius: 18px;
+  background: var(--r14-surface-alt);
+  padding: 14px 16px;
+}
+.fa-more-admin-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  cursor: pointer;
+  list-style: none;
+  padding: 4px 2px;
+}
+.fa-more-admin-summary::-webkit-details-marker {
+  display: none;
+}
+.fa-more-admin-summary-main {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.fa-more-admin-summary-main strong {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--r14-text);
+}
+.fa-more-admin-summary-main small {
+  font-size: 12px;
+  color: var(--r14-text-muted);
+}
+.fa-more-admin-badge {
+  flex: 0 0 auto;
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  background: var(--r14-surface);
+  border: 1px solid var(--r14-border);
+  color: var(--r14-text-muted);
+}
+.fa-more-admin-badge.is-active {
+  background: var(--r14-accent);
+  border-color: var(--r14-accent);
+  color: #F4EEE7;
+}
+.fa-more-admin-grid {
+  margin-top: 16px !important;
+}
+
+/* Mobile UX Refinements (<= 640px, beats mobile-iphone-optimized-r01/r02) */
+@media (max-width: 640px) {
+  html body .topbar .top-actions .badge-small,
+  html body .topbar .top-actions #editModeBtn {
+    display: none !important;
+  }
+  html body .topbar .top-actions {
+    gap: 6px !important;
+    max-width: none !important;
+  }
+  html body .topbar .top-actions .btn-sm {
+    padding: 6px 9px !important;
+    font-size: 11.5px !important;
+    border-radius: 10px !important;
+    min-height: 36px;
+  }
+  html.fa-editorial-refresh body #appContent > section.hero,
+  html body #appContent > section.hero {
+    min-height: 270px !important;
+    height: auto !important;
+    max-height: none !important;
+    margin-top: 10px !important;
+    border-radius: 18px !important;
+  }
+  html body #appContent > section.hero > .hero-content {
+    padding: 18px 16px !important;
+  }
+  html body #appContent > section.hero h1 {
+    font-size: clamp(28px, 7.6vw, 36px) !important;
+    margin: 6px 0 8px !important;
+  }
+  html body #appContent > section.hero .hero-copy {
+    font-size: 13px !important;
+    margin-bottom: 10px !important;
+  }
+  html body #appContent > .fa-r14-stats-panel .fa-r12-home-explainer {
+    display: none !important;
+  }
+  html body #appContent .search-panel {
+    padding: 14px !important;
+    margin: 12px 0 14px !important;
+    gap: 10px !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .fa-filter-drawer-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: 12px;
+    background: var(--r14-surface-alt);
+    border: 1px solid var(--r14-border);
+    grid-column: 1 / -1;
+  }
+  .fa-filter-drawer-summary {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+  }
+  .fa-filter-drawer-title {
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--r14-text);
+  }
+  .fa-filter-count-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 800;
+    background: var(--r14-accent);
+    color: #F4EEE7;
+  }
+  .fa-filter-summary-text {
+    width: 100%;
+    font-size: 11.5px;
+    color: var(--r14-text-muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .fa-filter-drawer-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex: 0 0 auto;
+  }
+  .fa-filter-drawer-body.is-collapsed {
+    display: none !important;
+  }
+  .fa-filter-drawer-body.is-open {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    grid-column: 1 / -1;
+    padding-top: 4px;
+  }
+  .fa-more-admin-group {
+    padding: 12px;
+    border-radius: 14px;
+  }
+}
+
+/* === BLACK CHERRY LUXURY R12 FULL SPECIFICITY PARITY === */
+html.fa-editorial-refresh body:not(.dark) .topbar,
+html.fa-editorial-refresh body:not(.dark) .bottom-nav {
+  background: rgba(251, 249, 245, 0.96) !important;
+  border-color: #D8CEC4 !important;
+  color: #302725 !important;
+  box-shadow: 0 4px 20px rgba(48, 39, 37, 0.05) !important;
+}
+html.fa-editorial-refresh body:not(.dark) #appContent .search-panel,
+html.fa-editorial-refresh body:not(.dark) #appContent .panel,
+html.fa-editorial-refresh body:not(.dark) #appContent .more-card,
+html.fa-editorial-refresh body:not(.dark) #appContent .map-card,
+html.fa-editorial-refresh body:not(.dark) #appContent .project-card,
+html.fa-editorial-refresh body:not(.dark) #appContent .project-page,
+html.fa-editorial-refresh body:not(.dark) #appContent .project-list-panel,
+html.fa-editorial-refresh body:not(.dark) #appContent .project-editor,
+html.fa-editorial-refresh body:not(.dark) #appContent .fa19-map-toolbar,
+html.fa-editorial-refresh body:not(.dark) #appContent .fa19-region-rail,
+html.fa-editorial-refresh body:not(.dark) #appContent .fa19-map-legend,
+html.fa-editorial-refresh body:not(.dark) #appContent .fa19-map-foot,
+html.fa-editorial-refresh body:not(.dark) #appContent .fa19-map-controls-bar,
+html.fa-editorial-refresh body:not(.dark) #appContent .fa19-map-saved-summary,
+html.fa-editorial-refresh body:not(.dark) #appContent .fa-address-geocode-tools {
+  background: #FBF9F5 !important;
+  color: #302725 !important;
+  border-color: #D8CEC4 !important;
+  box-shadow: 0 12px 32px rgba(48, 39, 37, 0.06) !important;
+}
+html.fa-editorial-refresh body:not(.dark) #appContent .fa19-region-btn {
+  background: #E4DAD0 !important;
+  color: #302725 !important;
+  border-color: #D8CEC4 !important;
+}
+html.fa-editorial-refresh body:not(.dark) #appContent .fa19-region-btn b {
+  background: #FBF9F5 !important;
+  color: #702C3D !important;
+}
+html.fa-editorial-refresh body:not(.dark) #appContent .fa19-region-btn.active {
+  background: #702C3D !important;
+  border-color: #A98A59 !important;
+  color: #FBF9F5 !important;
+}
+html.fa-editorial-refresh body:not(.dark) #appContent .fa19-region-btn.active b {
+  background: #FBF9F5 !important;
+  color: #702C3D !important;
+}
+
+/* Dark mode parity beating #stage23-r09-final-layout-theme-map */
+html.fa-editorial-refresh body.dark {
+  --bg: #141113 !important;
+  --panel: #211A1C !important;
+  --ink: #F4EEE7 !important;
+  --muted: #C5B9B2 !important;
+  --line: #403236 !important;
+  --navy: #302327 !important;
+  --navy2: #3A2A30 !important;
+  --accent: #C6A978 !important;
+  --purple: #8B4657 !important;
+  --soft: #302327 !important;
+  --shadow: 0 14px 36px rgba(0, 0, 0, 0.45) !important;
+  background: #141113 !important;
+  color: #F4EEE7 !important;
+  color-scheme: dark !important;
+}
+html.fa-editorial-refresh body.dark .topbar,
+html.fa-editorial-refresh body.dark .bottom-nav {
+  background: rgba(20, 17, 19, 0.97) !important;
+  border-color: #403236 !important;
+  color: #F4EEE7 !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4) !important;
+}
+html.fa-editorial-refresh body.dark #appContent {
+  background: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  color: #F4EEE7 !important;
+}
+html.fa-editorial-refresh body.dark #appContent .section,
+html.fa-editorial-refresh body.dark #appContent .panel,
+html.fa-editorial-refresh body.dark #appContent .more-card,
+html.fa-editorial-refresh body.dark #appContent .search-panel,
+html.fa-editorial-refresh body.dark #appContent .location-card,
+html.fa-editorial-refresh body.dark #appContent .detail-main,
+html.fa-editorial-refresh body.dark #appContent .detail-side,
+html.fa-editorial-refresh body.dark #appContent .detail-layout .panel,
+html.fa-editorial-refresh body.dark #appContent .detail-layout .compact-detail-panel,
+html.fa-editorial-refresh body.dark #appContent .gallery-item,
+html.fa-editorial-refresh body.dark #appContent .gallery-caption,
+html.fa-editorial-refresh body.dark #appContent .fa19-map-page,
+html.fa-editorial-refresh body.dark #appContent .fa19-map-toolbar,
+html.fa-editorial-refresh body.dark #appContent .fa19-region-rail,
+html.fa-editorial-refresh body.dark #appContent .fa19-map-legend,
+html.fa-editorial-refresh body.dark #appContent .fa19-map-foot,
+html.fa-editorial-refresh body.dark #appContent .fa19-map-controls-bar,
+html.fa-editorial-refresh body.dark #appContent .fa19-map-saved-summary,
+html.fa-editorial-refresh body.dark #appContent .fa-address-geocode-tools,
+html.fa-editorial-refresh body.dark #appContent .project-page,
+html.fa-editorial-refresh body.dark #appContent .project-list-panel,
+html.fa-editorial-refresh body.dark #appContent .project-editor,
+html.fa-editorial-refresh body.dark #appContent .project-card,
+html.fa-editorial-refresh body.dark #appContent .map-card,
+html.fa-editorial-refresh body.dark #appContent .saved-card,
+html.fa-editorial-refresh body.dark #appContent .compare-card {
+  background: #211A1C !important;
+  color: #F4EEE7 !important;
+  border-color: #403236 !important;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.42) !important;
+}
+html.fa-editorial-refresh body.dark .brand-name,
+html.fa-editorial-refresh body.dark .section-head h2,
+html.fa-editorial-refresh body.dark .card-body h3,
+html.fa-editorial-refresh body.dark .panel h2,
+html.fa-editorial-refresh body.dark .more-card h2,
+html.fa-editorial-refresh body.dark .fa-more-shortcuts b,
+html.fa-editorial-refresh body.dark .info-value,
+html.fa-editorial-refresh body.dark .detail-layout h2,
+html.fa-editorial-refresh body.dark .detail-layout h3,
+html.fa-editorial-refresh body.dark #appContent .fa19-map-selection,
+html.fa-editorial-refresh body.dark #appContent .fa19-map-selection b,
+html.fa-editorial-refresh body.dark #appContent .fa19-map-total,
+html.fa-editorial-refresh body.dark #appContent .fa19-map-heading h1 {
+  color: #F4EEE7 !important;
+}
+html.fa-editorial-refresh body.dark #appContent p,
+html.fa-editorial-refresh body.dark #appContent small,
+html.fa-editorial-refresh body.dark #appContent .muted,
+html.fa-editorial-refresh body.dark #appContent .field label,
+html.fa-editorial-refresh body.dark #appContent label,
+html.fa-editorial-refresh body.dark #appContent .fa19-map-saved-summary p,
+html.fa-editorial-refresh body.dark #appContent .fa19-map-foot {
+  color: #C5B9B2 !important;
+}
+html.fa-editorial-refresh body.dark #appContent input,
+html.fa-editorial-refresh body.dark #appContent select,
+html.fa-editorial-refresh body.dark #appContent textarea,
+html.fa-editorial-refresh body.dark #appContent .input,
+html.fa-editorial-refresh body.dark #appContent .select,
+html.fa-editorial-refresh body.dark #appContent .textarea {
+  background: #1B1517 !important;
+  color: #F4EEE7 !important;
+  border-color: #403236 !important;
+  color-scheme: dark !important;
+}
+html.fa-editorial-refresh body.dark #appContent .tag,
+html.fa-editorial-refresh body.dark #appContent .notice,
+html.fa-editorial-refresh body.dark #appContent .feature,
+html.fa-editorial-refresh body.dark #appContent .fa19-region-btn,
+html.fa-editorial-refresh body.dark #appContent .detail-layout .cover-add-box,
+html.fa-editorial-refresh body.dark #appContent .detail-layout .specific-focus,
+html.fa-editorial-refresh body.dark #appContent .fa19-map-saved-unmapped-list button {
+  background: #302327 !important;
+  color: #F4EEE7 !important;
+  border-color: #403236 !important;
+}
+html.fa-editorial-refresh body.dark #appContent .fa19-region-btn b {
+  background: #211A1C !important;
+  color: #C6A978 !important;
+}
+html.fa-editorial-refresh body.dark #appContent .fa19-region-btn.active {
+  background: #8B4657 !important;
+  border-color: #C6A978 !important;
+  color: #F4EEE7 !important;
+}
+html.fa-editorial-refresh body.dark #appContent .fa19-region-btn.active b {
+  background: #F4EEE7 !important;
+  color: #8B4657 !important;
+}
+html.fa-editorial-refresh body.dark #appContent .detail-layout .info-list > div,
+html.fa-editorial-refresh body.dark #appContent .check-row {
+  border-color: #403236 !important;
+  color: #E8DED6 !important;
+}
+
+/* === BLACK CHERRY LUXURY INTRO SCREEN (#introScreen) === */
+html #introScreen .fa-r10-intro-shell {
+  background: #141113 !important;
+  color: #F4EEE7 !important;
+}
+html #introScreen .fa-r10-intro-header {
+  border-bottom: 1px solid rgba(198, 169, 120, 0.22) !important;
+}
+html #introScreen .fa-r10-intro-brand strong {
+  font-family: var(--fa-serif) !important;
+  font-size: 20px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.08em !important;
+  color: #F4EEE7 !important;
+}
+html #introScreen .fa-r10-intro-brand span {
+  color: #C6A978 !important;
+  letter-spacing: 0.2em !important;
+}
+html #introScreen .fa-r10-intro-photo {
+  background-color: #211A1C !important;
+}
+html #introScreen .fa-r10-intro-shade {
+  background: linear-gradient(90deg, rgba(20, 17, 19, 0.94) 0%, rgba(20, 17, 19, 0.78) 46%, rgba(33, 26, 28, 0.36) 100%), linear-gradient(0deg, rgba(20, 17, 19, 0.52), transparent 52%) !important;
+}
+html #introScreen .fa-r10-intro-kicker {
+  color: #C6A978 !important;
+  font-size: 11px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.22em !important;
+  text-transform: uppercase !important;
+  margin-bottom: 14px !important;
+}
+html #introScreen .fa-r10-intro-copy h1 {
+  font-family: var(--fa-serif) !important;
+  color: #F4EEE7 !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.02em !important;
+  line-height: 1.02 !important;
+}
+html #introScreen .fa-r10-intro-copy h1 em {
+  color: #C6A978 !important;
+  font-style: italic !important;
+  font-weight: 600 !important;
+}
+html #introScreen .fa-r10-intro-copy p {
+  color: #E4DAD0 !important;
+  font-family: var(--fa-sans) !important;
+}
+html #introScreen .fa-r10-intro-start {
+  background: #702C3D !important;
+  color: #F4EEE7 !important;
+  border: 1px solid rgba(198, 169, 120, 0.48) !important;
+  border-radius: 999px !important;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45) !important;
+}
+html #introScreen .fa-r10-intro-start:hover {
+  background: #8B4657 !important;
+  border-color: #C6A978 !important;
+}
+html #introScreen .fa-r10-intro-footer {
+  border-top: 1px solid rgba(198, 169, 120, 0.2) !important;
+}
+html #introScreen .fa-r10-intro-footer span {
+  color: #C5B9B2 !important;
+}
+html.fa-editorial-refresh body:not(.dark) #appContent .fa-more-shortcuts a {
+  background: #FBF9F5 !important;
+  border-color: #D8CEC4 !important;
+  color: #302725 !important;
+}
+
+/* === FINAL POLISH: NAV PILL, SHUFFLE BTN, TOAST, KICKER DOT, INTRO FOOTER, MOBILE HERO CONTRAST === */
+html.fa-editorial-refresh body .topnav,
+html.fa-editorial-refresh body.dark .topnav {
+  background: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+}
+html.fa-editorial-refresh body:not(.dark) #appContent > section.hero .kicker::before,
+html.fa-editorial-refresh body.dark #appContent > section.hero .kicker::before,
+html body .kicker:before {
+  background: #C6A978 !important;
+}
+html.fa-editorial-refresh body:not(.dark) #appContent > section.hero .hero-shuffle-btn {
+  background: #702C3D !important;
+  color: #F4EEE7 !important;
+  border: 1px solid rgba(198, 169, 120, 0.48) !important;
+}
+html.fa-editorial-refresh body.dark #appContent > section.hero .hero-shuffle-btn {
+  background: #302327 !important;
+  color: #F4EEE7 !important;
+  border: 1px solid #C6A978 !important;
+}
+html.fa-editorial-refresh body .toast,
+html.fa-editorial-refresh body.dark .toast {
+  background: #211A1C !important;
+  color: #F4EEE7 !important;
+  border: 1px solid #C6A978 !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45) !important;
+}
+html #introScreen .fa-r10-intro-footer {
+  background: #141113 !important;
+}
+@media (max-width: 700px) {
+  html.fa-editorial-refresh body:not(.dark) #appContent > section.hero > .hero-content,
+  html.fa-editorial-refresh body.dark #appContent > section.hero > .hero-content,
+  html.fa-editorial-refresh body #appContent .hero > .hero-content {
+    background: rgba(20, 17, 19, 0.88) !important;
+    color: #F4EEE7 !important;
+    border: 1px solid rgba(198, 169, 120, 0.28) !important;
+    border-radius: 16px !important;
+    padding: 18px 16px !important;
+  }
+  html.fa-editorial-refresh body:not(.dark) #appContent > section.hero .hero-copy,
+  html.fa-editorial-refresh body.dark #appContent > section.hero .hero-copy {
+    color: #E4DAD0 !important;
+  }
+  html.fa-editorial-refresh body:not(.dark) #appContent > section.hero h1,
+  html.fa-editorial-refresh body.dark #appContent > section.hero h1 {
+    color: #F4EEE7 !important;
+  }
+}
+
+/* === INTRO SCROLL LOCK & FLOATING TOP SUPPRESSION === */
+html.fa-intro-active,
+body.fa-intro-active {
+  overflow: hidden !important;
+  height: 100svh !important;
+  max-height: 100svh !important;
+}
+html.fa-intro-active #floatingTop,
+html.fa-intro-active .floating-top-button,
+html.fa-intro-active #faFloat,
+html.fa-intro-active .fa-floating-arrow-controls,
+html.fa-intro-active .gallery-floating-controls,
+body.fa-intro-active #floatingTop,
+body.fa-intro-active .floating-top-button,
+body.fa-intro-active #faFloat {
+  display: none !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  visibility: hidden !important;
+}
+html #introScreen {
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100svh !important;
+  overflow: hidden !important;
+  z-index: 9999 !important;
+}
+
+/* === EXPLICIT PLACE IMAGE VISIBILITY === */
+.hero-photo,
+.card-photo img,
+.recent-thumb img,
+.place-card img {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+.hero-photo {
+  z-index: 0 !important;
+}
+
+/* === BLACK CHERRY LUXURY BRAND LOGOS (A: PC Wordmark, B: Mobile Monogram, C: Emblem) === */
+.brand-mark.fa-bcl-brand-mark {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: auto !important;
+  height: auto !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+.fa-bcl-logo-pc {
+  display: inline-flex;
+  align-items: center;
+}
+.fa-bcl-logo-pc img {
+  height: 36px;
+  width: auto;
+  display: block;
+}
+.fa-bcl-logo-mobile {
+  display: none;
+  align-items: center;
+}
+.fa-bcl-logo-mobile img {
+  height: 36px;
+  width: 36px;
+  display: block;
+}
+.fa-logo-dark { display: none !important; }
+.fa-logo-light { display: block !important; }
+html.fa-bcl-dark .fa-logo-dark,
+body.dark .fa-logo-dark { display: block !important; }
+html.fa-bcl-dark .fa-logo-light,
+body.dark .fa-logo-light { display: none !important; }
+
+.fa-r10-intro-header .fa-bcl-intro-wordmark {
+  height: 44px;
+  width: auto;
+  display: block;
+}
+.fa-r10-intro-footer {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+}
+.fa-bcl-emblem-badge {
+  height: 28px;
+  width: 28px;
+  display: block;
+  flex-shrink: 0;
+}
+@media (max-width: 650px) {
+  .fa-bcl-logo-pc { display: none !important; }
+  .fa-bcl-logo-mobile { display: inline-flex !important; }
 }

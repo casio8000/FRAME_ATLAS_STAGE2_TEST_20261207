@@ -339,7 +339,7 @@
 
     const pRec = taxIndex.byPlace.get(placeId);
     const nodeMap = taxIndex.nodeMap;
-    const totalN = Math.max(1, taxIndex.totalPlacesCount || 637);
+    const totalN = Math.max(1, taxIndex.totalPlacesCount || 638);
 
     for (const id of nodeIds) {
       if (sel[id] === 'exclude') {

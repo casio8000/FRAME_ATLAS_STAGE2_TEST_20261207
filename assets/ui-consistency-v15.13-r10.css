@@ -251,3 +251,127 @@ body.dark .fa-kakao-map-zoom button{background:rgba(28,43,61,.96)!important;bord
   .fa19-map-side-left .fa19-region-list-r098{display:none}
   #fa19-national-map .leaflet-popup-content-wrapper,#fa19-national-map .fa19-kakao-popup-root,#fa19-national-map .fa19-map-popup{max-width:calc(100vw - 36px)!important;box-sizing:border-box}
 }
+
+/* === v15.25 Map Pin Sizing, 44x44 Touch Hitbox & Popup Readability === */
+.fa19-unified-map-pin,
+#fa19-national-map .fa19-unified-map-pin {
+  position: relative !important;
+  width: 20px !important;
+  height: 25px !important;
+  overflow: visible !important;
+}
+.fa19-unified-map-pin svg,
+#fa19-national-map .fa19-unified-map-pin svg {
+  width: 20px !important;
+  height: 25px !important;
+  display: block !important;
+}
+.fa19-unified-map-pin.fa19-pin-compact svg {
+  transform: scale(0.86);
+  transform-origin: bottom center;
+}
+.fa19-unified-map-pin::before,
+.fa19-cluster-marker::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 44px;
+  height: 44px;
+  transform: translate(-50%, -50%);
+  background: transparent;
+  pointer-events: auto;
+}
+.fa19-pin-saved-badge,
+#fa19-national-map .fa19-pin-saved-badge {
+  position: absolute !important;
+  top: -4px !important;
+  right: -4px !important;
+  width: 12px !important;
+  height: 12px !important;
+  font-size: 7.5px !important;
+  line-height: 1 !important;
+  border-radius: 50% !important;
+  background: #2563EB !important;
+  color: #ffffff !important;
+  border: 1.5px solid #ffffff !important;
+  display: grid !important;
+  place-items: center !important;
+}
+.fa19-cluster-marker {
+  position: relative !important;
+  width: 30px !important;
+  height: 30px !important;
+  overflow: visible !important;
+}
+.fa19-cluster-dot {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  font-size: 12px;
+  font-weight: 800;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.25);
+}
+@media (max-width: 640px) {
+  .fa19-unified-map-pin,
+  #fa19-national-map .fa19-unified-map-pin {
+    width: 18px !important;
+    height: 22px !important;
+  }
+  .fa19-unified-map-pin svg,
+  #fa19-national-map .fa19-unified-map-pin svg {
+    width: 18px !important;
+    height: 22px !important;
+  }
+  .fa19-pin-saved-badge,
+  #fa19-national-map .fa19-pin-saved-badge {
+    width: 11px !important;
+    height: 11px !important;
+    font-size: 7px !important;
+    top: -3px !important;
+    right: -3px !important;
+  }
+  .fa19-cluster-marker,
+  .fa19-cluster-dot {
+    width: 28px !important;
+    height: 28px !important;
+    font-size: 11.5px !important;
+  }
+}
+.fa19-map-popup h3 {
+  font-size: 14px !important;
+  font-weight: 800 !important;
+  line-height: 1.35 !important;
+  overflow-wrap: anywhere;
+  word-break: keep-all;
+}
+.fa19-map-cluster-popup .fa19-map-popup-place {
+  min-height: 44px !important;
+  padding: 8px 10px !important;
+}
+.fa19-map-cluster-popup .fa19-map-popup-place span {
+  white-space: normal !important;
+  min-width: 0;
+}
+.fa19-map-cluster-popup .fa19-map-popup-place span b {
+  display: block;
+  font-size: 13.5px !important;
+  font-weight: 700 !important;
+  line-height: 1.35 !important;
+  color: inherit !important;
+  white-space: normal !important;
+  overflow-wrap: anywhere;
+  word-break: keep-all;
+}
+.fa19-map-cluster-popup .fa19-map-popup-place small {
+  font-size: 11px !important;
+  line-height: 1.35 !important;
+}
+.fa19-map-cluster-popup .fa19-map-popup-place > b {
+  font-size: 11px !important;
+  white-space: nowrap;
+}

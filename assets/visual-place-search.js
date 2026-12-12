@@ -65,7 +65,7 @@
     aiCategories:[], aiTags:[], aiStructureTerms:[], aiKeywords:[], aiExcludedCategories:[], aiExcludedTags:[], aiExcludedKeywords:[], aiAnalyzedCount:0, aiUsedText:false,
     pendingAiBatch:null, aiBusy:false, aiConsented:false,
     voiceLocalSupported:false, voiceChecked:false, voiceListening:false,
-    focusImageIndex:0, adaptiveData:null, baseCandidatePool:[], baseTotalCount:637, catalogTotalCount:637, imageRefCount:0, displayLimit:12, allRankedRows:[],
+    focusImageIndex:0, adaptiveData:null, baseCandidatePool:[], baseTotalCount:638, catalogTotalCount:638, imageRefCount:0, displayLimit:12, allRankedRows:[],
     failedImageUrls:new Set(), urlVectorCache:new Map(), inFlightUrlProbes:new Map(),
     searchSessionId:'sess-init', lastCriteria:null, sessionEvaluations:{}, evalRankApplied:false,
     status:'', hasSearched:false, query:'', region:'all', regionManual:false
@@ -81,6 +81,7 @@
     } catch(_e){}
     return [...((window.FRAME_ATLAS_DATA&&window.FRAME_ATLAS_DATA.places)||[]), ...(window.FRAME_ATLAS_ADDITIONS||[])].filter(p=>p&&p.id);
   };
+  function getCatalogCount(){const list=getPlaces();return Array.isArray(list)&&list.length?(new Set(list.map(p=>p&&p.id).filter(Boolean)).size||list.length):638;}
   const getReferences = () => {
     const all = window.FRAME_ATLAS_EDITORIAL_REFERENCES || {};
     const activeIds = window.FRAME_ATLAS_EDITORIAL_ACTIVE_IDS;
@@ -241,7 +242,7 @@
       ? `조합 가능 장소: <b>${liveCounts.exactCount}곳</b>${liveCounts.unverifiedCount?` (+근거 미확인 ${liveCounts.unverifiedCount}곳)`:''}`
       : `전체 ${summary.totalPlaces}개 장소 실데이터 기반 (${summary.activeNodeCount}개 활성 분류)`;
 
-    host.innerHTML = `<div class="fa-vps-board-head"><strong>637개 장소 데이터 기반 동적 분류 탐색</strong><small>${countText}</small></div>
+    host.innerHTML = `<div class="fa-vps-board-head"><strong>${getCatalogCount()}개 장소 데이터 기반 동적 분류 탐색</strong><small>${countText}</small></div>
       <div class="fa-vps-tax-toolbar">
         <div class="fa-vps-tax-brush"><span>항목 클릭 시 지정:</span>${modeBtns}</div>
         <button type="button" class="btn btn-ghost fa-vps-rare-btn" id="faVpsToggleRare">${state.showRareTax?'자주 쓰이는 항목만 보기':'희소·세부 항목 모두 보기'}</button>
@@ -280,9 +281,9 @@
 
   function panelMarkup(){
     return `<details class="fa-vps" id="faVisualPlaceSearch">
-      <summary><span class="fa-vps-summary-main"><span class="fa-vps-summary-icon" aria-hidden="true">◈</span><span class="fa-vps-summary-copy"><strong>참고이미지보드 · 637개 장소 데이터 기반 통합 탐색</strong><small>실데이터 동적 분류 · 이미지 최대 4장 · 검색 목적 3종 · 핵심/필수/제외</small></span></span><span class="fa-vps-summary-state">열기</span></summary>
+      <summary><span class="fa-vps-summary-main"><span class="fa-vps-summary-icon" aria-hidden="true">◈</span><span class="fa-vps-summary-copy"><strong>참고이미지보드 · ${getCatalogCount()}개 장소 데이터 기반 통합 탐색</strong><small>실데이터 동적 분류 · 이미지 최대 4장 · 검색 목적 3종 · 핵심/필수/제외</small></span></span><span class="fa-vps-summary-state">열기</span></summary>
       <div class="fa-vps-body">
-        <p class="fa-vps-intro">637개 전체 장소 데이터에서 도출된 <b>장소 고유 속성</b>과 <b>사진·촬영 환경 속성</b>을 바탕으로, 이미지·문장·세부 조건을 조합해 검색합니다.</p>
+        <p class="fa-vps-intro">${getCatalogCount()}개 전체 장소 데이터에서 도출된 <b>장소 고유 속성</b>과 <b>사진·촬영 환경 속성</b>을 바탕으로, 이미지·문장·세부 조건을 조합해 검색합니다.</p>
         <div class="fa-vps-upload" id="faVpsDropZone">
           <div class="fa-vps-upload-copy"><strong>참고 이미지 추가 (선택)</strong><small>JPG·PNG·WEBP · 최대 4장 · 파일당 12MB · 업로드 시 서버 전송 없음</small></div>
           <div class="fa-vps-upload-actions"><button type="button" class="btn btn-outline" id="faVpsChooseFiles">이미지 선택</button><button type="button" class="btn btn-ghost" id="faVpsClearImages" ${state.images.length?'':'disabled'}>이미지 지우기</button><input type="file" class="fa-vps-file-input" id="faVpsFiles" accept="image/*" multiple></div>
@@ -360,9 +361,9 @@
           </div>
         </details>
 
-        <div class="fa-vps-controls"><button type="button" class="btn btn-primary" id="faVpsSearch">선택 기준으로 장소 찾기</button><button type="button" class="btn btn-outline" id="faVpsReset">조건 초기화</button><span class="fa-vps-status" id="faVpsStatus" aria-live="polite">637개 장소 실데이터 항목을 선택하거나 이미지를 올려 검색할 수 있습니다.</span></div>
+        <div class="fa-vps-controls"><button type="button" class="btn btn-primary" id="faVpsSearch">선택 기준으로 장소 찾기</button><button type="button" class="btn btn-outline" id="faVpsReset">조건 초기화</button><span class="fa-vps-status" id="faVpsStatus" aria-live="polite">${getCatalogCount()}개 장소 실데이터 항목을 선택하거나 이미지를 올려 검색할 수 있습니다.</span></div>
         <div class="fa-vps-results" id="faVpsResults" aria-live="polite"><div class="fa-vps-empty">항목을 선택하거나 이미지를 올리면 조건에 맞는 촬영 후보를 찾습니다.</div></div>
-        <details class="fa-vps-note"><summary>637개 장소 분류 및 검색 주의사항</summary><p class="fa-vps-disclaimer">모든 분류 항목과 장소 수는 637개 실제 장소 데이터에서 산출됩니다. 장소 고유 속성과 사진 관찰 속성은 분리되며, 근거가 없는 항목은 미확인으로 표시합니다. 결과가 0개인 경우 억지로 채우지 않고 완화할 조건을 안내합니다.</p></details>
+        <details class="fa-vps-note"><summary>${getCatalogCount()}개 장소 분류 및 검색 주의사항</summary><p class="fa-vps-disclaimer">모든 분류 항목과 장소 수는 ${getCatalogCount()}개 실제 장소 데이터에서 산출됩니다. 장소 고유 속성과 사진 관찰 속성은 분리되며, 근거가 없는 항목은 미확인으로 표시합니다. 결과가 0개인 경우 억지로 채우지 않고 완화할 조건을 안내합니다.</p></details>
       </div>
     </details>`;
   }
@@ -552,12 +553,12 @@
         .filter(n => !n.parentId || state.taxSelections[n.id])
         .slice(0, 6);
       if (!nodes.length) return '';
-      return `<div class="fa-vps-facet-card"><div class="fa-vps-facet-title">${esc(f.title)}</div><div class="fa-vps-adaptive-chips">${nodes.map(n => chipHtml({ id: n.id, label: n.label, count: n.count, reason: '기존 637개 장소 분류 기준 (' + n.count + '곳)' }, true)).join('')}</div></div>`;
+      return `<div class="fa-vps-facet-card"><div class="fa-vps-facet-title">${esc(f.title)}</div><div class="fa-vps-adaptive-chips">${nodes.map(n => chipHtml({ id: n.id, label: n.label, count: n.count, reason: '기존 ' + getCatalogCount() + '개 장소 분류 기준 (' + n.count + '곳)' }, true)).join('')}</div></div>`;
     }).join('');
 
     box.innerHTML = `
       <div class="fa-vps-adaptive-head">
-        <strong>적응형 탐색 분류 보드 (전체 ${state.catalogTotalCount || 637}곳 기준)</strong>
+        <strong>적응형 탐색 분류 보드 (전체 ${getCatalogCount()}곳 기준)</strong>
         <small>${esc(adaptive.summaryText || '6개 촬영 축으로 후보를 즉시 좁혀 봅니다')}</small>
       </div>
       ${activeFilterHtml}
@@ -1052,7 +1053,7 @@ Rules:
     const purposeName = state.searchPurpose === 'place' ? '장소·공간 중심' : (state.searchPurpose === 'mood' ? '사진 분위기 중심' : '종합 검색');
     const modeText=(state.analysisMode==='ai'
       ? (state.aiAnalyzedCount && state.aiUsedText ? `Gemini 3.8 Flash 복합 (${state.aiAnalyzedCount}장+문장)` : (state.aiAnalyzedCount ? `Gemini 3.8 Flash (${state.aiAnalyzedCount}장)` : 'Gemini 3.8 Flash 자연어'))
-      : '637개 실데이터·로컬 기준') + ` · ${purposeName}`;
+      : `${getCatalogCount()}개 실데이터·로컬 기준`) + ` · ${purposeName}`;
 
     const evalCount = Object.keys(getCurrentSessionEvalMap()).length;
     const evalToolbar = `<div class="fa-vps-eval-toolbar">
@@ -1062,7 +1063,7 @@ Rules:
     </div>`;
 
     const totalMatched = Math.max(rows.length, (state.allRankedRows && state.allRankedRows.length) || 0);
-    const catalogTotal = state.catalogTotalCount || getPlaces().length || 637;
+    const catalogTotal = getCatalogCount();
     const imgRefCount = state.imageRefCount || 0;
     const hasImgRef = !!(state.images.length || state.analysisMode === 'ai') && imgRefCount > 0 && imgRefCount < catalogTotal;
     const activeTaxLabels = [];
@@ -1202,7 +1203,7 @@ Rules:
     const hasTaxSel = Object.keys(state.taxSelections).length > 0;
 
     if(!hasTaxSel&&!effectiveQuery&&!tagIds.length&&!categoryIds.length&&!aiTagIds.length&&!aiCategoryIds.length&&!inferredTagIds.length&&!inferredCategoryIds.length&&!structureTerms.length&&!seasonTerms.length&&!timeWeatherTerms.length&&!excludedKeywords.length){
-      status('637개 분류 항목, 참고 이미지 또는 자연어 문장 중 한 가지 이상을 입력·선택하세요.');return;
+      status(`${getCatalogCount()}개 분류 항목, 참고 이미지 또는 자연어 문장 중 한 가지 이상을 입력·선택하세요.`);return;
     }
     const criteria={
       taxSelections:state.taxSelections,
@@ -1241,7 +1242,7 @@ Rules:
         const baseCriteria = { ...criteria, taxSelections: {} };
         const hasBaseNonTax = !!(baseCriteria.query || baseCriteria.tagIds.length || baseCriteria.categoryIds.length || baseCriteria.aiTagIds.length || baseCriteria.aiCategoryIds.length || baseCriteria.inferredTagIds.length || baseCriteria.inferredCategoryIds.length || baseCriteria.structureTerms.length || baseCriteria.seasonTerms.length || baseCriteria.timeWeatherTerms.length || baseCriteria.excludedKeywords.length);
         const basePool = hasBaseNonTax ? ENGINE.rankPlaces(places, baseCriteria, refs, getTaxonomy(), 1000) : places.filter(p => ENGINE.regionMatches(p, criteria.region));
-        state.catalogTotalCount = places.length || 637;
+        state.catalogTotalCount = getCatalogCount();
         state.baseCandidatePool = basePool;
         state.baseTotalCount = state.catalogTotalCount;
         state.imageRefCount = (state.images.length || state.analysisMode === 'ai') ? basePool.length : 0;
@@ -1273,8 +1274,8 @@ Rules:
       }
     };
     if (options.fromButton && typeof setTimeout === 'function') {
-      if (searchBtn) { searchBtn.dataset.vpsBusy='1'; searchBtn.disabled=true; searchBtn.setAttribute('aria-busy','true'); searchBtn.textContent='637개 장소 검색 중…'; }
-      status('선택한 조건으로 637개 장소를 다시 계산하는 중입니다…');
+      if (searchBtn) { searchBtn.dataset.vpsBusy='1'; searchBtn.disabled=true; searchBtn.setAttribute('aria-busy','true'); searchBtn.textContent=`${getCatalogCount()}개 장소 검색 중…`; }
+      status(`선택한 조건으로 ${getCatalogCount()}개 장소를 다시 계산하는 중입니다…`);
       setTimeout(executeSearch, 0);
     } else {
       executeSearch();
@@ -1329,7 +1330,7 @@ Rules:
     state.taxSelections={};state.taxBrushMode='core';state.showRareTax=false;
     Object.keys(state.axisPriority).forEach(k=>{state.axisPriority[k]='auto';});
     state.selectedTags.clear();state.selectedCategories.clear();state.selectedSeasonTerms.clear();state.selectedTimeWeatherTerms.clear();
-    state.baseCandidatePool=[];state.baseTotalCount=637;state.catalogTotalCount=637;state.imageRefCount=0;state.displayLimit=12;state.allRankedRows=[];state.adaptiveData=null;
+    state.baseCandidatePool=[];state.baseTotalCount=getCatalogCount();state.catalogTotalCount=getCatalogCount();state.imageRefCount=0;state.displayLimit=12;state.allRankedRows=[];state.adaptiveData=null;
     state.results=[];state.hasSearched=false;state.query='';state.region='all';state.regionManual=false;
     const kw=$('faVpsKeywords');if(kw)kw.value='';const rg=$('faVpsRegion');if(rg)rg.value='all';const input=$('faVpsFiles');if(input)input.value='';
     renderPreviews();renderProfile();renderDynamicTaxonomyBoard();renderAdaptiveBoard();renderCriteriaBoard();renderPurposeButtons();syncChips();

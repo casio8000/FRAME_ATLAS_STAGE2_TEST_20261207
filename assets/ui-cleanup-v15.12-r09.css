@@ -68,20 +68,30 @@
 .fa-subpage-hero>h1{text-align:center!important}
 .fa-subpage-hero>h1{width:100%!important;margin-left:auto!important;margin-right:auto!important}
 
-/* Shared FRAME ATLAS floating arrows: only symbols, vertical at the lower-right corner. */
+/* Shared FRAME ATLAS floating navigation: max 1 back + 1 top button, compact pills with 44px touch area. */
 #faFloat{
   box-sizing:border-box!important;left:auto!important;right:max(12px,env(safe-area-inset-right))!important;
-  width:44px!important;max-width:44px!important;display:flex!important;flex-direction:column!important;
-  align-items:center!important;justify-content:flex-end!important;gap:7px!important;
+  width:auto!important;max-width:none!important;display:flex!important;flex-direction:column!important;
+  align-items:flex-end!important;justify-content:flex-end!important;gap:8px!important;
   padding:0!important;z-index:90!important;pointer-events:none!important;
 }
+#faFloat[data-fa-view="map"]{
+  left:max(12px,env(safe-area-inset-left))!important;right:auto!important;
+  align-items:flex-start!important;
+}
 #faFloat button{
-  display:grid!important;place-items:center!important;box-sizing:border-box!important;
-  width:42px!important;min-width:42px!important;height:42px!important;min-height:42px!important;
-  margin:0!important;padding:0!important;border:1px solid var(--line,#2a3e58)!important;
-  border-radius:50%!important;background:var(--panel,#142238)!important;color:var(--ink,#f1f5fa)!important;
-  font-family:inherit!important;font-size:23px!important;font-weight:700!important;line-height:1!important;
+  position:relative!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:4px!important;
+  box-sizing:border-box!important;width:auto!important;min-width:58px!important;height:36px!important;min-height:36px!important;
+  margin:0!important;padding:0 11px!important;border:1px solid var(--line,#2a3e58)!important;
+  border-radius:999px!important;background:var(--panel,#142238)!important;color:var(--ink,#f1f5fa)!important;
+  font-family:inherit!important;font-size:12px!important;font-weight:800!important;line-height:1!important;white-space:nowrap!important;
   box-shadow:0 4px 14px rgba(7,20,39,.22)!important;cursor:pointer!important;pointer-events:auto!important;
+}
+#faFloat button::after{
+  content:""!important;position:absolute!important;inset:-4px -4px!important;
+}
+#faFloat #faBack{
+  background:var(--accent,#2563eb)!important;color:#fff!important;border-color:transparent!important;
 }
 #faFloat button[hidden],.floating-top-button[hidden]{display:none!important}
 #faFloat #floatingTop,#faFloat #floatingBack{position:static!important;inset:auto!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;z-index:auto!important;margin:0!important}
