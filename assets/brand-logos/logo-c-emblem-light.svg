@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <circle cx="120" cy="120" r="112" fill="#FBF9F5" stroke="#702C3D" stroke-width="2.5"/>
+  <circle cx="120" cy="120" r="102" fill="none" stroke="#A98A59" stroke-width="1" stroke-dasharray="3 4"/>
+  <circle cx="120" cy="120" r="70" fill="none" stroke="#702C3D" stroke-width="1.2" stroke-opacity="0.6"/>
+  <defs>
+    <path id="topArc_light" d="M 38,120 A 82,82 0 1,1 202,120"/>
+    <path id="botArc_light" d="M 202,120 A 82,82 0 1,1 38,120"/>
+  </defs>
+  <text font-family="'Cormorant Garamond', Georgia, serif" font-size="15" font-weight="700" letter-spacing="5" fill="#302725">
+    <textPath href="#topArc_light" startOffset="50%" text-anchor="middle">FRAME ATLAS</textPath>
+  </text>
+  <text font-family="'Pretendard', sans-serif" font-size="9" font-weight="700" letter-spacing="3.2" fill="#A98A59">
+    <textPath href="#botArc_light" startOffset="50%" text-anchor="middle">VISUAL LOCATION STUDIO</textPath>
+  </text>
+  <path d="M90 144 V96 H116 M90 119 H110" fill="none" stroke="#302725" stroke-width="5.5" stroke-linecap="square"/>
+  <path d="M112 144 L128 96 L144 144 M118 128 H138" fill="none" stroke="#702C3D" stroke-width="5.5" stroke-linecap="square"/>
+</svg>

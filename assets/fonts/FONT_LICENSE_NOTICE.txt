@@ -1,0 +1,42 @@
+FRAME ATLAS v15.25 — LOCAL FONT LICENSE & ATTRIBUTION NOTICE
+================================================================
+
+1. Cormorant Garamond (영문 브랜드 · 대형 세리프 제목)
+- 출처: Catharsis Fonts / Google Fonts (Christian Thalmann)
+- 라이선스: SIL Open Font License, Version 1.1 (OFL-1.1)
+  Copyright (c) 2015 Christian Thalmann (Catharsis Fonts)
+  http://scripts.sil.org/OFL
+- 파일 목록:
+  * CormorantGaramond-Bold.woff2 | 122,452 bytes | SHA-256: 53416726c45d62aa398ff3b02c5d5b1cbf7e5b2a43d707f7a4d9ff7acd741cb1
+  * CormorantGaramond-BoldItalic.woff2 | 81,136 bytes | SHA-256: ead0ec3af706b5032d0202a58ac379c6c1ff7b5fa1cfbd09bccf63eef8db6148
+  * CormorantGaramond-Italic.woff2 | 85,924 bytes | SHA-256: 7af039ce0c11ed10e69ff383c1f0b1de4faf549885fe46433b238ac238ebd94f
+  * CormorantGaramond-Regular.woff2 | 127,608 bytes | SHA-256: aef7a0e25174332f58947e752493b40812a9140333f539397920bfa617f548f9
+
+2. Maru Buri / 마루 부리 (한글 메인 · 섹션 세리프 제목)
+- 출처: 네이버 / 네이버 문화재단 (https://hangeul.naver.com/font)
+- CSS font-family: "Maru Buri"
+- 라이선스: 네이버 글꼴 라이선스 (Naver Font License)
+  * 네이버에서 제작한 나눔 글꼴과 마루 부리 글꼴, 클로바 나눔손글씨(이하 네이버 글꼴)의 지적 재산권은 네이버와 네이버 문화재단에 있습니다.
+  * 네이버 글꼴은 개인 및 기업 사용자를 포함한 모든 사용자에게 무료로 제공되며 글꼴 자체를 유료로 판매하는 것을 제외한 상업적인 사용이 가능합니다.
+  * 네이버 글꼴은 본 저작권 안내와 라이선스 전문을 포함해서 다른 소프트웨어와 번들하거나 재배포 또는 판매가 가능하고 자유롭게 수정, 재배포하실 수 있습니다.
+  * 네이버 글꼴 라이선스 전문을 포함하기 어려울 경우 출처 표기를 권장합니다.
+    (예: 이 페이지에는 네이버에서 제공한 마루 부리 글꼴이 적용되어 있습니다.)
+  * 네이버 글꼴을 사용한 인쇄물, 광고물(온라인 포함)의 이미지는 네이버 글꼴 프로모션을 위해 활용될 수 있습니다.
+  * 정확한 사용 조건은 네이버 글꼴 라이선스 안내(https://help.naver.com/)를 참고하시기 바랍니다.
+- 파일 목록:
+  * MaruBuri-Bold.woff2 | Weight 700 (Bold) | 298,652 bytes | SHA-256: 11c4641d3fe9b33efcf7c0687de91a5b6db724605ab75323557da138da543d12
+  * MaruBuri-Regular.woff2 | Weight 400 (Regular) | 276,848 bytes | SHA-256: 4de2250aaa693265594b92b7dba7d002b042ec6ee09d56bbb30fda6d112ef835
+  * MaruBuri-SemiBold.woff2 | Weight 600 (SemiBold) | 315,464 bytes | SHA-256: 340e4dcbf466028565d194cab86159dc40cedaf8e38db5429472a2468d8036f8
+
+3. Pretendard (한글 본문 · 메뉴 · 버튼 · 검색 · 관리자 UI)
+- 출처: Kil Hyung-jin (https://github.com/orioncactus/pretendard)
+- CSS font-family: "Pretendard"
+- 라이선스: SIL Open Font License, Version 1.1 (OFL-1.1)
+  Copyright (c) 2021 Kil Hyung-jin, with Reserved Font Names "Pretendard" and "Pretendard JP".
+  This Font Software is licensed under the SIL Open Font License, Version 1.1.
+  Permission is hereby granted, free of charge, to any person obtaining a copy of the Font Software,
+  to use, study, copy, merge, embed, modify, redistribute, and sell modified and unmodified copies
+  of the Font Software, subject to the conditions of OFL-1.1 (http://scripts.sil.org/OFL).
+  The Font Software cannot be sold by itself.
+- 파일 목록:
+  * PretendardVariable.woff2 | Variable Weight 45 920 | 2,057,688 bytes | SHA-256: 9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4
