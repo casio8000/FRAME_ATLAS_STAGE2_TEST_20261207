@@ -62,6 +62,9 @@
   }
 
   function setDataBaseUrl(raw) {
+    if (!root.__faAdminGuard || typeof root.__faAdminGuard.requireUnlocked !== 'function' || !root.__faAdminGuard.requireUnlocked('원격 데이터 서버 주소 저장')) {
+      return { ok: false, reason: '관리자 모드 잠금 상태에서는 데이터 서버 주소를 저장할 수 없습니다.' };
+    }
     var checked = sanitizeBaseUrl(raw);
     if (!checked.ok) return checked;
     try {
@@ -76,6 +79,9 @@
   }
 
   function clearDataBaseUrl() {
+    if (!root.__faAdminGuard || typeof root.__faAdminGuard.requireUnlocked !== 'function' || !root.__faAdminGuard.requireUnlocked('원격 데이터 서버 주소 초기화')) {
+      return { ok: false, reason: '관리자 모드 잠금 상태에서는 데이터 서버 주소를 초기화할 수 없습니다.' };
+    }
     try {
       if (root.localStorage) root.localStorage.removeItem(STORAGE_KEY);
     } catch (_e) {

@@ -57,6 +57,9 @@
     return config.providerId === 'kakao-rest-proxy-jsonv2' ? String(config.kakaoProxyEndpoint || '') : '';
   }
   function setWorkerEndpoint(value) {
+    if (!root.__faAdminGuard || typeof root.__faAdminGuard.requireUnlocked !== 'function' || !root.__faAdminGuard.requireUnlocked('지오코더 Worker 주소 저장')) {
+      return { ok: false, reason: '관리자 모드 잠금 상태에서는 Worker 주소를 저장할 수 없습니다.' };
+    }
     var checked = validateWorkerEndpoint(value);
     if (!checked.ok) return checked;
     try { root.localStorage.setItem(STORAGE_KEY, checked.value); }

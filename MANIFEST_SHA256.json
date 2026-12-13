@@ -1,8 +1,9 @@
 {
   "build": "v15.25-adaptive-20261210-integrated",
-  "cacheKey": "fa3-v15-25-black-cherry-luxury-20261212-r4",
+  "cacheKey": "fa3-v15-25-black-cherry-luxury-20261213-r4",
+  "cache_key": "fa3-v15-25-black-cherry-luxury-20261213-r4",
   "baseSource": "FRAME_ATLAS_v15.25_STAGE24B_VERIFIED_20261210 + Whole-App Integrated Stabilization + Map/Geocoding/Cloudflare Validation Follow-up 20261211",
-  "fileCount": 124,
+  "fileCount": 154,
   "files": {
     "DATA_MANIFEST.json": {
       "bytes": 5662,
@@ -10,7 +11,7 @@
     },
     "DEPLOYMENT_BUILD.json": {
       "bytes": 10823,
-      "sha256": "7db90b18fa089e491a69c54fd39025760a75907d117d67d45c06dca95e18f567"
+      "sha256": "cb0d7648d3ac1f89e6f7cceaab97c67dae4f803e0f7b487a17c2c4ef7ac7a384"
     },
     "DEVICE_TEST_GUIDE.txt": {
       "bytes": 2807,
@@ -26,7 +27,7 @@
     },
     "INSTALL_AND_VERIFY.ps1": {
       "bytes": 11004,
-      "sha256": "979cae3f64cb290dc27b360b035a7f125e8661af5f25b4cffbd55ff8eece6049"
+      "sha256": "8c3bcb9e80c882c8afe7bb2240c2328f0df572bdaa042f22e91a6be709d6ecbb"
     },
     "INTEGRATION_VERIFICATION_REPORT_20261210.md": {
       "bytes": 7506,
@@ -125,8 +126,8 @@
       "sha256": "38ec41b2a4c4765872f17ff3b131f560da97704113ee4f7dc884a643c8628fca"
     },
     "assets/data-source-config-v15.js": {
-      "bytes": 22131,
-      "sha256": "555ba8f270328771122efb82b631de0b1440f071a2577a7efe3503fcc3663d1a"
+      "bytes": 22765,
+      "sha256": "acdf4016edd0f1229f4c8942fef2159252429b3af384478bee8ee47af65fa9db"
     },
     "assets/desktop.ini": {
       "bytes": 106,
@@ -193,8 +194,8 @@
       "sha256": "9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4"
     },
     "assets/geocoder-provider-config-v14.18.js": {
-      "bytes": 8410,
-      "sha256": "c6d1a0b5fa7d3e99a9f316de1dc81687fb9cc1a63ad3c84161070cb1ddeea398"
+      "bytes": 8710,
+      "sha256": "e4b59fdff98307a7fe31ab37f1a575ddd9690d8c2dd4b772d708dd6f9667db46"
     },
     "assets/glass-house-coordinate-r09-14-5.js": {
       "bytes": 987,
@@ -454,11 +455,11 @@
     },
     "assets/stage22-map-project-darkmode.css": {
       "bytes": 21400,
-      "sha256": "bd216e15d127574818bdb2d81e3b80e394fb1dc149787b8056dd0af6882f64c0"
+      "sha256": "96d2a59c4b1bb5411b74ce90f8300957a6bb4230f4b0f7cfa37af9788653add3"
     },
     "assets/ui-arrows-v15.15-r12.css": {
-      "bytes": 39524,
-      "sha256": "f18f2572f3e44da5def87cfa26eb219617cc7ff259aac36f2cf11380b5c72b91"
+      "bytes": 44289,
+      "sha256": "4341efb76d7547e10555031aa870fdafff13680a7f50fdde0fd10216972b9e1d"
     },
     "assets/ui-cleanup-v15.12-r09.css": {
       "bytes": 10842,
@@ -577,12 +578,12 @@
       "sha256": "8ac8ceb5784e66a9eb2a430863d34aa0ce4ed27783090cd06d08fe27edb4b8e0"
     },
     "index.html": {
-      "bytes": 1656279,
-      "sha256": "51e6740921b6816a95bd68ebb212d271237b2986b397d7975c20bb3619b3d3bf"
+      "bytes": 1660546,
+      "sha256": "58e06c994522b48c76a5f1294f643b7dbcd2d9498ce1591f71dd172bac67c959"
     },
     "manifest.webmanifest": {
-      "bytes": 743,
-      "sha256": "d212c6d0b16ae734fee15e3710ec494db58e39c579beb346ab86fdc851aed507"
+      "bytes": 750,
+      "sha256": "ebcbfe94bf7a2295b7e9e2989f6df9d2c37deb39960e60eabe6cea727127390b"
     },
     "places-200.js": {
       "bytes": 1355949,
@@ -606,7 +607,7 @@
     },
     "sw.js": {
       "bytes": 10157,
-      "sha256": "a4fbf5b75e1e9ef8ef4e8f248e5d4cec2781b6a72c7cbc9d43a7f0231cfc79d9"
+      "sha256": "221320aeef3543153186e70604bbed89aa5e2e0ee377151be7ce6717c5e2e8b5"
     },
     "v14.20-user-requested-fixes.css": {
       "bytes": 9043,
@@ -620,6 +621,5 @@
       "bytes": 2928,
       "sha256": "2ef4e79029de298d31c4059e1bb33535551a257f3e97a7ab0a7fc4cca144fe6e"
     }
-  },
-  "cache_key": "fa3-v15-25-black-cherry-luxury-20261212-r4"
+  }
 }
