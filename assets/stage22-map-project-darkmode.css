@@ -222,7 +222,7 @@ body.dark .fa-address-geocode-status{background:#141113!important;color:#F5EFEA!
 .fa19-map-saved-unmapped{margin-top:8px;border-top:1px solid #e2e8ee;padding-top:7px}
 .fa19-map-saved-unmapped summary{cursor:pointer;font-weight:850;color:#536779}
 .fa19-map-saved-unmapped-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin-top:8px}
-.fa19-map-saved-unmapped-list button{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-width:0;padding:7px 9px;border:1px solid #e0e7ed;border-radius:7px;background:#f8fafc;color:#27394b;text-align:left;cursor:pointer}
+.fa19-map-saved-unmapped-list button{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-width:0;padding:7px 9px;border:1px solid #D8CEC4;border-radius:7px;background:#FBF9F5;color:#302725;text-align:left;cursor:pointer}
 .fa19-map-saved-unmapped-list button span{font-weight:850;overflow-wrap:anywhere}
 .fa19-map-saved-unmapped-list button small{font-size:9px;color:#7d8b98}
 body.dark #appContent .fa19-map-toolbar-actions .fa19-map-saved-toggle{background:#2563EB!important;border-color:#3B82F6!important;color:#ffffff!important}
@@ -241,7 +241,7 @@ body.dark #appContent .fa19-map-legend .fa19-map-legend-saved{background:#3B82F6
 /* FRAME ATLAS v15.25 — Dark Mode for Map 4-Category, Unified Search, Badge & Mobile UI */
 body.dark #appContent .fa19-map-controls-bar,
 body.dark #appContent .fa19-map-search-results{background:#14243a!important;border-color:#2b405c!important;color:#e8f1ff!important}
-body.dark #appContent .fa19-map-mobile-cat-pill{background:#1e3a5f!important;color:#93c5fd!important}
+body.dark #appContent .fa19-map-mobile-cat-pill{background:#302327!important;color:#F4EEE7!important}
 body.dark #appContent .fa19-map-mobile-toggle,
 body.dark #appContent .fa19-map-legend-toggle,
 body.dark #appContent .fa19-map-search-row-unified button,
@@ -250,13 +250,13 @@ body.dark #appContent .fa19-map-search-row-unified input,
 body.dark #appContent .fa19-map-mobile-region-row select{background:#0d192a!important;border-color:#38516f!important;color:#f4f8ff!important}
 body.dark #appContent .fa19-map-cat-chip[aria-pressed="true"]{background:#3b82f6!important;border-color:#60a5fa!important;color:#ffffff!important}
 body.dark #appContent .fa19-map-cat-chip[data-fa19-cat="filmed"][aria-pressed="true"]{background:#7c3aed!important;border-color:#a78bfa!important}
-body.dark #appContent .fa19-map-search-count{color:#cbd5e1!important;border-bottom-color:#2b405c!important}
-body.dark #appContent .fa19-map-search-show-all{background:#1e3a5f!important;border-color:#3b82f6!important;color:#93c5fd!important}
+body.dark #appContent .fa19-map-search-count{color:#F4EEE7!important;border-bottom-color:#403236!important}
+body.dark #appContent .fa19-map-search-show-all{background:#302327!important;border-color:#8B4657!important;color:#F4EEE7!important}
 body.dark #appContent .fa19-map-search-item{background:#101e31!important;border-color:#2b405c!important;color:#f4f8ff!important}
 body.dark #appContent .fa19-map-search-item small,
 body.dark #appContent .fa19-search-reason{color:#a9bdd4!important}
-body.dark #appContent .fa19-search-action-label.is-mapped{background:#1e3a5f!important;color:#93c5fd!important}
+body.dark #appContent .fa19-search-action-label.is-mapped{background:#302327!important;color:#F4EEE7!important}
 body.dark #appContent .fa19-search-action-label.is-unmapped{background:#451a03!important;color:#fcd34d!important}
 body.dark #fa19-national-map .fa19-pin-saved-badge{background:#3B82F6!important}
-body.dark #fa19-national-map .fa19-popup-saved-chip{background:#1e3a5f!important;color:#93c5fd!important}
-body.dark #fa19-national-map .fa19-map-popup-save-btn{background:#1e3a5f!important;border-color:#3b82f6!important;color:#e0f2fe!important}
+body.dark #fa19-national-map .fa19-popup-saved-chip{background:#302327!important;color:#F4EEE7!important}
+body.dark #fa19-national-map .fa19-map-popup-save-btn{background:#302327!important;border-color:#8B4657!important;color:#F4EEE7!important}

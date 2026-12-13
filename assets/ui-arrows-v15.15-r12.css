@@ -852,7 +852,7 @@ html.fa-editorial-refresh body.dark {
   --shadow: 0 14px 36px rgba(0, 0, 0, 0.45) !important;
   background: #141113 !important;
   color: #F4EEE7 !important;
-  color-scheme: dark !important;
+  color-scheme: dark;
 }
 html.fa-editorial-refresh body.dark .topbar,
 html.fa-editorial-refresh body.dark .bottom-nav {
@@ -931,7 +931,7 @@ html.fa-editorial-refresh body.dark #appContent .textarea {
   background: #1B1517 !important;
   color: #F4EEE7 !important;
   border-color: #403236 !important;
-  color-scheme: dark !important;
+  color-scheme: dark;
 }
 html.fa-editorial-refresh body.dark #appContent .tag,
 html.fa-editorial-refresh body.dark #appContent .notice,
@@ -1160,9 +1160,9 @@ html #introScreen {
 .fa-logo-dark { display: none !important; }
 .fa-logo-light { display: block !important; }
 html.fa-bcl-dark .fa-logo-dark,
-body.dark .fa-logo-dark { display: block !important; }
+body.dark .fa-logo-dark, html.dark .fa-logo-dark { display: block !important; }
 html.fa-bcl-dark .fa-logo-light,
-body.dark .fa-logo-light { display: none !important; }
+body.dark .fa-logo-light, html.dark .fa-logo-light { display: none !important; }
 
 .fa-r10-intro-header .fa-bcl-intro-wordmark {
   height: 44px;

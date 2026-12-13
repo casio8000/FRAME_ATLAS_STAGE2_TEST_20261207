@@ -303,8 +303,8 @@ body:not(.dark) .hero-content .fa-r12-action-card.fa-r12-action-cases {
 
 body:not(.dark) .hero-content .fa-r12-metric {
   background: rgba(255, 255, 255, 0.92) !important;
-  border-color: rgba(17, 24, 39, 0.16) !important;
-  color: #111827 !important;
+  border-color: rgba(48, 39, 37, 0.16) !important;
+  color: #302725 !important;
 }
 
 .hero-content .fa-r12-metric strong {
@@ -346,7 +346,7 @@ body:not(.dark) .hero-content .fa-r12-metric {
 
 body:not(.dark) .location-card .favorite-btn {
   background: rgba(255, 255, 255, 0.94) !important;
-  color: #111827 !important;
+  color: #302725 !important;
   border: 1.5px solid rgba(17, 24, 39, 0.3) !important;
 }
 
@@ -1049,7 +1049,7 @@ body:not(.dark) .fa-r14-stats-panel {
   border-radius: 10px !important;
   background: rgba(255, 255, 255, 0.05) !important;
   border: 1px solid rgba(244, 246, 249, 0.10) !important;
-  color: #cbd5e1 !important;
+  color: #F4EEE7 !important;
   font-size: 12px !important;
   line-height: 1.55 !important;
 }

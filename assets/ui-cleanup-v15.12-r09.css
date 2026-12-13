@@ -96,7 +96,7 @@
 #faFloat button[hidden],.floating-top-button[hidden]{display:none!important}
 #faFloat #floatingTop,#faFloat #floatingBack{position:static!important;inset:auto!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;z-index:auto!important;margin:0!important}
 #faFloat button:focus-visible,.fa-floating-arrow-controls button:focus-visible,
-.gallery-floating-controls a:focus-visible,.gallery-floating-controls button:focus-visible{outline:3px solid var(--accent,#456cf5)!important;outline-offset:3px!important}
+.gallery-floating-controls a:focus-visible,.gallery-floating-controls button:focus-visible{outline:3px solid var(--accent,#702C3D)!important;outline-offset:3px!important}
 .detail-bottom-return{position:static!important;inset:auto!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;margin:0!important}
 
 /* Editorial page: arrow-only back/top controls. The archive CTA remains available in the page hero. */
