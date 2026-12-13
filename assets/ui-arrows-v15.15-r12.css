@@ -1185,3 +1185,158 @@ body.dark .fa-logo-light { display: none !important; }
   .fa-bcl-logo-pc { display: none !important; }
   .fa-bcl-logo-mobile { display: inline-flex !important; }
 }
+
+/* === BCL R4-P1 INTEGRATED FIXES === */
+/* 1. Brand header: avoid duplicating Logo A Wordmark with HTML text on PC */
+@media (min-width: 651px) {
+  .topbar .brand .fa-bcl-brand-text {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    padding: 0 !important;
+    margin: -1px !important;
+    overflow: hidden !important;
+    clip: rect(0, 0, 0, 0) !important;
+    white-space: nowrap !important;
+    border: 0 !important;
+  }
+}
+@media (max-width: 650px) {
+  .topbar .brand .fa-bcl-brand-text {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 2px !important;
+  }
+}
+
+/* 2. Shooting Projects: BLACK CHERRY LUXURY light/dark tokens + header & status bar spacing */
+html body .project-page {
+  --proj-bg: #F0ECE6;
+  --proj-card: #FBF9F5;
+  --proj-card-soft: #F3ECE3;
+  --proj-border: #DFD4CA;
+  --proj-ink: #2A2023;
+  --proj-muted: #6E5F64;
+  --proj-burgundy: #702C3D;
+  --proj-burgundy-hover: #58202E;
+  background: var(--proj-bg) !important;
+  color: var(--proj-ink) !important;
+  padding: 20px 24px 40px !important;
+  border-radius: 20px !important;
+}
+html body.dark .project-page {
+  --proj-bg: #141113;
+  --proj-card: #211A1C;
+  --proj-card-soft: #302327;
+  --proj-border: #403236;
+  --proj-ink: #F5EFEA;
+  --proj-muted: #C2B3B8;
+  --proj-burgundy: #8B4657;
+  --proj-burgundy-hover: #A25568;
+  background: var(--proj-bg) !important;
+  color: var(--proj-ink) !important;
+}
+.project-page .project-page-header {
+  background: var(--proj-card) !important;
+  border: 1px solid var(--proj-border) !important;
+  border-radius: 18px !important;
+  padding: 22px 26px !important;
+  margin-bottom: 18px !important;
+  gap: 16px !important;
+  align-items: center !important;
+}
+.project-page .project-page-header .eyebrow {
+  color: var(--proj-burgundy) !important;
+  margin-bottom: 6px !important;
+  letter-spacing: 0.14em !important;
+}
+.project-page .project-page-header h1 {
+  color: var(--proj-ink) !important;
+  margin: 0 0 6px !important;
+}
+.project-page .project-page-header p {
+  color: var(--proj-muted) !important;
+  margin: 0 !important;
+}
+.project-page .btn-primary,
+.project-page #projectNew,
+.project-page #projectSaveBtn {
+  background: var(--proj-burgundy) !important;
+  border-color: var(--proj-burgundy) !important;
+  color: #FFFFFF !important;
+  background-image: none !important;
+  box-shadow: 0 6px 18px rgba(112, 44, 61, 0.22) !important;
+}
+.project-page .btn-primary:hover,
+.project-page #projectNew:hover,
+.project-page #projectSaveBtn:hover {
+  background: var(--proj-burgundy-hover) !important;
+  border-color: var(--proj-burgundy-hover) !important;
+}
+.project-page .btn-outline,
+.project-page .project-template-btn {
+  background: var(--proj-card) !important;
+  border-color: var(--proj-border) !important;
+  color: var(--proj-ink) !important;
+}
+body.dark .project-page .btn-outline,
+body.dark .project-page .project-template-btn {
+  background: var(--proj-card-soft) !important;
+  border-color: var(--proj-border) !important;
+  color: var(--proj-ink) !important;
+}
+.project-page .project-kpi-card,
+.project-page .project-template-bar,
+.project-page .project-list-panel,
+.project-page .project-editor {
+  background: var(--proj-card) !important;
+  border-color: var(--proj-border) !important;
+  color: var(--proj-ink) !important;
+}
+.project-page .project-template-bar {
+  padding: 14px 18px !important;
+  margin-bottom: 18px !important;
+}
+.project-page .project-editor-head {
+  padding: 20px 24px 16px !important;
+  border-bottom: 1px solid var(--proj-border) !important;
+}
+.project-page .project-editor-status,
+.project-page .project-status-strip,
+.project-page .project-tabs {
+  background: var(--proj-card-soft) !important;
+  border-color: var(--proj-border) !important;
+  padding: 12px 18px !important;
+  gap: 8px !important;
+}
+.project-page .project-status-pill,
+.project-page .project-tab-btn {
+  background: var(--proj-card) !important;
+  border-color: var(--proj-border) !important;
+  color: var(--proj-ink) !important;
+}
+.project-page .project-tab-btn.active,
+.project-page .project-filter-chip.active,
+.project-page .project-filter-pill.active {
+  background: var(--proj-burgundy) !important;
+  border-color: var(--proj-burgundy) !important;
+  color: #FFFFFF !important;
+}
+.project-page input,
+.project-page select,
+.project-page textarea {
+  background: var(--proj-card) !important;
+  border-color: var(--proj-border) !important;
+  color: var(--proj-ink) !important;
+}
+body.dark .project-page input,
+body.dark .project-page select,
+body.dark .project-page textarea {
+  background: var(--proj-card-soft) !important;
+}
+
+/* 3. Image aspect stability to avoid CLS during lazy/fallback loading */
+.recent-thumb, .fav-thumb {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
