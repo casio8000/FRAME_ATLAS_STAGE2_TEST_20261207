@@ -1,9 +1,9 @@
 {
   "build": "v15.25-adaptive-20261210-integrated",
-  "cacheKey": "fa3-v15-25-black-cherry-luxury-20261213-r4",
+  "cacheKey": "fa3-v15-25-black-cherry-luxury-20261213-r5",
   "status": "STAGE2_TEST_SITE_PUBLISHED_PRODUCTION_PENDING",
   "programBuildId": "v15.25-adaptive-20261210-integrated",
-  "serviceWorkerCacheKey": "fa3-v15-25-black-cherry-luxury-20261213-r4",
+  "serviceWorkerCacheKey": "fa3-v15-25-black-cherry-luxury-20261213-r5",
   "version": "15.25-ADAPTIVE",
   "buildDate": "2026-12-09",
   "releaseName": "FRAME ATLAS v15.25 ADAPTIVE · Address Precision & Multi-point Access Refinement",
@@ -91,14 +91,15 @@
   },
   "builtAt": "2026-12-10T16:15:00+09:00",
   "stage": "stage24b-shoot-projects-verified-r2",
-  "updatedAt": "2026-12-13",
-  "notes": "2026-12-13 테마(auto/light/dark)·로고(A/B/C)·BCL 아이콘 7종·보조 HTML 2종·워크플로 통합 수정본. 지도 핀 5색(#E33F50, #2563EB, #3B82F6, #653EA1, #C08A16), Place 638, Shoot 92, Editorial 412, 개인 저장 키(frameAtlas3Reference_v5 등), saveState(), Safe Update Gate 완전 보존.",
-  "metadataUpdatedAt": "2026-12-13",
-  "displayLabel": "FRAME ATLAS v15.25 · BLACK CHERRY LUXURY r4",
-  "manifestVersion": "15.25-bcl-r4",
+  "updatedAt": "2026-12-13T15:30:00+09:00",
+  "notes": "2026-12-13 통합 사용자 매뉴얼(MD·PDF·Word + 화면 캡처 10종) GitHub 게시 준비 반영본(v15.25-bcl-r5). 기존 frame-atlas-photographer-casebook.pdf·내장 매뉴얼 8개 장·장소 638·촬영사례 92·에디토리얼 412·개인 저장 키 완전 보존.",
+  "metadataUpdatedAt": "2026-12-13T15:30:00+09:00",
+  "displayLabel": "v15.25-bcl-r5",
+  "manifestVersion": "15.25-bcl-r5",
   "packageFileCounts": {
     "totalArchiveFiles": 156,
     "manifestHashedFiles": 155,
-    "remoteDataCatalogFiles": 32
+    "remoteDataCatalogFiles": 32,
+    "manifestEntries": 168
   }
 }
