@@ -8,6 +8,7 @@ $ErrorActionPreference = "Stop"
 $SourceDir = Split-Path -Parent $MyInvocation.MyCommand.Path
 $ExpectedBuild = "v15.25-adaptive-20261210-integrated"
 $ExpectedCacheKey = "fa3-v15-25-black-cherry-luxury-20261213-r4"
+$ExpectedManifestVersion = "15.25-bcl-r4"
 
 function Get-Sha256Hex([string]$Path) {
     return (Get-FileHash -Path $Path -Algorithm SHA256).Hash.ToLowerInvariant()
@@ -79,6 +80,48 @@ foreach ($prop in $FileProps) {
     }
 }
 Write-Host "  [OK] Pre-verified $($InstallItems.Count) manifest files in source." -ForegroundColor Green
+
+# App-shell version & cache key consistency check (catches stale keys in HTML/SW/Manifest/Deployment)
+$WebManifestPath = Join-Path $SourceDir "manifest.webmanifest"
+if (-not (Test-Path -LiteralPath $WebManifestPath)) { throw "ABORT: Missing manifest.webmanifest" }
+$WebManifest = Get-Content -Raw -Encoding UTF8 $WebManifestPath | ConvertFrom-Json
+if ([string]$WebManifest.version -ne $ExpectedManifestVersion) {
+    throw "ABORT: manifest.webmanifest version mismatch. Expected $ExpectedManifestVersion, got $($WebManifest.version)"
+}
+if ([string]$WebManifest.theme_color -ne "#141113") {
+    throw "ABORT: manifest.webmanifest theme_color mismatch. Expected #141113, got $($WebManifest.theme_color)"
+}
+foreach ($ic in $WebManifest.icons) {
+    $icRel = ([string]$ic.src).TrimStart('./') -replace "/", "\"
+    if (-not (Test-Path -LiteralPath (Join-Path $SourceDir $icRel))) {
+        throw "ABORT: Missing icon referenced by manifest.webmanifest: $($ic.src)"
+    }
+}
+
+$DepBuildPath = Join-Path $SourceDir "DEPLOYMENT_BUILD.json"
+$DepBuild = Get-Content -Raw -Encoding UTF8 $DepBuildPath | ConvertFrom-Json
+if ([string]$DepBuild.cacheKey -ne $ExpectedCacheKey -or [string]$DepBuild.serviceWorkerCacheKey -ne $ExpectedCacheKey) {
+    throw "ABORT: DEPLOYMENT_BUILD.json cacheKey mismatch. Expected $ExpectedCacheKey"
+}
+
+$SwText = Get-Content -Raw -Encoding UTF8 (Join-Path $SourceDir "sw.js")
+if ($SwText -notmatch [regex]::Escape($ExpectedCacheKey)) {
+    throw "ABORT: sw.js does not contain expected cacheKey $ExpectedCacheKey"
+}
+if ($SwText -match "20261212-r4|20261211-") {
+    throw "ABORT: sw.js contains stale cache key reference"
+}
+
+foreach ($htmlName in @("index.html", "editorial-reference-gallery.html", "shoot-case-library.html")) {
+    $htmlRaw = Get-Content -Raw -Encoding UTF8 (Join-Path $SourceDir $htmlName)
+    if ($htmlRaw -notmatch [regex]::Escape($ExpectedCacheKey)) {
+        throw "ABORT: $htmlName does not contain expected cacheKey $ExpectedCacheKey"
+    }
+    if ($htmlRaw -match "fa3-v15-25-black-cherry-luxury-20261212-r4|fa3-v15-25-black-cherry-luxury-20261211-") {
+        throw "ABORT: $htmlName contains stale cache key reference (20261212-r4 / 20261211-)"
+    }
+}
+Write-Host "  [OK] App-shell cacheKey ($ExpectedCacheKey) & manifest version ($ExpectedManifestVersion) verified." -ForegroundColor Green
 
 if ($VerifyOnly) {
     Write-Host "`n[VerifyOnly] Pre-copy source verification passed ($($InstallItems.Count) files). No files were copied." -ForegroundColor Green
