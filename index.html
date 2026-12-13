@@ -1200,7 +1200,7 @@ html.dark .fa-logo-light, body.dark .fa-logo-light { display: none !important; }
 </style>
 </head>
 <body>
-<script id="fa-r14-early-theme">(function(){try{var raw=localStorage.getItem("frameAtlas3Reference_v5");var st=raw?JSON.parse(raw):null;var isDark=!st||st.darkMode!==false;document.body.classList.toggle("dark",isDark);document.documentElement.style.colorScheme=isDark?"dark":"light";}catch(_e){document.body.classList.add("dark");}})();</script>
+<script id="fa-r14-early-theme">(function(){try{var raw=localStorage.getItem("frameAtlas3Reference_v5");var st=raw?JSON.parse(raw):null;var mode=(st&&(st.themeMode==="auto"||st.themeMode==="light"||st.themeMode==="dark"))?st.themeMode:((st&&typeof st.darkMode==="boolean")?(st.darkMode?"dark":"light"):"auto");var isDark=mode==="dark"?true:(mode==="light"?false:!!(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches));document.documentElement.classList.toggle("dark",isDark);document.documentElement.classList.toggle("fa-bcl-boot-dark",isDark);document.body.classList.toggle("dark",isDark);document.documentElement.style.colorScheme=isDark?"dark":"light";var mt=document.querySelector('meta[name="theme-color"]');if(mt)mt.setAttribute("content",isDark?"#141113":"#F0ECE6");}catch(_e){document.documentElement.classList.add("dark","fa-bcl-boot-dark");document.body.classList.add("dark");}})();</script>
 <header class="topbar">
   <a class="brand" href="#" id="brandHome" aria-label="FRAME ATLAS 홈">
     <span class="brand-mark fa-bcl-brand-mark"><span class="fa-bcl-logo-pc"><img class="fa-logo-light" src="assets/brand-logos/logo-a-wordmark-light.svg" alt="FRAME ATLAS" height="36" decoding="async"><img class="fa-logo-dark" src="assets/brand-logos/logo-a-wordmark-dark.svg" alt="FRAME ATLAS" height="36" decoding="async"></span><span class="fa-bcl-logo-mobile"><img class="fa-logo-light" src="assets/brand-logos/logo-b-monogram-light.svg" alt="FA" width="36" height="36" decoding="async"><img class="fa-logo-dark" src="assets/brand-logos/logo-b-monogram-dark.svg" alt="FA" width="36" height="36" decoding="async"></span></span>
@@ -1336,7 +1336,7 @@ function mergeTextValue(primary, secondary, label){const a=String(primary||'').t
 function mergeRecordValue(primary, secondary, label){if(primary===undefined||primary===null||primary==='')return structuredCloneSafe(secondary);if(secondary===undefined||secondary===null||secondary==='')return primary;if(typeof primary==='string'&&typeof secondary==='string')return mergeTextValue(primary,secondary,label);if(typeof primary==='boolean'&&typeof secondary==='boolean')return primary||secondary;if(Array.isArray(primary)&&Array.isArray(secondary))return [...primary,...secondary.filter(x=>!primary.includes(x))];if(primary&&secondary&&typeof primary==='object'&&typeof secondary==='object'&&!Array.isArray(primary)&&!Array.isArray(secondary)){const out={...primary};for(const [k,v] of Object.entries(secondary))out[k]=Object.prototype.hasOwnProperty.call(out,k)?mergeRecordValue(out[k],v,label):structuredCloneSafe(v);return out;}return primary;}
 function structuredCloneSafe(x){try{return JSON.parse(JSON.stringify(x));}catch(_e){return x;}}
 function migrateRetiredPlaceState(o){if(!o||o.placeIdMergeVersion==='v13.26-canonical-records')return o;const sources=Object.keys(PLACE_ID_MERGES);let touched=false;const archive=o.retiredPlaceMergeArchive&&typeof o.retiredPlaceMergeArchive==='object'?o.retiredPlaceMergeArchive:{};for(const oldId of sources){const targetId=PLACE_ID_MERGES[oldId];const oldHas=(section)=>section&&typeof section==='object'&&Object.prototype.hasOwnProperty.call(section,oldId);const anyData=['notes','checklists','edits','imageReviews','shootPlans','fieldChecks'].some(k=>oldHas(o[k]))||(Array.isArray(o.favorites)&&o.favorites.includes(oldId))||(Array.isArray(o.recentPlaceIds)&&o.recentPlaceIds.includes(oldId))||(Array.isArray(o.customPlaces)&&o.customPlaces.some(p=>p&&p.id===oldId))||(Array.isArray(o.deletedIds)&&o.deletedIds.includes(oldId));if(!anyData)continue;touched=true;const itemArchive={mergedTo:targetId,archivedAt:new Date().toISOString(),name:LEGACY_DUPLICATE_NAMES[oldId]||(INITIAL_PLACES.find(p=>p.id===oldId)||{}).name||oldId};const oldCustom=(o.customPlaces||[]).find(p=>p&&p.id===oldId);if(oldCustom)itemArchive.customPlaceRecord=structuredCloneSafe(oldCustom);for(const sectionName of ['notes','checklists','edits','imageReviews','shootPlans','fieldChecks']){const section=o[sectionName];if(section&&Object.prototype.hasOwnProperty.call(section,oldId)){itemArchive[sectionName]=structuredCloneSafe(section[oldId]);if(sectionName==='notes'){section[targetId]=mergeTextValue(section[targetId],section[oldId],itemArchive.name);}else if(sectionName==='checklists'){const dst=section[targetId]&&typeof section[targetId]==='object'?section[targetId]:{};const src=section[oldId]&&typeof section[oldId]==='object'?section[oldId]:{};const merged={...dst};for(const [k,v] of Object.entries(src)){if(!Object.prototype.hasOwnProperty.call(merged,k))merged[k]=structuredCloneSafe(v);else if(v&&merged[k]&&typeof v==='object'&&typeof merged[k]==='object'){const field={...merged[k]};if('checked'in field&&'checked'in v)field.checked=!!field.checked||!!v.checked;if('note'in field)field.note=mergeTextValue(field.note,v.note,itemArchive.name);else for(const [fk,fv] of Object.entries(v))if(!Object.prototype.hasOwnProperty.call(field,fk))field[fk]=structuredCloneSafe(fv);merged[k]=field;}else merged[k]=mergeRecordValue(merged[k],v,itemArchive.name);}section[targetId]=merged;}else if(sectionName==='edits'){const oldEdit=section[oldId]&&typeof section[oldId]==='object'?section[oldId]:{};const dst=section[targetId]&&typeof section[targetId]==='object'?section[targetId]:{};const candidateUrls=new Set((dst.imageCandidates||[]).map(c=>c&&(c.src||c.imageUrl)).filter(Boolean));const candidates=[...(dst.imageCandidates||[]),...(oldEdit.imageCandidates||[]).filter(c=>c&&!(candidateUrls.has(c.src||c.imageUrl)))];const merged={...dst,imageCandidates:candidates};for(const k of ['userSelectedCover','selectedCoverImage','coverImage','selectedCoverTitle','selectedCoverSourceUrl','photoSourceUrl','photoMatchStatus']){if(!merged[k]&&oldEdit[k])merged[k]=oldEdit[k];}merged.id=targetId;section[targetId]=merged;}else{const dst=section[targetId]&&typeof section[targetId]==='object'?section[targetId]:{};section[targetId]=mergeRecordValue(dst,section[oldId],itemArchive.name);}}}archive[oldId]=itemArchive;}o.retiredPlaceMergeArchive=archive;if(Array.isArray(o.favorites))o.favorites=[...new Set(o.favorites.map(id=>PLACE_ID_MERGES[id]||id))];if(Array.isArray(o.recentPlaceIds))o.recentPlaceIds=[...new Set(o.recentPlaceIds.map(id=>PLACE_ID_MERGES[id]||id))];if(Array.isArray(o.deletedIds))o.deletedIds=validDeletedIds(o.deletedIds);if(Array.isArray(o.customPlaces))o.customPlaces=o.customPlaces.filter(p=>!p||!RETIRED_DEFAULT_PLACE_IDS.has(p.id));o.placeIdMergeVersion='v13.26-canonical-records';if(touched)o._placeIdMergePendingSave=true;return o;}
-function loadState(){const blank={app:'FRAME_ATLAS_3',schemaVersion:3,favorites:[],notes:{},checklists:{},customPlaces:[],edits:{},deletedIds:[],darkMode:true,imageReviews:{},shootPlans:{},shootProjects:[],recentPlaceIds:[],fieldChecks:{},photoUploads:{},rentalUpdates:{}};for(const key of [STORE_KEY,'frameAtlas3Reference_v4']){let raw=null;try{raw=localStorage.getItem(key);}catch(e){}if(!raw)continue;let o=null;try{o=JSON.parse(raw);}catch(e){try{if(!localStorage.getItem('frameAtlas3RecoveryRaw_v1'))localStorage.setItem('frameAtlas3RecoveryRaw_v1',raw);}catch(_e){}continue;}if(o&&typeof o==='object'&&o.app==='FRAME_ATLAS_3'){if(o.schemaVersion!==3||key!==STORE_KEY){try{if(!localStorage.getItem('frameAtlas3RecoveryBackup_v1'))localStorage.setItem('frameAtlas3RecoveryBackup_v1',raw);}catch(_e){}}return migrateRetiredPlaceState({...blank,...o,app:'FRAME_ATLAS_3',schemaVersion:3,favorites:Array.isArray(o.favorites)?o.favorites:[],notes:o.notes&&typeof o.notes==='object'?o.notes:{},checklists:o.checklists&&typeof o.checklists==='object'?o.checklists:{},customPlaces:Array.isArray(o.customPlaces)?o.customPlaces:[],edits:o.edits&&typeof o.edits==='object'?o.edits:{},deletedIds:validDeletedIds(o.deletedIds),imageReviews:o.imageReviews&&typeof o.imageReviews==='object'?o.imageReviews:{},shootPlans:o.shootPlans&&typeof o.shootPlans==='object'?o.shootPlans:{},shootProjects:Array.isArray(o.shootProjects)?o.shootProjects:[],recentPlaceIds:Array.isArray(o.recentPlaceIds)?o.recentPlaceIds:[],fieldChecks:o.fieldChecks&&typeof o.fieldChecks==='object'?o.fieldChecks:{},photoUploads:o.photoUploads&&typeof o.photoUploads==='object'&&!Array.isArray(o.photoUploads)?o.photoUploads:{},rentalUpdates:o.rentalUpdates&&typeof o.rentalUpdates==='object'&&!Array.isArray(o.rentalUpdates)?o.rentalUpdates:{}});}}return blank;}
+function loadState(){const autoDark=!!(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);const blank={app:'FRAME_ATLAS_3',schemaVersion:3,favorites:[],notes:{},checklists:{},customPlaces:[],edits:{},deletedIds:[],themeMode:'auto',darkMode:autoDark,imageReviews:{},shootPlans:{},shootProjects:[],recentPlaceIds:[],fieldChecks:{},photoUploads:{},rentalUpdates:{}};for(const key of [STORE_KEY,'frameAtlas3Reference_v4']){let raw=null;try{raw=localStorage.getItem(key);}catch(e){}if(!raw)continue;let o=null;try{o=JSON.parse(raw);}catch(e){try{if(!localStorage.getItem('frameAtlas3RecoveryRaw_v1'))localStorage.setItem('frameAtlas3RecoveryRaw_v1',raw);}catch(_e){}continue;}if(o&&typeof o==='object'&&o.app==='FRAME_ATLAS_3'){if(o.schemaVersion!==3||key!==STORE_KEY){try{if(!localStorage.getItem('frameAtlas3RecoveryBackup_v1'))localStorage.setItem('frameAtlas3RecoveryBackup_v1',raw);}catch(_e){}}const resolvedMode=(o.themeMode==='auto'||o.themeMode==='light'||o.themeMode==='dark')?o.themeMode:(typeof o.darkMode==='boolean'?(o.darkMode?'dark':'light'):'auto');const resolvedDark=resolvedMode==='dark'?true:(resolvedMode==='light'?false:autoDark);return migrateRetiredPlaceState({...blank,...o,app:'FRAME_ATLAS_3',schemaVersion:3,themeMode:resolvedMode,darkMode:resolvedDark,favorites:Array.isArray(o.favorites)?o.favorites:[],notes:o.notes&&typeof o.notes==='object'?o.notes:{},checklists:o.checklists&&typeof o.checklists==='object'?o.checklists:{},customPlaces:Array.isArray(o.customPlaces)?o.customPlaces:[],edits:o.edits&&typeof o.edits==='object'?o.edits:{},deletedIds:validDeletedIds(o.deletedIds),imageReviews:o.imageReviews&&typeof o.imageReviews==='object'?o.imageReviews:{},shootPlans:o.shootPlans&&typeof o.shootPlans==='object'?o.shootPlans:{},shootProjects:Array.isArray(o.shootProjects)?o.shootProjects:[],recentPlaceIds:Array.isArray(o.recentPlaceIds)?o.recentPlaceIds:[],fieldChecks:o.fieldChecks&&typeof o.fieldChecks==='object'?o.fieldChecks:{},photoUploads:o.photoUploads&&typeof o.photoUploads==='object'&&!Array.isArray(o.photoUploads)?o.photoUploads:{},rentalUpdates:o.rentalUpdates&&typeof o.rentalUpdates==='object'&&!Array.isArray(o.rentalUpdates)?o.rentalUpdates:{}});}}return blank;}
 function saveState(){if(window.__FRAME_ATLAS_STORAGE_FALLBACK__){toast('브라우저 영구 저장소에 접근할 수 없어 변경 내용을 저장하지 않았습니다. 일반 Edge/Chrome 창에서 다시 열고 저장 가능 여부를 확인하세요.');return false;}var previousRaw=null,previousRead=false,writeStarted=false;try{previousRaw=localStorage.getItem(STORE_KEY);previousRead=true;const serialized=JSON.stringify(state);writeStarted=true;localStorage.setItem(STORE_KEY,serialized);if(localStorage.getItem(STORE_KEY)!==serialized)throw new Error('저장 후 재읽기 불일치');if(window.frameAtlasAutoSnapshotStatus?.status==='failed'&&!window.frameAtlasUserConfirmedBackup&&!window.__faSnapshotWarnedThisSession){window.__faSnapshotWarnedThisSession=true;setTimeout(()=>{try{toast('기록은 저장되었으나 업데이트 전 자동 보호본 생성에 실패했습니다. 더보기 → 개인 기록 JSON 백업을 권장합니다.');}catch(_e){}},120);}return true;}catch(e){if(writeStarted&&previousRead){try{var currentRaw=localStorage.getItem(STORE_KEY);if(currentRaw!==previousRaw){if(previousRaw===null)localStorage.removeItem(STORE_KEY);else localStorage.setItem(STORE_KEY,previousRaw);if(localStorage.getItem(STORE_KEY)!==previousRaw)throw new Error('이전 저장값 복구 재확인 실패');}}catch(restoreError){toast('저장 검증에 실패했고 이전 저장값 복구도 확인하지 못했습니다. 현재 탭에서 추가 수정·복원을 중단하고 저장소 원본을 별도 확인해야 합니다.');return false;}}toast('이 브라우저에 저장할 수 없거나 저장 후 재읽기 검증에 실패했습니다. 기존 저장값은 가능한 경우 원래 값으로 되돌렸습니다. 백업 파일을 내려받아 보관하세요.');return false;}}
 function persistStateRecord(sectionName,id,record){const previousSection=state[sectionName];const nextSection={...(previousSection&&typeof previousSection==='object'?previousSection:{}),[id]:record};state[sectionName]=nextSection;if(saveState())return true;state[sectionName]=previousSection||{};return false;}
 function escapeHtml(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
@@ -1659,6 +1659,8 @@ function scoutImageError(img){
  const card=img.closest('.location-card');const tag=card?.querySelector('.photo-tag');if(tag)tag.textContent='이미지 연결 확인 필요';if(img.dataset.fallbackMode==='hero')parent.classList.add('hero-no-photo');
 }
 function resolveEffectiveThemeMode(st){if(st&&(st.themeMode==='auto'||st.themeMode==='light'||st.themeMode==='dark'))return st.themeMode;if(st&&typeof st.darkMode==='boolean')return st.darkMode?'dark':'light';return 'auto';}function computeDarkFromMode(mode){if(mode==='dark')return true;if(mode==='light')return false;return !!(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);}function syncThemeToggleButtons(){const mode=resolveEffectiveThemeMode(state);state.themeMode=mode;state.darkMode=computeDarkFromMode(mode);const dark=!!state.darkMode;try{document.documentElement.classList.toggle('dark',dark);document.documentElement.classList.toggle('fa-bcl-boot-dark',dark);if(document.body)document.body.classList.toggle('dark',dark);document.documentElement.style.colorScheme=dark?'dark':'light';var mt=document.querySelector('meta[name="theme-color"]');if(mt)mt.setAttribute('content',dark?'#141113':'#F0ECE6');}catch(_e){}const autoBtn=document.getElementById('autoThemeToggle');if(autoBtn){const isAuto=mode==='auto';autoBtn.setAttribute('aria-pressed',String(isAuto));autoBtn.textContent=isAuto?'✓ 시스템 자동 (사용 중)':'시스템 자동 추종';}const top=document.getElementById('topDarkToggle');if(top){top.textContent=dark?'☀ 밝게':'◐ 다크';top.setAttribute('aria-pressed',String(dark));top.title=dark?'밝은 화면으로 전환':'다크 화면으로 전환';top.setAttribute('aria-label',dark?'밝은 화면으로 전환':'다크 화면으로 전환');}const more=document.getElementById('darkToggle');if(more){more.textContent=dark?'☀ 밝은 화면으로':'◐ 다크 모드';more.setAttribute('aria-pressed',String(dark));more.title=dark?'밝은 화면으로 전환':'다크 화면으로 전환';}}
+function bindThemeMediaListener(){try{if(!window.matchMedia||window.__faThemeMediaBound)return;window.__faThemeMediaBound=true;const mq=window.matchMedia('(prefers-color-scheme: dark)');const onChange=()=>{if(resolveEffectiveThemeMode(state)==='auto'){syncThemeToggleButtons();}};if(typeof mq.addEventListener==='function')mq.addEventListener('change',onChange);else if(typeof mq.addListener==='function')mq.addListener(onChange);}catch(_e){}}
+function enableAutoTheme(){state.themeMode='auto';state.darkMode=computeDarkFromMode('auto');bindThemeMediaListener();syncThemeToggleButtons();let saved=false;try{saved=saveState()!==false;}catch(_e){saved=false;}const message=state.darkMode?'시스템 자동 설정을 켰습니다 (현재 다크 모드).':'시스템 자동 설정을 켰습니다 (현재 밝은 화면).';toast(saved?message:message+' 현재 실행 환경에서는 설정이 저장되지 않아 이번 실행 중에만 적용됩니다.');}
 function scoutImageLoaded(img){const current=img.currentSrc||img.src||'';storeImageRuntimeStatus(current,'loaded');const proxiedSource=photoProxySourceFromUrl(current);if(proxiedSource)storeImageRuntimeStatus(proxiedSource,'loaded');const original=photoRef(img.dataset.scoutOriginalUrl||'');if(original&&imageRuntimeKey(original)===imageRuntimeKey(current))storeImageRuntimeStatus(original,'loaded');refreshPhotoLoadDisplays(img,'loaded');clearTimeout(Number(img.dataset.scoutTimer||0));delete img.dataset.scoutTimer;delete img.dataset.scoutStarted;delete img.dataset.scoutTried;const fallback=imageFallbackElement(img);if(fallback){fallback.style.display='none';if(img.dataset.fallbackMode==='recent')fallback.classList.remove('is-visible');}if(img.dataset.fallbackMode==='hero')img.parentElement.classList.remove('hero-no-photo');}
 function scoutImageWatch(img){if(!img)return;if(img.complete&&img.naturalWidth>0){scoutImageLoaded(img);return;}if(Number(img.dataset.scoutTimer)>0)return;if(!img.dataset.scoutStarted)img.dataset.scoutStarted=String(Date.now());const elapsed=Date.now()-Number(img.dataset.scoutStarted);const remaining=IMAGE_RETRY_TOTAL_MS-elapsed;if(remaining<=0){scoutImageError(img);return;}img.dataset.scoutTimer=String(setTimeout(()=>{delete img.dataset.scoutTimer;if(img.isConnected&&(!img.complete||img.naturalWidth===0))scoutImageError(img);},Math.min(IMAGE_RETRY_ATTEMPT_MS,remaining)));}
 function scheduleImageCheck(img){if(img.loading==='lazy'&&'IntersectionObserver'in window){if(img.dataset.scoutObserved)return;img.dataset.scoutObserved='1';if(!imageLoadObserver)imageLoadObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){imageLoadObserver.unobserve(entry.target);delete entry.target.dataset.scoutObserved;scoutImageWatch(entry.target);}}),{rootMargin:'320px 0px'});imageLoadObserver.observe(img);}else scoutImageWatch(img);}
@@ -3996,9 +3998,10 @@ wireUserPhotoUploadEvents();
 
 function toggleDark(){
  const previous=!!state.darkMode;
- state.darkMode=!previous;
+ const nextDark=!previous;
+ state.themeMode=nextDark?'dark':'light';
+ state.darkMode=nextDark;
  /* Theme is a view preference, not a data mutation: apply it even if file:// storage is unavailable. */
- document.body.classList.toggle('dark',!!state.darkMode);
  syncThemeToggleButtons();
  let saved=false;
  try{saved=saveState()!==false;}catch(e){saved=false;}
@@ -4212,7 +4215,7 @@ function renderMore(){
  document.getElementById('moreBackup')?.addEventListener('click',()=>{if(typeof window.exportBackup==='function'){window.exportBackup();return;}toast('백업 안전 모듈을 사용할 수 없어 백업을 중단했습니다. 페이지를 새로고침한 뒤에도 같으면 지원을 요청하세요.');});
  document.getElementById('moreRestore')?.addEventListener('click',()=>document.getElementById('restoreFile')?.click());document.getElementById('downloadAutoSnapshot')?.addEventListener('click',downloadAutoSnapshot);const snapText=document.getElementById('autoSnapshotStateText');if(snapText){const z=window.frameAtlasAutoSnapshotStatus||{};snapText.textContent=z.status==='created'?'이 버전에서 자동 생성한 원본 보호본이 저장되어 있습니다.':z.status==='already-exists'?'이 버전의 보호본이 이미 있어 보존했습니다.':z.status==='failed'?'자동 보호본 생성을 확인하지 못했습니다. 개인 기록 JSON 백업을 바로 저장하세요.':'현재 브라우저에 발견된 이전 개인 기록이 없어 자동 보호본을 만들지 않았습니다.';}
  document.getElementById('restoreFile')?.addEventListener('change',e=>{if(typeof window.handleRestore!=='function'){if(e&&e.target)e.target.value='';toast('복원 안전 모듈을 사용할 수 없어 복원을 중단했습니다. 기존 기록은 변경하지 않았습니다. 페이지를 새로고침한 뒤에도 같으면 지원을 요청하세요.');return;}window.handleRestore(e);});
- document.getElementById('darkToggle')?.addEventListener('click',toggleDark);document.getElementById('autoThemeToggle')?.addEventListener('click',enableAutoTheme);try{if(window.matchMedia&&!window.__faThemeMediaBound){window.__faThemeMediaBound=true;const mq=window.matchMedia('(prefers-color-scheme: dark)');mq.addEventListener&&mq.addEventListener('change',()=>{if(resolveEffectiveThemeMode(state)==='auto'){syncThemeToggleButtons();}});}}catch(_e){}
+ document.getElementById('darkToggle')?.addEventListener('click',toggleDark);document.getElementById('autoThemeToggle')?.addEventListener('click',enableAutoTheme);bindThemeMediaListener();
  document.getElementById('moreEditMode')?.addEventListener('click',()=>{const b=document.getElementById('editModeBtn');if(b)b.click();});
  document.getElementById('moreAddPlace')?.addEventListener('click',()=>{if(!editMode){toast('먼저 관리자 모드 입장을 완료한 뒤 장소 추가를 다시 누르세요.');const b=document.getElementById('editModeBtn');if(b)b.click();return;}openPlaceEditor(null);});
  document.getElementById('openBackupManual')?.addEventListener('click',()=>openManual('backup'));
@@ -4443,14 +4446,14 @@ function faGuardNewPlaceAgainstDuplicates(name,region,address,officialUrl,exclud
 function savePlaceForm(existingId){if(!window.__faAdminGuard||typeof window.__faAdminGuard.requireUnlocked!=='function'||!window.__faAdminGuard.requireUnlocked('장소 저장'))return;const form=document.getElementById('placeForm');if(!form.reportValidity())return;const stateBefore=structuredCloneSafe(state);const fd=new FormData(form);const name=textval(fd.get('name'));if(!name){toast('장소명을 입력하세요.');return;}const region=fd.get('region');const address=textval(fd.get('address'));const official=safeUrl(textval(fd.get('officialUrl')));if(!existingId&&!faGuardNewPlaceAgainstDuplicates(name,region,address,official,null))return;const id=existingId||`user-${Date.now().toString(36)}`;const old=existingId?placeById(existingId):null;const category=textval(fd.get('category'),'촬영 장소');const url=safeUrl(textval(fd.get('coverImage')));const selectedSpace=fd.get('spaceType');const next={...(old||{}),id,name,region,regionDetail:region,category,spaceTypes:[selectedSpace],indoorOutdoor:selectedSpace==='실내'?'indoor':selectedSpace==='실외'?'outdoor':selectedSpace==='실내·외'?'both':'unknown',indoorOutdoorConfidence:'높음',summary:textval(fd.get('summary')),photoProfile:textval(fd.get('summary')),address:textval(fd.get('address')),mapSearchQuery:textval(fd.get('address')||`${region} ${name}`),officialUrl:official,coverImage:url,selectedCoverImage:url,userSelectedCover:url,selectedCoverTitle:url?`${name} 대표사진`:'',selectedCoverSourceUrl:official,photoSourceUrl:official,openingStatus:textval(fd.get('openingStatus'),'미확인'),shootingPermission:textval(fd.get('shootingPermission'),'확인 필요'),parking:textval(fd.get('parking'),'미확인'),fee:textval(fd.get('fee'),'미확인'),photoPotentialScore:null,photoMatchStatus:url?'참고 사진 후보 · 장소 일치 재확인 필요':'사진 검색 필요',imageRightsStatus:'미확인',imageCandidates:url?[{title:`${name} 참고 사진`,imageUrl:url,sourcePageUrl:official,sourceName:official?'사용자 입력 출처':'출처 미입력',creator:'',rights:'unknown',rightsLabel:'이용조건 확인 필요',placeMatch:'unverified',status:'candidate'}]:[],moodTags:old?.moodTags||[],bestConcepts:old?.bestConcepts||[],visualStrengths:old?.visualStrengths||[],constraints:old?.constraints||[],recommendedLenses:old?.recommendedLenses||[],compositionTips:old?.compositionTips||[],shootingPlan:old?.shootingPlan||{},officialSources:official?[{title:'공식 홈페이지',url:official}]:[],aliases:old?.aliases||[],searchTerms:[name,region,category,textval(fd.get('address'))].filter(Boolean),dataSource:old?.dataSource||'사용자 추가',sourceId:old?.sourceId||'',photoHold:false};if(existingId)state.edits[id]=next;else state.customPlaces.push({...next,introducedInVersion:'14.20',createdAt:new Date().toISOString()});if(!saveState()){state=stateBefore;return;}if(window.__faAdminAuditWrite)window.__faAdminAuditWrite(existingId?'장소 수정':'장소 추가',next.name,['장소명','지역','분류','주소','설명','사진 URL','공식 출처','운영·허가·비용 필드']);if(!existingId)promoteRecentPlace(id);closeModal();toast('장소 정보를 이 기기에 저장했습니다.');if(!existingId){lastListState={view:'home',scrollY:0};renderDetail(next);}else if(view==='detail')renderDetail(next);else if(view==='more')renderMore();else renderHome();}
 function deletePlace(id){if(!window.__faAdminGuard||typeof window.__faAdminGuard.requireUnlocked!=='function'||!window.__faAdminGuard.requireUnlocked('장소 삭제'))return;const p=placeById(id);if(!p||!confirm(`‘${p.name}’을 이 기기의 목록에서 삭제할까요? 원본 배포 데이터는 바뀌지 않습니다. 삭제 표식은 백업·복원 후에도 유지됩니다.`))return;const perform=function(){const previous=state;state={...state,deletedIds:validDeletedIds([...(state.deletedIds||[]),id]),customPlaces:state.customPlaces.filter(x=>x.id!==id),edits:{...state.edits}};delete state.edits[id];if(!saveState()){state=previous;return false;}if(window.__faAdminAuditWrite)window.__faAdminAuditWrite('장소 삭제',p.name,['현재 기기 목록에서 숨김','개인 편집 기록 제거']);toast('현재 기기의 목록에서 삭제했습니다.');renderHome();return true;};const safety=window.__faSafetyDiagnostics;if(!safety||typeof safety.protectBeforeMutation!=='function'){toast('삭제 전 보호본 기능을 확인할 수 없어 삭제를 중단했습니다.');return false;}return safety.protectBeforeMutation('장소 삭제: '+p.name).then(perform).catch(function(e){toast('삭제 중단: 보호본을 저장·검증하지 못했습니다. '+String(e&&e.message||e));return false;});}
 function exportBackup(){const payload={app:'FRAME_ATLAS_3',schemaVersion:3,exportedAt:new Date().toISOString(),favorites:state.favorites,notes:state.notes,checklists:state.checklists,shootPlans:state.shootPlans||{},shootProjects:Array.isArray(state.shootProjects)?state.shootProjects:[],customPlaces:state.customPlaces,edits:state.edits,deletedIds:state.deletedIds,darkMode:state.darkMode,imageReviews:state.imageReviews||{},recentPlaceIds:state.recentPlaceIds||[],fieldChecks:state.fieldChecks||{},photoUploads:state.photoUploads||{},rentalUpdates:state.rentalUpdates||{},savedMediaItems:(()=>{try{const v=JSON.parse(localStorage.getItem('frameAtlas3SavedMediaItems_v1')||'[]');return Array.isArray(v)?v:[];}catch(_e){return[];}})(),favoriteSources:(()=>{try{const v=JSON.parse(localStorage.getItem('frameAtlas3FavoriteSources_v1')||'{}');return v&&typeof v==='object'&&!Array.isArray(v)?v:{};}catch(_e){return{};}})()};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});if(blob.size>10*1024*1024){toast('백업 파일이 10MB를 넘어 다운로드할 수 없습니다.');return;}const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=`FRAME_ATLAS_3_Backup_${new Date().toISOString().slice(0,10)}.json`;a.click();window.frameAtlasUserConfirmedBackup=true;try{localStorage.setItem('fa3AdminLastBackupAt_v1',new Date().toISOString());}catch(_e){}setTimeout(()=>URL.revokeObjectURL(a.href),1000);toast('이 기기의 개인 기록 백업 다운로드를 시작했습니다. 압축해 직접 올린 사진과 개인 기록이 포함됩니다. 기본 장소 DB는 프로그램 ZIP에 포함됩니다.');}
-function handleRestore(e){const file=e.target.files?.[0];if(!file)return;if(file.size>10*1024*1024){toast('백업 파일은 10MB 이하만 불러올 수 있습니다.');e.target.value='';return;}const reader=new FileReader();reader.onload=()=>{try{const o=JSON.parse(reader.result);if(o.app!=='FRAME_ATLAS_3'||o.schemaVersion!==3)throw new Error('지원하지 않는 백업 형식입니다. 현재 3.0 백업만 안전하게 복원할 수 있습니다.');if(!confirm('백업의 즐겨찾기·메모·체크리스트·로컬 장소 변경사항으로 현재 기기의 해당 개인 기록을 교체할까요?'))return;const previousState=state;state={...state,favorites:Array.isArray(o.favorites)?o.favorites:[],notes:o.notes&&typeof o.notes==='object'?o.notes:{},checklists:o.checklists&&typeof o.checklists==='object'?o.checklists:{},shootPlans:o.shootPlans&&typeof o.shootPlans==='object'?o.shootPlans:{},shootProjects:Array.isArray(o.shootProjects)?o.shootProjects:[],customPlaces:Array.isArray(o.customPlaces)?o.customPlaces:[],edits:o.edits&&typeof o.edits==='object'?o.edits:{},deletedIds:Array.isArray(o.deletedIds)?o.deletedIds.filter(id=>!BASE_CATALOG_IDS.has(id)):[],darkMode:!!o.darkMode,imageReviews:o.imageReviews&&typeof o.imageReviews==='object'?o.imageReviews:{},recentPlaceIds:Array.isArray(o.recentPlaceIds)?o.recentPlaceIds:[],fieldChecks:o.fieldChecks&&typeof o.fieldChecks==='object'?o.fieldChecks:{},photoUploads:o.photoUploads&&typeof o.photoUploads==='object'?o.photoUploads:(previousState.photoUploads&&typeof previousState.photoUploads==='object'?previousState.photoUploads:{})};if(!saveState()){state=previousState;return;}document.body.classList.toggle('dark',state.darkMode);syncThemeToggleButtons();toast('백업을 복원했습니다.');if(view==='detail'&&currentId)renderDetail(placeById(currentId));else renderHome();}catch(err){toast(err.message||'백업 파일을 읽을 수 없습니다.');}finally{e.target.value='';}};reader.readAsText(file);}
+function handleRestore(e){const file=e.target.files?.[0];if(!file)return;if(file.size>10*1024*1024){toast('백업 파일은 10MB 이하만 불러올 수 있습니다.');e.target.value='';return;}const reader=new FileReader();reader.onload=()=>{try{const o=JSON.parse(reader.result);if(o.app!=='FRAME_ATLAS_3'||o.schemaVersion!==3)throw new Error('지원하지 않는 백업 형식입니다. 현재 3.0 백업만 안전하게 복원할 수 있습니다.');if(!confirm('백업의 즐겨찾기·메모·체크리스트·로컬 장소 변경사항으로 현재 기기의 해당 개인 기록을 교체할까요?'))return;const previousState=state;state={...state,favorites:Array.isArray(o.favorites)?o.favorites:[],notes:o.notes&&typeof o.notes==='object'?o.notes:{},checklists:o.checklists&&typeof o.checklists==='object'?o.checklists:{},shootPlans:o.shootPlans&&typeof o.shootPlans==='object'?o.shootPlans:{},shootProjects:Array.isArray(o.shootProjects)?o.shootProjects:[],customPlaces:Array.isArray(o.customPlaces)?o.customPlaces:[],edits:o.edits&&typeof o.edits==='object'?o.edits:{},deletedIds:Array.isArray(o.deletedIds)?o.deletedIds.filter(id=>!BASE_CATALOG_IDS.has(id)):[],themeMode:(o.themeMode==='auto'||o.themeMode==='light'||o.themeMode==='dark')?o.themeMode:(typeof o.darkMode==='boolean'?(o.darkMode?'dark':'light'):resolveEffectiveThemeMode(previousState)),darkMode:typeof o.darkMode==='boolean'?o.darkMode:computeDarkFromMode(resolveEffectiveThemeMode(previousState)),imageReviews:o.imageReviews&&typeof o.imageReviews==='object'?o.imageReviews:{},recentPlaceIds:Array.isArray(o.recentPlaceIds)?o.recentPlaceIds:[],fieldChecks:o.fieldChecks&&typeof o.fieldChecks==='object'?o.fieldChecks:{},photoUploads:o.photoUploads&&typeof o.photoUploads==='object'?o.photoUploads:(previousState.photoUploads&&typeof previousState.photoUploads==='object'?previousState.photoUploads:{})};if(!saveState()){state=previousState;return;}document.body.classList.toggle('dark',state.darkMode);syncThemeToggleButtons();toast('백업을 복원했습니다.');if(view==='detail'&&currentId)renderDetail(placeById(currentId));else renderHome();}catch(err){toast(err.message||'백업 파일을 읽을 수 없습니다.');}finally{e.target.value='';}};reader.readAsText(file);}
 function installDynamicImageWatch(){if(window.__faDynamicImageWatchInstalled)return;const root=document.getElementById('appContent');if(!root||typeof MutationObserver!=='function')return;window.__faDynamicImageWatchInstalled=true;const observeNode=function(node){if(!node||node.nodeType!==1)return;if(node.matches&&node.matches('img[data-fallback-mode]'))scheduleImageCheck(node);if(node.querySelectorAll)node.querySelectorAll('img[data-fallback-mode]').forEach(scheduleImageCheck);};const observer=new MutationObserver(function(records){records.forEach(function(record){record.addedNodes&&record.addedNodes.forEach(observeNode);});});observer.observe(root,{childList:true,subtree:true});root.querySelectorAll('img[data-fallback-mode]').forEach(scheduleImageCheck);window.__faDynamicImageObserver=observer;}
 function ensureFrameAtlasFooter(){const app=document.getElementById('appContent');if(!app)return;let footer=app.querySelector('.fa-atlas-global-footer');if(!footer){const existing=[...app.querySelectorAll('.footer')].pop();if(existing)footer=existing;else{footer=document.createElement('footer');footer.className='footer';app.appendChild(footer);}footer.classList.add('fa-atlas-global-footer');}footer.textContent='FRAME ATLAS 3.0 · Co-created by 지혜의 쉼터 · © 2026';}
 function updateNavigation(){installDynamicImageWatch();document.querySelectorAll('#appContent img[data-fallback-mode]').forEach(scheduleImageCheck);const topSelection=view==='detail'?(['map','favorites','projects'].includes(lastListState?.view)?lastListState.view:'home'):view;const bottomSelection=view==='projects'?(activeBottomNav==='more'?'more':''):(activeBottomNav||(view==='detail'?(lastListState?.view==='home'?'home':lastListState?.view||'home'):view));document.querySelectorAll('[data-view]').forEach(b=>{const isBottom=!!b.closest('#bottomNav');const selected=isBottom?bottomSelection:topSelection;b.classList.toggle('active',!!selected&&b.dataset.view===selected);});const mobProjBtn=document.getElementById('mobileTopProjectsBtn');if(mobProjBtn){mobProjBtn.classList.toggle('active',view==='projects');mobProjBtn.setAttribute('aria-pressed',view==='projects'?'true':'false');}document.getElementById('editModeBtn').textContent=editMode?'편집 모드 종료':'관리자 모드';const add=document.getElementById('addPlaceBtn');if(add)add.textContent='＋ 장소 추가';renderCompareTray();ensureFrameAtlasFooter();}
 function routeTo(v){if(v!=='home'&&v!=='search')recentOnlyMode=false;const nextBottomNav=v==='search'?'search':v==='projects'?(activeBottomNav||'home'):v;faPushAppHistory(v==='search'?'home':v,null,lastListState,nextBottomNav);if(v!=='projects')activeBottomNav=nextBottomNav;if(window.__faEditorialReturnGuard&&v!=='detail')window.__faEditorialReturnGuard.userNavigatedAway=true;if(window.__faShootCaseReturnGuard&&v!=='detail')window.__faShootCaseReturnGuard.userNavigatedAway=true;if(v==='search'){view='home';renderHome();setTimeout(()=>{const el=document.getElementById('placeSearch');if(el){el.focus({preventScroll:true});document.getElementById('searchPanel')?.scrollIntoView({behavior:'smooth',block:'start'});}},80);return;}if(v==='home')renderHome();else if(v==='favorites')renderFavorites();else if(v==='map')renderMap();else if(v==='quality')renderQualityAudit();else if(v==='more')renderMore();else if(v==='projects'){if(window.renderProjects)window.renderProjects();else renderMore();}else renderHome();window.scrollTo(0,0);}
 function handleClick(e){if(e.target.closest('#floatingTop')){window.scrollTo({top:0,behavior:'smooth'});return;}if(e.target.closest('[data-search-link]'))return;const compareBtn=e.target.closest('[data-compare]');if(compareBtn){e.preventDefault();e.stopPropagation();toggleCompare(compareBtn.dataset.compare);return;}const favbtn=e.target.closest('[data-fav]');if(favbtn){e.stopPropagation();toggleFavorite(favbtn.dataset.fav);return;}const open=e.target.closest('[data-open]');if(open){e.preventDefault();openDetail(open.dataset.open,open.closest('[data-place],.map-card'));return;}const cardEl=e.target.closest('[data-place]');if(cardEl){if(e.target.closest('button'))return;openDetail(cardEl.dataset.place,cardEl);return;}}
 document.addEventListener('click',function(e){const more=e.target&&e.target.closest?e.target.closest('#bottomNav [data-view="more"]'):null;if(!more)return;e.preventDefault();e.stopImmediatePropagation();routeTo('more');},true);document.addEventListener('click',function(e){const a=e.target.closest('a[href*="editorial-reference-gallery.html"],a[href*="shoot-case-library.html"]');if(!a)return;try{const isShoot=a.href.includes('shoot-case-library.html');const key=isShoot?'faShootCaseReturnContext':'faEditorialReturnContext';const ctx={version:3,savedAt:Date.now(),view,currentId,lastListState,scrollY:window.scrollY,sortMode,sortAscending,recentOnlyMode,editorialCycle:currentId?editorialPlaceCycle(currentId):null,filters:{query,regionFilter,spaceFilter,moodFilter,imageFilter}};const raw=JSON.stringify(ctx);sessionStorage.setItem(key,raw);localStorage.setItem(key,raw);}catch(_e){}},true);document.addEventListener('click',handleClick);document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>routeTo(b.dataset.view)));document.getElementById('mobileTopProjectsBtn')?.addEventListener('click',()=>routeTo('projects'));document.getElementById('brandHome')?.addEventListener('click',e=>{e.preventDefault();routeTo('home');});document.getElementById('editModeBtn')?.addEventListener('click',toggleEditMode);document.getElementById('backupBtn')?.addEventListener('click',()=>{if(typeof window.exportBackup==='function'){window.exportBackup();return;}toast('백업 안전 모듈을 사용할 수 없어 백업을 중단했습니다. 페이지를 새로고침한 뒤에도 같으면 지원을 요청하세요.');});document.getElementById('addPlaceBtn')?.addEventListener('click',()=>{if(!editMode){toast('실제 장소를 추가하려면 관리자 모드를 먼저 켜세요.');return;}openPlaceEditor(null);});document.getElementById('topDarkToggle')?.addEventListener('click',toggleDark);document.getElementById('modalClose')?.addEventListener('click',closeModal);document.getElementById('modalOverlay')?.addEventListener('click',e=>{if(e.target.id==='modalOverlay')closeModal();});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();if((e.key==='Enter'||e.key===' ')&&e.target.matches('[data-place]'))openDetail(e.target.dataset.place,e.target);});window.addEventListener('scroll',()=>{const b=document.querySelector('.detail-bottom-return');if(b)b.style.opacity=window.scrollY>80?'1':'0.85';});
-function restoreAfterEditorialReturn(){const params=new URLSearchParams(location.search);const focusPlaceDetail=()=>requestAnimationFrame(()=>requestAnimationFrame(()=>document.getElementById('appContent')?.scrollIntoView({block:'start'})));const requestedView=params.get('view');if(requestedView&&['favorites','projects','map','more','compare'].includes(requestedView)){routeTo(requestedView);return;}const relationPlace=params.get('relPlace')||params.get('place');if(relationPlace){if(placeById(relationPlace)){openDetail(relationPlace,null,{preserveEditorialCycle:true});focusPlaceDetail();return;}toast('요청한 장소를 찾을 수 없어 전체 목록을 표시합니다.');renderHome();return;}const isShoot=params.get('faReturnShootCase')==='1';const isEditorial=params.get('faReturnEditorial')==='1';if(!isShoot&&!isEditorial){renderHome();return;}const fallbackPlace=params.get('faReturnPlace');const key=isShoot?'faShootCaseReturnContext':'faEditorialReturnContext';let ctx=null;try{ctx=JSON.parse(sessionStorage.getItem(key)||'null');}catch(_e){}if(!ctx||!ctx.savedAt){try{ctx=JSON.parse(localStorage.getItem(key)||'null');}catch(_e){ctx=null;}}try{sessionStorage.removeItem(key);localStorage.removeItem(key);}catch(_e){}const cleanReturnParams=()=>{try{const u=new URL(location.href);['faReturnEditorial','faReturnShootCase','faReturnPlace','faReturnPlaceName'].forEach(k=>u.searchParams.delete(k));history.replaceState({},'',u.pathname+u.search+u.hash);}catch(_e){}};const validCtx=!!(ctx&&ctx.savedAt&&Date.now()-ctx.savedAt<60*60*1000);const isMatchingDetail=validCtx&&ctx.view==='detail'&&ctx.currentId&&placeById(ctx.currentId)&&(!fallbackPlace||ctx.currentId===fallbackPlace);cleanReturnParams();if(fallbackPlace&&placeById(fallbackPlace)&&!isMatchingDetail){currentId=fallbackPlace;view='detail';openDetail(fallbackPlace,null,{preserveEditorialCycle:true});focusPlaceDetail();return;}if(!validCtx){if(fallbackPlace&&placeById(fallbackPlace)){openDetail(fallbackPlace,null,{preserveEditorialCycle:true});focusPlaceDetail();return;}renderHome();return;}if(ctx.filters){query=ctx.filters.query||'';regionFilter=ctx.filters.regionFilter||'전체';spaceFilter=ctx.filters.spaceFilter||'전체';moodFilter=ctx.filters.moodFilter||'전체 분위기';imageFilter=ctx.filters.imageFilter||'전체';}lastListState=ctx.lastListState||lastListState;if(lastListState)restoreListContext(lastListState);if(['random','latest','number','name','region','space','mood','potential'].includes(ctx.sortMode))sortMode=ctx.sortMode;if(typeof ctx.sortAscending==='boolean')sortAscending=ctx.sortAscending;if(typeof ctx.recentOnlyMode==='boolean')recentOnlyMode=ctx.recentOnlyMode;const restoreScroll=()=>requestAnimationFrame(()=>window.scrollTo(0,Number(ctx.scrollY)||0));if(ctx.view==='detail'&&ctx.currentId&&placeById(ctx.currentId)){if(ctx.editorialCycle!==null&&ctx.editorialCycle!==undefined){editorialDisplayCycles[String(ctx.currentId)]=Number(ctx.editorialCycle)||0;try{localStorage.setItem('frameAtlasEditorialCurrentCycleV1:'+String(ctx.currentId),String(Number(ctx.editorialCycle)||0));}catch(_e){}}currentId=ctx.currentId;view='detail';renderDetail(placeById(ctx.currentId));updateNavigation();restoreScroll();return;}if(ctx.view==='favorites')renderFavorites();else if(ctx.view==='map')renderMap();else if(ctx.view==='more')renderMore();else if(ctx.currentId&&placeById(ctx.currentId))openDetail(ctx.currentId,null,{preserveEditorialCycle:true});else if(fallbackPlace&&placeById(fallbackPlace))openDetail(fallbackPlace,null,{preserveEditorialCycle:true});else renderHome({preserveListState:true});restoreScroll();}document.body.classList.toggle('dark',!!state.darkMode);syncThemeToggleButtons();wireSortControls();
+function restoreAfterEditorialReturn(){const params=new URLSearchParams(location.search);const focusPlaceDetail=()=>requestAnimationFrame(()=>requestAnimationFrame(()=>document.getElementById('appContent')?.scrollIntoView({block:'start'})));const requestedView=params.get('view');if(requestedView&&['favorites','projects','map','more','compare'].includes(requestedView)){routeTo(requestedView);return;}const relationPlace=params.get('relPlace')||params.get('place');if(relationPlace){if(placeById(relationPlace)){openDetail(relationPlace,null,{preserveEditorialCycle:true});focusPlaceDetail();return;}toast('요청한 장소를 찾을 수 없어 전체 목록을 표시합니다.');renderHome();return;}const isShoot=params.get('faReturnShootCase')==='1';const isEditorial=params.get('faReturnEditorial')==='1';if(!isShoot&&!isEditorial){renderHome();return;}const fallbackPlace=params.get('faReturnPlace');const key=isShoot?'faShootCaseReturnContext':'faEditorialReturnContext';let ctx=null;try{ctx=JSON.parse(sessionStorage.getItem(key)||'null');}catch(_e){}if(!ctx||!ctx.savedAt){try{ctx=JSON.parse(localStorage.getItem(key)||'null');}catch(_e){ctx=null;}}try{sessionStorage.removeItem(key);localStorage.removeItem(key);}catch(_e){}const cleanReturnParams=()=>{try{const u=new URL(location.href);['faReturnEditorial','faReturnShootCase','faReturnPlace','faReturnPlaceName'].forEach(k=>u.searchParams.delete(k));history.replaceState({},'',u.pathname+u.search+u.hash);}catch(_e){}};const validCtx=!!(ctx&&ctx.savedAt&&Date.now()-ctx.savedAt<60*60*1000);const isMatchingDetail=validCtx&&ctx.view==='detail'&&ctx.currentId&&placeById(ctx.currentId)&&(!fallbackPlace||ctx.currentId===fallbackPlace);cleanReturnParams();if(fallbackPlace&&placeById(fallbackPlace)&&!isMatchingDetail){currentId=fallbackPlace;view='detail';openDetail(fallbackPlace,null,{preserveEditorialCycle:true});focusPlaceDetail();return;}if(!validCtx){if(fallbackPlace&&placeById(fallbackPlace)){openDetail(fallbackPlace,null,{preserveEditorialCycle:true});focusPlaceDetail();return;}renderHome();return;}if(ctx.filters){query=ctx.filters.query||'';regionFilter=ctx.filters.regionFilter||'전체';spaceFilter=ctx.filters.spaceFilter||'전체';moodFilter=ctx.filters.moodFilter||'전체 분위기';imageFilter=ctx.filters.imageFilter||'전체';}lastListState=ctx.lastListState||lastListState;if(lastListState)restoreListContext(lastListState);if(['random','latest','number','name','region','space','mood','potential'].includes(ctx.sortMode))sortMode=ctx.sortMode;if(typeof ctx.sortAscending==='boolean')sortAscending=ctx.sortAscending;if(typeof ctx.recentOnlyMode==='boolean')recentOnlyMode=ctx.recentOnlyMode;const restoreScroll=()=>requestAnimationFrame(()=>window.scrollTo(0,Number(ctx.scrollY)||0));if(ctx.view==='detail'&&ctx.currentId&&placeById(ctx.currentId)){if(ctx.editorialCycle!==null&&ctx.editorialCycle!==undefined){editorialDisplayCycles[String(ctx.currentId)]=Number(ctx.editorialCycle)||0;try{localStorage.setItem('frameAtlasEditorialCurrentCycleV1:'+String(ctx.currentId),String(Number(ctx.editorialCycle)||0));}catch(_e){}}currentId=ctx.currentId;view='detail';renderDetail(placeById(ctx.currentId));updateNavigation();restoreScroll();return;}if(ctx.view==='favorites')renderFavorites();else if(ctx.view==='map')renderMap();else if(ctx.view==='more')renderMore();else if(ctx.currentId&&placeById(ctx.currentId))openDetail(ctx.currentId,null,{preserveEditorialCycle:true});else if(fallbackPlace&&placeById(fallbackPlace))openDetail(fallbackPlace,null,{preserveEditorialCycle:true});else renderHome({preserveListState:true});restoreScroll();}bindThemeMediaListener();syncThemeToggleButtons();wireSortControls();
 
 /* v12.99: expose a narrow, explicit bridge for extension scripts. Avoid relying on lexical globals across bundled script boundaries. */
 window.__faAppBridge={
@@ -8234,4 +8237,411 @@ main#appContent.wrap>.fa-atlas-global-footer{padding-top:28px}
  syncMobileCompareTray();
 })(window);
 </script>
+<style id="fa-bcl-final-theme-override">
+/* P0-3: Final Black Cherry Luxury (BCL) theme override layer — preserves semantic buttons and 5 map pin colors */
+html:not(.dark),
+html.fa-editorial-refresh body:not(.dark) {
+  --bg: #F0ECE6 !important;
+  --panel: #FBF9F5 !important;
+  --soft: #E4DAD0 !important;
+  --ink: #302725 !important;
+  --muted: #6E5F64 !important;
+  --line: #D8CEC4 !important;
+  --accent: #702C3D !important;
+  --gold: #A98A59 !important;
+  --navy: #702C3D !important;
+  --navy2: #8B4657 !important;
+  --fa-bcl-bg: #F0ECE6;
+  --fa-bcl-card: #FBF9F5;
+  --fa-bcl-sub: #E4DAD0;
+  --fa-bcl-text: #302725;
+  --fa-bcl-accent: #702C3D;
+  --fa-bcl-gold: #A98A59;
+  --fa-bcl-border: #D8CEC4;
+  background-color: #F0ECE6 !important;
+  color: #302725 !important;
+  color-scheme: light !important;
+}
+html.dark,
+html.dark body,
+html.fa-editorial-refresh body.dark {
+  --bg: #141113 !important;
+  --panel: #211A1C !important;
+  --soft: #302327 !important;
+  --ink: #F4EEE7 !important;
+  --muted: #C4B4AE !important;
+  --line: #403236 !important;
+  --accent: #8B4657 !important;
+  --gold: #C6A978 !important;
+  --navy: #211A1C !important;
+  --navy2: #302327 !important;
+  --shadow: 0 12px 38px rgba(0, 0, 0, .42) !important;
+  --fa-bcl-bg: #141113;
+  --fa-bcl-card: #211A1C;
+  --fa-bcl-sub: #302327;
+  --fa-bcl-text: #F4EEE7;
+  --fa-bcl-accent: #8B4657;
+  --fa-bcl-gold: #C6A978;
+  --fa-bcl-border: #403236;
+  background-color: #141113 !important;
+  color: #F4EEE7 !important;
+  color-scheme: dark !important;
+}
+
+/* Topbar & Bottom Navigation */
+html:not(.dark) .topbar,
+html:not(.dark) .bottom-nav,
+html.fa-editorial-refresh body:not(.dark) .topbar,
+html.fa-editorial-refresh body:not(.dark) .bottom-nav {
+  background: rgba(251, 249, 245, 0.96) !important;
+  border-color: #D8CEC4 !important;
+  color: #302725 !important;
+}
+html.dark .topbar,
+html.dark .bottom-nav,
+html.fa-editorial-refresh body.dark .topbar,
+html.fa-editorial-refresh body.dark .bottom-nav {
+  background: rgba(20, 17, 19, 0.96) !important;
+  border-color: #403236 !important;
+  color: #F4EEE7 !important;
+}
+html.dark .nav-btn,
+html.dark .bottom-nav button {
+  color: #C4B4AE !important;
+}
+html.dark .nav-btn.active,
+html.dark .bottom-nav button.active {
+  color: #F4EEE7 !important;
+  background: #302327 !important;
+  border-color: #8B4657 !important;
+}
+html:not(.dark) .nav-btn.active,
+html:not(.dark) .bottom-nav button.active {
+  color: #702C3D !important;
+  background: #E4DAD0 !important;
+  border-color: #D8CEC4 !important;
+}
+
+/* Main surfaces, cards, panels, modals, trays */
+html:not(.dark) #appContent {
+  background-color: #F0ECE6 !important;
+  color: #302725 !important;
+}
+html:not(.dark) #appContent .section,
+html:not(.dark) #appContent .panel,
+html:not(.dark) #appContent .more-card,
+html:not(.dark) #appContent .search-panel,
+html:not(.dark) #appContent .location-card,
+html:not(.dark) #appContent .detail-main,
+html:not(.dark) #appContent .detail-side,
+html:not(.dark) #appContent .compact-detail-panel,
+html:not(.dark) #appContent .detail-layout .panel,
+html:not(.dark) #appContent .detail-layout .compact-detail-panel,
+html:not(.dark) #appContent .gallery-item,
+html:not(.dark) #appContent .gallery-caption,
+html:not(.dark) #appContent .fa19-map-page,
+html:not(.dark) #appContent .fa19-map-toolbar,
+html:not(.dark) #appContent .fa19-map-legend,
+html:not(.dark) #appContent .fa19-map-foot,
+html:not(.dark) #appContent .fa19-map-saved-summary,
+html:not(.dark) #appContent .fa19-region-ranking,
+html:not(.dark) #appContent .fa-address-geocode-tools,
+html:not(.dark) .fa19-map-page-r098 .fa19-map-side,
+html:not(.dark) .fa19-map-page-r098 .fa19-map-toolbar-r098,
+html:not(.dark) .fa19-map-page-r098 .fa19-map-provider-card-r098,
+html:not(.dark) .modal,
+html:not(.dark) .modal-head,
+html:not(.dark) .modal-footer,
+html:not(.dark) .compare-tray,
+html:not(.dark) .fa-ql-sheet,
+html:not(.dark) .fa-ql-foot {
+  background-color: #FBF9F5 !important;
+  color: #302725 !important;
+  border-color: #D8CEC4 !important;
+}
+
+html.dark #appContent,
+html.fa-editorial-refresh body.dark #appContent {
+  background-color: #141113 !important;
+  color: #F4EEE7 !important;
+}
+html.dark #appContent .section,
+html.dark #appContent .panel,
+html.dark #appContent .more-card,
+html.dark #appContent .search-panel,
+html.dark #appContent .location-card,
+html.dark #appContent .detail-main,
+html.dark #appContent .detail-side,
+html.dark #appContent .compact-detail-panel,
+html.dark #appContent .detail-layout .panel,
+html.dark #appContent .detail-layout .compact-detail-panel,
+html.dark #appContent .gallery-item,
+html.dark #appContent .gallery-caption,
+html.dark #appContent .fa19-map-page,
+html.dark #appContent .fa19-map-toolbar,
+html.dark #appContent .fa19-map-legend,
+html.dark #appContent .fa19-map-foot,
+html.dark #appContent .fa19-map-saved-summary,
+html.dark #appContent .fa19-region-ranking,
+html.dark #appContent .fa-address-geocode-tools,
+html.dark .fa19-map-page-r098 .fa19-map-side,
+html.dark .fa19-map-page-r098 .fa19-map-toolbar-r098,
+html.dark .fa19-map-page-r098 .fa19-map-provider-card-r098,
+html.dark .modal,
+html.dark .modal-head,
+html.dark .modal-footer,
+html.dark .compare-tray,
+html.dark .fa-ql-sheet,
+html.dark .fa-ql-foot,
+html.fa-editorial-refresh body.dark #appContent .section,
+html.fa-editorial-refresh body.dark #appContent .panel,
+html.fa-editorial-refresh body.dark #appContent .more-card,
+html.fa-editorial-refresh body.dark #appContent .search-panel,
+html.fa-editorial-refresh body.dark #appContent .location-card,
+html.fa-editorial-refresh body.dark #appContent .detail-main,
+html.fa-editorial-refresh body.dark #appContent .detail-side,
+html.fa-editorial-refresh body.dark #appContent .compact-detail-panel,
+html.fa-editorial-refresh body.dark #appContent .detail-layout .panel,
+html.fa-editorial-refresh body.dark #appContent .detail-layout .compact-detail-panel,
+html.fa-editorial-refresh body.dark #appContent .gallery-item,
+html.fa-editorial-refresh body.dark #appContent .gallery-caption,
+html.fa-editorial-refresh body.dark #appContent .fa19-map-page,
+html.fa-editorial-refresh body.dark #appContent .fa19-map-toolbar,
+html.fa-editorial-refresh body.dark #appContent .fa19-map-legend,
+html.fa-editorial-refresh body.dark #appContent .fa19-map-foot,
+html.fa-editorial-refresh body.dark #appContent .fa19-map-saved-summary,
+html.fa-editorial-refresh body.dark #appContent .fa-address-geocode-tools {
+  background-color: #211A1C !important;
+  color: #F4EEE7 !important;
+  border-color: #403236 !important;
+  box-shadow: 0 8px 26px rgba(0, 0, 0, .28) !important;
+}
+
+/* Sub-surfaces, chips, tags, notices, region buttons */
+html.dark #appContent .tag,
+html.dark #appContent .notice,
+html.dark #appContent .feature,
+html.dark #appContent .cover-add-box,
+html.dark #appContent .specific-focus,
+html.dark #appContent .fa19-region-btn,
+html.dark #appContent .fa19-map-metrics article,
+html.dark #appContent .fa19-map-search-row,
+html.dark #appContent .fa19-map-search-results,
+html.dark #appContent .fa19-map-search-results>button,
+html.dark #appContent .fa19-map-layer-filters button,
+html.dark #appContent .fa19-region-rank-card,
+html.dark #appContent .fa19-map-saved-unmapped-list button,
+html.dark #appContent .fa19-r08-address-queue,
+html.dark #appContent .fa-home-guidance,
+html.dark #appContent .fa-home-guidance summary,
+html.dark #appContent .fa-home-guidance-body,
+html.dark #appContent .recent-count-pill,
+html.dark #appContent .fa-more-group,
+html.dark #appContent .fa-more-shortcuts a,
+html.dark #appContent .fa-more-explainer,
+html.dark #appContent .fa-more-flow,
+html.dark #appContent .home-photo-action,
+html.dark #appContent .fa-scout-chip,
+html.dark #appContent .fa-build-kv,
+html.dark #appContent .more-stat,
+html.dark #appContent .chip,
+html.dark #appContent .scout-preset,
+html.dark .fa19-map-page-r098 .fa19-region-btn-r098,
+html.dark .fa19-map-page-r098 .fa19-map-selection-card-r098,
+html.dark .fa19-map-page-r098 .fa19-map-metrics-r098 article,
+html.dark .fa19-map-page-r098 .fa19-map-key-details-r098,
+html.dark .fa19-map-page-r098 .fa19-region-ranking-r098 .fa19-region-rank-card,
+html.fa-editorial-refresh body.dark #appContent .tag,
+html.fa-editorial-refresh body.dark #appContent .notice,
+html.fa-editorial-refresh body.dark #appContent .feature,
+html.fa-editorial-refresh body.dark #appContent .detail-layout .cover-add-box,
+html.fa-editorial-refresh body.dark #appContent .detail-layout .specific-focus,
+html.fa-editorial-refresh body.dark #appContent .fa19-region-btn,
+html.fa-editorial-refresh body.dark #appContent .fa19-map-saved-unmapped-list button,
+html.fa-editorial-refresh body.dark .fa19-map-metrics article,
+html.fa-editorial-refresh body.dark .fa19-map-search-row,
+html.fa-editorial-refresh body.dark .fa19-map-search-results,
+html.fa-editorial-refresh body.dark .fa19-map-search-results>button,
+html.fa-editorial-refresh body.dark .fa19-map-layer-filters button,
+html.fa-editorial-refresh body.dark .fa19-region-ranking,
+html.fa-editorial-refresh body.dark .fa19-region-rank-card,
+html.fa-editorial-refresh body.dark .fa19-r08-address-queue {
+  background-color: #302327 !important;
+  color: #F4EEE7 !important;
+  border-color: #403236 !important;
+}
+
+html.dark #appContent .fa19-region-btn.active,
+html.dark #appContent .chip.active,
+html.dark #appContent .scout-preset.is-active,
+html.fa-editorial-refresh body.dark #appContent .fa19-region-btn.active {
+  background-color: #8B4657 !important;
+  border-color: #C6A978 !important;
+  color: #F4EEE7 !important;
+}
+
+/* Typography & Borders */
+html:not(.dark) .brand-name,
+html:not(.dark) .section-head h2,
+html:not(.dark) .card-body h3,
+html:not(.dark) .panel h2,
+html:not(.dark) .more-card h2,
+html:not(.dark) .fa-more-shortcuts b,
+html:not(.dark) .info-value,
+html:not(.dark) .detail-layout h2,
+html:not(.dark) .detail-layout h3 {
+  color: #302725 !important;
+}
+html:not(.dark) #appContent p,
+html:not(.dark) #appContent small,
+html:not(.dark) #appContent .muted {
+  color: #6E5F64 !important;
+}
+html.dark .brand-name,
+html.dark .section-head h2,
+html.dark .card-body h3,
+html.dark .panel h2,
+html.dark .more-card h2,
+html.dark .fa-more-shortcuts b,
+html.dark .info-value,
+html.dark .detail-layout h2,
+html.dark .detail-layout h3,
+html.dark #appContent .fa19-map-selection,
+html.dark #appContent .fa19-map-selection b,
+html.dark #appContent .fa19-map-total,
+html.dark #appContent .fa19-map-heading h1,
+html.dark .fa19-map-page-r098 .fa19-region-btn-r098 span,
+html.dark .fa19-map-page-r098 .fa19-region-btn-r098 b,
+html.dark .fa19-map-page-r098 .fa19-map-selection-card-r098 strong,
+html.dark .fa19-map-page-r098 .fa19-map-metrics-r098 strong,
+html.dark .fa19-map-page-r098 .fa19-region-rank-card .region,
+html.dark .fa19-map-page-r098 .fa19-region-rank-card strong,
+html.dark .fa19-map-page-r098 .fa19-side-heading h2,
+html.dark .fa19-map-page-r098 .fa19-map-key-details-r098 summary,
+html.dark .fa19-map-page-r098 .fa19-map-heading h1,
+html.dark .fa19-map-page-r098 .fa19-map-total strong,
+html.fa-editorial-refresh body.dark .brand-name,
+html.fa-editorial-refresh body.dark .section-head h2,
+html.fa-editorial-refresh body.dark .card-body h3,
+html.fa-editorial-refresh body.dark .panel h2,
+html.fa-editorial-refresh body.dark .more-card h2,
+html.fa-editorial-refresh body.dark .fa-more-shortcuts b,
+html.fa-editorial-refresh body.dark .info-value,
+html.fa-editorial-refresh body.dark .detail-layout h2,
+html.fa-editorial-refresh body.dark .detail-layout h3,
+html.fa-editorial-refresh body.dark #appContent .fa19-map-selection,
+html.fa-editorial-refresh body.dark #appContent .fa19-map-selection b,
+html.fa-editorial-refresh body.dark #appContent .fa19-map-total,
+html.fa-editorial-refresh body.dark #appContent .fa19-map-heading h1,
+html.fa-editorial-refresh body.dark #appContent .fa19-region-btn b {
+  color: #F4EEE7 !important;
+}
+html.dark #appContent p,
+html.dark #appContent small,
+html.dark #appContent .muted,
+html.dark #appContent .field label,
+html.dark #appContent label,
+html.dark #appContent .fa19-map-saved-summary p,
+html.dark #appContent .fa19-map-foot,
+html.dark .fa19-map-page-r098 .fa19-map-heading p,
+html.dark .fa19-map-page-r098 .fa19-map-foot-r098,
+html.dark .fa19-map-page-r098 .fa19-map-provider-card-r098 p,
+html.fa-editorial-refresh body.dark #appContent p,
+html.fa-editorial-refresh body.dark #appContent small,
+html.fa-editorial-refresh body.dark #appContent .muted,
+html.fa-editorial-refresh body.dark #appContent .field label,
+html.fa-editorial-refresh body.dark #appContent label,
+html.fa-editorial-refresh body.dark #appContent .fa19-map-saved-summary p,
+html.fa-editorial-refresh body.dark #appContent .fa19-map-foot {
+  color: #C4B4AE !important;
+}
+html.dark #appContent .detail-layout .info-list>div,
+html.dark #appContent .check-row,
+html.fa-editorial-refresh body.dark #appContent .detail-layout .info-list>div,
+html.fa-editorial-refresh body.dark #appContent .check-row {
+  border-color: #403236 !important;
+  color: #F4EEE7 !important;
+}
+
+/* Inputs & Controls */
+html:not(.dark) #appContent input:not([type="checkbox"]):not([type="radio"]),
+html:not(.dark) #appContent select,
+html:not(.dark) #appContent textarea,
+html:not(.dark) #appContent .input,
+html:not(.dark) #appContent .select,
+html:not(.dark) #appContent .textarea {
+  background-color: #FBF9F5 !important;
+  color: #302725 !important;
+  border-color: #D8CEC4 !important;
+  color-scheme: light !important;
+}
+html.dark #appContent input:not([type="checkbox"]):not([type="radio"]),
+html.dark #appContent select,
+html.dark #appContent textarea,
+html.dark #appContent .input,
+html.dark #appContent .select,
+html.dark #appContent .textarea,
+html.dark .fa19-map-page-r098 .fa19-map-search-row-r098 input,
+html.dark .fa19-map-page-r098 .fa19-map-key-details-r098 input,
+html.fa-editorial-refresh body.dark #appContent input:not([type="checkbox"]):not([type="radio"]),
+html.fa-editorial-refresh body.dark #appContent select,
+html.fa-editorial-refresh body.dark #appContent textarea,
+html.fa-editorial-refresh body.dark #appContent .input,
+html.fa-editorial-refresh body.dark #appContent .select,
+html.fa-editorial-refresh body.dark #appContent .textarea {
+  background-color: #141113 !important;
+  color: #F4EEE7 !important;
+  border-color: #403236 !important;
+  color-scheme: dark !important;
+}
+
+/* Minimal补완: map left/right region rail buttons & detail-layout field specificity */
+html:not(.dark) body:not(.dark) #appContent .fa19-region-rail.left .fa19-region-btn,
+html:not(.dark) body:not(.dark) #appContent .fa19-region-rail.right .fa19-region-btn {
+  background-color: #E4DAD0 !important;
+  color: #302725 !important;
+  border-color: #D8CEC4 !important;
+}
+html:not(.dark) body:not(.dark) #appContent .fa19-region-rail.left .fa19-region-btn.active,
+html:not(.dark) body:not(.dark) #appContent .fa19-region-rail.right .fa19-region-btn.active {
+  background-color: #702C3D !important;
+  color: #FBF9F5 !important;
+  border-color: #A98A59 !important;
+}
+html.dark body.dark #appContent .fa19-region-rail.left .fa19-region-btn,
+html.dark body.dark #appContent .fa19-region-rail.right .fa19-region-btn {
+  background-color: #302327 !important;
+  color: #F4EEE7 !important;
+  border-color: #403236 !important;
+}
+html.dark body.dark #appContent .fa19-region-rail.left .fa19-region-btn.active,
+html.dark body.dark #appContent .fa19-region-rail.right .fa19-region-btn.active {
+  background-color: #8B4657 !important;
+  color: #F4EEE7 !important;
+  border-color: #C6A978 !important;
+}
+html:not(.dark) body:not(.dark) #appContent .detail-layout [class*=detail-] .field {
+  background-color: #FBF9F5 !important;
+  color: #302725 !important;
+  border-color: #D8CEC4 !important;
+}
+html.dark body.dark #appContent .detail-layout [class*=detail-] .field {
+  background-color: #211A1C !important;
+  color: #F4EEE7 !important;
+  border-color: #403236 !important;
+}
+
+/* Neutral outline buttons only — semantic buttons (.btn-primary, .btn-orange, .btn-direction, .btn-danger) remain untouched */
+html:not(.dark) .btn-outline {
+  background-color: #FBF9F5 !important;
+  color: #302725 !important;
+  border-color: #D8CEC4 !important;
+}
+html.dark .btn-outline,
+html.fa-editorial-refresh body.dark .btn-outline {
+  background-color: #302327 !important;
+  color: #F4EEE7 !important;
+  border-color: #403236 !important;
+}
+</style>
 </body></html>
