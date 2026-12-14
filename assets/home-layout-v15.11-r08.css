@@ -389,7 +389,7 @@ body.dark #appContent > section.hero .fa-r12-action-projects,
 body.dark #appContent > section.hero .fa-r12-action-editorial,
 body.dark #appContent > section.hero .fa-r12-action-cases {
   background: rgba(16, 35, 65, 0.88) !important;
-  color: #f0f5ff !important;
+  color: #F5EFEA !important;
   border: 1px solid rgba(130, 160, 255, 0.28) !important;
 }
 #appContent > section.hero .fa-r14-stats-panel,
@@ -397,7 +397,7 @@ body.dark #appContent > section.hero .fa-r12-action-cases {
 #appContent > section.hero .fa-r12-home-explainer,
 #appContent > section.hero .hero-location-caption {
   background: rgba(16, 35, 65, 0.88) !important;
-  color: #f0f5ff !important;
+  color: #F5EFEA !important;
   border: 1px solid rgba(130, 160, 255, 0.28) !important;
 }
 #appContent > section.hero .fa-r12-metric span,
@@ -407,8 +407,8 @@ body.dark #appContent > section.hero .fa-r12-action-cases {
   color: #c8d8f0 !important;
 }
 #appContent > section.hero .hero-shuffle-btn {
-  background: #233d61 !important;
-  color: #f0f5ff !important;
+  background: #2C2225 !important;
+  color: #F5EFEA !important;
   border: 1px solid rgba(130, 160, 255, 0.38) !important;
 }
 @media (min-width: 901px) {

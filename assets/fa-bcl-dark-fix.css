@@ -1,0 +1,326 @@
+/* FRAME ATLAS v15.25 Black Cherry Luxury — Complete Unified Dark Theme */
+html.dark,
+html body.dark,
+html.fa-editorial-refresh body.dark {
+  --bg: #141113 !important;
+  --fa19-bg: #141113 !important;
+  --panel: #211A1C !important;
+  --surface: #211A1C !important;
+  --surface-2: #2C2225 !important;
+  --soft: #2C2225 !important;
+  --ink: #F5EFEA !important;
+  --muted: #BEB0A8 !important;
+  --line: #3E3035 !important;
+  --navy: #2B1D22 !important;
+  --navy2: #3E2830 !important;
+  --accent: #C96A7E !important;
+  --purple: #B68DA8 !important;
+  --shadow: 0 12px 38px rgba(0, 0, 0, 0.48) !important;
+  background: #141113 !important;
+  color: #F5EFEA !important;
+}
+
+html body.dark .topbar,
+html body.dark .topnav,
+html body.dark .bottom-nav,
+html.fa-editorial-refresh body.dark .topbar,
+html.fa-editorial-refresh body.dark .bottom-nav {
+  background: rgba(20, 17, 19, 0.97) !important;
+  border-color: #3E3035 !important;
+  color: #F5EFEA !important;
+}
+
+html body.dark #appContent,
+html body.dark #appContent .section,
+html body.dark .more-area,
+html body.dark .project-page,
+html.fa-editorial-refresh body.dark #appContent,
+html.fa-editorial-refresh body.dark #appContent .section,
+html.fa-editorial-refresh body.dark #appContent .fa19-map-page,
+html.fa-editorial-refresh body.dark #appContent .fa19-map-layout {
+  background: #141113 !important;
+  color: #F5EFEA !important;
+}
+
+/* Primary Panel Surfaces (#211A1C) */
+html body.dark .panel,
+html body.dark .search-panel,
+html body.dark .search-footer,
+html body.dark .map-card,
+html body.dark .more-card,
+html body.dark .more-area .more-card,
+html body.dark .more-area .more-grid,
+html body.dark .fa-more-organized-section,
+html body.dark .fa-more-advanced-tools,
+html body.dark .fa-home-guidance,
+html body.dark .fa-home-guidance-body,
+html body.dark .fa-home-metric-explainer,
+html body.dark .fa-more-flow,
+html body.dark .fa-more-explainer,
+html body.dark .location-card,
+html body.dark .card,
+html body.dark .empty-state,
+html body.dark .modal,
+html body.dark .modal-head,
+html body.dark .modal-body,
+html body.dark .modal-footer,
+html body.dark .compare-guide,
+html body.dark .compare-view .compare-table,
+html body.dark .compare-view .compare-scroll,
+html body.dark .compare-tools-bar,
+html body.dark .compare-readiness,
+html body.dark .compare-readiness-card,
+html body.dark .shoot-plan-details,
+html body.dark .field-checklist-details,
+html body.dark .personal-notes-details,
+html body.dark .coordinate-map-shell,
+html body.dark .map-route-planner,
+html body.dark .project-page-header,
+html body.dark .project-list-panel,
+html body.dark .project-editor,
+html body.dark .project-editor-head,
+html body.dark .project-subsection,
+html body.dark #appContent .panel,
+html body.dark #appContent .detail-main,
+html body.dark #appContent .detail-side,
+html body.dark #appContent .detail-layout .panel,
+html body.dark #appContent .detail-layout .compact-detail-panel,
+html body.dark #appContent .location-info-panel.fa-r092-location-summary,
+html body.dark #appContent .fa19-map-total,
+html body.dark #appContent .fa19-map-toolbar,
+html body.dark #appContent .fa19-map-toolbar-r098,
+html body.dark #appContent .fa19-map-side,
+html body.dark #appContent .fa19-map-provider-card-r098,
+html body.dark #appContent .fa19-region-rail,
+html body.dark #appContent .fa19-region-rail.left,
+html body.dark #appContent .fa19-region-rail.right,
+html body.dark #appContent .fa19-map-legend,
+html body.dark #appContent .fa19-map-foot,
+html body.dark #appContent .fa19-map-saved-summary,
+html body.dark #appContent .fa19-map-controls-bar,
+html body.dark #appContent .fa19-map-search-results,
+html body.dark #appContent .fa19-map-metrics article,
+html body.dark #appContent .fa19-map-metrics-r098 article,
+html body.dark #appContent .fa19-map-selection-card-r098,
+html body.dark #appContent .fa19-map-search-row,
+html.fa-editorial-refresh body.dark #appContent .panel,
+html.fa-editorial-refresh body.dark #appContent .detail-layout .panel,
+html.fa-editorial-refresh body.dark #appContent .detail-layout .compact-detail-panel,
+html.fa-editorial-refresh body.dark .location-card,
+html.fa-editorial-refresh body.dark .more-card,
+html.fa-editorial-refresh body.dark .search-panel {
+  background: #211A1C !important;
+  color: #F5EFEA !important;
+  border-color: #3E3035 !important;
+}
+
+/* Elevated Cards, Chips, Controls (#2C2225) */
+html body.dark .back-link,
+html body.dark .specific-focus,
+html body.dark .gallery-item,
+html body.dark .gallery-caption,
+html body.dark .cover-add-box,
+html body.dark .feature,
+html body.dark .card-image-search a,
+html body.dark .photo-candidate-option,
+html body.dark .photo-manager-list,
+html body.dark .photo-manager-item,
+html body.dark .photo-review-panel,
+html body.dark .photo-source-card,
+html body.dark .photo-candidate-card,
+html body.dark .coordinate-map-status,
+html body.dark .map-route-status,
+html body.dark .fa19-map-layer-note,
+html body.dark .fa-home-workspace-strip,
+html body.dark .fa-place-save-more,
+html body.dark .fa-place-save-more-link,
+html body.dark .chip,
+html body.dark .tag,
+html body.dark .btn-outline,
+html body.dark #appContent .fa-r092-use-fact,
+html body.dark #appContent .detail-layout .cover-add-box,
+html body.dark #appContent .detail-layout .specific-focus,
+html body.dark #appContent .detail-layout .feature-list > div,
+html body.dark #appContent .detail-layout .info-list > div,
+html body.dark #appContent .detail-layout .feature,
+html body.dark #appContent .fa19-region-btn,
+html body.dark #appContent .fa19-region-btn-r098,
+html body.dark #appContent .fa19-map-saved-unmapped-list button,
+html body.dark #appContent .fa19-map-search-item,
+html body.dark #appContent .fa19-map-mobile-toggle,
+html body.dark #appContent .fa19-map-legend-toggle,
+html body.dark #appContent .fa19-map-search-row-unified button,
+html body.dark .fa19-r08-address-queue,
+html.fa-editorial-refresh body.dark #appContent .detail-layout .cover-add-box,
+html.fa-editorial-refresh body.dark #appContent .detail-layout .specific-focus,
+html.fa-editorial-refresh body.dark #appContent .fa19-map-saved-unmapped-list button,
+html.fa-editorial-refresh body.dark .fa19-r08-address-queue {
+  background: #2C2225 !important;
+  color: #F5EFEA !important;
+  border-color: #4D3B42 !important;
+}
+
+/* Active / Accent Elements (Black Cherry #702C3D) */
+html body.dark .btn-primary,
+html body.dark .fa-place-save-more-link.is-saved,
+html body.dark #appContent .fa19-region-btn.active,
+html.fa-editorial-refresh body.dark #appContent .fa19-region-btn.active {
+  background: #702C3D !important;
+  border-color: #C96A7E !important;
+  color: #F5EFEA !important;
+}
+
+/* Inputs & Textareas */
+html body.dark input,
+html body.dark select,
+html body.dark textarea,
+html body.dark .input,
+html body.dark .select,
+html body.dark .textarea,
+html body.dark #appContent input,
+html body.dark #appContent select,
+html body.dark #appContent textarea,
+html.fa-editorial-refresh body.dark #appContent input,
+html.fa-editorial-refresh body.dark #appContent select,
+html.fa-editorial-refresh body.dark #appContent textarea {
+  background: #141113 !important;
+  color: #F5EFEA !important;
+  border-color: #3E3035 !important;
+  color-scheme: dark;
+}
+
+/* Dividers & Borders */
+html body.dark hr,
+html body.dark .divider,
+html body.dark .section-head,
+html body.dark .card-actions,
+html body.dark .check-row,
+html body.dark .info-list,
+html body.dark .project-check-row,
+html body.dark .project-form-grid .project-field,
+html body.dark #appContent .fa19-map-saved-unmapped,
+html body.dark #appContent .detail-layout .info-list > div,
+html body.dark #appContent .check-row {
+  border-color: #3E3035 !important;
+}
+
+/* Text Hierarchy */
+html body.dark .panel p,
+html body.dark .muted,
+html body.dark .info-label,
+html body.dark .recent-meta,
+html body.dark .search-taxonomy-hint,
+html body.dark .search-action-status,
+html body.dark #appContent p,
+html body.dark #appContent small,
+html body.dark #appContent .muted,
+html.fa-editorial-refresh body.dark #appContent p,
+html.fa-editorial-refresh body.dark #appContent small,
+html.fa-editorial-refresh body.dark #appContent .muted {
+  color: #BEB0A8 !important;
+}
+
+html body.dark h1,
+html body.dark h2,
+html body.dark h3,
+html body.dark .brand-name,
+html body.dark .section-head h2,
+html body.dark .card-body h3,
+html body.dark .panel h2,
+html body.dark .panel h3,
+html body.dark .more-card h2,
+html body.dark #appContent .detail-layout h2,
+html body.dark #appContent .detail-layout h3,
+html body.dark #appContent .fa19-region-btn b,
+html.fa-editorial-refresh body.dark .brand-name,
+html.fa-editorial-refresh body.dark .section-head h2,
+html.fa-editorial-refresh body.dark .card-body h3 {
+  color: #F5EFEA !important;
+}
+
+/* Detail Hero, Back Button, Kicker, Tags, Action Links, Labels, Brand Subtitle */
+html body.dark .brand-sub,
+html body.dark label,
+html body.dark #appContent label,
+html.fa-editorial-refresh body.dark #appContent label {
+  color: #BEB0A8 !important;
+}
+
+html body.dark .detail-hero,
+html body.dark #appContent .detail-hero,
+html.fa-editorial-refresh body.dark #appContent .detail-hero {
+  background: linear-gradient(110deg, #1D171A, #3A262D) !important;
+  border-color: #3E3035 !important;
+}
+
+html body.dark .detail-hero-shade,
+html body.dark #appContent .detail-hero-shade,
+html.fa-editorial-refresh body.dark #appContent .detail-hero-shade {
+  background: linear-gradient(90deg, rgba(20, 17, 19, 0.9) 0%, rgba(20, 17, 19, 0.58) 48%, rgba(20, 17, 19, 0.12) 100%),
+              linear-gradient(0deg, rgba(20, 17, 19, 0.82), transparent 65%) !important;
+}
+
+html body.dark .detail-hero-copy > .kicker,
+html body.dark #appContent .detail-hero-copy > .kicker,
+html.fa-editorial-refresh body.dark #appContent .detail-hero-copy > .kicker {
+  background: rgba(43, 29, 34, 0.72) !important;
+  border-color: rgba(201, 106, 126, 0.45) !important;
+  color: #F2B8C4 !important;
+}
+
+html body.dark .back-row .back-link,
+html body.dark #appContent .back-link,
+html.fa-editorial-refresh body.dark #appContent .back-link,
+html body.dark .detail-action-row a,
+html body.dark .detail-action-row button:not(.btn-primary),
+html body.dark #appContent .detail-action-row a,
+html.fa-editorial-refresh body.dark #appContent .detail-action-row a,
+html body.dark #appContent .tag,
+html body.dark #appContent .detail-hero .tag-row .tag,
+html.fa-editorial-refresh body.dark #appContent .tag,
+html.fa-editorial-refresh body.dark #appContent .detail-hero .tag-row .tag {
+  background: #2C2225 !important;
+  color: #F5EFEA !important;
+  border-color: #4D3B42 !important;
+}
+
+/* High-specificity #appContent overrides for Home, Search, Notice, and Location Cards */
+html.fa-editorial-refresh body.dark #appContent .notice,
+html.fa-editorial-refresh body.dark #appContent .search-panel,
+html.fa-editorial-refresh body.dark #appContent .location-card,
+html.fa-editorial-refresh body.dark #appContent .card,
+html.fa-editorial-refresh body.dark #appContent .map-card,
+html.fa-editorial-refresh body.dark #appContent .empty-state,
+html.fa-editorial-refresh body.dark #appContent .fa-home-guidance,
+html.fa-editorial-refresh body.dark #appContent .fa-home-guidance-body,
+html.fa-editorial-refresh body.dark #appContent .fa-home-metric-explainer,
+html body.dark #appContent .notice,
+html body.dark #appContent .search-panel,
+html body.dark #appContent .location-card,
+html body.dark #appContent .card {
+  background: #211A1C !important;
+  color: #F5EFEA !important;
+  border-color: #3E3035 !important;
+}
+
+html.fa-editorial-refresh body.dark #appContent .scout-preset,
+html.fa-editorial-refresh body.dark #appContent .chip,
+html.fa-editorial-refresh body.dark #appContent .feature,
+html.fa-editorial-refresh body.dark #appContent .card-image-search a,
+html.fa-editorial-refresh body.dark #appContent .card-image-search a[data-search-link],
+html.fa-editorial-refresh body.dark #appContent .location-card .card-open-side .card-open,
+html body.dark #appContent .location-card .card-open-side .card-open,
+html body.dark #appContent .scout-preset {
+  background: #2C2225 !important;
+  color: #F5EFEA !important;
+  border-color: #4D3B42 !important;
+}
+
+html.fa-editorial-refresh body.dark #appContent .search-panel .input,
+html.fa-editorial-refresh body.dark #appContent .search-panel .select,
+html body.dark #appContent .search-panel .input,
+html body.dark #appContent .search-panel .select {
+  background: #141113 !important;
+  color: #F5EFEA !important;
+  border-color: #3E3035 !important;
+}
