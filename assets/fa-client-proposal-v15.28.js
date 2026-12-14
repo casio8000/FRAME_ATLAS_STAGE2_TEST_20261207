@@ -11,9 +11,13 @@
 if(window.__faClientProposalLoaded)return;
 window.__faClientProposalLoaded=true;
 
-var VERSION='v15.28-r3';
+var VERSION='v15.28-r4';
 var DRAFT_KEY='fa_client_proposal_draft_v1';
-var MISSING_RE=/^(?:미확인|미기재|미등록|확인\s*필요|검증\s*대기|자료\s*없음|정보\s*없음|별도\s*확인|해당\s*없음|-|—)$|개발자|테스트|백업/i;
+var HIDE_RE=/미확인|미기재|미등록|미입력|미공개|미분류|미정\b|확인\s*필요|확인\s*요망|검증\s*(?:대기|전|필요|중)|자료\s*없음|정보\s*없음|별도\s*확인|추가\s*확인|재확인|사전\s*확인|방문\s*전|현장\s*확인|공식\s*확인|문의\s*필요|문의\s*요망|협의\s*필요|개발자|테스트|백업|디버그|\bQA\b|점수|탁상|대표사진|후보\s*사진|원문\s*차이|실측\s*아님|TBD|N\/A|undefined|\bnull\b/i;
+var TODO_END_RE=/(?:확인|문의|협의)[\s.。)]*$/;
+var EMPTYISH_RE=/^(?:[-–—~.·\s]*|없음|해당\s*없음|n\/a|none|null|undefined)$/i;
+var CLOSED_RE=/운영\s*종료|폐관|폐업|영업\s*종료|철거/;
+var DISCLAIMER_TEXT='※ 사진은 장소 참고용 이미지이며 저작권은 각 원 저작권자에게 있습니다. 실제 촬영 가능 여부와 이용 조건은 운영처와 협의 후 확정됩니다.';
 var ROLE_OPTIONS=['1안 (메인 추천)','2안 (대안)','우천·실내 대안','서브 로케이션','추가 후보'];
 
 function esc(s){
@@ -28,14 +32,31 @@ function say(msg){
   if(el){el.textContent=msg;el.classList.add('show');setTimeout(function(){el.classList.remove('show');},2600);}
 }
 
+function stripHiddenParens(s){
+  return s.replace(/\s*[\(（\[][^\)）\]]*[\)）\]]/g,function(m){
+    return HIDE_RE.test(m)||TODO_END_RE.test(m.replace(/[\)）\]]\s*$/,''))?'':m;
+  });
+}
+
 function cleanVal(v){
   if(Array.isArray(v)){
-    var arr=v.map(function(x){return String(x||'').trim();}).filter(function(x){return x&&!MISSING_RE.test(x);});
-    return arr.length?arr.slice(0,4).join(' · '):'';
+    var outArr=[];
+    v.forEach(function(x){
+      var c=cleanVal(x);
+      if(c&&outArr.indexOf(c)<0)outArr.push(c);
+    });
+    return outArr.length?outArr.slice(0,4).join(' · '):'';
   }
-  var s=String(v==null?'':v).replace(/\s+/g,' ').trim();
-  if(!s||MISSING_RE.test(s))return '';
-  return s;
+  var s=String(v==null?'':v).replace(/\r/g,'').trim();
+  if(!s)return '';
+  s=stripHiddenParens(s);
+  var parts=s.split(/\s+[·•]\s+|\s*\n\s*|\s*\|\s*|\s*;\s*/), out=[];
+  for(var i=0;i<parts.length;i++){
+    var t=parts[i].replace(/\s+/g,' ').trim();
+    if(!t||EMPTYISH_RE.test(t)||HIDE_RE.test(t)||TODO_END_RE.test(t))continue;
+    if(out.indexOf(t)<0)out.push(t);
+  }
+  return out.join(' · ');
 }
 
 function todayIso(){
@@ -376,7 +397,7 @@ function injectCss(){
     '#faProposalSheet{width:100%;background:#FAF7F3;color:#2A2023;border-radius:16px;padding:28px 32px;box-shadow:0 20px 60px rgba(0,0,0,0.35)}',
     '.fa-prop-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;border-bottom:2px solid #2A2023;padding-bottom:14px;margin-bottom:14px;flex-wrap:wrap}',
     '.fa-prop-kicker{font-family:"Cormorant Garamond",Georgia,serif;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:#702C3D;font-weight:700;margin-bottom:4px}',
-    '.fa-prop-title{margin:0;font-family:"MaruBuri","Cormorant Garamond",serif;font-size:26px;line-height:1.25;color:#2A2023}',
+    '#faProposalSheet .fa-prop-title,#faProposalSheet h1.fa-prop-title{margin:0;font-family:"MaruBuri","Cormorant Garamond",serif;font-size:26px;line-height:1.25;color:#2A2023!important}',
     '.fa-prop-meta-bar{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:12px;color:#5A4B4F;background:#F1ECE5;padding:9px 13px;border-radius:8px;margin-bottom:14px}',
     '.fa-prop-meta-bar b{color:#2A2023;margin-right:4px}',
     '.fa-prop-note{margin:0 0 18px;padding:10px 14px;border-left:3px solid #702C3D;background:#F7F2EC;border-radius:6px;font-size:13px;line-height:1.6;color:#2A2023}',
@@ -389,7 +410,7 @@ function injectCss(){
     '.fa-prop-role{position:absolute;bottom:10px;left:10px;background:#702C3D;color:#fff;font-size:11px;font-weight:700;padding:4px 9px;border-radius:6px}',
     '.fa-prop-body{padding:16px 18px 14px 0;display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-width:0}',
     '.fa-prop-place-region{font-size:11.5px;color:#702C3D;font-weight:700;margin-bottom:2px}',
-    '.fa-prop-place-name{margin:0 0 5px;font-size:19px;font-weight:800;color:#2A2023;line-height:1.3}',
+    '#faProposalSheet .fa-prop-place-name{margin:0 0 5px;font-size:19px;font-weight:800;color:#2A2023!important;line-height:1.3}',
     '.fa-prop-place-addr{margin:0 0 8px;font-size:12px;color:#6E5F64;line-height:1.5}',
     '.fa-prop-reason{margin:0 0 9px;padding:9px 11px;background:#FBF7F2;border:1px solid #E8DDD0;border-left:3px solid #702C3D;border-radius:6px;font-size:12.5px;line-height:1.55;color:#2A2023}',
     '.fa-prop-reason b{display:block;font-size:11px;color:#702C3D;margin-bottom:2px}',
@@ -403,9 +424,11 @@ function injectCss(){
     '.fa-prop-foot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #EFE8E0;padding-top:8px;font-size:11px;color:#6E5F64}',
     '.fa-prop-map{color:#702C3D;font-weight:700;text-decoration:none}',
     '.fa-prop-empty{padding:44px 20px;text-align:center;color:#6E5F64;border:1px dashed #DFD4CA;border-radius:12px;font-size:14px}',
+    '.fa-prop-closed-warn{margin:0 0 14px;padding:10px 14px;border-radius:8px;background:#FFF4D6;border:1px solid #E3CF8F;color:#5B4300;font-size:12.5px;line-height:1.5}',
+    '.fa-prop-disclaimer{margin-top:16px;padding-top:10px;border-top:1px solid #DFD4CA;font-size:11px;line-height:1.55;color:#6E5F64;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 14px;break-inside:avoid;page-break-inside:avoid}',
     '@media (max-width:1020px){.fa-prop-shell{grid-template-columns:1fr}.fa-prop-editor{position:static;max-height:none}}',
     '@media (max-width:680px){#faProposalSheet{padding:18px 15px}.fa-prop-grid2{grid-template-columns:1fr}.fa-prop-card{grid-template-columns:1fr}.fa-prop-photo{height:200px}.fa-prop-body{padding:0 14px 14px}}',
-    '@media print{body.fa-proposal-printing>*:not(#faClientProposalModal){display:none!important}body.fa-proposal-printing #faClientProposalModal{position:static;background:#fff;padding:0;overflow:visible}body.fa-proposal-printing .fa-prop-shell{display:block}body.fa-proposal-printing .fa-prop-editor{display:none!important}body.fa-proposal-printing #faProposalSheet{width:100%;box-shadow:none;border-radius:0;padding:0;background:#fff}.fa-prop-card{-webkit-print-color-adjust:exact;print-color-adjust:exact}}'
+    '@media print{body.fa-proposal-printing>*:not(#faClientProposalModal){display:none!important}body.fa-proposal-printing #faClientProposalModal{position:static;background:#fff;padding:0;overflow:visible}body.fa-proposal-printing .fa-prop-shell{display:block}body.fa-proposal-printing .fa-prop-editor,body.fa-proposal-printing .fa-prop-closed-warn{display:none!important}body.fa-proposal-printing #faProposalSheet{width:100%;box-shadow:none;border-radius:0;padding:0;background:#fff}.fa-prop-card{-webkit-print-color-adjust:exact;print-color-adjust:exact}}'
   ].join('\n');
   document.head.appendChild(st);
 }
@@ -418,9 +441,11 @@ function renderSheetHtml(draft){
   if(cleanVal(draft.author))metaParts.push('<span><b>제안자</b>'+esc(draft.author)+'</span>');
   metaParts.push('<span><b>작성일</b>'+esc(todayLabel())+'</span>');
 
+  var closedNames=[];
   var cardsHtml=draft.items.map(function(item,idx){
     var p=findPlace(item.id);
     if(!p)return '';
+    if(CLOSED_RE.test(String(p.openingStatus||'')))closedNames.push(cleanVal(p.name)||p.name);
     var cover=getCover(p);
     var region=cleanVal(p.regionDetail||p.region)||'';
     var addr=cleanVal(p.address)||region;
@@ -462,13 +487,18 @@ function renderSheetHtml(draft){
     '</article>';
   }).filter(Boolean).join('');
 
+  var warnHtml=closedNames.length?'<div class="fa-prop-closed-warn" role="alert">※ <b>'+esc(closedNames.join(', '))+'</b>은(는) 운영 종료로 기록된 장소입니다. 제안서에 포함할지 확인해 주세요. (인쇄·PDF에는 출력되지 않습니다)</div>':'';
+  var discHtml=cardsHtml?'<footer class="fa-prop-disclaimer"><span>'+esc(DISCLAIMER_TEXT)+'</span><span>FRAME ATLAS · Visual Location Studio</span></footer>':'';
+
   return '<header class="fa-prop-head">'+
     '<div><div class="fa-prop-kicker">FRAME ATLAS · LOCATION PROPOSAL</div><h1 class="fa-prop-title">'+esc(draft.title||'촬영 로케이션 제안서')+'</h1></div>'+
     '<div style="font-size:12px;color:#6E5F64">제안 후보 '+draft.items.length+'곳</div>'+
   '</header>'+
+  warnHtml+
   '<div class="fa-prop-meta-bar">'+metaParts.join('')+'</div>'+
   '<p class="fa-prop-note">'+esc(draft.intro||'')+'</p>'+
-  (cardsHtml?'<div class="fa-prop-list">'+cardsHtml+'</div>':'<div class="fa-prop-empty">왼쪽 편집 패널에서 장소를 1~5곳 검색하거나 즐겨찾기를 불러와 담아 주세요.</div>');
+  (cardsHtml?'<div class="fa-prop-list">'+cardsHtml+'</div>':'<div class="fa-prop-empty">왼쪽 편집 패널에서 장소를 1~5곳 검색하거나 즐겨찾기를 불러와 담아 주세요.</div>')+
+  discHtml;
 }
 
 /* ------------------------------------------------------------------ 제안서 작성 모달 */
