@@ -1,4 +1,4 @@
-/* ==========================================================================
+﻿/* ==========================================================================
    FRAME ATLAS 3.0 — R14 Comprehensive UI/UX Redesign System
    Studio Graphite (#0b0e14) · Coral-Amber (#ff7a45) · Electric Teal (#2dd4bf)
    Light Parity: Studio Alabaster (#f5f7fa) · Pure White (#ffffff) · Vermilion (#d9480f)
@@ -11,17 +11,17 @@
   --r14-surface-elevated: #ffffff;
   --r14-border: #dce5ef;
   --r14-border-strong: rgba(63, 102, 232, 0.45);
-  --r14-text: #142844;
+  --r14-text: #221519;
   --r14-text-muted: #607188;
   --r14-accent: #3f66e8;
-  --r14-accent-strong: #102341;
+  --r14-accent-strong: #221519;
   --r14-accent-soft: #eaf0fb;
   --r14-teal: #3f66e8;
   --r14-teal-soft: #eaf0fb;
   --r14-heart: #e11d48;
   --r14-link: #3f66e8;
-  --r14-link-hover: #18395f;
-  --r14-shadow: 0 14px 36px -14px rgba(17, 24, 39, 0.14);
+  --r14-link-hover: #2D1B21;
+  --r14-shadow: 0 14px 36px -14px rgba(28, 17, 21, 0.14);
   --r14-radius: 16px;
 }
 
@@ -347,7 +347,7 @@ body:not(.dark) .hero-content .fa-r12-metric {
 body:not(.dark) .location-card .favorite-btn {
   background: rgba(255, 255, 255, 0.94) !important;
   color: #302725 !important;
-  border: 1.5px solid rgba(17, 24, 39, 0.3) !important;
+  border: 1.5px solid rgba(28, 17, 21, 0.3) !important;
 }
 
 .location-card .favorite-btn.saved {
@@ -1040,7 +1040,7 @@ section.hero h1 .hero-line-accent {
 
 body:not(.dark) .fa-r14-stats-panel {
   background: rgba(255, 255, 255, 0.90);
-  border-color: rgba(17, 24, 39, 0.14);
+  border-color: rgba(28, 17, 21, 0.14);
 }
 
 .fa-r14-stats-panel .fa-r12-home-explainer {
@@ -1055,8 +1055,8 @@ body:not(.dark) .fa-r14-stats-panel {
 }
 
 body:not(.dark) .fa-r14-stats-panel .fa-r12-home-explainer {
-  background: rgba(15, 23, 42, 0.04) !important;
-  border-color: rgba(15, 23, 42, 0.10) !important;
+  background: rgba(28, 17, 21, 0.04) !important;
+  border-color: rgba(28, 17, 21, 0.10) !important;
   color: #334155 !important;
 }
 

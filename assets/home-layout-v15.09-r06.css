@@ -1,4 +1,4 @@
-/* FRAME ATLAS v15.09 R06
+﻿/* FRAME ATLAS v15.09 R06
    Layout-only correction. Original v14.09-era blue/navy theme and intro are retained.
    This stylesheet intentionally does not recolor global UI or alter the intro. */
 
@@ -88,14 +88,14 @@
 }
 #appContent > section.hero .fa-r12-action-start {
   background:#9fe8f1 !important;
-  color:#0b1a28 !important;
+  color:#181013 !important;
   border:1px solid #9fe8f1 !important;
   border-radius:10px !important;
   font-size:13px !important;
   font-weight:900 !important;
 }
 #appContent > section.hero .fa-r12-action-start strong {
-  color:#0b1a28 !important;
+  color:#181013 !important;
   font-size:inherit !important;
   font-weight:900 !important;
 }

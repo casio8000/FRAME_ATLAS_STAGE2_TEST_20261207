@@ -1,4 +1,4 @@
-/* FRAME ATLAS v15.12 R09 — approved visual cleanup. No global recoloring or data changes. */
+﻿/* FRAME ATLAS v15.12 R09 — approved visual cleanup. No global recoloring or data changes. */
 
 /* Intro: preserve the original v14.09/R10 composition; reveal more of the existing location photo. */
 #introScreen .fa-r10-intro-photo{
@@ -7,13 +7,13 @@
   background-position:center center!important;
 }
 #introScreen .fa-r10-intro-shade{
-  background:linear-gradient(90deg,rgba(5,13,24,.70) 0%,rgba(5,13,24,.43) 42%,rgba(5,13,24,.12) 100%),
-             linear-gradient(0deg,rgba(5,13,24,.30),transparent 54%)!important;
+  background:linear-gradient(90deg,rgba(28, 17, 21, .70) 0%,rgba(28, 17, 21, .43) 42%,rgba(28, 17, 21, .12) 100%),
+             linear-gradient(0deg,rgba(28, 17, 21, .30),transparent 54%)!important;
 }
 @media(max-width:640px){
   #introScreen .fa-r10-intro-shade{
-    background:linear-gradient(90deg,rgba(5,13,24,.76) 0%,rgba(5,13,24,.48) 66%,rgba(5,13,24,.16) 100%),
-               linear-gradient(0deg,rgba(5,13,24,.33),transparent 58%)!important;
+    background:linear-gradient(90deg,rgba(28, 17, 21, .76) 0%,rgba(28, 17, 21, .48) 66%,rgba(28, 17, 21, .16) 100%),
+               linear-gradient(0deg,rgba(28, 17, 21, .33),transparent 58%)!important;
   }
 }
 
@@ -82,10 +82,10 @@
 #faFloat button{
   position:relative!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:4px!important;
   box-sizing:border-box!important;width:auto!important;min-width:58px!important;height:36px!important;min-height:36px!important;
-  margin:0!important;padding:0 11px!important;border:1px solid var(--line,#2a3e58)!important;
-  border-radius:999px!important;background:var(--panel,#142238)!important;color:var(--ink,#f1f5fa)!important;
+  margin:0!important;padding:0 11px!important;border:1px solid var(--line,#2D1B21)!important;
+  border-radius:999px!important;background:var(--panel,#221519)!important;color:var(--ink,#f1f5fa)!important;
   font-family:inherit!important;font-size:12px!important;font-weight:800!important;line-height:1!important;white-space:nowrap!important;
-  box-shadow:0 4px 14px rgba(7,20,39,.22)!important;cursor:pointer!important;pointer-events:auto!important;
+  box-shadow:0 4px 14px rgba(28, 17, 21, .22)!important;cursor:pointer!important;pointer-events:auto!important;
 }
 #faFloat button::after{
   content:""!important;position:absolute!important;inset:-4px -4px!important;
@@ -110,9 +110,9 @@
   display:grid!important;place-items:center!important;box-sizing:border-box!important;
   width:42px!important;min-width:42px!important;height:42px!important;min-height:42px!important;
   margin:0!important;padding:0!important;border:1px solid var(--line,#cbd3dc)!important;
-  border-radius:50%!important;background:var(--panel,#172a42)!important;color:var(--ink,#f1f5fa)!important;
+  border-radius:50%!important;background:var(--panel,#221519)!important;color:var(--ink,#f1f5fa)!important;
   font-family:inherit!important;font-size:22px!important;font-weight:700!important;line-height:1!important;text-decoration:none!important;white-space:nowrap!important;
-  max-width:none!important;box-shadow:0 4px 14px rgba(7,20,39,.22)!important;pointer-events:auto!important;
+  max-width:none!important;box-shadow:0 4px 14px rgba(28, 17, 21, .22)!important;pointer-events:auto!important;
 }
 #openShootCaseArchive{display:none!important}
 @media(max-width:600px){.gallery-floating-controls{left:auto!important;right:max(10px,env(safe-area-inset-right))!important;gap:7px!important}.gallery-floating-controls a,.gallery-floating-controls button{width:42px!important;min-width:42px!important;height:42px!important;min-height:42px!important;font-size:22px!important;padding:0!important}}
@@ -128,9 +128,9 @@
 .fa-floating-arrow-controls #archiveBackToTop{
   display:grid!important;place-items:center!important;box-sizing:border-box!important;
   width:42px!important;min-width:42px!important;height:42px!important;min-height:42px!important;
-  margin:0!important;padding:0!important;border:1px solid var(--line,#2a3e58)!important;
-  border-radius:50%!important;background:var(--panel,#142238)!important;color:var(--ink,#f1f5fa)!important;
-  font-family:inherit!important;font-size:22px!important;font-weight:700!important;line-height:1!important;box-shadow:0 4px 14px rgba(7,20,39,.22)!important;
+  margin:0!important;padding:0!important;border:1px solid var(--line,#2D1B21)!important;
+  border-radius:50%!important;background:var(--panel,#221519)!important;color:var(--ink,#f1f5fa)!important;
+  font-family:inherit!important;font-size:22px!important;font-weight:700!important;line-height:1!important;box-shadow:0 4px 14px rgba(28, 17, 21, .22)!important;
   pointer-events:auto!important;cursor:pointer!important;
 }
 .fa-floating-arrow-controls #returnPrevious{font-size:22px!important}

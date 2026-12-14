@@ -1,4 +1,4 @@
-/*
+﻿/*
  * FRAME ATLAS 3.0 — iPhone UX final cascade R02
  * CSS-only responsive corrections; no catalogue, image, ID, storage or business-logic changes.
  * Loaded after legacy inline styles so the mobile rules are deterministic.
@@ -120,8 +120,8 @@
     min-height: calc(66px + env(safe-area-inset-bottom, 0px)) !important;
     padding: 5px max(5px, env(safe-area-inset-right, 0px)) calc(5px + env(safe-area-inset-bottom, 0px)) max(5px, env(safe-area-inset-left, 0px)) !important;
     box-sizing: border-box !important;
-    border-top: 1px solid var(--line, #2b3c55) !important;
-    background: color-mix(in srgb, var(--panel, #14243a) 95%, transparent) !important;
+    border-top: 1px solid var(--line, #3E3035) !important;
+    background: color-mix(in srgb, var(--panel, #211A1C) 95%, transparent) !important;
     backdrop-filter: blur(18px) saturate(1.2) !important;
   }
 
@@ -550,8 +550,8 @@
   gap: 4px;
   padding: 3px 8px;
   border-radius: 999px;
-  background: rgba(20, 40, 68, 0.08);
-  color: var(--ink, #132131);
+  background: rgba(28, 17, 21, 0.08);
+  color: var(--ink, #221519);
   font-weight: 700;
 }
 .rental-stale-badge {
@@ -578,7 +578,7 @@
 .rental-diff-box strong {
   display: block;
   margin-bottom: 4px;
-  color: var(--ink, #132131);
+  color: var(--ink, #221519);
 }
 .rental-update-box {
   margin-top: 10px;
@@ -590,7 +590,7 @@
   cursor: pointer;
   font-size: 12px;
   font-weight: 800;
-  color: var(--ink, #132131);
+  color: var(--ink, #221519);
 }
 .rental-update-form {
   display: grid;
