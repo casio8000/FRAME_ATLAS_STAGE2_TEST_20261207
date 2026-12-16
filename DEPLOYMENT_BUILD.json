@@ -1,12 +1,12 @@
 {
-  "build": "v15.25-adaptive-20261210-integrated",
-  "cacheKey": "fa3-v15-25-black-cherry-luxury-20261213-r5",
+  "build": "v15.30-integrated-20261215",
+  "cacheKey": "fa3-v15-30-black-cherry-luxury-20261215-r4",
   "status": "STAGE2_TEST_SITE_PUBLISHED_PRODUCTION_PENDING",
-  "programBuildId": "v15.25-adaptive-20261210-integrated",
-  "serviceWorkerCacheKey": "fa3-v15-25-black-cherry-luxury-20261213-r5",
-  "version": "15.25-ADAPTIVE",
+  "programBuildId": "v15.30-integrated-20261215",
+  "serviceWorkerCacheKey": "fa3-v15-30-black-cherry-luxury-20261215-r4",
+  "version": "15.30",
   "buildDate": "2026-12-09",
-  "releaseName": "FRAME ATLAS v15.25 ADAPTIVE · Address Precision & Multi-point Access Refinement",
+  "releaseName": "FRAME ATLAS v15.30 · 통합 기록 백업·사용자 흐름 개선",
   "parentBuild": "v15.24-final-20261207-637-taxonomy",
   "baseLineage": "v15.16-20261207-integrated-r13 (GitHub casio8000/FRAME_ATLAS_STAGE2_TEST_20261207 main @ 87ba8519890c427af8f850df77f259bd8e1efe60)",
   "releaseNotes": [
@@ -91,15 +91,14 @@
   },
   "builtAt": "2026-12-10T16:15:00+09:00",
   "stage": "stage24b-shoot-projects-verified-r2",
-  "updatedAt": "2026-12-13T15:30:00+09:00",
-  "notes": "2026-12-13 통합 사용자 매뉴얼(MD·PDF·Word + 화면 캡처 10종) GitHub 게시 준비 반영본(v15.25-bcl-r5). 기존 frame-atlas-photographer-casebook.pdf·내장 매뉴얼 8개 장·장소 638·촬영사례 92·에디토리얼 412·개인 저장 키 완전 보존.",
-  "metadataUpdatedAt": "2026-12-13T15:30:00+09:00",
-  "displayLabel": "v15.25-bcl-r5",
-  "manifestVersion": "15.25-bcl-r5",
+  "updatedAt": "2026-12-15",
+  "notes": "v15.30: 개인 기록 통합 백업에 제안서 초안·현장 답사·장소 추가 정보를 연결하고, 네 단계 사용자 매뉴얼 및 사례집 보기 창을 적용했습니다. 기존 장소·촬영 사례·테마·개인 기록 저장 규칙은 보존합니다.",
+  "metadataUpdatedAt": "2026-12-15",
+  "displayLabel": "FRAME ATLAS v15.30 · BLACK CHERRY LUXURY r1",
+  "manifestVersion": "15.30-bcl-r1",
   "packageFileCounts": {
     "totalArchiveFiles": 156,
     "manifestHashedFiles": 155,
-    "remoteDataCatalogFiles": 32,
-    "manifestEntries": 168
+    "remoteDataCatalogFiles": 32
   }
 }

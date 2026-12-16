@@ -1,8 +1,9 @@
-﻿'use strict';
-const V="fa3-v15-25-black-cherry-luxury-20261213-r7";
+'use strict';
+const V="fa3-v15-30-black-cherry-luxury-20261215-r4";
 const SHELL=[
   "./",
   "index.html",
+  "assets/fa-pdf-viewer-v15.30.js",
   "assets/address-coordinate-queue-stage23-r09-6.js",
   "assets/address-coordinate-overrides-stage23-r09-5.js",
   "assets/app-shell.css",
