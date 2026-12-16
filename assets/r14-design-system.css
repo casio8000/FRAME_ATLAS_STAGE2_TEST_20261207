@@ -1,4 +1,4 @@
-﻿/* ==========================================================================
+/* ==========================================================================
    FRAME ATLAS 3.0 — R14 Comprehensive UI/UX Redesign System
    Studio Graphite (#0b0e14) · Coral-Amber (#ff7a45) · Electric Teal (#2dd4bf)
    Light Parity: Studio Alabaster (#f5f7fa) · Pure White (#ffffff) · Vermilion (#d9480f)
@@ -11,46 +11,46 @@
   --r14-surface-elevated: #ffffff;
   --r14-border: #dce5ef;
   --r14-border-strong: rgba(63, 102, 232, 0.45);
-  --r14-text: #221519;
+  --r14-text: #142844;
   --r14-text-muted: #607188;
   --r14-accent: #3f66e8;
-  --r14-accent-strong: #221519;
+  --r14-accent-strong: #102341;
   --r14-accent-soft: #eaf0fb;
   --r14-teal: #3f66e8;
   --r14-teal-soft: #eaf0fb;
   --r14-heart: #e11d48;
   --r14-link: #3f66e8;
-  --r14-link-hover: #2D1B21;
-  --r14-shadow: 0 14px 36px -14px rgba(28, 17, 21, 0.14);
+  --r14-link-hover: #18395f;
+  --r14-shadow: 0 14px 36px -14px rgba(17, 24, 39, 0.14);
   --r14-radius: 16px;
 }
 
 body.dark {
-  --bg: #141113;
-  --surface: #211A1C;
-  --surface-2: #2C2225;
-  --soft: #2C2225;
-  --ink: #F5EFEA;
-  --muted: #BEB0A8;
-  --line: #3E3035;
-  --accent: #C96A7E;
+  --bg: #0c1625;
+  --surface: #14243a;
+  --surface-2: #223650;
+  --soft: #223650;
+  --ink: #f0f5ff;
+  --muted: #a9b6c9;
+  --line: #2b3c55;
+  --accent: #82a0ff;
   --accent-ink: #ffffff;
-  --r14-bg: #141113;
-  --r14-surface: #211A1C;
-  --r14-surface-alt: #2C2225;
-  --r14-surface-elevated: #2C2225;
-  --r14-border: #3E3035;
+  --r14-bg: #0c1625;
+  --r14-surface: #14243a;
+  --r14-surface-alt: #223650;
+  --r14-surface-elevated: #233d61;
+  --r14-border: #2b3c55;
   --r14-border-strong: rgba(130, 160, 255, 0.55);
-  --r14-text: #F5EFEA;
-  --r14-text-muted: #BEB0A8;
-  --r14-accent: #C96A7E;
-  --r14-accent-strong: #B68DA8;
+  --r14-text: #f0f5ff;
+  --r14-text-muted: #a9b6c9;
+  --r14-accent: #82a0ff;
+  --r14-accent-strong: #a5a0ff;
   --r14-accent-soft: rgba(130, 160, 255, 0.18);
-  --r14-teal: #C96A7E;
+  --r14-teal: #82a0ff;
   --r14-teal-soft: rgba(130, 160, 255, 0.16);
   --r14-heart: #ff4d6d;
-  --r14-link: #C96A7E;
-  --r14-link-hover: #B68DA8;
+  --r14-link: #82a0ff;
+  --r14-link-hover: #a5a0ff;
   --r14-shadow: 0 22px 48px -16px rgba(0, 0, 0, 0.72);
 }
 
@@ -347,7 +347,7 @@ body:not(.dark) .hero-content .fa-r12-metric {
 body:not(.dark) .location-card .favorite-btn {
   background: rgba(255, 255, 255, 0.94) !important;
   color: #302725 !important;
-  border: 1.5px solid rgba(28, 17, 21, 0.3) !important;
+  border: 1.5px solid rgba(17, 24, 39, 0.3) !important;
 }
 
 .location-card .favorite-btn.saved {
@@ -1040,7 +1040,7 @@ section.hero h1 .hero-line-accent {
 
 body:not(.dark) .fa-r14-stats-panel {
   background: rgba(255, 255, 255, 0.90);
-  border-color: rgba(28, 17, 21, 0.14);
+  border-color: rgba(17, 24, 39, 0.14);
 }
 
 .fa-r14-stats-panel .fa-r12-home-explainer {
@@ -1055,8 +1055,8 @@ body:not(.dark) .fa-r14-stats-panel {
 }
 
 body:not(.dark) .fa-r14-stats-panel .fa-r12-home-explainer {
-  background: rgba(28, 17, 21, 0.04) !important;
-  border-color: rgba(28, 17, 21, 0.10) !important;
+  background: rgba(15, 23, 42, 0.04) !important;
+  border-color: rgba(15, 23, 42, 0.10) !important;
   color: #334155 !important;
 }
 

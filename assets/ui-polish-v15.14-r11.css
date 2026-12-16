@@ -1,4 +1,4 @@
-﻿/* FRAME ATLAS v15.14 R11 — card save controls placed consistently at image top-right. */
+/* FRAME ATLAS v15.14 R11 — card save controls placed consistently at image top-right. */
 #cards .visual,
 #caseResults .case .media-wrap,
 #caseDetailContent .case .media-wrap,
@@ -61,14 +61,14 @@
   border: 1px solid #dce5ef !important;
   border-radius: 9px !important;
   background: #f4f7fc !important;
-  color: #221519 !important;
+  color: #142844 !important;
 }
 .fa-place-save-more > summary {
   cursor: pointer !important;
   list-style: none !important;
   font-size: 11px !important;
   font-weight: 800 !important;
-  color: #221519 !important;
+  color: #142844 !important;
 }
 .fa-place-save-more > summary::-webkit-details-marker { display: none !important; }
 .fa-place-save-more > summary:after { content: '＋'; float: right !important; font-weight: 900 !important; }
@@ -93,7 +93,7 @@
   border: 1px solid #dce5ef !important;
   border-radius: 8px !important;
   background: #ffffff !important;
-  color: #221519 !important;
+  color: #142844 !important;
   font-size: 12px !important;
   font-weight: 700 !important;
   text-align: left !important;
@@ -102,23 +102,23 @@
 .fa-place-save-more-link.is-saved {
   background: #eaf0fb !important;
   border-color: #3f66e8 !important;
-  color: #221519 !important;
+  color: #102341 !important;
 }
 .fa-place-save-more-name { min-width: 0 !important; overflow-wrap: anywhere !important; }
 body.dark .fa-place-save-more {
-  background: #211A1C !important;
-  color: #F5EFEA !important;
-  border-color: #3E3035 !important;
+  background: #14243a !important;
+  color: #f0f5ff !important;
+  border-color: #2b3c55 !important;
 }
-body.dark .fa-place-save-more > summary { color: #F5EFEA !important; }
+body.dark .fa-place-save-more > summary { color: #f0f5ff !important; }
 body.dark .fa-place-save-more-link {
-  background: #141113 !important;
-  color: #F5EFEA !important;
-  border-color: #3E3035 !important;
+  background: #0c1625 !important;
+  color: #f0f5ff !important;
+  border-color: #2b3c55 !important;
 }
 body.dark .fa-place-save-more-link.is-saved {
-  background: #2C2225 !important;
-  border-color: #C96A7E !important;
+  background: #223650 !important;
+  border-color: #82a0ff !important;
   color: #ffffff !important;
 }
 @media (max-width: 640px) {
