@@ -324,3 +324,93 @@ html body.dark #appContent .search-panel .select {
   color: #F5EFEA !important;
   border-color: #3E3035 !important;
 }
+
+/* v15.30 r5: Override remaining stage21 navy-blue dark backgrounds on detail panels, checklist, personal notes, visual refs, and shoot cases */
+html body.dark .topbar,
+html body.dark .topnav,
+html body.dark .bottom-nav,
+html.fa-editorial-refresh body.dark .topbar,
+html.fa-editorial-refresh body.dark .topnav,
+html.fa-editorial-refresh body.dark .bottom-nav {
+  background: rgba(20, 17, 19, 0.97) !important;
+  border-color: #3E3035 !important;
+  color: #F5EFEA !important;
+}
+
+html body.dark #checklistArea,
+html body.dark .checklist-group,
+html body.dark .checklist-item,
+html body.dark .field-checklist-details,
+html body.dark .personal-notes-panel,
+html body.dark .personal-notes-details,
+html body.dark .personal-notes-body,
+html body.dark #linkedPlaceReferencesPanel,
+html body.dark #linkedPlaceReferencesPanel details,
+html body.dark .actual-shoot-case-panel,
+html body.dark .actual-shoot-case-note,
+html.fa-editorial-refresh body.dark #checklistArea,
+html.fa-editorial-refresh body.dark .checklist-group,
+html.fa-editorial-refresh body.dark .checklist-item,
+html.fa-editorial-refresh body.dark .field-checklist-details,
+html.fa-editorial-refresh body.dark .personal-notes-panel,
+html.fa-editorial-refresh body.dark .personal-notes-details,
+html.fa-editorial-refresh body.dark .personal-notes-body,
+html.fa-editorial-refresh body.dark #linkedPlaceReferencesPanel,
+html.fa-editorial-refresh body.dark #linkedPlaceReferencesPanel details,
+html.fa-editorial-refresh body.dark .actual-shoot-case-panel,
+html.fa-editorial-refresh body.dark .actual-shoot-case-note {
+  background: #211A1C !important;
+  color: #F5EFEA !important;
+  border-color: #3E3035 !important;
+}
+
+html body.dark .checklist-progress,
+html body.dark .personal-notes-summary,
+html body.dark #linkedPlaceReferencesPanel details summary,
+html body.dark .actual-shoot-case-card,
+html body.dark .location-address-card,
+html body.dark .location-contact-row,
+html body.dark .location-official-missing,
+html body.dark .location-shoot-reminders > div,
+html body.dark .toast,
+html.fa-editorial-refresh body.dark .checklist-progress,
+html.fa-editorial-refresh body.dark .personal-notes-summary,
+html.fa-editorial-refresh body.dark #linkedPlaceReferencesPanel details summary,
+html.fa-editorial-refresh body.dark .actual-shoot-case-card,
+html.fa-editorial-refresh body.dark .location-address-card,
+html.fa-editorial-refresh body.dark .location-contact-row,
+html.fa-editorial-refresh body.dark .location-official-missing,
+html.fa-editorial-refresh body.dark .location-shoot-reminders > div,
+html.fa-editorial-refresh body.dark .toast {
+  background: #2C2225 !important;
+  color: #F5EFEA !important;
+  border-color: #4D3B42 !important;
+}
+
+html body.dark .checklist-note-input,
+html body.dark #personalNote,
+html body.dark .field input,
+html body.dark .field select,
+html body.dark .field textarea,
+html body.dark .form-grid input,
+html body.dark .form-grid select,
+html body.dark .form-grid textarea,
+html.fa-editorial-refresh body.dark .checklist-note-input,
+html.fa-editorial-refresh body.dark #personalNote,
+html.fa-editorial-refresh body.dark .field input,
+html.fa-editorial-refresh body.dark .field select,
+html.fa-editorial-refresh body.dark .field textarea,
+html.fa-editorial-refresh body.dark .form-grid input,
+html.fa-editorial-refresh body.dark .form-grid select,
+html.fa-editorial-refresh body.dark .form-grid textarea {
+  background: #141113 !important;
+  color: #F5EFEA !important;
+  border-color: #3E3035 !important;
+}
+
+html body.dark .check-row,
+html body.dark .checklist-note-input::placeholder,
+html body.dark #personalNote::placeholder,
+html.fa-editorial-refresh body.dark .check-row {
+  color: #BEB0A8 !important;
+}
