@@ -1,4 +1,4 @@
-﻿/* FRAME ATLAS v15.11 R08 · sort controls runtime repair
+/* FRAME ATLAS v15.11 R08 · sort controls runtime repair
    Layout-only correction. Original v14.09-era blue/navy theme and intro are retained.
    This stylesheet intentionally does not recolor global UI or alter the intro. */
 
@@ -388,16 +388,16 @@ body:not(.dark) #appContent > section.hero .fa-r12-action-cases,
 body.dark #appContent > section.hero .fa-r12-action-projects,
 body.dark #appContent > section.hero .fa-r12-action-editorial,
 body.dark #appContent > section.hero .fa-r12-action-cases {
-  background: rgba(28, 17, 21, 0.88) !important;
-  color: #F5EFEA !important;
+  background: rgba(16, 35, 65, 0.88) !important;
+  color: #f0f5ff !important;
   border: 1px solid rgba(130, 160, 255, 0.28) !important;
 }
 #appContent > section.hero .fa-r14-stats-panel,
 #appContent > section.hero .fa-r12-metric,
 #appContent > section.hero .fa-r12-home-explainer,
 #appContent > section.hero .hero-location-caption {
-  background: rgba(28, 17, 21, 0.88) !important;
-  color: #F5EFEA !important;
+  background: rgba(16, 35, 65, 0.88) !important;
+  color: #f0f5ff !important;
   border: 1px solid rgba(130, 160, 255, 0.28) !important;
 }
 #appContent > section.hero .fa-r12-metric span,
@@ -407,8 +407,8 @@ body.dark #appContent > section.hero .fa-r12-action-cases {
   color: #c8d8f0 !important;
 }
 #appContent > section.hero .hero-shuffle-btn {
-  background: #2C2225 !important;
-  color: #F5EFEA !important;
+  background: #233d61 !important;
+  color: #f0f5ff !important;
   border: 1px solid rgba(130, 160, 255, 0.38) !important;
 }
 @media (min-width: 901px) {

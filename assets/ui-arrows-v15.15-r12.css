@@ -1,4 +1,4 @@
-﻿@font-face {
+@font-face {
   font-family: "Maru Buri";
   src: url("../assets/fonts/MaruBuri-Regular.woff2") format("woff2");
   font-weight: 400;
@@ -245,7 +245,7 @@ html.fa-editorial-refresh body.dark, html body.dark {
   --r14-shadow: 0 22px 48px -16px rgba(0, 0, 0, 0.72);
 }
 
-/* Override stage21 body.dark (#181013) and base background */
+/* Override stage21 body.dark (#0b1422) and base background */
 html,
 html body,
 html.fa-editorial-refresh body:not(.dark),

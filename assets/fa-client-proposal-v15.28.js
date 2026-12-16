@@ -11,7 +11,7 @@
 if(window.__faClientProposalLoaded)return;
 window.__faClientProposalLoaded=true;
 
-var VERSION='v15.28-r4';
+var VERSION='v15.28-r5';
 var DRAFT_KEY='fa_client_proposal_draft_v1';
 var HIDE_RE=/미확인|미기재|미등록|미입력|미공개|미분류|미정\b|확인\s*필요|확인\s*요망|검증\s*(?:대기|전|필요|중)|자료\s*없음|정보\s*없음|별도\s*확인|추가\s*확인|재확인|사전\s*확인|방문\s*전|현장\s*확인|공식\s*확인|문의\s*필요|문의\s*요망|협의\s*필요|개발자|테스트|백업|디버그|\bQA\b|점수|탁상|대표사진|후보\s*사진|원문\s*차이|실측\s*아님|TBD|N\/A|undefined|\bnull\b/i;
 var TODO_END_RE=/(?:확인|문의|협의)[\s.。)]*$/;
@@ -80,6 +80,7 @@ function findPlace(id){
 }
 
 function getCover(p){
+  try{if(typeof window.__faCoverFor==='function'){var shared=window.__faCoverFor(p);if(shared)return shared;}}catch(_e){}
   try{if(typeof coverFor==='function'){var u=coverFor(p);if(u)return u;}}catch(_e){}
   return (p&&(p.selectedCoverImage||p.coverImage||p.image))||'';
 }
@@ -314,8 +315,8 @@ function exportProposalPng(draft){
         ctx.drawImage(im,pad+(imgW-dw)/2,curY+(cardH-dh)/2,dw,dh);
         ctx.restore();
       }else{
-        ctx.fillStyle='#702C3D';ctx.font='700 20px sans-serif';
-        ctx.fillText('OPTION 0'+(idx+1),pad+74,curY+126);
+        ctx.fillStyle='#6E5F64';ctx.font='700 18px sans-serif';
+        ctx.fillText('대표 사진 미등록',pad+36,curY+126);
       }
 
       ctx.fillStyle='rgba(42,32,35,0.88)';ctx.fillRect(pad+14,curY+14,116,32);
@@ -428,7 +429,7 @@ function injectCss(){
     '.fa-prop-disclaimer{margin-top:16px;padding-top:10px;border-top:1px solid #DFD4CA;font-size:11px;line-height:1.55;color:#6E5F64;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 14px;break-inside:avoid;page-break-inside:avoid}',
     '@media (max-width:1020px){.fa-prop-shell{grid-template-columns:1fr}.fa-prop-editor{position:static;max-height:none}}',
     '@media (max-width:680px){#faProposalSheet{padding:18px 15px}.fa-prop-grid2{grid-template-columns:1fr}.fa-prop-card{grid-template-columns:1fr}.fa-prop-photo{height:200px}.fa-prop-body{padding:0 14px 14px}}',
-    '@media print{body.fa-proposal-printing>*:not(#faClientProposalModal){display:none!important}body.fa-proposal-printing #faClientProposalModal{position:static;background:#fff;padding:0;overflow:visible}body.fa-proposal-printing .fa-prop-shell{display:block}body.fa-proposal-printing .fa-prop-editor,body.fa-proposal-printing .fa-prop-closed-warn{display:none!important}body.fa-proposal-printing #faProposalSheet{width:100%;box-shadow:none;border-radius:0;padding:0;background:#fff}.fa-prop-card{-webkit-print-color-adjust:exact;print-color-adjust:exact}}'
+    '@media print{.fa-prop-head,.fa-prop-disclaimer{display:flex !important}body.fa-proposal-printing>*:not(#faClientProposalModal){display:none!important}body.fa-proposal-printing #faClientProposalModal{position:static;background:#fff;padding:0;overflow:visible}body.fa-proposal-printing .fa-prop-shell{display:block}body.fa-proposal-printing .fa-prop-editor,body.fa-proposal-printing .fa-prop-closed-warn{display:none!important}body.fa-proposal-printing #faProposalSheet{width:100%;box-shadow:none;border-radius:0;padding:0;background:#fff}.fa-prop-card{-webkit-print-color-adjust:exact;print-color-adjust:exact}}'
   ].join('\n');
   document.head.appendChild(st);
 }
@@ -461,7 +462,7 @@ function renderSheetHtml(draft){
     var costNote=cleanVal(item.costNote);
     return '<article class="fa-prop-card">'+
       '<div class="fa-prop-photo">'+
-        (cover?'<img src="'+esc(cover)+'" alt="'+esc(p.name)+'" referrerpolicy="no-referrer" onerror="this.remove()">':'')+
+        (cover?'<img src="'+esc(cover)+'" alt="'+esc(p.name)+'" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span class="fa-prop-no-photo" hidden style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;color:#6E5F64">대표 사진 미등록</span>':'<span class="fa-prop-no-photo" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;color:#6E5F64">대표 사진 미등록</span>')+
         '<span class="fa-prop-num">OPTION 0'+(idx+1)+'</span>'+
         (item.role?'<span class="fa-prop-role">'+esc(item.role)+'</span>':'')+
       '</div>'+
@@ -488,12 +489,12 @@ function renderSheetHtml(draft){
   }).filter(Boolean).join('');
 
   var warnHtml=closedNames.length?'<div class="fa-prop-closed-warn" role="alert">※ <b>'+esc(closedNames.join(', '))+'</b>은(는) 운영 종료로 기록된 장소입니다. 제안서에 포함할지 확인해 주세요. (인쇄·PDF에는 출력되지 않습니다)</div>':'';
-  var discHtml=cardsHtml?'<footer class="fa-prop-disclaimer"><span>'+esc(DISCLAIMER_TEXT)+'</span><span>FRAME ATLAS · Visual Location Studio</span></footer>':'';
+  var discHtml=cardsHtml?'<div class="fa-prop-disclaimer"><span>'+esc(DISCLAIMER_TEXT)+'</span><span>FRAME ATLAS · Visual Location Studio</span></div>':'';
 
-  return '<header class="fa-prop-head">'+
+  return '<div class="fa-prop-head">'+
     '<div><div class="fa-prop-kicker">FRAME ATLAS · LOCATION PROPOSAL</div><h1 class="fa-prop-title">'+esc(draft.title||'촬영 로케이션 제안서')+'</h1></div>'+
     '<div style="font-size:12px;color:#6E5F64">제안 후보 '+draft.items.length+'곳</div>'+
-  '</header>'+
+  '</div>'+
   warnHtml+
   '<div class="fa-prop-meta-bar">'+metaParts.join('')+'</div>'+
   '<p class="fa-prop-note">'+esc(draft.intro||'')+'</p>'+

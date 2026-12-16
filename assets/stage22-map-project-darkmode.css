@@ -1,4 +1,4 @@
-﻿/* Stage22: complete the dark-theme treatment for the map, project workspace and More panels. */
+/* Stage22: complete the dark-theme treatment for the map, project workspace and More panels. */
 body.dark .fa19-map-page,
 body.dark .fa19-map-heading,
 body.dark .fa19-map-toolbar,
@@ -11,14 +11,14 @@ body.dark .fa19-map-total,
 body.dark .fa19-map-toolbar,
 body.dark .fa19-region-rail,
 body.dark .fa19-map-legend,
-body.dark .fa19-map-foot{background:#211A1C!important;border-color:#3E3035!important}
+body.dark .fa19-map-foot{background:#211A1C!important;border-color:#2b405c!important}
 body.dark .fa19-map-reset,
 body.dark .fa19-region-btn{background:#302327!important;color:#F5EFEA!important;border-color:#403236!important}
 body.dark .fa19-region-btn.active,
 body.dark .fa19-map-reset:focus-visible,
 body.dark .fa19-region-btn:focus-visible{background:#214b70!important;color:#fff!important;outline-color:#75e2f4!important}
 body.dark .fa19-map-loading,
-body.dark .fa19-map-error{background:#141113!important;color:#F5EFEA!important;border-color:#403236!important}
+body.dark .fa19-map-error{background:#101e31!important;color:#F5EFEA!important;border-color:#403236!important}
 body.dark .fa19-map-error span,
 body.dark .fa19-map-error small{color:#bdcbe0!important}
 body.dark #fa19-national-map .fa19-kakao-popup-root{background:#211A1C!important;color:#F5EFEA!important;border-color:#403236!important;box-shadow:0 14px 34px rgba(0,0,0,.48)!important}
@@ -35,12 +35,12 @@ body.dark .fa19-saved-pin-popup .fa19-saved-pin-source{color:#a9bdd4!important}
 body.dark .leaflet-popup-content-wrapper,
 body.dark .leaflet-popup-tip{background:#211A1C!important;color:#F5EFEA!important;border-color:#403236!important}
 body.dark .leaflet-popup-content{color:#F5EFEA!important}
-body.dark .fa19-map-popup-place{background:#302327!important;color:#F5EFEA!important;border-color:#3E3035!important}
+body.dark .fa19-map-popup-place{background:#302327!important;color:#F5EFEA!important;border-color:#38516f!important}
 body.dark .fa19-map-popup-place:hover{background:#214b70!important}
 body.dark .leaflet-control-zoom a,
 body.dark .leaflet-bar a,
 body.dark .leaflet-control-layers{background:#211A1C!important;color:#F5EFEA!important;border-color:#403236!important}
-body.dark .leaflet-control-attribution{background:rgba(28, 17, 21, .84)!important;color:#b8c8dc!important}
+body.dark .leaflet-control-attribution{background:rgba(12,25,42,.84)!important;color:#b8c8dc!important}
 body.dark .leaflet-control-attribution a{color:#86d9ef!important}
 body.dark .project-page,
 body.dark .project-page-header,
@@ -58,7 +58,7 @@ body.dark .project-empty-list,
 body.dark .project-empty-candidates,
 body.dark .project-candidate-card,
 body.dark .project-fit-comparison,
-body.dark .project-route-planner{background:#211A1C!important;color:#F5EFEA!important;border-color:#3E3035!important}
+body.dark .project-route-planner{background:#211A1C!important;color:#F5EFEA!important;border-color:#2b405c!important}
 body.dark .project-page p,
 body.dark .project-page small,
 body.dark .project-page .project-save-note,
@@ -76,27 +76,27 @@ body.dark .project-ops-details>summary,
 body.dark .project-checklist-details>summary,
 body.dark .fa-project-advanced>summary{color:#F5EFEA!important;border-color:#403236!important}
 body.dark .project-check-row,
-body.dark .project-form-grid .project-field{border-color:#3E3035!important}
+body.dark .project-form-grid .project-field{border-color:#2b405c!important}
 body.dark .more-area,
 body.dark .more-area .more-card,
 body.dark .more-area .more-grid,
 body.dark .fa-more-organized-section,
-body.dark .fa-more-advanced-tools{background:#141113!important;color:#F5EFEA!important;border-color:#3E3035!important}
+body.dark .fa-more-advanced-tools{background:#101e31!important;color:#F5EFEA!important;border-color:#2b405c!important}
 body.dark .more-area .section-head p,
 body.dark .fa-more-section-heading p,
 body.dark .fa-more-explainer,
 body.dark .fa-more-flow{color:#C9BAC0!important}
 body.dark .fa-more-shortcuts a,
 body.dark .fa-more-section-grid .more-card,
-body.dark .fa-more-advanced-tools>summary{background:#221519!important;color:#F5EFEA!important;border-color:#403236!important}
+body.dark .fa-more-advanced-tools>summary{background:#182b43!important;color:#edf3fc!important;border-color:#403236!important}
 body.dark .fa-more-shortcuts small,
 body.dark .fa-more-section-grid .more-card p,
 body.dark .fa-more-advanced-tools summary small{color:#C9BAC0!important}
 body.dark .fa-more-advanced-tools[open]{background:#211A1C!important}
 body.dark .fa-more-section-heading h3,
-body.dark .fa-more-organized-section h3{color:#F5EFEA!important}
+body.dark .fa-more-organized-section h3{color:#edf3fc!important}
 @media(max-width:760px){
- body.dark .fa19-map-layout{background:#141113!important}
+ body.dark .fa19-map-layout{background:#101e31!important}
  body.dark .project-layout{background:transparent!important}
  body.dark .project-list-panel,body.dark .project-editor{border-radius:16px!important}
  body.dark .fa-more-shortcuts a{box-shadow:0 8px 22px rgba(0,0,0,.18)!important}
@@ -105,24 +105,24 @@ body.dark .fa-more-organized-section h3{color:#F5EFEA!important}
 
 /* Stage22 follow-up: home screen dark mode has to win over legacy inline rules. */
 body.dark.fa-editorial-refresh .notice,
-body.dark.fa-editorial-refresh .notice strong{background:#221519!important;color:#e4eefb!important;border-color:#3E3035!important}
+body.dark.fa-editorial-refresh .notice strong{background:#1a2c43!important;color:#e4eefb!important;border-color:#38516f!important}
 body.dark.fa-editorial-refresh .notice strong{color:#ffffff!important}
-body.dark.fa-editorial-refresh .hero{background:#221519!important;color:#f0f5fc!important}
-body.dark.fa-editorial-refresh .hero-shade{background:linear-gradient(90deg,rgba(28, 17, 21, .94),rgba(28, 17, 21, .62) 54%,rgba(28, 17, 21, .25)),linear-gradient(0deg,rgba(28, 17, 21, .78),transparent 55%)!important}
+body.dark.fa-editorial-refresh .hero{background:#0d1b2d!important;color:#f0f5fc!important}
+body.dark.fa-editorial-refresh .hero-shade{background:linear-gradient(90deg,rgba(4,14,28,.94),rgba(6,19,37,.62) 54%,rgba(5,20,41,.25)),linear-gradient(0deg,rgba(4,13,26,.78),transparent 55%)!important}
 body.dark.fa-editorial-refresh .hero h1{color:#f4f7fc!important}
 body.dark.fa-editorial-refresh .hero h1 em{color:#8de7f7!important}
 body.dark.fa-editorial-refresh .hero-copy{color:#e0eaf6!important}
 body.dark.fa-editorial-refresh .hero-reference-links a{color:#bdeaf5!important;border-color:#75e2f466!important}
 body.dark.fa-editorial-refresh .hero-image-fallback,
-body.dark.fa-editorial-refresh .hero-location-caption{background:rgba(28, 17, 21, .94)!important;color:#edf5ff!important;border-color:#45617e!important}
-body.dark.fa-editorial-refresh .hero-photo-status{background:rgba(28, 17, 21, .9)!important;color:#f3f7ff!important;border-color:#59718f!important}
+body.dark.fa-editorial-refresh .hero-location-caption{background:rgba(7,18,32,.94)!important;color:#edf5ff!important;border-color:#45617e!important}
+body.dark.fa-editorial-refresh .hero-photo-status{background:rgba(7,20,37,.9)!important;color:#f3f7ff!important;border-color:#59718f!important}
 body.dark.fa-editorial-refresh .hero-photo-status.is-candidate{background:#382c18!important;color:#ffedc6!important;border-color:#a88b52!important}
-body.dark.fa-editorial-refresh .hero-photo-status.is-empty{background:#221519!important;color:#F5EFEA!important;border-color:#526a89!important}
+body.dark.fa-editorial-refresh .hero-photo-status.is-empty{background:#16283e!important;color:#dce8f7!important;border-color:#526a89!important}
 body.dark.fa-editorial-refresh .fa-home-metric-explainer{background:#211A1C!important;color:#c1d0e3!important;border-color:#354e6b!important}
 body.dark.fa-editorial-refresh .fa-home-metric-explainer b{color:#ffffff!important}
 body.dark.fa-editorial-refresh .search-example-row button,
 body.dark.fa-editorial-refresh .scout-preset,
-body.dark.fa-editorial-refresh .production-spec-chip{background:#2D1B21!important;color:#dce9f8!important;border-color:#405975!important}
+body.dark.fa-editorial-refresh .production-spec-chip{background:#1b304a!important;color:#dce9f8!important;border-color:#405975!important}
 body.dark.fa-editorial-refresh .search-example-row button:hover,
 body.dark.fa-editorial-refresh .scout-preset:hover,
 body.dark.fa-editorial-refresh .production-spec-chip:hover{background:#294764!important;color:#ffffff!important}
@@ -143,8 +143,8 @@ body.dark.fa-editorial-refresh .rental-search-details>summary small,
 body.dark.fa-editorial-refresh .rental-search-note,
 body.dark.fa-editorial-refresh .production-spec-filter-head small,
 body.dark.fa-editorial-refresh .production-spec-filter-foot{color:#a9bbd0!important}
-body.dark.fa-editorial-refresh .production-spec-chip small{background:#2D1B21!important;color:#dce9f8!important}
-body.dark.fa-editorial-refresh .production-spec-tags span{background:#2D1B21!important;color:#F5EFEA!important}
+body.dark.fa-editorial-refresh .production-spec-chip small{background:#263d58!important;color:#dce9f8!important}
+body.dark.fa-editorial-refresh .production-spec-tags span{background:#1b304a!important;color:#F5EFEA!important}
 body.dark.fa-editorial-refresh .archive-render-status{background:#211A1C!important;color:#b8c8dc!important;border-color:#344e6b!important}
 body.dark.fa-editorial-refresh .fa-home-recent-favorite{background:#211A1C!important;color:#edf4fc!important;border-color:#344e6b!important}
 body.dark.fa-editorial-refresh .fa-home-recent-favorite small{color:#a9bbd0!important}
@@ -152,7 +152,7 @@ body.dark.fa-editorial-refresh .fa-home-recent-favorite small{color:#a9bbd0!impo
 /* R03: complete the map's left/right rails and address-pin treatment. */
 .fa19-address-marker{background:transparent!important;border:0!important}
 .fa19-address-pin{position:relative;width:38px;height:48px;display:block}
-.fa19-address-pin::before{content:"";position:absolute;left:5px;top:2px;width:28px;height:28px;background:#e34c5c;border:3px solid #fff;border-radius:50% 50% 50% 0;transform:rotate(-45deg);box-shadow:0 3px 10px rgba(28, 17, 21, .4)}
+.fa19-address-pin::before{content:"";position:absolute;left:5px;top:2px;width:28px;height:28px;background:#e34c5c;border:3px solid #fff;border-radius:50% 50% 50% 0;transform:rotate(-45deg);box-shadow:0 3px 10px rgba(24,39,71,.4)}
 .fa19-address-pin>span{position:absolute;z-index:1;left:14px;top:11px;width:10px;height:10px;border-radius:50%;background:#fff;border:2px solid #a21f35}
 .fa19-address-popup-address{margin:4px 0 5px!important;font-size:12px!important;font-weight:850!important;line-height:1.5!important}
 .fa19-address-popup-note{display:block;margin:5px 0 8px;font-size:10px;line-height:1.5;opacity:.8}
@@ -163,15 +163,15 @@ body.dark #appContent .fa19-region-rail.left,
 body.dark #appContent .fa19-region-rail.right,
 body.dark #appContent .fa19-map-center,
 body.dark #appContent .fa19-map-legend,
-body.dark #appContent .fa19-map-foot{background-color:#181013!important;color:#F5EFEA!important;border-color:#3E3035!important}
+body.dark #appContent .fa19-map-foot{background-color:#0d192a!important;color:#F5EFEA!important;border-color:#2b405c!important}
 body.dark #appContent .fa19-region-rail.left,
-body.dark #appContent .fa19-region-rail.right{background-image:linear-gradient(180deg,#221519,#141113)!important}
+body.dark #appContent .fa19-region-rail.right{background-image:linear-gradient(180deg,#15263c,#101e31)!important}
 body.dark #appContent .fa19-region-rail.left .fa19-region-btn,
-body.dark #appContent .fa19-region-rail.right .fa19-region-btn{background:#2C2225!important;color:#F5EFEA!important;border-color:#403236!important}
+body.dark #appContent .fa19-region-rail.right .fa19-region-btn{background:#1b2e47!important;color:#edf4ff!important;border-color:#403236!important}
 body.dark #appContent .fa19-region-rail.left .fa19-region-btn.active,
 body.dark #appContent .fa19-region-rail.right .fa19-region-btn.active{background:#2b5278!important;border-color:#80b2df!important;color:#fff!important}
 body.dark #appContent .fa19-address-pin::before{background:#ff7180;border-color:#f3f7ff;box-shadow:0 4px 12px rgba(0,0,0,.65)}
-body.dark #appContent .fa19-address-pin>span{background:#221519;border-color:#fff}
+body.dark #appContent .fa19-address-pin>span{background:#17283e;border-color:#fff}
 body.dark #appContent .fa19-address-popup .fa19-address-popup-address{color:#f2f6ff!important}
 body.dark #appContent .fa19-address-popup .fa19-address-popup-note{color:#c1d0e2!important}
 
@@ -191,16 +191,16 @@ body.dark #appContent .fa19-address-popup .fa19-address-popup-note{color:#c1d0e2
 .fa19-map-legend-area{display:inline-block!important;width:9px;height:9px;margin:0 5px 0 11px;border-radius:50%;background:#d49b41;border:1px dashed #fff;vertical-align:middle}
 /* R04: address geocoding controls live under More > Data Quality, not on the map surface. */
 .fa-address-geocode-tools{margin-top:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface,#fff);overflow:hidden}
-.fa-address-geocode-tools>summary{padding:13px 15px;font-weight:800;cursor:pointer;color:var(--ink,#221519)}
+.fa-address-geocode-tools>summary{padding:13px 15px;font-weight:800;cursor:pointer;color:var(--ink,#17263c)}
 .fa-address-geocode-body{padding:0 15px 15px;display:grid;gap:9px;color:var(--muted,#64748b);font-size:12px;line-height:1.6}
 .fa-address-geocode-body p{margin:0}
-.fa-address-geocode-body label{font-size:11px;font-weight:800;color:var(--ink,#221519)}
-.fa-address-geocode-body input{width:100%;min-width:0;padding:11px 12px;border:1px solid var(--line);border-radius:9px;background:var(--surface,#fff);color:var(--ink,#221519);font:inherit}
+.fa-address-geocode-body label{font-size:11px;font-weight:800;color:var(--ink,#17263c)}
+.fa-address-geocode-body input{width:100%;min-width:0;padding:11px 12px;border:1px solid var(--line);border-radius:9px;background:var(--surface,#fff);color:var(--ink,#17263c);font:inherit}
 .fa-address-geocode-body .button-row{display:flex;flex-wrap:wrap;gap:7px;margin:0}
-.fa-address-geocode-status{padding:10px 12px;border:1px solid var(--line);border-radius:9px;background:var(--surface-soft,#f5f7fb);color:var(--ink,#221519);font-weight:700;overflow-wrap:anywhere}
+.fa-address-geocode-status{padding:10px 12px;border:1px solid var(--line);border-radius:9px;background:var(--surface-soft,#f5f7fb);color:var(--ink,#17263c);font-weight:700;overflow-wrap:anywhere}
 .fa-address-geocode-tools code{font-size:10px;overflow-wrap:anywhere}
 body.dark .fa-address-geocode-tools{background:#211A1C!important;border-color:#344e6b!important}
-body.dark .fa-address-geocode-tools>summary,body.dark .fa-address-geocode-body label{color:#F5EFEA!important}
+body.dark .fa-address-geocode-tools>summary,body.dark .fa-address-geocode-body label{color:#f0f5ff!important}
 body.dark .fa-address-geocode-body{color:#bdcbe0!important}
 body.dark .fa-address-geocode-body input{background:#141113!important;color:#F5EFEA!important;border-color:#403236!important;color-scheme:dark}
 body.dark .fa-address-geocode-status{background:#141113!important;color:#F5EFEA!important;border-color:#403236!important}
@@ -226,12 +226,12 @@ body.dark .fa-address-geocode-status{background:#141113!important;color:#F5EFEA!
 .fa19-map-saved-unmapped-list button span{font-weight:850;overflow-wrap:anywhere}
 .fa19-map-saved-unmapped-list button small{font-size:9px;color:#7d8b98}
 body.dark #appContent .fa19-map-toolbar-actions .fa19-map-saved-toggle{background:#2563EB!important;border-color:#3B82F6!important;color:#ffffff!important}
-body.dark #appContent .fa19-map-toolbar-actions .fa19-map-saved-toggle[aria-pressed="false"],body.dark #appContent .fa19-map-toolbar-actions .fa19-map-saved-toggle.is-off{background:#221519!important;border-color:#3E3035!important;color:#afbdd0!important}
-body.dark #appContent .fa19-map-saved-summary{background:#211A1C!important;border-color:#3E3035!important;color:#F5EFEA!important}
+body.dark #appContent .fa19-map-toolbar-actions .fa19-map-saved-toggle[aria-pressed="false"],body.dark #appContent .fa19-map-toolbar-actions .fa19-map-saved-toggle.is-off{background:#1a293b!important;border-color:#3a506e!important;color:#afbdd0!important}
+body.dark #appContent .fa19-map-saved-summary{background:#14243a!important;border-color:#2b405c!important;color:#d4dfeb!important}
 body.dark #appContent .fa19-map-saved-summary-head strong{color:#93C5FD!important}
 body.dark #appContent .fa19-map-saved-summary-head span,body.dark #appContent .fa19-map-saved-summary p,body.dark #appContent .fa19-map-saved-unmapped summary{color:#b4c3d5!important}
-body.dark #appContent .fa19-map-saved-unmapped{border-color:#3E3035!important}
-body.dark #appContent .fa19-map-saved-unmapped-list button{background:#2C2225!important;border-color:#3E3035!important;color:#F5EFEA!important}
+body.dark #appContent .fa19-map-saved-unmapped{border-color:#2b405c!important}
+body.dark #appContent .fa19-map-saved-unmapped-list button{background:#1a2d45!important;border-color:#38516f!important;color:#edf4ff!important}
 body.dark #appContent .fa19-map-saved-unmapped-list button small{color:#b4c3d5!important}
 body.dark #appContent .fa19-saved-pin-glyph{border-color:#fff;background:#3B82F6;color:#fff}
 body.dark #fa19-national-map .fa19-saved-pin-blue > svg > path:first-of-type{fill:#3B82F6!important;stroke:#ffffff!important}
@@ -240,19 +240,19 @@ body.dark #appContent .fa19-map-legend .fa19-map-legend-saved{background:#3B82F6
 
 /* FRAME ATLAS v15.25 — Dark Mode for Map 4-Category, Unified Search, Badge & Mobile UI */
 body.dark #appContent .fa19-map-controls-bar,
-body.dark #appContent .fa19-map-search-results{background:#211A1C!important;border-color:#3E3035!important;color:#F5EFEA!important}
+body.dark #appContent .fa19-map-search-results{background:#14243a!important;border-color:#2b405c!important;color:#e8f1ff!important}
 body.dark #appContent .fa19-map-mobile-cat-pill{background:#302327!important;color:#F4EEE7!important}
 body.dark #appContent .fa19-map-mobile-toggle,
 body.dark #appContent .fa19-map-legend-toggle,
 body.dark #appContent .fa19-map-search-row-unified button,
-body.dark #appContent .fa19-map-cat-chip{background:#2C2225!important;border-color:#3E3035!important;color:#d7e5f7!important}
+body.dark #appContent .fa19-map-cat-chip{background:#1a2d45!important;border-color:#38516f!important;color:#d7e5f7!important}
 body.dark #appContent .fa19-map-search-row-unified input,
-body.dark #appContent .fa19-map-mobile-region-row select{background:#181013!important;border-color:#3E3035!important;color:#f4f8ff!important}
+body.dark #appContent .fa19-map-mobile-region-row select{background:#0d192a!important;border-color:#38516f!important;color:#f4f8ff!important}
 body.dark #appContent .fa19-map-cat-chip[aria-pressed="true"]{background:#3b82f6!important;border-color:#60a5fa!important;color:#ffffff!important}
 body.dark #appContent .fa19-map-cat-chip[data-fa19-cat="filmed"][aria-pressed="true"]{background:#7c3aed!important;border-color:#a78bfa!important}
 body.dark #appContent .fa19-map-search-count{color:#F4EEE7!important;border-bottom-color:#403236!important}
 body.dark #appContent .fa19-map-search-show-all{background:#302327!important;border-color:#8B4657!important;color:#F4EEE7!important}
-body.dark #appContent .fa19-map-search-item{background:#141113!important;border-color:#3E3035!important;color:#f4f8ff!important}
+body.dark #appContent .fa19-map-search-item{background:#101e31!important;border-color:#2b405c!important;color:#f4f8ff!important}
 body.dark #appContent .fa19-map-search-item small,
 body.dark #appContent .fa19-search-reason{color:#a9bdd4!important}
 body.dark #appContent .fa19-search-action-label.is-mapped{background:#302327!important;color:#F4EEE7!important}
