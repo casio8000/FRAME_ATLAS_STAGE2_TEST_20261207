@@ -1,9 +1,9 @@
 {
   "build": "v15.30-integrated-20261215",
-  "cacheKey": "fa3-v15-30-black-cherry-luxury-20261215-r4",
+  "cacheKey": "fa3-v15-30-black-cherry-luxury-20261216-r5",
   "status": "STAGE2_TEST_SITE_PUBLISHED_PRODUCTION_PENDING",
   "programBuildId": "v15.30-integrated-20261215",
-  "serviceWorkerCacheKey": "fa3-v15-30-black-cherry-luxury-20261215-r4",
+  "serviceWorkerCacheKey": "fa3-v15-30-black-cherry-luxury-20261216-r5",
   "version": "15.30",
   "buildDate": "2026-12-09",
   "releaseName": "FRAME ATLAS v15.30 · 통합 기록 백업·사용자 흐름 개선",
