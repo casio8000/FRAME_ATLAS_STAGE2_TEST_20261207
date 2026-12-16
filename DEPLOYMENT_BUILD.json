@@ -1,11 +1,11 @@
 {
-  "build": "v15.30-integrated-20261215",
-  "cacheKey": "fa3-v15-30-black-cherry-luxury-20261215-r4",
+  "build": "v15.30-integrated-20261216-r5",
+  "cacheKey": "fa3-v15-30-black-cherry-luxury-20261216-r5",
   "status": "STAGE2_TEST_SITE_PUBLISHED_PRODUCTION_PENDING",
-  "programBuildId": "v15.30-integrated-20261215",
-  "serviceWorkerCacheKey": "fa3-v15-30-black-cherry-luxury-20261215-r4",
+  "programBuildId": "v15.30-integrated-20261216-r5",
+  "serviceWorkerCacheKey": "fa3-v15-30-black-cherry-luxury-20261216-r5",
   "version": "15.30",
-  "buildDate": "2026-12-09",
+  "buildDate": "2026-12-16",
   "releaseName": "FRAME ATLAS v15.30 · 통합 기록 백업·사용자 흐름 개선",
   "parentBuild": "v15.24-final-20261207-637-taxonomy",
   "baseLineage": "v15.16-20261207-integrated-r13 (GitHub casio8000/FRAME_ATLAS_STAGE2_TEST_20261207 main @ 87ba8519890c427af8f850df77f259bd8e1efe60)",
@@ -40,7 +40,7 @@
     "liveSitePublished": true,
     "localFollowupPackagePublished": false,
     "liveVsLocalStatus": "LOCAL_FINAL_PACKAGE_READY_FOR_PUBLIC_REDEPLOY",
-    "githubInspectionNote": "2026-12-13 최종 정합성 수정본: index.html(런타임·메타), 보조 HTML 2종, sw.js, DEPLOYMENT_BUILD.json, INSTALL_AND_VERIFY.ps1의 캐시 키(fa3-v15-25-black-cherry-luxury-20261213-r4)와 manifest.webmanifest(15.25-bcl-r4)를 통일하고 .github/workflows/post-deploy-smoke.yml을 추가했습니다. 공개 저장소 일괄 재게시 및 GitHub Actions·실기기 검증은 게시 후 수행합니다.",
+    "githubInspectionNote": "2026-12-16 R5 최종 정합성 재구성본: index.html, shoot-case-library.html, editorial-reference-gallery.html, sw.js, manifest.webmanifest, DEPLOYMENT_BUILD.json의 공식 식별자(v15.30-integrated-20261216-r5 / fa3-v15-30-black-cherry-luxury-20261216-r5 / 15.30-bcl-r5)와 로컬 검토 식별자(v15.30-local-review-20261216-r5)를 통일하고 R5 코어 126개 기준 PUBLISH_MANIFEST_SHA256.json을 생성했습니다. 기존 저장소 데이터 32개(R5 내 27개 실측 일치, 원격 유지 5개 명세 대조 일치·원격 실물 미실측) 및 기존 168개 기준 MANIFEST_SHA256.json은 보존합니다.",
     "deviceValidationStatus": {
       "pcEdge": "NOT TESTED",
       "iphoneSafari": "NOT TESTED"
@@ -89,16 +89,21 @@
       }
     ]
   },
-  "builtAt": "2026-12-10T16:15:00+09:00",
+  "builtAt": "2026-12-16T17:45:00+09:00",
   "stage": "stage24b-shoot-projects-verified-r2",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "notes": "v15.30: 개인 기록 통합 백업에 제안서 초안·현장 답사·장소 추가 정보를 연결하고, 네 단계 사용자 매뉴얼 및 사례집 보기 창을 적용했습니다. 기존 장소·촬영 사례·테마·개인 기록 저장 규칙은 보존합니다.",
-  "metadataUpdatedAt": "2026-12-15",
-  "displayLabel": "FRAME ATLAS v15.30 · BLACK CHERRY LUXURY r1",
-  "manifestVersion": "15.30-bcl-r1",
+  "metadataUpdatedAt": "2026-12-16",
+  "displayLabel": "FRAME ATLAS v15.30 · BLACK CHERRY LUXURY r5",
+  "manifestVersion": "15.30-bcl-r5",
   "packageFileCounts": {
-    "totalArchiveFiles": 156,
-    "manifestHashedFiles": 155,
-    "remoteDataCatalogFiles": 32
-  }
+    "r5CoreFiles": 126,
+    "publishManifestFiles": 1,
+    "publishPackageTotalFiles": 127,
+    "publishManifestHashedFiles": 126,
+    "remoteDataCatalogFiles": 32,
+    "remoteDataInR5CoreFiles": 27,
+    "remoteOnlyMaintainedDataFiles": 5
+  },
+  "localReviewBuild": "v15.30-local-review-20261216-r5"
 }

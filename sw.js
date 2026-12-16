@@ -1,5 +1,5 @@
 'use strict';
-const V="fa3-v15-30-black-cherry-luxury-20261215-r4";
+const V="fa3-v15-30-black-cherry-luxury-20261216-r5";
 const SHELL=[
   "./",
   "index.html",

@@ -1,0 +1,660 @@
+{
+  "app": "FRAME_ATLAS_3",
+  "build": "v15.30-integrated-20261216-r5",
+  "localReviewBuild": "v15.30-local-review-20261216-r5",
+  "version": "15.30",
+  "manifestVersion": "15.30-bcl-r5",
+  "cacheKey": "fa3-v15-30-black-cherry-luxury-20261216-r5",
+  "generatedAt": "2026-12-16T17:45:00+09:00",
+  "status": "READY_FOR_USER_GITHUB_PAGES_PUBLISH",
+  "selfExcludedFromHash": true,
+  "fileCount": 126,
+  "packageTotalFilesWithManifest": 127,
+  "totalBytes": 27499369,
+  "remoteDataCatalog": {
+    "manifestFile": "DATA_MANIFEST.json",
+    "totalDataFiles": 32,
+    "includedInR5Core": 27,
+    "maintainedOnRemoteRepoOnly": 5,
+    "remoteOnlyFiles": [
+      "assets/editorial-reference-master.json",
+      "assets/editorial-reference-runtime-v14.20-r01.json",
+      "assets/image-asset-registry.js",
+      "assets/image-asset-registry.json",
+      "assets/shoot-location-references.json"
+    ],
+    "remoteOnlyVerificationStatus": "METADATA_HASH_MATCHED_LIVE_REMOTE_FILE_NOT_MEASURED"
+  },
+  "files": [
+    {
+      "path": "DEPLOYMENT_BUILD.json",
+      "sizeBytes": 11076,
+      "sha256": "e91126a96058c5ae5a09818ade76b270f736cffbeb1fd08f3934e4f6f9e6654e"
+    },
+    {
+      "path": "assets/actual-shoot-cases.js",
+      "sizeBytes": 582698,
+      "sha256": "bbb50fb6314b792317eb089a598501687ad6be1e9c3b5b93ab2fa99999572fb6"
+    },
+    {
+      "path": "assets/address-coordinate-overrides-r0914-1-additions.js",
+      "sizeBytes": 15374,
+      "sha256": "91c2d4dfde21a77cf1326423d7e64b1e4917a10331624dad77d8900bc0dd06fd"
+    },
+    {
+      "path": "assets/address-coordinate-overrides-stage23-r09-5.js",
+      "sizeBytes": 8863,
+      "sha256": "8d13b9891f3312278015edf26d66a2abc6b8c94c5be07e952d5fe9eac96a47fa"
+    },
+    {
+      "path": "assets/address-coordinate-queue-stage23-r09-6.js",
+      "sizeBytes": 3248,
+      "sha256": "6bd80c7293a865b79d24f074cddcaf91b271500793d05c6c434b8861b2c0ba78"
+    },
+    {
+      "path": "assets/address-geocoder-request-v14.20.js",
+      "sizeBytes": 1617,
+      "sha256": "148fe92423d722ea0c6081ff066117e61bfc3e916c13d0294b763f99744990a0"
+    },
+    {
+      "path": "assets/address-map-v14.18.js",
+      "sizeBytes": 6018,
+      "sha256": "9dad94ea7438cd4cac265bcaa092ad1450bc548e1bd92661c915358bc5537fe1"
+    },
+    {
+      "path": "assets/app-shell.css",
+      "sizeBytes": 6185,
+      "sha256": "0b059ff2f6e839b77e9b4875fbf138ec3a5ccf06f95baa59f04515bb38ac3388"
+    },
+    {
+      "path": "assets/brand-logos/logo-a-wordmark-dark.svg",
+      "sizeBytes": 876,
+      "sha256": "f7063059f29a7c552f8f2eea56a8e6a5dee6088d351c15510b32d564be835679"
+    },
+    {
+      "path": "assets/brand-logos/logo-a-wordmark-light.svg",
+      "sizeBytes": 876,
+      "sha256": "da55dfb3e594fa8b80ab2fe5f5b9c76cfa616f8cc0b32e10c4dd0223cdd061c7"
+    },
+    {
+      "path": "assets/brand-logos/logo-abc-comparison.png",
+      "sizeBytes": 117447,
+      "sha256": "a3bb3c6afebf533791796c787a140379b869e18b7717a1671b3c3a4fd624e20e"
+    },
+    {
+      "path": "assets/brand-logos/logo-b-monogram-dark.svg",
+      "sizeBytes": 584,
+      "sha256": "b6d5a6f0f570c4ca94c56981ed5439bf26b728b82008db95f634a090022fb310"
+    },
+    {
+      "path": "assets/brand-logos/logo-b-monogram-light.svg",
+      "sizeBytes": 584,
+      "sha256": "1c29cdf4d3586d18b3d97821b81e4631ac1a244e6b93edf0d05c1c5bcadfd9f2"
+    },
+    {
+      "path": "assets/brand-logos/logo-c-emblem-dark.svg",
+      "sizeBytes": 1251,
+      "sha256": "497338fb754d861e3c4a2efa7966eb2f8ab4f7153947f6d7258ae09d41ee9680"
+    },
+    {
+      "path": "assets/brand-logos/logo-c-emblem-light.svg",
+      "sizeBytes": 1255,
+      "sha256": "bac0c66b1067df7db9c0d58e1574ba6436e3b35cdf5b361c43cbcf1710ce4865"
+    },
+    {
+      "path": "assets/c13-c14-safe-workflow-v1.js",
+      "sizeBytes": 17593,
+      "sha256": "9c4fc72fee6d0dc2ef62cda5720f710af60029c621cf2a942704fddd04996e58"
+    },
+    {
+      "path": "assets/catalog-provenance-v12.96.json",
+      "sizeBytes": 362136,
+      "sha256": "aaca8c16e30dbf4c04b8f57bc0303eaa9644ba71353c729cb930638407c97441"
+    },
+    {
+      "path": "assets/data-source-config-v15.js",
+      "sizeBytes": 22765,
+      "sha256": "acdf4016edd0f1229f4c8942fef2159252429b3af384478bee8ee47af65fa9db"
+    },
+    {
+      "path": "assets/editorial-gallery-data-loader-v14.20.js",
+      "sizeBytes": 9677,
+      "sha256": "d06efc2f7dc3d90bfeb682263e88e1c68a011a2ad17d2f92bb878aeb65a1ff8d"
+    },
+    {
+      "path": "assets/editorial-reference-library.js",
+      "sizeBytes": 2544548,
+      "sha256": "dbdc03c06133e4ecb2d4317481c5037353c7e77a83d175c35f012da5254abbcd"
+    },
+    {
+      "path": "assets/editorial-reference-meta.js",
+      "sizeBytes": 102860,
+      "sha256": "155f44dcde4e806ea51bbd4dcd24c0459ad35858ed15c326b9d4e39d9d37ca0b"
+    },
+    {
+      "path": "assets/editorial-similarity.js",
+      "sizeBytes": 6350,
+      "sha256": "2a202b64ec878d4afa35c14aa50058b149949c7295353692e40dca81b09759c6"
+    },
+    {
+      "path": "assets/fa-bcl-dark-fix.css",
+      "sizeBytes": 16147,
+      "sha256": "30c61a4f7225cddf3673e70e6de6c6fd0645918b4f9916b0e626aabb0bdd2e8e"
+    },
+    {
+      "path": "assets/fa-client-proposal-v15.28.js",
+      "sizeBytes": 44160,
+      "sha256": "9700fe62d6c5032b2c3f6f55bdd9b64334e8920bc92d1f3b35348f5d6abe42c9"
+    },
+    {
+      "path": "assets/fa-pdf-viewer-v15.30.js",
+      "sizeBytes": 7849,
+      "sha256": "8b647ea45d40f53a351a0eb223095305f01cb1419529a9857da07cee1139440a"
+    },
+    {
+      "path": "assets/fa-scout-pro-v15.29.js",
+      "sizeBytes": 23507,
+      "sha256": "40da73c74820b188bf0f4d70dc46d3d59151c70fa0ef12866ac84f1e71029d08"
+    },
+    {
+      "path": "assets/fa-stability-v15.26.js",
+      "sizeBytes": 2372,
+      "sha256": "3b7da9c6604baae88e3fedeb4c0468134342d8ba41bb484fc974a8c1f9f1f1b3"
+    },
+    {
+      "path": "assets/fa-sun-weather-v15.27.js",
+      "sizeBytes": 32283,
+      "sha256": "ce3f471014f5afad8d6755acf10c0e360a98a3f36b524d5575ea629ad52b26f2"
+    },
+    {
+      "path": "assets/fonts/CormorantGaramond-Bold.woff2",
+      "sizeBytes": 122452,
+      "sha256": "53416726c45d62aa398ff3b02c5d5b1cbf7e5b2a43d707f7a4d9ff7acd741cb1"
+    },
+    {
+      "path": "assets/fonts/CormorantGaramond-BoldItalic.woff2",
+      "sizeBytes": 81136,
+      "sha256": "ead0ec3af706b5032d0202a58ac379c6c1ff7b5fa1cfbd09bccf63eef8db6148"
+    },
+    {
+      "path": "assets/fonts/CormorantGaramond-Italic.woff2",
+      "sizeBytes": 85924,
+      "sha256": "7af039ce0c11ed10e69ff383c1f0b1de4faf549885fe46433b238ac238ebd94f"
+    },
+    {
+      "path": "assets/fonts/CormorantGaramond-Regular.woff2",
+      "sizeBytes": 127608,
+      "sha256": "aef7a0e25174332f58947e752493b40812a9140333f539397920bfa617f548f9"
+    },
+    {
+      "path": "assets/fonts/FONT_LICENSE_NOTICE.txt",
+      "sizeBytes": 3659,
+      "sha256": "e2fcd343bfe91fae5d693e66d468d19005b3aa6168ebec47da43415a1c47f135"
+    },
+    {
+      "path": "assets/fonts/MaruBuri-Bold.woff2",
+      "sizeBytes": 298652,
+      "sha256": "11c4641d3fe9b33efcf7c0687de91a5b6db724605ab75323557da138da543d12"
+    },
+    {
+      "path": "assets/fonts/MaruBuri-Regular.woff2",
+      "sizeBytes": 276848,
+      "sha256": "4de2250aaa693265594b92b7dba7d002b042ec6ee09d56bbb30fda6d112ef835"
+    },
+    {
+      "path": "assets/fonts/MaruBuri-SemiBold.woff2",
+      "sizeBytes": 315464,
+      "sha256": "340e4dcbf466028565d194cab86159dc40cedaf8e38db5429472a2468d8036f8"
+    },
+    {
+      "path": "assets/fonts/PretendardVariable.woff2",
+      "sizeBytes": 2057688,
+      "sha256": "9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4"
+    },
+    {
+      "path": "assets/geocoder-provider-config-v14.18.js",
+      "sizeBytes": 8710,
+      "sha256": "e4b59fdff98307a7fe31ab37f1a575ddd9690d8c2dd4b772d708dd6f9667db46"
+    },
+    {
+      "path": "assets/glass-house-coordinate-r09-14-5.js",
+      "sizeBytes": 987,
+      "sha256": "4083deceef7bab1c144ad0e5f21f0cd278286b108e1fa640d3edd1a4a919767a"
+    },
+    {
+      "path": "assets/home-layout-v15.11-r08.css",
+      "sizeBytes": 18679,
+      "sha256": "dd6fe44010d3a2c09ded20a4f25ca64a26429ec98e8d6fbbd39469a5180cefd2"
+    },
+    {
+      "path": "assets/image-asset-local-index.js",
+      "sizeBytes": 2851,
+      "sha256": "a05d8f7bf09bf308a9b542f3bd948bab8d64b3716962d9278de2b4bf0d8dfd78"
+    },
+    {
+      "path": "assets/image-asset-runtime-v15.js",
+      "sizeBytes": 11213,
+      "sha256": "bf26b1989d80e547a8c0d5590714e78364ed0f8721ff59ae78351645fe35eb66"
+    },
+    {
+      "path": "assets/image-asset-trust-v14.25.js",
+      "sizeBytes": 39617,
+      "sha256": "2579e4fc4dc37663fb204f32077ad3a0a2b5cb55470f1a0b8cba798ad01f6603"
+    },
+    {
+      "path": "assets/image-library.js",
+      "sizeBytes": 285712,
+      "sha256": "b5ce4a9da6e58c248460ed12904bbeddd11985d41c37fb588a82813dcf4c01c7"
+    },
+    {
+      "path": "assets/image-original-archive-g6-r01.js",
+      "sizeBytes": 17399,
+      "sha256": "a5d0a59d15ac63fc22492584affa162cc7021d167fd501d2711f1ec46780b492"
+    },
+    {
+      "path": "assets/image-url-audit-v14.20.js",
+      "sizeBytes": 12588,
+      "sha256": "6375bf02f0bd681263f3d73130f969cc370c3fc53aea4bf8d11c2c886942dccd"
+    },
+    {
+      "path": "assets/images/fallback/fa3-001__c5cd07bbbf.jpg",
+      "sizeBytes": 482481,
+      "sha256": "71dc23c262f9303dfeb9cfdd8d89f8d52afce2d288e4c165615502e3aabbe651"
+    },
+    {
+      "path": "assets/images/fallback/fa3-004__4f529c99f5.jpg",
+      "sizeBytes": 208839,
+      "sha256": "68c89122220578a28cb09d26535af95fb599b1dc91d9fb80804dcad687d6b600"
+    },
+    {
+      "path": "assets/images/fallback/fa3-012__df26a93cae.jpg",
+      "sizeBytes": 191686,
+      "sha256": "951e5c50a4e7071c3613b6c35b08d01685bc7d2d4487adf8f8a420b816201d96"
+    },
+    {
+      "path": "assets/location-resolution.R01.js",
+      "sizeBytes": 136540,
+      "sha256": "b1a22d370a99dc7ff12af295c84156dee094198b292a2eba7d9742f0197d13f7"
+    },
+    {
+      "path": "assets/location-resolution.R09.14.7-place-image-index.js",
+      "sizeBytes": 30652,
+      "sha256": "0260c7c2443503688523dd757849e1edb37c968c79a408d68de5980e3d35d22b"
+    },
+    {
+      "path": "assets/location-resolution.R09.14.7-visual-reference-additions.js",
+      "sizeBytes": 58946,
+      "sha256": "7a127495aed939e01eabbeb8075091706c8a0018bfcf816eb742c248efa68584"
+    },
+    {
+      "path": "assets/logo-bing.svg",
+      "sizeBytes": 265,
+      "sha256": "4ddcbe425b18d4fe972a1e2b34ab59778ab7cc0dccd1ddde8425080579912441"
+    },
+    {
+      "path": "assets/logo-google.svg",
+      "sizeBytes": 540,
+      "sha256": "5d9f8e2b6092766f8d48e1078fe99704c7816505a6c5994feffd7821452142b5"
+    },
+    {
+      "path": "assets/logo-naver.svg",
+      "sizeBytes": 192,
+      "sha256": "26b0aa1cbfb630e81556820baf43e20d4c06c47eea846a1aa7300fbda90d8585"
+    },
+    {
+      "path": "assets/manuals/frame-atlas-photographer-casebook.pdf",
+      "sizeBytes": 6733861,
+      "sha256": "64dd64d7e1d8067d71b11e63a74cff8559498078d92ff4b55c2e015dc2a3e351"
+    },
+    {
+      "path": "assets/map-coordinates-637-final.js",
+      "sizeBytes": 74561,
+      "sha256": "7fbebc5786d5ecb0934dcff59f63196716e608fbdf9ebd4a7bab203b5e7f36ce"
+    },
+    {
+      "path": "assets/map-engine-kakao-adapter-r0912.js",
+      "sizeBytes": 28161,
+      "sha256": "6ac561444c8a1c223a4674e222916792f7b4c8b0715b3771e097c3406bede870"
+    },
+    {
+      "path": "assets/map-navigation-links-v14.20.js",
+      "sizeBytes": 2435,
+      "sha256": "abe0803446246c1e71675b0ec203ecae01b0262a590893e3526df48c2c327ddc"
+    },
+    {
+      "path": "assets/mobile-iphone-optimized-r01.css",
+      "sizeBytes": 39784,
+      "sha256": "f6d8c0505373084776286287c171ca0ca16ad14c0f7fda9b22a9661f0fb0b9b8"
+    },
+    {
+      "path": "assets/mobile-iphone-optimized-r02.css",
+      "sizeBytes": 18637,
+      "sha256": "3d642137d8a1845cab842e38d7dd6622f65fda901bbc9f975dd2db1612d87214"
+    },
+    {
+      "path": "assets/national-distribution-v1.js",
+      "sizeBytes": 93083,
+      "sha256": "57293d469b8a6f86dc64ed6a51de0ae016ada9f03a761af3a56c956e17e24a03"
+    },
+    {
+      "path": "assets/photo-cover-address-assignment-stage23-r09-7.js",
+      "sizeBytes": 6413,
+      "sha256": "56b57094f80c9550818dba3a3c138a836c6a0204411bdd266eb978524a364145"
+    },
+    {
+      "path": "assets/photo-cover-overrides-stage21.js",
+      "sizeBytes": 249146,
+      "sha256": "36a46184e7e0f88d213d56908efea7bf630bfbb4e3c1b57b95997832715d7755"
+    },
+    {
+      "path": "assets/photo-cover-overrides-stage22-r08.js",
+      "sizeBytes": 268218,
+      "sha256": "f0f614124b4085feca5c50ca6f9c676423cc38ef161640b5db7a013ef03fb9f9"
+    },
+    {
+      "path": "assets/photo-cover-overrides-stage23-r09-5-verified-additions.js",
+      "sizeBytes": 2077,
+      "sha256": "2606153b96f44a97b3c8e1dfd0163efd33a45a619293a0ffb00c8a0dd2f5fe9d"
+    },
+    {
+      "path": "assets/photo-cover-overrides-stage23-r09-6-review-hold.js",
+      "sizeBytes": 2664,
+      "sha256": "8693bae316ae6321af98fa3af74f3eb417975b8b357136b3f82a7e99b269a7c8"
+    },
+    {
+      "path": "assets/photo-external-fallbacks-r09-14-5.js",
+      "sizeBytes": 7693,
+      "sha256": "c24156a5f6cea26e21380423d22d35314a04051a0deef6035ac56059b34f331c"
+    },
+    {
+      "path": "assets/photo-mood-references-v14.17.js",
+      "sizeBytes": 811,
+      "sha256": "589db04235fb73914d05570ad701bfb715205693a5a34251132efcf6d4ba3d68"
+    },
+    {
+      "path": "assets/place-address-research-stage22-r04.js",
+      "sizeBytes": 56767,
+      "sha256": "3bcc68e2a1fec34f6245325aca8c0c6d06218a7f1b5ea11d2614759ce07dad4d"
+    },
+    {
+      "path": "assets/place-address-research-stage22-r05.js",
+      "sizeBytes": 12302,
+      "sha256": "cb62b4a742c9225fb947b0e95fe85f77c341c48a2b9701a3e0bd34602cde41fd"
+    },
+    {
+      "path": "assets/place-address-research-stage22-r06.js",
+      "sizeBytes": 3836,
+      "sha256": "6332a030074b5bd104fa7e1975b898f12f05ac5edf14227c6a4f51c0ed903726"
+    },
+    {
+      "path": "assets/place-address-research-stage22-r08.js",
+      "sizeBytes": 7140,
+      "sha256": "6c76b952b4ae41395f7f385bfbd5ed5a50d8851a4d7476dd11096ce273d0d5cb"
+    },
+    {
+      "path": "assets/place-address-research-stage22-r09.js",
+      "sizeBytes": 43031,
+      "sha256": "0af0bae870e5882f26b0b20f8f3cd5bb7797c928aa831b78c88fda012dbe033c"
+    },
+    {
+      "path": "assets/place-content-relations.js",
+      "sizeBytes": 591655,
+      "sha256": "b320c5e1bcdb5f8cf2bc2512a3c22edd2f629e71a17f699cdd086daf2b891ba5"
+    },
+    {
+      "path": "assets/place-image-r14-fixes.js",
+      "sizeBytes": 14472,
+      "sha256": "7318d96e3efc3a7e766ba2b936d1a7727613059a42858a88677c027ce00fbe18"
+    },
+    {
+      "path": "assets/place-image-repairs-r09-14-10.js",
+      "sizeBytes": 11072,
+      "sha256": "a9256fdb903f78bcb3a269bd0eed6ea3c17433f9fdc9a01359b02b1f6f81aa48"
+    },
+    {
+      "path": "assets/place-image-repairs-r09-14-7.js",
+      "sizeBytes": 12187,
+      "sha256": "65bc9c09c589eb7f4b2d2fc3c2ac1a751b4af7598d5a234280e84fb6f86d3301"
+    },
+    {
+      "path": "assets/place-image-selection-r09-14-6.js",
+      "sizeBytes": 2274,
+      "sha256": "ded2f767a91f3f593e15c1d61a5620085e4d5cea8ae75f317f1d1dd1ea0dd8ee"
+    },
+    {
+      "path": "assets/place-image-stability-r12.js",
+      "sizeBytes": 27467,
+      "sha256": "37ad25194929c3fd6901c7069d4a9f2f5f9016c0aaa3d4de969d8dea7c637727"
+    },
+    {
+      "path": "assets/place-image-workflow-repair-r10.js",
+      "sizeBytes": 18082,
+      "sha256": "0bfc6d5b39c40bfbe680270e884dcf80205f02c165509fa12638351ed1252d8b"
+    },
+    {
+      "path": "assets/place-save-bridge.js",
+      "sizeBytes": 10194,
+      "sha256": "667a0d707e0f1f019b315e13403f89b1c8096b657828526e5bc99ed04e315b56"
+    },
+    {
+      "path": "assets/r14-design-system.css",
+      "sizeBytes": 32307,
+      "sha256": "2378c1056e09ba3587ed558216b2e7f55a7c55f52c9db16d7ce0c65e28d01b7a"
+    },
+    {
+      "path": "assets/r14-smart-features.js",
+      "sizeBytes": 10121,
+      "sha256": "6cca15aa6e318be9d19c86ca27fe3b447f3c5a8e8e668b03bb2fe5cd5009ca2e"
+    },
+    {
+      "path": "assets/r15-image-recovery.js",
+      "sizeBytes": 36645,
+      "sha256": "22b6d13e2f08b28305635b0eb89f60d0f40f683186ade362bddcd3c245791a7c"
+    },
+    {
+      "path": "assets/rental-personal-refresh-v1.js",
+      "sizeBytes": 15639,
+      "sha256": "e9f7cd818c88b7a96f7e2fbb8245ef954648cb72b8abfa52d799ac0cf7c37c83"
+    },
+    {
+      "path": "assets/shoot-case-library.js",
+      "sizeBytes": 58751,
+      "sha256": "f3b716ad9c796a8501f09a2b86276db2b907616d9718d9e6afbfc8a74d7be945"
+    },
+    {
+      "path": "assets/shoot-location-reference-library.js",
+      "sizeBytes": 29669,
+      "sha256": "d4861dc90047fa7a3bbe423121fa0f7c90db1b756d201df10c39803583e59cbc"
+    },
+    {
+      "path": "assets/shoot-location-references.js",
+      "sizeBytes": 449428,
+      "sha256": "4939b55dda392eb592d12eca9e3b091fb175e85292daca748922585f4108bbfd"
+    },
+    {
+      "path": "assets/shootcase-evidence-v14.16.js",
+      "sizeBytes": 60770,
+      "sha256": "39a5dd8f7fbaafdb35c1d600a3d2bdd6da13eaf09142a427911a47df9f3d16fb"
+    },
+    {
+      "path": "assets/shootcase-evidence-v14.16.json",
+      "sizeBytes": 69405,
+      "sha256": "063fb0199f0c100b2456ef32db222656c90a055a923fac2ff74e9e785185838b"
+    },
+    {
+      "path": "assets/stage21-visual-fixes.css",
+      "sizeBytes": 10147,
+      "sha256": "1550d379f4b1b66b5ed303ea1fb12978cc4ab0a85b6e5db351d5d48eda11a9b1"
+    },
+    {
+      "path": "assets/stage22-map-project-darkmode.css",
+      "sizeBytes": 21400,
+      "sha256": "65f449f67eccfa28d812f69662fb95de58b880255bedfcd14e631ffa77859810"
+    },
+    {
+      "path": "assets/ui-arrows-v15.15-r12.css",
+      "sizeBytes": 44718,
+      "sha256": "9d57a54cbe647179880f9a186e0ed60182fc3482e7682030dbe402416cb7e836"
+    },
+    {
+      "path": "assets/ui-cleanup-v15.12-r09.css",
+      "sizeBytes": 10842,
+      "sha256": "f0c79c6b56234343901f49e4b4b42072f7c7c6132bf59b534ac9058055fde65a"
+    },
+    {
+      "path": "assets/ui-consistency-v15.13-r10.css",
+      "sizeBytes": 25547,
+      "sha256": "84654848451588d6b16a638d5a0715d23ca26fea7ec36ab07739ab21dc7ed693"
+    },
+    {
+      "path": "assets/ui-polish-v15.14-r11.css",
+      "sizeBytes": 4734,
+      "sha256": "98c1f19e87ed99d788db73e42c34ad45544e586071de3d4ed35678979a5f5623"
+    },
+    {
+      "path": "assets/visual-place-search-engine.js",
+      "sizeBytes": 85257,
+      "sha256": "ebe1cc5d67862afc8d8ab4e223ee03571f77cd34e31623da1d935b8c5789434d"
+    },
+    {
+      "path": "assets/visual-place-search.css",
+      "sizeBytes": 23492,
+      "sha256": "4b5a48b4b2def7581311cf437f82c56b24cd520111d03b722da249d8f7022c10"
+    },
+    {
+      "path": "assets/visual-place-search.js",
+      "sizeBytes": 104488,
+      "sha256": "dc7108c1db1101eb7b4b8aee81361667ba59723ceacf533661be103b0f3b3416"
+    },
+    {
+      "path": "catalog-evidence-v12.88.js",
+      "sizeBytes": 42650,
+      "sha256": "b3bc7310a8b5acea9b91982e6f5cf254941d800ad2035d6c9291131a14c9738c"
+    },
+    {
+      "path": "editorial-reference-gallery.html",
+      "sizeBytes": 868916,
+      "sha256": "433f0e741909c26a88414fb233c8300dc38f00685d6fc2701b2a3ea61fcd271f"
+    },
+    {
+      "path": "icons/apple-touch-icon.png",
+      "sizeBytes": 43679,
+      "sha256": "9804018cea14b3bb0e1d2e3791b8371b4314bfc06b1fd86872a70c51de357ecd"
+    },
+    {
+      "path": "icons/bcl-apple-touch-icon.png",
+      "sizeBytes": 8462,
+      "sha256": "03be7f4550798b85c4329a3ea8753df99cca2f48cfb37a0a092935b00f6a5947"
+    },
+    {
+      "path": "icons/bcl-favicon-16.png",
+      "sizeBytes": 780,
+      "sha256": "9f40960b350cb9b399c1453b28f1bf6ac5274c483dbaa1c21c3ae9a2c7694705"
+    },
+    {
+      "path": "icons/bcl-favicon-32.png",
+      "sizeBytes": 1835,
+      "sha256": "dd176a807c0bc79eef1afb582643e1706bc95fb5f972003801deeb1bf0096045"
+    },
+    {
+      "path": "icons/bcl-favicon.ico",
+      "sizeBytes": 2665,
+      "sha256": "6b91b0edf0fb46b5fad3d69ffe485f20699759c1fbd73c3f48ec6dd5c9f974b1"
+    },
+    {
+      "path": "icons/bcl-icon-192.png",
+      "sizeBytes": 13321,
+      "sha256": "1e8398146f2ac339cf9375381b657358d8742c5ce68b3096f2f8ea8c83e4c4c2"
+    },
+    {
+      "path": "icons/bcl-icon-512-maskable.png",
+      "sizeBytes": 22706,
+      "sha256": "783f81f3b22c872410376627ab20d026e7479ef87f3d7c29126c8c8556a295f1"
+    },
+    {
+      "path": "icons/bcl-icon-512.png",
+      "sizeBytes": 28853,
+      "sha256": "adb0bd79c1a2a086ac47ad5d4d8a067a6a7eb2a6c2846423592903690e047e5f"
+    },
+    {
+      "path": "icons/favicon-16.png",
+      "sizeBytes": 810,
+      "sha256": "de218b31147cdc3a676ad48b338523e40da5f006a41389e0d0dce6bb8c7cf98e"
+    },
+    {
+      "path": "icons/favicon-32.png",
+      "sizeBytes": 2413,
+      "sha256": "2ab668a3302ce14fdeac5a4507bae7a4205fbffef0c46c16f97f75d5a51ab800"
+    },
+    {
+      "path": "icons/favicon.ico",
+      "sizeBytes": 3265,
+      "sha256": "07182730185ba985be95ce0ad62b7ebf9b21083753d9fbee5fff117352357fc0"
+    },
+    {
+      "path": "icons/icon-192.png",
+      "sizeBytes": 47666,
+      "sha256": "90dc724890437dff9a14724ddc85c9fa5c516f153717d95f398822c6e4cb6e76"
+    },
+    {
+      "path": "icons/icon-512-maskable.png",
+      "sizeBytes": 126391,
+      "sha256": "036a5bc0f8569f3989d1606e7631bf90772414d564265b65ddee27d5534eab96"
+    },
+    {
+      "path": "icons/icon-512.png",
+      "sizeBytes": 169307,
+      "sha256": "8ac8ceb5784e66a9eb2a430863d34aa0ce4ed27783090cd06d08fe27edb4b8e0"
+    },
+    {
+      "path": "index.html",
+      "sizeBytes": 1667468,
+      "sha256": "8a5f85711960714ad9af4dba3344964e2ddada1226c0915604e10e159e4c3935"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "sizeBytes": 750,
+      "sha256": "c571d6bf960858efab630e51c2065acd4e9cf5e95204c6a9c0a4e6f084c228e2"
+    },
+    {
+      "path": "places-200.js",
+      "sizeBytes": 1355949,
+      "sha256": "a680a5030a75169c85645bc1cde008ff8e1087530fa01f68db61be8b9a8b86ec"
+    },
+    {
+      "path": "places-additions.js",
+      "sizeBytes": 4660977,
+      "sha256": "4d6ced59cf08039a66828d2f504a78521e23f1e3312a34742d504df58afb98d2"
+    },
+    {
+      "path": "runtime-audit.js",
+      "sizeBytes": 38318,
+      "sha256": "9d2ef4a33b128e4f9ab008debba578627a42ca9023050b9e9147dae4b926f77c"
+    },
+    {
+      "path": "shoot-case-library.html",
+      "sizeBytes": 61960,
+      "sha256": "6d3d03a0b5b478d80c00222f27dc50c48390dd1ac2b9e50f643c05e4f32b492d"
+    },
+    {
+      "path": "sw.js",
+      "sizeBytes": 10193,
+      "sha256": "8abb0dec4b5a4f83f43e38798ee39cd32a957a93d8a3c2dfcc9dfaf9bc4751d0"
+    },
+    {
+      "path": "v14.20-user-requested-fixes.css",
+      "sizeBytes": 9043,
+      "sha256": "cc7e01d1616dd7a9b9a5469d8d039fe0aff16bac41a1f92eec04a2c0acf7ea6d"
+    },
+    {
+      "path": "v14.20-user-requested-fixes.js",
+      "sizeBytes": 49154,
+      "sha256": "ad572f1692b58b293794aa9303b027481e8ebc71da15236aed4e17a1670246b1"
+    },
+    {
+      "path": "v14.25-requested-completion.css",
+      "sizeBytes": 2928,
+      "sha256": "2ef4e79029de298d31c4059e1bb33535551a257f3e97a7ab0a7fc4cca144fe6e"
+    }
+  ]
+}
