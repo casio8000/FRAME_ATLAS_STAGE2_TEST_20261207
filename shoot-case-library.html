@@ -2,12 +2,12 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="fa-build" content="v15.25-adaptive-20261210-integrated">
-<meta name="fa-cache-key" content="fa3-v15-25-black-cherry-luxury-20261213-r4">
-<meta name="fa-local-review-build" content="v15.25-adaptive-20261210-integrated">
+<meta name="fa-build" content="v15.30-integrated-20261216-r5">
+<meta name="fa-cache-key" content="fa3-v15-30-black-cherry-luxury-20261216-r5">
+<meta name="fa-local-review-build" content="v15.30-local-review-20261216-r5">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#141113">
-<title>실제 촬영 사례 아카이브 · FRAME ATLAS v15.25</title>
+<title>실제 촬영 사례 아카이브 · FRAME ATLAS v15.30</title>
 <style>
 :root{color-scheme:dark;--bg:#0c1522;--panel:#142238;--card:#192b43;--line:#2a3e58;--ink:#f1f5fa;--muted:#a9b8ca;--accent:#8fc3ff;--good:#8bd3ac;--soft:#20354e}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",sans-serif;line-height:1.55}
@@ -227,7 +227,7 @@ dialog#caseDetailDialog::backdrop{background:rgba(2,8,16,.78);backdrop-filter:bl
 </style>
 <style id="case-detail-image-source-hint">.media-item .image-source-hint{position:absolute;left:7px;bottom:31px;max-width:calc(100% - 14px);padding:4px 6px;border-radius:6px;background:rgba(5,12,20,.78);color:#e7edf4;font-size:9px;line-height:1.35}.case-reference-grid .media-item .image-source-hint{left:4px;bottom:4px;font-size:8px}.case-detail-toolbar{justify-content:space-between}</style>
 <link rel="stylesheet" href="assets/mobile-iphone-optimized-r01.css">
-<meta name="fa-build" content="v15.25-adaptive-20261210-integrated">
+<meta name="fa-build" content="v15.30-integrated-20261216-r5">
 <link rel="stylesheet" href="assets/r14-design-system.css">
 
 
@@ -441,11 +441,11 @@ html.fa-bcl-dark .top.fa-page-nav,body.dark .top.fa-page-nav{
     }
   }catch(_e){}
 })();</script>
-<link rel="icon" type="image/x-icon" sizes="16x16 32x32" href="icons/bcl-favicon.ico?v=15.25-bcl-r4">
-<link rel="icon" type="image/png" sizes="16x16" href="icons/bcl-favicon-16.png?v=15.25-bcl-r4">
-<link rel="icon" type="image/png" sizes="32x32" href="icons/bcl-favicon-32.png?v=15.25-bcl-r4">
+<link rel="icon" type="image/x-icon" sizes="16x16 32x32" href="icons/bcl-favicon.ico?v=15.30-bcl-r5">
+<link rel="icon" type="image/png" sizes="16x16" href="icons/bcl-favicon-16.png?v=15.30-bcl-r5">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/bcl-favicon-32.png?v=15.30-bcl-r5">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" sizes="180x180" href="icons/bcl-apple-touch-icon.png?v=15.25-bcl-r4">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/bcl-apple-touch-icon.png?v=15.30-bcl-r5">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="FRAME ATLAS">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -518,8 +518,8 @@ html.dark .fa-logo-light,body.dark .fa-logo-light{display:none!important}
 <script id="fa-v1512-archive-arrow-navigation">(function(){
   var back=document.getElementById('returnPrevious'),top=document.getElementById('archiveBackToTop');
   var nav=document.createElement('nav');nav.className='fa-floating-arrow-controls';nav.setAttribute('aria-label','화면 이동');
-  if(back){back.textContent='←';back.setAttribute('aria-label','메인 화면으로 돌아가기');back.title='메인 화면으로 돌아가기';nav.appendChild(back);}
-  if(top){top.textContent='↑';top.setAttribute('aria-label','맨 위로');top.title='맨 위로';nav.appendChild(top);}
+  if(back){back.innerHTML='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg>';back.setAttribute('aria-label','메인 화면으로 돌아가기');back.title='메인 화면으로 돌아가기';nav.appendChild(back);}
+  if(top){top.innerHTML='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>';top.setAttribute('aria-label','맨 위로');top.title='맨 위로';nav.appendChild(top);}
   document.body.appendChild(nav);
 })();</script>
 <script>document.getElementById("returnPrevious")?.addEventListener("click",function(){const params=new URLSearchParams(location.search);const place=params.get("place")||params.get("faReturnPlace")||"";const target=new URL("index.html",location.href);target.searchParams.set("faReturnShootCase","1");if(place)target.searchParams.set("faReturnPlace",place);location.assign(target.href);});</script>
