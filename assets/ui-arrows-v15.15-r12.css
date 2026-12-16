@@ -1340,3 +1340,20 @@ body.dark .project-page textarea {
   aspect-ratio: 16 / 10;
   overflow: hidden;
 }
+
+/* v15.30 r5: ensure SVG arrow icons align cleanly and page bottom has safe clearance */
+.gallery-floating-controls svg,
+.fa-floating-arrow-controls svg,
+#faFloat svg,
+.floating-top-button svg {
+  display: block;
+  width: 20px;
+  height: 20px;
+}
+@media (max-width: 768px) {
+  .shell,
+  main.wrap,
+  body > .wrap {
+    padding-bottom: calc(128px + env(safe-area-inset-bottom, 0px)) !important;
+  }
+}

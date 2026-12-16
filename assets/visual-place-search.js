@@ -322,7 +322,7 @@
 
         <div class="fa-vps-profile" id="faVpsProfile" hidden></div>
         <div class="fa-vps-adaptive-board" id="faVpsAdaptiveBoard" hidden></div>
-        <div class="fa-vps-dynamic-tax" id="faVpsDynamicTaxonomy"></div>
+        <details class="fa-vps-advanced fa-vps-tax-details" id="faVpsDynamicTaxonomyDetails"><summary>세부 속성·분류 조건 선택 (A. 장소 고유 속성 · B. 사진·촬영 환경 속성)</summary><div class="fa-vps-dynamic-tax" id="faVpsDynamicTaxonomy"></div></details>
         <details class="fa-vps-advanced"><summary>축별 가중치 및 기존 세부 조건 (공간 18 · 태그 30 · 계절·날씨)</summary>
           <div class="fa-vps-advanced-body">
             <div class="fa-vps-criteria-board" id="faVpsCriteriaBoard"></div>
@@ -1477,7 +1477,7 @@ Rules:
   }
 
   function onChange(e){
-    if(e.target&&e.target.id==='faVpsFiles'){addFiles(e.target.files);e.target.value='';}
+    if(e.target&&e.target.id==='faVpsFiles'){const taxDet=$('faVpsDynamicTaxonomyDetails');if(taxDet)taxDet.open=true;addFiles(e.target.files);e.target.value='';}
     else if(e.target&&e.target.id==='faVpsRegion'){state.region=e.target.value||'all';state.regionManual=true;renderDynamicTaxonomyBoard();}
     else if(e.target&&e.target.id==='faVpsGeminiConsent'){state.aiConsented=!!e.target.checked;syncAiControls();}
   }
