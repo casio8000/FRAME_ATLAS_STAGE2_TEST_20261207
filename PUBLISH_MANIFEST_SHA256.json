@@ -5,12 +5,12 @@
   "version": "15.30",
   "manifestVersion": "15.30-bcl-r5",
   "cacheKey": "fa3-v15-30-black-cherry-luxury-20261217-r5-int",
-  "generatedAt": "2026-12-17T18:12:00+09:00",
-  "status": "LOCAL_R5_CANDIDATE_320PX_FIX_PENDING_PUBLISH_AND_DEVICE_TEST",
+  "generatedAt": "2026-12-17T20:30:21+09:00",
+  "status": "LOCAL_R5_PC_HEADER_FIX_PENDING_PUBLISH_AND_DEVICE_TEST",
   "selfExcludedFromHash": true,
   "fileCount": 126,
   "packageTotalFilesWithManifest": 127,
-  "totalBytes": 27504573,
+  "totalBytes": 27507147,
   "remoteDataCatalog": {
     "manifestFile": "DATA_MANIFEST.json",
     "totalDataFiles": 32,
@@ -28,8 +28,8 @@
   "files": [
     {
       "path": "DEPLOYMENT_BUILD.json",
-      "sizeBytes": 12924,
-      "sha256": "8c46bb6c8fe7ac44c174d53328df6e64d20ae1dae24e291ee12b75dbb71517d7"
+      "sizeBytes": 13934,
+      "sha256": "2cd81f2ff15ce40e673bb3a88d4e72b7add96993a4ceb35025c78a68e10b3175"
     },
     {
       "path": "assets/actual-shoot-cases.js",
@@ -608,8 +608,8 @@
     },
     {
       "path": "index.html",
-      "sizeBytes": 1670668,
-      "sha256": "89f7cdbb40ca0860fda0da0926e93ede313e38476b5f2449fc5196f8fe623e68"
+      "sizeBytes": 1672232,
+      "sha256": "a0606feae994cf81d0b4cb69a1fdf9e163d1d8f3d1f7d567eecc31fae65d08dd"
     },
     {
       "path": "manifest.webmanifest",

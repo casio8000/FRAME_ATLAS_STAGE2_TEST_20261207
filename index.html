@@ -1218,6 +1218,58 @@ html.dark .fa-logo-light, body.dark .fa-logo-light { display: none !important; }
   }
 }
 </style>
+<style id="fa-pc-header-logo-fix">
+@media screen and (min-width: 651px) {
+  html body .topbar .brand .fa-bcl-logo-pc {
+    flex: 0 0 42px !important;
+    width: 42px !important;
+    height: 42px !important;
+  }
+  html body .topbar .brand .fa-bcl-logo-pc img {
+    width: 42px !important;
+    height: 42px !important;
+    max-width: 42px !important;
+    max-height: 42px !important;
+    object-fit: contain !important;
+    border-radius: 50% !important;
+  }
+  html body .topbar .brand .fa-bcl-brand-text {
+    position: static !important;
+    width: auto !important;
+    height: auto !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: visible !important;
+    clip: auto !important;
+    white-space: nowrap !important;
+    border: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 2px !important;
+  }
+  html body .topbar .brand .brand-name {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    font-family: 'Cormorant Garamond', Georgia, serif !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.08em !important;
+    line-height: 1.05 !important;
+  }
+  html body .topbar .brand .brand-sub {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    color: #A98A59 !important;
+    letter-spacing: 0.06em !important;
+  }
+  html.dark body .topbar .brand .brand-sub,
+  body.dark .topbar .brand .brand-sub,
+  html.fa-bcl-dark .topbar .brand .brand-sub {
+    color: #C6A978 !important;
+  }
+}
+</style>
 </head>
 <body>
 <script id="fa-r14-early-theme">(function(){try{var raw=localStorage.getItem("frameAtlas3Reference_v5");var st=raw?JSON.parse(raw):null;var isDark=!st||st.darkMode!==false;document.body.classList.toggle("dark",isDark);document.documentElement.style.colorScheme=isDark?"dark":"light";}catch(_e){document.body.classList.add("dark");}})();</script>

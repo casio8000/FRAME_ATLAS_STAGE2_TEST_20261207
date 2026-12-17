@@ -1,7 +1,7 @@
 {
   "build": "v15.30-integrated-20261216-r5",
   "cacheKey": "fa3-v15-30-black-cherry-luxury-20261217-r5-int",
-  "status": "LOCAL_R5_STABILIZED_PENDING_PUBLISH_AND_DEVICE_TEST",
+  "status": "LOCAL_R5_PC_HEADER_FIX_PENDING_PUBLISH_AND_DEVICE_TEST",
   "programBuildId": "v15.30-integrated-20261216-r5",
   "serviceWorkerCacheKey": "fa3-v15-30-black-cherry-luxury-20261217-r5-int",
   "version": "15.30",
@@ -91,9 +91,9 @@
   },
   "builtAt": "2026-12-16T17:45:00+09:00",
   "stage": "stage24b-shoot-projects-verified-r2",
-  "updatedAt": "2026-12-17T16:06:30+09:00",
+  "updatedAt": "2026-12-17T20:30:21+09:00",
   "notes": "v15.30: 개인 기록 통합 백업에 제안서 초안·현장 답사·장소 추가 정보를 연결하고, 네 단계 사용자 매뉴얼 및 사례집 보기 창을 적용했습니다. 기존 장소·촬영 사례·테마·개인 기록 저장 규칙은 보존합니다.",
-  "metadataUpdatedAt": "2026-12-17T18:12:00+09:00",
+  "metadataUpdatedAt": "2026-12-17T20:30:21+09:00",
   "displayLabel": "FRAME ATLAS v15.30 · BLACK CHERRY LUXURY r5",
   "manifestVersion": "15.30-bcl-r5",
   "packageFileCounts": {
@@ -107,8 +107,8 @@
   },
   "localReviewBuild": "v15.30-local-review-20261216-r5",
   "integrationNote": "R5 baseline preserved + R3 coordinate protection + 2 defensive hardening checks (publicRefs loop & lookupExactAddressTarget entry)",
-  "indexHtmlBytes": 1670668,
-  "indexHtmlSha256": "89f7cdbb40ca0860fda0da0926e93ede313e38476b5f2449fc5196f8fe623e68",
+  "indexHtmlBytes": 1672232,
+  "indexHtmlSha256": "a0606feae994cf81d0b4cb69a1fdf9e163d1d8f3d1f7d567eecc31fae65d08dd",
   "stabilizationPhase1": {
     "id": "r5-phase1-stabilization-20261217",
     "state": "LOCAL_PATCH_STAGED_NOT_PUBLISHED",
@@ -141,5 +141,24 @@
     ],
     "deltaBytesFromPhase1": 471,
     "deltaLinesFromPhase1": "+17/-0"
+  },
+  "pcHeaderLogoFix": {
+    "id": "r5-pc-header-logo-fix-20261217",
+    "state": "LOCAL_CANDIDATE_NOT_PUBLISHED",
+    "styleId": "fa-pc-header-logo-fix",
+    "baseFile": "R5_게시준비_20261217/index.html",
+    "changes": [
+      "Fixed .fa-bcl-logo-pc and img to 42x42px with !important under @media screen and (min-width: 651px)",
+      "Restored .fa-bcl-brand-text (FRAME ATLAS + 로케이션 스카우팅 스튜디오) visibility on PC",
+      "Styled .brand-name with Cormorant Garamond/Georgia serif and .brand-sub with gold (#A98A59 light / #C6A978 dark)"
+    ],
+    "deltaBytesFromR5Prepared": 1564,
+    "verifiedViewportsChrome156": {
+      "320x568": "topbar 61px, overflowX=false, overlap=false",
+      "360x740": "topbar 61px, overflowX=false, overlap=false",
+      "393x852": "topbar 61px, overflowX=false, overlap=false",
+      "852x393": "topbar 111.1px, logo 42x42px, overflowX=false, overlap=false",
+      "1280x800": "topbar 63px, logo 42x42px, overflowX=false, overlap=false"
+    }
   }
 }
