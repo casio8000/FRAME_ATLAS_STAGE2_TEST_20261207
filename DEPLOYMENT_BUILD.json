@@ -1,9 +1,9 @@
 {
   "build": "v15.30-integrated-20261216-r5",
-  "cacheKey": "fa3-v15-30-black-cherry-luxury-20261216-r5",
-  "status": "STAGE2_TEST_SITE_PUBLISHED_PRODUCTION_PENDING",
+  "cacheKey": "fa3-v15-30-black-cherry-luxury-20261217-r5-int",
+  "status": "LOCAL_R5_R3_FINAL_STAGED_PENDING_PUBLISH",
   "programBuildId": "v15.30-integrated-20261216-r5",
-  "serviceWorkerCacheKey": "fa3-v15-30-black-cherry-luxury-20261216-r5",
+  "serviceWorkerCacheKey": "fa3-v15-30-black-cherry-luxury-20261217-r5-int",
   "version": "15.30",
   "buildDate": "2026-12-16",
   "releaseName": "FRAME ATLAS v15.30 · 통합 기록 백업·사용자 흐름 개선",
@@ -105,5 +105,8 @@
     "remoteDataInR5CoreFiles": 27,
     "remoteOnlyMaintainedDataFiles": 5
   },
-  "localReviewBuild": "v15.30-local-review-20261216-r5"
+  "localReviewBuild": "v15.30-local-review-20261216-r5",
+  "integrationNote": "R5 baseline preserved + R3 coordinate protection + 2 defensive hardening checks (publicRefs loop & lookupExactAddressTarget entry)",
+  "indexHtmlBytes": 1669802,
+  "indexHtmlSha256": "dab7136d28085a576cd3338c1fa5313902bebb8f57a9b0f206e7d5d43bad2aae"
 }

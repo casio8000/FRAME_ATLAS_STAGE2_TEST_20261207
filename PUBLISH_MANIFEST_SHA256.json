@@ -4,13 +4,13 @@
   "localReviewBuild": "v15.30-local-review-20261216-r5",
   "version": "15.30",
   "manifestVersion": "15.30-bcl-r5",
-  "cacheKey": "fa3-v15-30-black-cherry-luxury-20261216-r5",
-  "generatedAt": "2026-12-16T17:45:00+09:00",
-  "status": "READY_FOR_USER_GITHUB_PAGES_PUBLISH",
+  "cacheKey": "fa3-v15-30-black-cherry-luxury-20261217-r5-int",
+  "generatedAt": "2026-12-16T22:55:00+09:00",
+  "status": "LOCAL_R5_R3_FINAL_STAGED_PENDING_PUBLISH",
   "selfExcludedFromHash": true,
   "fileCount": 126,
   "packageTotalFilesWithManifest": 127,
-  "totalBytes": 27499369,
+  "totalBytes": 27502198,
   "remoteDataCatalog": {
     "manifestFile": "DATA_MANIFEST.json",
     "totalDataFiles": 32,
@@ -28,8 +28,8 @@
   "files": [
     {
       "path": "DEPLOYMENT_BUILD.json",
-      "sizeBytes": 11076,
-      "sha256": "e91126a96058c5ae5a09818ade76b270f736cffbeb1fd08f3934e4f6f9e6654e"
+      "sizeBytes": 11352,
+      "sha256": "90117b9a076aa245326ec841470cc7a9902a0aad68c71ec34c0e5c7dbc8f2eb2"
     },
     {
       "path": "assets/actual-shoot-cases.js",
@@ -493,8 +493,8 @@
     },
     {
       "path": "assets/ui-arrows-v15.15-r12.css",
-      "sizeBytes": 44718,
-      "sha256": "9d57a54cbe647179880f9a186e0ed60182fc3482e7682030dbe402416cb7e836"
+      "sizeBytes": 44925,
+      "sha256": "b3b140f5adb6efc74c9b9de1aa23fa294ff8fbc881159106d1b3458027e488df"
     },
     {
       "path": "assets/ui-cleanup-v15.12-r09.css",
@@ -533,8 +533,8 @@
     },
     {
       "path": "editorial-reference-gallery.html",
-      "sizeBytes": 868916,
-      "sha256": "433f0e741909c26a88414fb233c8300dc38f00685d6fc2701b2a3ea61fcd271f"
+      "sizeBytes": 868920,
+      "sha256": "c6b82df907a05928daafef9035f4c520a6824f3ab907914eb6a0e2d854f4ab5b"
     },
     {
       "path": "icons/apple-touch-icon.png",
@@ -608,8 +608,8 @@
     },
     {
       "path": "index.html",
-      "sizeBytes": 1667468,
-      "sha256": "8a5f85711960714ad9af4dba3344964e2ddada1226c0915604e10e159e4c3935"
+      "sizeBytes": 1669802,
+      "sha256": "dab7136d28085a576cd3338c1fa5313902bebb8f57a9b0f206e7d5d43bad2aae"
     },
     {
       "path": "manifest.webmanifest",
@@ -633,13 +633,13 @@
     },
     {
       "path": "shoot-case-library.html",
-      "sizeBytes": 61960,
-      "sha256": "6d3d03a0b5b478d80c00222f27dc50c48390dd1ac2b9e50f643c05e4f32b492d"
+      "sizeBytes": 61964,
+      "sha256": "2daf778e00eea3482782f74c2db54e1766d3a1519358621719972bbf427fe900"
     },
     {
       "path": "sw.js",
-      "sizeBytes": 10193,
-      "sha256": "8abb0dec4b5a4f83f43e38798ee39cd32a957a93d8a3c2dfcc9dfaf9bc4751d0"
+      "sizeBytes": 10197,
+      "sha256": "cab4a1015f5bf1cbc97376bd51eb429d41cb0d09662bc46eee2f5cbbbc49b2f9"
     },
     {
       "path": "v14.20-user-requested-fixes.css",
