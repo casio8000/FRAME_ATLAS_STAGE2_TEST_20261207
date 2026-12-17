@@ -1,7 +1,7 @@
 {
   "build": "v15.30-integrated-20261216-r5",
   "cacheKey": "fa3-v15-30-black-cherry-luxury-20261217-r5-int",
-  "status": "LOCAL_R5_R3_FINAL_STAGED_PENDING_PUBLISH",
+  "status": "LOCAL_R5_STABILIZED_PENDING_PUBLISH_AND_DEVICE_TEST",
   "programBuildId": "v15.30-integrated-20261216-r5",
   "serviceWorkerCacheKey": "fa3-v15-30-black-cherry-luxury-20261217-r5-int",
   "version": "15.30",
@@ -91,9 +91,9 @@
   },
   "builtAt": "2026-12-16T17:45:00+09:00",
   "stage": "stage24b-shoot-projects-verified-r2",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17T16:06:30+09:00",
   "notes": "v15.30: 개인 기록 통합 백업에 제안서 초안·현장 답사·장소 추가 정보를 연결하고, 네 단계 사용자 매뉴얼 및 사례집 보기 창을 적용했습니다. 기존 장소·촬영 사례·테마·개인 기록 저장 규칙은 보존합니다.",
-  "metadataUpdatedAt": "2026-12-16",
+  "metadataUpdatedAt": "2026-12-17T18:12:00+09:00",
   "displayLabel": "FRAME ATLAS v15.30 · BLACK CHERRY LUXURY r5",
   "manifestVersion": "15.30-bcl-r5",
   "packageFileCounts": {
@@ -107,6 +107,39 @@
   },
   "localReviewBuild": "v15.30-local-review-20261216-r5",
   "integrationNote": "R5 baseline preserved + R3 coordinate protection + 2 defensive hardening checks (publicRefs loop & lookupExactAddressTarget entry)",
-  "indexHtmlBytes": 1669802,
-  "indexHtmlSha256": "dab7136d28085a576cd3338c1fa5313902bebb8f57a9b0f206e7d5d43bad2aae"
+  "indexHtmlBytes": 1670668,
+  "indexHtmlSha256": "89f7cdbb40ca0860fda0da0926e93ede313e38476b5f2449fc5196f8fe623e68",
+  "stabilizationPhase1": {
+    "id": "r5-phase1-stabilization-20261217",
+    "state": "LOCAL_PATCH_STAGED_NOT_PUBLISHED",
+    "changes": [
+      "Synced index.html APP_BUILD_VERSION and APP_DISPLAY_VERSION_LABEL to R5 official values",
+      "Added IndexedDB local-only / JSON-backup-excluded notice to project draft recovery banner and backup screen",
+      "Removed 1 identical duplicate fa-build meta tag in shoot-case-library.html",
+      "Refreshed DEPLOYMENT_BUILD.json and PUBLISH_MANIFEST_SHA256.json sizes/SHA-256/totalBytes"
+    ],
+    "preserved": [
+      "capturePreUpdateSnapshot / findCompatiblePreUpdateSnapshot logic",
+      "Existing 20261215 pre-update snapshot key compatibility",
+      "Main v5, 8 auxiliary stores, IndexedDB schema",
+      "638 Place IDs, 92 ShootCase IDs, 993 relation IDs",
+      "Existing Service Worker cache policy & coordinate ledger (no fa3-new-311 patch)"
+    ],
+    "deviceValidation": {
+      "pcEdge": "NOT_TESTED",
+      "iphoneSafari": "NOT_TESTED"
+    },
+    "githubPublished": false
+  },
+  "mobileBrand320pxFix": {
+    "id": "r5-mobile-320px-brand-fix-20261217",
+    "state": "LOCAL_CANDIDATE_NOT_PUBLISHED",
+    "styleId": "fa-mobile-320px-brand-fix",
+    "baseFile": "v15.30_r5_1차안정화_20261217/index.html",
+    "changes": [
+      "Added @media screen and (max-width: 360px) block before </head> to allow .brand-name wrapping, add min-width: 0 on .fa-bcl-brand-text, and hide .brand-sub"
+    ],
+    "deltaBytesFromPhase1": 471,
+    "deltaLinesFromPhase1": "+17/-0"
+  }
 }
