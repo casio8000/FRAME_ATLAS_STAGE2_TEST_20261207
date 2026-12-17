@@ -1144,8 +1144,10 @@ html #introScreen {
   align-items: center;
 }
 .fa-bcl-logo-pc img {
-  height: 36px;
-  width: auto;
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  object-fit: contain;
   display: block;
 }
 .fa-bcl-logo-mobile {
@@ -1165,9 +1167,17 @@ html.fa-bcl-dark .fa-logo-light,
 body.dark .fa-logo-light, html.dark .fa-logo-light { display: none !important; }
 
 .fa-r10-intro-header .fa-bcl-intro-wordmark {
-  height: 44px;
-  width: auto;
+  height: 48px;
+  width: 48px;
+  border-radius: 50%;
+  object-fit: contain;
   display: block;
+}
+@media (max-width: 768px) {
+  .fa-r10-intro-header .fa-bcl-intro-wordmark {
+    height: 38px;
+    width: 38px;
+  }
 }
 .fa-r10-intro-footer {
   display: flex !important;
