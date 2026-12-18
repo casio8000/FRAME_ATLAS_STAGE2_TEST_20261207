@@ -5,12 +5,12 @@
   "version": "15.30",
   "manifestVersion": "15.30-bcl-r5",
   "cacheKey": "fa3-v15-30-black-cherry-luxury-20261217-r5-int",
-  "generatedAt": "2026-12-17T20:30:21+09:00",
+  "generatedAt": "2026-12-18T19:55:48+09:00",
   "status": "LOCAL_R5_PC_HEADER_FIX_PENDING_PUBLISH_AND_DEVICE_TEST",
   "selfExcludedFromHash": true,
   "fileCount": 126,
   "packageTotalFilesWithManifest": 127,
-  "totalBytes": 27507147,
+  "totalBytes": 27507768,
   "remoteDataCatalog": {
     "manifestFile": "DATA_MANIFEST.json",
     "totalDataFiles": 32,
@@ -28,8 +28,8 @@
   "files": [
     {
       "path": "DEPLOYMENT_BUILD.json",
-      "sizeBytes": 13934,
-      "sha256": "2cd81f2ff15ce40e673bb3a88d4e72b7add96993a4ceb35025c78a68e10b3175"
+      "sizeBytes": 14555,
+      "sha256": "8ced3d788decc17f78aadf21625f0beb8a74a2e364a015bf128588039ab4b8ff"
     },
     {
       "path": "assets/actual-shoot-cases.js",

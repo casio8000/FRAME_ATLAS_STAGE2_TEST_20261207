@@ -43,11 +43,13 @@
     "githubInspectionNote": "2026-12-16 R5 최종 정합성 재구성본: index.html, shoot-case-library.html, editorial-reference-gallery.html, sw.js, manifest.webmanifest, DEPLOYMENT_BUILD.json의 공식 식별자(v15.30-integrated-20261216-r5 / fa3-v15-30-black-cherry-luxury-20261216-r5 / 15.30-bcl-r5)와 로컬 검토 식별자(v15.30-local-review-20261216-r5)를 통일하고 R5 코어 126개 기준 PUBLISH_MANIFEST_SHA256.json을 생성했습니다. 기존 저장소 데이터 32개(R5 내 27개 실측 일치, 원격 유지 5개 명세 대조 일치·원격 실물 미실측) 및 기존 168개 기준 MANIFEST_SHA256.json은 보존합니다.",
     "deviceValidationStatus": {
       "pcEdge": "NOT TESTED",
-      "iphoneSafari": "NOT TESTED"
+      "iphoneSafari": "PASS",
+      "pcChrome": "PARTIAL_PASS"
     },
     "priorLiveSiteUserReportedChecks": {
       "pcEdge": "USER_REPORTED_ON_PRIOR_LIVE_BUILD (사용자 보고 기반; 본 작업에서 수정된 최신 로컬 통합 패키지에 대한 직접 테스트 아님)",
-      "iphoneSafari": "PENDING"
+      "iphoneSafari": "PASS_ON_MANUAL_TESTED_V15_30_R5 (매뉴얼 제작 과정 실제 iPhone 실기기 기능·화면 정상 확인; 이후 추가된 mobileBrand320pxFix · pcHeaderLogoFix CSS 패치의 실기기 재검증과는 구분)",
+      "pcChrome": "USER_CONFIRMED_HEADER_LIVE_AND_HEADLESS_CHROMIUM_156_LAYOUT (실제 PC Google Chrome: 헤더 로고·텍스트 반영 정상 사용자 확인 / 자동화 Headless Chromium 156.0.8078.114 file://: 320·360·393·852·1280px 레이아웃·헤더 높이 검증 완료 / 미검증: HTTPS 서비스워커, Kakao 지도 API, 외부 이미지, 전체 업무 시나리오)"
     },
     "testSiteDeployment": {
       "published": true,
@@ -91,9 +93,9 @@
   },
   "builtAt": "2026-12-16T17:45:00+09:00",
   "stage": "stage24b-shoot-projects-verified-r2",
-  "updatedAt": "2026-12-17T20:30:21+09:00",
+  "updatedAt": "2026-12-18T19:55:48+09:00",
   "notes": "v15.30: 개인 기록 통합 백업에 제안서 초안·현장 답사·장소 추가 정보를 연결하고, 네 단계 사용자 매뉴얼 및 사례집 보기 창을 적용했습니다. 기존 장소·촬영 사례·테마·개인 기록 저장 규칙은 보존합니다.",
-  "metadataUpdatedAt": "2026-12-17T20:30:21+09:00",
+  "metadataUpdatedAt": "2026-12-18T19:55:48+09:00",
   "displayLabel": "FRAME ATLAS v15.30 · BLACK CHERRY LUXURY r5",
   "manifestVersion": "15.30-bcl-r5",
   "packageFileCounts": {
