@@ -5,12 +5,12 @@
   "version": "15.30",
   "manifestVersion": "15.30-bcl-r5",
   "cacheKey": "fa3-v15-30-black-cherry-luxury-20261217-r5-int",
-  "generatedAt": "2026-12-18T19:55:48+09:00",
-  "status": "LOCAL_R5_PC_HEADER_FIX_PENDING_PUBLISH_AND_DEVICE_TEST",
+  "generatedAt": "2026-12-19T11:10:00+09:00",
+  "status": "LOCAL_R5_UX_IMPROVEMENTS_PENDING_PUBLISH_AND_DEVICE_TEST",
   "selfExcludedFromHash": true,
   "fileCount": 126,
   "packageTotalFilesWithManifest": 127,
-  "totalBytes": 27507768,
+  "totalBytes": 27511916,
   "remoteDataCatalog": {
     "manifestFile": "DATA_MANIFEST.json",
     "totalDataFiles": 32,
@@ -28,8 +28,8 @@
   "files": [
     {
       "path": "DEPLOYMENT_BUILD.json",
-      "sizeBytes": 14555,
-      "sha256": "8ced3d788decc17f78aadf21625f0beb8a74a2e364a015bf128588039ab4b8ff"
+      "sizeBytes": 12452,
+      "sha256": "2fb4817fa024f58f5203345309adfafbe8793e7ec1a0b2252b3f15442a9fff81"
     },
     {
       "path": "assets/actual-shoot-cases.js",
@@ -148,8 +148,8 @@
     },
     {
       "path": "assets/fa-pdf-viewer-v15.30.js",
-      "sizeBytes": 7849,
-      "sha256": "8b647ea45d40f53a351a0eb223095305f01cb1419529a9857da07cee1139440a"
+      "sizeBytes": 8521,
+      "sha256": "27c0f93fe18341817481b13de74efd4fd3c7e96c3f83891c7ac8e151c06d9c1a"
     },
     {
       "path": "assets/fa-scout-pro-v15.29.js",
@@ -523,8 +523,8 @@
     },
     {
       "path": "assets/visual-place-search.js",
-      "sizeBytes": 104488,
-      "sha256": "dc7108c1db1101eb7b4b8aee81361667ba59723ceacf533661be103b0f3b3416"
+      "sizeBytes": 105950,
+      "sha256": "e706258ba5c9d1b330a7080367936086f99a6872b53d1d7699fdc5456ab30348"
     },
     {
       "path": "catalog-evidence-v12.88.js",
@@ -608,8 +608,8 @@
     },
     {
       "path": "index.html",
-      "sizeBytes": 1672232,
-      "sha256": "a0606feae994cf81d0b4cb69a1fdf9e163d1d8f3d1f7d567eecc31fae65d08dd"
+      "sizeBytes": 1676281,
+      "sha256": "7b58f73b31a2dceca106f2433f5fd52edf5c07dfd9d296673995eedb6f0bf521"
     },
     {
       "path": "manifest.webmanifest",
@@ -628,8 +628,8 @@
     },
     {
       "path": "runtime-audit.js",
-      "sizeBytes": 38318,
-      "sha256": "9d2ef4a33b128e4f9ab008debba578627a42ca9023050b9e9147dae4b926f77c"
+      "sizeBytes": 38386,
+      "sha256": "59bf9d09a7c21b4d62bc350f857b8bb450944fedc61d01a449734d6d43cd3972"
     },
     {
       "path": "shoot-case-library.html",

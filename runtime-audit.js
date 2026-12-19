@@ -2,7 +2,8 @@
    Read-only about the user's records. Tests use temporary keys/database and remove them afterwards. */
 (function(){
 'use strict';
-var BUILD='v15.25-adaptive-20261210-integrated';
+var BUILD='v15.30-integrated-20261216-r5';
+  var AUDIT_MODULE_VERSION='1.0.0-r5';
 var PANEL='faRuntimeAuditPanel', lastReport=null, running=false;
 var $=function(id){return document.getElementById(id);};
 var style=document.createElement('style');style.id='fa-runtime-audit-style-v1311';style.textContent=`
@@ -76,5 +77,5 @@ function mount(){var grid=document.querySelector('.more-grid');if(!grid)return;v
 function onRuntimeError(ev){var msg=String(ev&&ev.message||ev&&ev.reason&&ev.reason.message||'');if(!msg)return;var type=ev&&ev.type==='unhandledrejection'?'unhandledrejection':'error',line=Number(ev&&ev.lineno)||0;var early=Array.isArray(window.__faStartupErrors)&&window.__faStartupErrors.some(function(x){return x.message===msg&&(Number(x.lineno)||0)===line&&Date.now()-Date.parse(x.at||0)<5000;});if(early)return;window.__faRuntimeErrors=window.__faRuntimeErrors||[];window.__faRuntimeErrors.push({at:new Date().toISOString(),type:type,message:msg,filename:String(ev&&ev.filename||''),lineno:line,colno:Number(ev&&ev.colno)||0});if(window.__faRuntimeErrors.length>30)window.__faRuntimeErrors.shift();}
 window.__faRuntimeErrors=window.__faRuntimeErrors||[];window.addEventListener('error',onRuntimeError);window.addEventListener('unhandledrejection',onRuntimeError);
 var previousRenderMore=window.renderMore;if(typeof previousRenderMore==='function'){window.renderMore=function(){var result=previousRenderMore.apply(this,arguments);try{mount();}catch(e){console.error('[FRAME ATLAS runtime diagnostics]',e);}return result;};}
-window.__faRuntimeAudit={build:BUILD,run:runDiagnostics,getLastReport:function(){return lastReport;},catalogSummary:catalogSummary,storageProbe:storageProbe};
+window.__faRuntimeAudit={build:BUILD,moduleVersion:AUDIT_MODULE_VERSION,run:runDiagnostics,getLastReport:function(){return lastReport;},catalogSummary:catalogSummary,storageProbe:storageProbe};
 })();
