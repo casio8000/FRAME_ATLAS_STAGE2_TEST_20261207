@@ -179,3 +179,5 @@ try{
 
 window.__faPdfViewer={version:VERSION,open:openPdfViewer,close:function(){closePdfViewer(false);}};
 })();
+
+(function(){try{if(document.getElementById('fa-pdf-landscape-fix'))return;var s=document.createElement('style');s.id='fa-pdf-landscape-fix';s.textContent='@media screen and (max-width:932px) and (max-height:500px) and (orientation:landscape){.fa-pdf-bar{padding:6px max(10px,env(safe-area-inset-right,0px)) 6px max(10px,env(safe-area-inset-left,0px));padding-top:calc(6px + env(safe-area-inset-top,0px));gap:6px}.fa-pdf-btn,.fa-pdf-back{min-height:34px;height:34px;padding:5px 10px;font-size:12px}.fa-pdf-tip{padding:4px max(10px,env(safe-area-inset-right,0px)) 4px max(10px,env(safe-area-inset-left,0px));font-size:11px}}';document.head.appendChild(s);}catch(_e){}})();

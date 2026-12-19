@@ -878,13 +878,12 @@ Rules:
       state.aiPerImageNotes=parsed.perImageNotes;
       state.aiAnalyzedCount=prepared.length;
       state.aiUsedText=!!textTrim;
-      syncChips();renderProfile();renderCriteriaBoard();runSearch();
+      syncChips();renderProfile();renderCriteriaBoard();runSearch({afterAi:true,bypassDedupe:true});
       aiStatus(`Gemini 3.8 Flash ${targetLabel} 분석 완료 · 조건을 직접 조정해 재검색할 수 있습니다.`);
     }catch(err){
       const reason=err&&err.name==='AbortError'?'응답 시간 초과':String(err&&err.message||err);
-      state.analysisMode=state.palette?'local':'none';
       state.aiSummary='';state.aiTextVsImageNote='';state.aiConflictNote='';state.aiPerImageNotes=[];state.aiCategories=[];state.aiTags=[];state.aiStructureTerms=[];state.aiSeasonTerms=[];state.aiTimeWeatherTerms=[];state.aiKeywords=[];state.aiExcludedCategories=[];state.aiExcludedTags=[];state.aiExcludedKeywords=[];state.aiAnalyzedCount=0;state.aiUsedText=false;
-      renderProfile();runSearch();
+      runFallbackSearch('');
       aiStatus((requestSent?'외부 전송이 시작된 이후 오류가 발생해 일부 입력이 전송되었을 수 있습니다. ':'')+'사유: '+reason+' · 로컬 분석으로 검색을 계속합니다.');
     }
   }
@@ -894,11 +893,10 @@ Rules:
     const textTrim=String(($('faVpsKeywords')||{}).value||state.query||'').trim();
     state.query=textTrim;
     if(!state.images.length && !textTrim){aiStatus('이미지 또는 검색 문장을 1개 이상 입력하세요.');return;}
-    if(!geminiApiKey){aiStatus('개인 Gemini API 키가 없어 로컬 분석을 유지합니다.');runSearch();return;}
+    if(!geminiApiKey){runFallbackSearch('개인 Gemini API 키가 없어 로컬 분석을 유지합니다.');return;}
     if(!state.aiConsented){aiStatus('전송 안내 확인 및 동의 체크 후에만 AI 분석을 실행할 수 있습니다.');return;}
     if(typeof navigator!=='undefined' && navigator.onLine===false){
-      aiStatus('오프라인 상태입니다. 로컬 분석으로 계속 검색합니다.');
-      state.analysisMode=state.palette?'local':'none';renderProfile();runSearch();return;
+      runFallbackSearch('오프라인 상태입니다. 로컬 분석으로 계속 검색합니다.');return;
     }
 
     state.pendingAiBatch=null;renderPartialChoice();
@@ -918,8 +916,7 @@ Rules:
           }
         }
         if(!prepared.length && !textTrim){
-          aiStatus('업로드한 모든 이미지 전처리에 실패해 외부 전송을 중단했습니다. 로컬 분석으로 검색합니다.');
-          state.analysisMode=state.palette?'local':'none';renderProfile();runSearch();
+          runFallbackSearch('업로드한 모든 이미지 전처리에 실패해 외부 전송을 중단했습니다. 로컬 분석으로 검색합니다.');
           return;
         }
         if(failed.length){
@@ -1154,8 +1151,36 @@ Rules:
     status(`검색 완료 (${modeText}) · 정밀 ${highRows.length} · 일반 ${genRows.length} · 대체 ${altRows.length} · 색감 ${colorRows.length}`);
   }
 
+  function computeVpsInputSig(){
+    try{
+      return JSON.stringify({
+        q: String(($('faVpsKeywords')||{}).value||state.query||'').trim(),
+        r: String(($('faVpsRegion')||{}).value||state.region||'all'),
+        p: state.searchPurpose||'',
+        m: state.searchMode||'',
+        a: state.analysisMode||'',
+        img: (state.images||[]).length,
+        t: [...(state.selectedTags||[])].sort(),
+        c: [...(state.selectedCategories||[])].sort(),
+        tx: state.taxSelections||{},
+        ap: state.axisPriority||{}
+      });
+    }catch(_e){return '';}
+  }
+  function runFallbackSearch(msg){
+    if(msg) aiStatus(msg);
+    state.analysisMode = state.palette ? 'local' : 'none';
+    renderProfile();
+    runSearch({fromFallback:true,bypassDedupe:true});
+  }
   function runSearch(options){
     options = options || {};
+    const _bypassDedupe = !!(options.fromButton || options.force || options.bypassDedupe || options.afterAi || options.afterFallback || options.fromFallback || options.afterLibraryLoad);
+    const _sig = computeVpsInputSig();
+    if(!_bypassDedupe && _sig && state.hasSearched && state._lastVpsSig === _sig){
+      return;
+    }
+    state._lastVpsSig = _sig;
     const searchBtn=$('faVpsSearch');
     const restoreBtn = () => {
       if (searchBtn) {
@@ -1222,11 +1247,11 @@ Rules:
       window.__faEnsureEditorialReferenceLibrary().then((ok)=>{
         if(!ok) window.__faEditorialLibraryFullLoaded=true;
         restoreBtn();
-        runSearch(options);
+        runSearch(Object.assign({}, options, {afterLibraryLoad:true, bypassDedupe:true}));
       }).catch(()=>{
         window.__faEditorialLibraryFullLoaded=true;
         restoreBtn();
-        runSearch(options);
+        runSearch(Object.assign({}, options, {afterLibraryLoad:true, bypassDedupe:true}));
       });
       return;
     }
@@ -1510,4 +1535,15 @@ Rules:
     if(app){const observer=new MutationObserver(()=>{if(document.getElementById('searchPanel')&&!document.getElementById('faVisualPlaceSearch'))mount();});observer.observe(app,{childList:true,subtree:true});}
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot,{once:true});else boot();
+})();
+
+/* P1 sticky single search button + safe-area safeguard */
+(function(){
+  try{
+    if(document.getElementById('fa-vps-ux-phase1')) return;
+    var st=document.createElement('style');
+    st.id='fa-vps-ux-phase1';
+    st.textContent='#faVpsSearch{position:sticky;bottom:max(10px,env(safe-area-inset-bottom,0px));z-index:12;}';
+    document.head.appendChild(st);
+  }catch(_e){}
 })();
